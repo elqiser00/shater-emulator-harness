@@ -1,0 +1,12 @@
+ocr-clean out/01-startup-5s.png
+ocr-clean out/01-startup-10s.png
+ocr-clean out/01-startup-15s.png
+ocr-clean out/60-splash-5.png
+ocr-clean out/60-splash-10.png
+ocr-clean out/60-splash-15.png
+ocr-clean out/60-splash-20.png
+ocr-clean out/60-splash-25.png
+ocr-clean out/60-splash-30.png
+ocr-clean out/60-splash-35.png
+ocr-clean out/60-splash-40.png
+ocr-clean out/61-after-perm-1.png

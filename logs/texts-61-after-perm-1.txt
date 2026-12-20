@@ -1,0 +1,2 @@
+(48, 291, 272, 319)	TextView	click=false	scroll=false	android:id/alertTitle	'System UI has stopped'	''
+(24, 334, 296, 382)	Button	click=true	scroll=false	android:id/aerr_close	'Close app'	''
