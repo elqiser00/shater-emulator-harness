@@ -192,20 +192,6 @@ pin_centroid(){ local png="$1" bandtop="${2:-0}" sheetbot="${3:-99999}"
    }'
 }
 
-note "=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ==="
-note "  dumpsys package grep SYSTEM_ALERT_WINDOW:"
-adb shell dumpsys package "$PKG" 2>/dev/null | tr -d '\r' | grep -i 'SYSTEM_ALERT_WINDOW' > "$LOG/overlay-perm.txt" || true
-if [ -s "$LOG/overlay-perm.txt" ]; then
-  note "    PERMISSION_PRESENT_IN_DUMPSYS ($(wc -l < "$LOG/overlay-perm.txt") line(s))"
-  sed 's/^/    /' "$LOG/overlay-perm.txt" >> "$NOTES" || true
-else
-  note "    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for"
-fi
-note "  appops get SYSTEM_ALERT_WINDOW: $(adb shell appops get "$PKG" SYSTEM_ALERT_WINDOW 2>&1 | tr -d '\r' | head -2 | paste -sd' ' -)"
-note "  requested permissions (requested=true only):"
-adb shell dumpsys package "$PKG" 2>/dev/null | tr -d '\r' | grep -iE '^\s+android\.permission\.' | head -20 | sed 's/^/    /' >> "$NOTES" || true
-note "  overlay granted state: $(adb shell cmd appops get "$PKG" SYSTEM_ALERT_WINDOW 2>/dev/null | tr -d '\r' | head -1)"
-
 note "=== install and open ==="
 adb uninstall "$PKG" >/dev/null 2>&1 || true
 INST=$(adb install -r -g out/app.apk 2>&1 | tr -d '\r' || true); echo "$INST" >> "$CMDS"
@@ -224,6 +210,20 @@ sleep 14
 cap 01-launch
 note "  focus: $(focus)"
 
+
+note "=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ==="
+note "  dumpsys package grep SYSTEM_ALERT_WINDOW:"
+adb shell dumpsys package "$PKG" 2>/dev/null | tr -d '\r' | grep -i 'SYSTEM_ALERT_WINDOW' > "$LOG/overlay-perm.txt" || true
+if [ -s "$LOG/overlay-perm.txt" ]; then
+  note "    PERMISSION_PRESENT_IN_DUMPSYS ($(wc -l < "$LOG/overlay-perm.txt") line(s))"
+  sed 's/^/    /' "$LOG/overlay-perm.txt" >> "$NOTES" || true
+else
+  note "    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for"
+fi
+note "  appops get SYSTEM_ALERT_WINDOW: $(adb shell appops get "$PKG" SYSTEM_ALERT_WINDOW 2>&1 | tr -d '\r' | head -2 | paste -sd' ' -)"
+note "  requested permissions (requested=true only):"
+adb shell dumpsys package "$PKG" 2>/dev/null | tr -d '\r' | grep -iE '^\s+android\.permission\.' | head -20 | sed 's/^/    /' >> "$NOTES" || true
+note "  overlay granted state: $(adb shell cmd appops get "$PKG" SYSTEM_ALERT_WINDOW 2>/dev/null | tr -d '\r' | head -1)"
 
 note "=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ==="
 adb shell am force-stop "$PKG" >/dev/null 2>&1 || true
@@ -310,7 +310,7 @@ PYF
   if [ -n "$CXY" ]; then
     adb shell input tap $CXY >/dev/null 2>&1 || true; sleep 3
     adb shell input text "$CODE" >/dev/null 2>&1 || true; sleep 2
-    adb shell input keyevent 4 >/dev/null 2>&1 || true; sleep 2
+    adb shell input keyevent 111 >/dev/null 2>&1 || true; sleep 2
     cap 01c-code-typed
     D2=$(ls -t "$LOG"/ui-01c-code-typed.xml 2>/dev/null | head -1 || true)
     AXY=$(btn_xy "${D2:-/dev/null}" "فعّل" || true)
@@ -406,10 +406,22 @@ note "=== the Android settings permissions screen, as an eye-witness shot ==="
 adb shell am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d "package:$PKG" >/dev/null 2>&1 || true
 sleep 6
 cap 04b-app-info
-adb shell am start -a android.settings.MANAGE_APPLICATIONS_SETTINGS >/dev/null 2>&1 || true
-sleep 3
 adb shell am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d "package:$PKG" >/dev/null 2>&1 || true
-sleep 4
+sleep 5
+PX=$(python3 - "$LOG/ui-04b-app-info.xml" <<'PYP2'
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+for n in r.iter('node'):
+    t = (n.get('text') or '').strip()
+    if t in ('Permissions','الصلاحيات','صلاحيات','Permissions '):
+        m = re.findall(r'-?\d+', n.get('bounds') or '')
+        if len(m) == 4: print((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2); sys.exit(0)
+PYP2
+)
+note "  Permissions row at ${PX:-NOT_FOUND}"
+[ -n "$PX" ] && { adb shell input tap $PX >/dev/null 2>&1 || true; sleep 4; }
 cap 04c-app-permissions
 note "  settings screen focus: $(focus)"
 PYX=$(python3 - "$LOG/ui-04b-app-info.xml" <<'PYP'
