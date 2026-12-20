@@ -1,0 +1,252 @@
+name: qa
+
+# Ticket 17856665 harness: one dispatch runs the QA probe on API 26 and then API 30,
+# sequentially (never two emulators at once). Same rules as screens.yml: the APK comes
+# from a URL and must match its sha256; no app source and no secrets live in this repo.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "Direct HTTPS URL of the APK to test (debug variant with ShQa.ON=true)"
+        required: true
+      apk_sha256:
+        description: "Expected sha256 of that APK (lowercase hex)"
+        required: true
+      script:
+        description: "Capture script to run"
+        required: false
+        default: "scripts/qa1.sh"
+      app_package:
+        description: "Package id (inferred from the APK URL when empty)"
+        required: false
+        default: ""
+      qa_phone:
+        description: "QA account phone (from the QA_PHONE_* variables when empty)"
+        required: false
+        default: ""
+      arch:
+        description: "Emulator arch"
+        required: false
+        default: "x86"
+      gpu:
+        description: "Emulator GPU mode (-gpu value: swiftshader_indirect, host, auto, off)"
+        required: false
+        default: "swiftshader_indirect"
+      label:
+        description: "Suffix for the evidence branch (qa-<label>-<api>)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  qa26:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Download APK and verify sha256
+        env:
+          APK_SRC: ${{ github.event.inputs.apk_url }}
+          APK_SHA: ${{ github.event.inputs.apk_sha256 }}
+        run: |
+          set -e
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_SRC"
+          got=$(sha256sum out/app.apk | cut -d' ' -f1)
+          { echo "url=$APK_SRC"; echo "expected=$APK_SHA"; echo "got=$got"; echo "bytes=$(wc -c < out/app.apk)"; } | tee out/logs/apk.txt
+          if [ "$got" != "$APK_SHA" ]; then
+            echo "SHA256_MISMATCH: expected $APK_SHA got $got - refusing to install"
+            exit 1
+          fi
+          echo "sha256 OK"
+
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick tesseract-ocr
+          convert -version | head -1
+          tesseract --version | head -1
+
+      - name: Boot emulator and walk the screens
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          APP_PACKAGE: ${{ github.event.inputs.app_package }}
+          QA_PHONE: ${{ github.event.inputs.qa_phone }}
+          QA_PHONE_PARENT: ${{ secrets.QA_PHONE_PARENT }}
+          QA_PHONE_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
+          QA_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
+          QA_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
+          QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+        with:
+          api-level: 26
+          target: google_apis
+          arch: ${{ github.event.inputs.arch }}
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash ${{ github.event.inputs.script }} out/app.apk
+
+      - name: Verify redaction proofs
+        if: always()
+        run: |
+          set -e
+          n=$(ls out/*.png 2>/dev/null | wc -l)
+          echo "images=$n"
+          ok=0; bad=0
+          if [ -f out/logs/redact.txt ]; then
+            ok=$(grep -c '^ocr-clean ' out/logs/redact.txt || true)
+            bad=$(grep -cE 'OCR_FOUND_CODE|REDACT_FAILED' out/logs/redact.txt || true)
+          fi
+          echo "ocr_clean=$ok flags=$bad"
+          if [ "$n" -gt 0 ] && { [ "$bad" -ne 0 ] || [ "$ok" -lt "$n" ]; }; then
+            echo "REFUSE: $n images, $ok proofs, $bad flags - deleting images, nothing will be uploaded"
+            rm -f out/*.png
+            exit 1
+          fi
+          echo "proofs OK for $n images"
+
+      - name: Publish frames to the evidence branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LABEL: ${{ github.event.inputs.label }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "screens-harness"
+          git add -A
+          git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          BR="qa-${LABEL:+-${LABEL}}-26"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BR"
+
+      - name: Upload evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-26
+          path: |
+            out/*.png
+            out/logs/*
+          if-no-files-found: warn
+
+  qa30:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    needs: qa26
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Download APK and verify sha256
+        env:
+          APK_SRC: ${{ github.event.inputs.apk_url }}
+          APK_SHA: ${{ github.event.inputs.apk_sha256 }}
+        run: |
+          set -e
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_SRC"
+          got=$(sha256sum out/app.apk | cut -d' ' -f1)
+          { echo "url=$APK_SRC"; echo "expected=$APK_SHA"; echo "got=$got"; echo "bytes=$(wc -c < out/app.apk)"; } | tee out/logs/apk.txt
+          if [ "$got" != "$APK_SHA" ]; then
+            echo "SHA256_MISMATCH: expected $APK_SHA got $got - refusing to install"
+            exit 1
+          fi
+          echo "sha256 OK"
+
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick tesseract-ocr
+          convert -version | head -1
+          tesseract --version | head -1
+
+      - name: Boot emulator and walk the screens
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          APP_PACKAGE: ${{ github.event.inputs.app_package }}
+          QA_PHONE: ${{ github.event.inputs.qa_phone }}
+          QA_PHONE_PARENT: ${{ secrets.QA_PHONE_PARENT }}
+          QA_PHONE_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
+          QA_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
+          QA_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
+          QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+        with:
+          api-level: 30
+          target: google_apis
+          arch: ${{ github.event.inputs.arch }}
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash ${{ github.event.inputs.script }} out/app.apk
+
+      - name: Verify redaction proofs
+        if: always()
+        run: |
+          set -e
+          n=$(ls out/*.png 2>/dev/null | wc -l)
+          echo "images=$n"
+          ok=0; bad=0
+          if [ -f out/logs/redact.txt ]; then
+            ok=$(grep -c '^ocr-clean ' out/logs/redact.txt || true)
+            bad=$(grep -cE 'OCR_FOUND_CODE|REDACT_FAILED' out/logs/redact.txt || true)
+          fi
+          echo "ocr_clean=$ok flags=$bad"
+          if [ "$n" -gt 0 ] && { [ "$bad" -ne 0 ] || [ "$ok" -lt "$n" ]; }; then
+            echo "REFUSE: $n images, $ok proofs, $bad flags - deleting images, nothing will be uploaded"
+            rm -f out/*.png
+            exit 1
+          fi
+          echo "proofs OK for $n images"
+
+      - name: Publish frames to the evidence branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LABEL: ${{ github.event.inputs.label }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "screens-harness"
+          git add -A
+          git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          BR="qa-${LABEL:+-${LABEL}}-30"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BR"
+
+      - name: Upload evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-30
+          path: |
+            out/*.png
+            out/logs/*
+          if-no-files-found: warn
