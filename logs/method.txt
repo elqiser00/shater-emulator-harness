@@ -1,0 +1,7 @@
+01-start uiautomator nodes=6
+02-step-1 uiautomator nodes=7
+02-step-2 uiautomator nodes=18
+03-login uiautomator nodes=18
+10-login-320x640 uiautomator nodes=15
+10-login-360x800 uiautomator nodes=17
+10-login-412x915 uiautomator nodes=18

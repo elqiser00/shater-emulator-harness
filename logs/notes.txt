@@ -1,0 +1,38 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-201128
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  not granted here: POST_NOTIFICATIONS
+  sign-in screen size: Physical size: 320x640
+Override size: 412x915
+  ime auto settings: 0/0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-201128.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  tap 'العربية' at 300 560
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-201128.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+  tap متابعة at 205 626
+  frame 02-step-2.20261220-201128.png sha256=e24dba68ed2c599c94358e19e58e943fef40bda83c579a346f27adf72140336c bytes=39658
+  login reached at step 3
+  focus:   mCurrentFocus=Window{20b71f0 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-201128.png sha256=e24dba68ed2c599c94358e19e58e943fef40bda83c579a346f27adf72140336c bytes=39658
+=== keyboard vs login button: does the button stay above the IME? ===
+  frame 10-login-320x640.20261220-201128.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  --- 320x640 : untouched : login bottom=628 top=576 h=52
+  password field NOT FOUND at 320x640
+  frame 10-login-360x800.20261220-201128.png sha256=9ecc0646c60f5c7c8b2a3200d4db3d20c806b73714031f928cde8f6960cf05a4 bytes=37768
+  --- 360x800 : untouched : login bottom=788 top=736 h=52
+  password field NOT FOUND at 360x800
+  frame 10-login-412x915.20261220-201128.png sha256=e24dba68ed2c599c94358e19e58e943fef40bda83c579a346f27adf72140336c bytes=39658
+  --- 412x915 : untouched : login bottom=903 top=851 h=52
+  password field NOT FOUND at 412x915
+  wm size restored: Physical size: 320x640
+=== summary (size verdict btn_bottom ime_top overlap source) ===
+  320x640 NO_PASSWORD_FIELD
+  360x800 NO_PASSWORD_FIELD
+  412x915 NO_PASSWORD_FIELD
+  frames recorded: 7
+VERDICT: KB_LOGIN_MEASURED
