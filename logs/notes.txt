@@ -1,0 +1,117 @@
+package: com.sikka.driver
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/afrit-0.6.61.apk
+run timestamp: 20261220-161528
+activation code: present (len=30) - value never logged
+=== install and open ===
+  ok: app installed
+  on device:     versionCode=68 minSdk=26 targetSdk=34     versionName=0.6.61
+  apk sha256: 4df143606cc7758ab25d39398a079ca0e6b801d1822384a79f448d94fd4bf046
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  focus:   mCurrentFocus=Window{8228139 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+=== 01: activation screen, captured BEFORE the code is typed (no frame ever shows it) ===
+  frame 01-activation-empty.20261220-161528.png deleted by the redaction check
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=250  x=58   TextView                              click=false checked=false XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      y=320  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+      y=368  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=421  x=148  TextView                              click=false checked=false فعّل
+      y=492  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=520  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=576  x=99   TextView                              click=false checked=false بصمة الجهاز: 5836e2c1ad...
+=== 02: type the code, verify it landed, and only then activate ===
+  logcat cleared so the activation exchange is the only thing in the window
+  code field at 160 274 314
+  activate button at 160 432
+  --- code entry attempt 1 ---
+  frame 02-code-attempt-1.20261220-161528.png deleted by the redaction check
+  verify: ok 30 yes  (field_chars matches_code ; the code is 30 chars)
+  activate button now at 160 408
+  FIELD_MATCHES_CODE
+  tap 'فعّل (authorised for this run)' at 160 408
+  focus after activate:   mCurrentFocus=Window{8228139 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+  frame 03-after-activate.20261220-161528.png deleted by the redaction check
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=234  x=42   EditText                              click=true  checked=false [CODE]
+      y=296  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+      y=344  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=397  x=148  TextView                              click=false checked=false فعّل
+      y=458  x=77   TextView                              click=false checked=false الكود ده اتستخدم قبل كده. لازم كود جديد.
+      y=528  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=556  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=604  x=99   TextView                              click=false checked=false بصمة الجهاز: 5836e2c1ad...
+  ACTIVATION_REJECTED: the code screen is still up
+--- what the app said to the server about the activation (masked) ---
+  activation-window logcat: 2541 lines, 380 mention activation/route/http
+    12-20 16:16:18.060  1618  2691 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaServi
+    12-20 16:16:18.071  1618  2691 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaSer
+    12-20 16:16:18.087  1618  2691 W ModernMediaScanner: Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+    12-20 16:16:18.096  1618  2691 W ModernMediaScanner: Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+    12-20 16:16:18.667  1618  2691 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaServi
+    12-20 16:16:19.427  5542  5621 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10143; state: DISABLED
+    12-20 16:16:19.427  5388  5480 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10144; state: DISABLED
+    12-20 16:16:19.886   488   498 I system_server: Background concurrent copying GC freed 403739(22MB) AllocSpace objects, 92(1968KB) LOS objects, 49% free, 14MB/28MB, paused 45us total 113.015ms
+    12-20 16:16:20.168  5007  5024 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10128; state: DISABLED
+    12-20 16:16:20.168  4566  4845 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10140; state: DISABLED
+    12-20 16:16:20.212  5735  5735 W app_process: type=1400 audit(0.0:64): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=484 scontext=u:r:shell:s0 tcontext=u:object_r:device_confi
+    12-20 16:16:20.212  5735  5735 W app_process: type=1400 audit(0.0:65): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=484 scontext=u:r:shell:s0 tcontext=u:object_r:device_confi
+    12-20 16:16:20.212  5735  5735 W app_process: type=1400 audit(0.0:66): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=484 scontext=u:r:shell:s0 tcontext=u:object_r:device_confi
+    12-20 16:16:20.212  5735  5735 W app_process: type=1400 audit(0.0:67): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=484 scontext=u:r:shell:s0 tcontext=u:object_r:device_confi
+    12-20 16:16:20.416  1373  1373 I Delight5Facilitator: Delight5Facilitator.resetDecoder():670 resetDecoder() : Locale = [en_US]
+    12-20 16:16:20.422  1373  1373 I Delight5Decoder: Delight5DecoderWrapper.createOrResetDecoder():293 Decoder reset
+    12-20 16:16:20.430  1373  1373 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:16:20.436  1373  1373 I KeyboardWrapper: KeyboardWrapper.consumeEvent():264 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=false)
+    12-20 16:16:20.438  1373  1825 I SuperDelight: SuperDelightBundledSlicingStrategy.getSlices():63 BundledSlicing#getSlices(): result {slices=[bundled_delight:main_en_us_2019120400_2], last batch=true, sync metadata=false}
+    12-20 16:16:20.439  1373  1825 I SP      : Syncing bundled_delight (2020043000) with slices: [main_en_us_2019120400_2], metadata: false
+    12-20 16:16:20.440  1373  1373 W FDL     : FDL logging failed. Add a dependency for Firebase Analytics to your app to enable logging of Dynamic Link events.
+    12-20 16:16:20.501  1373  1990 D HostConnection: HostConnection::get() New Host Connection established 0xe91c1b30, tid 1990
+    12-20 16:16:20.508  1373  1990 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_
+    12-20 16:16:20.542  1373  5295 I SuperDelight: SuperDelightManager.getDelightMetadataUriAndVersion():1036 getDelightMetadataUriAndVersion(): Phenotype : 2020070800 : https://www.gstatic.com/android/keyboard/dictionarypack/Klaw-nor
+    12-20 16:16:20.543  1373  5295 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():401 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+    12-20 16:16:20.550  1373  2425 I Delight5Decoder: Delight5DecoderWrapper.loadLanguageModel():578 loadLanguageModel() : 1, version [2020052800]
+    12-20 16:16:20.762  1373  1825 I SP      : Registering next-word-predictor.20190717, url: https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20190717.json, constraints: *:*, flags: *, requested: 
+    12-20 16:16:20.772  1373  1825 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20190717.json to next-word-predictor-20190717.fetched (constraints: m:b)
+    12-20 16:16:20.772  1373  1825 I SP      : Registering emoji-predictor.20200212, url: https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20200212.json, constraints: *:*, flags: *, requested: 20200212, cur
+    12-20 16:16:20.779  1373  1825 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20200212.json to emoji-predictor-20200212.fetched (constraints: m:b)
+=== 03: settings ===
+  trying a left-edge drawer swipe on 03-after-activate
+  frame 03-after-activate-drawer.20261220-161528.png deleted by the redaction check
+  SETTINGS_NOT_REACHED
+=== 04: toggle the switch on ===
+  SWITCH_NOT_FOUND
+=== 05: force-stop, reopen, settings again ===
+  frame 06-after-restart.20261220-161528.png deleted by the redaction check
+  trying a left-edge drawer swipe on 06-after-restart
+  frame 06-after-restart-drawer.20261220-161528.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_AFTER_RESTART
+=== 06: a trip card with the switch ON ===
+  frame 08-home.20261220-161528.png deleted by the redaction check
+  trip row at NOT FOUND
+  TRIP_NOT_FOUND
+=== 07: switch OFF, same card again ===
+  trying a left-edge drawer swipe on 08-home
+  frame 08-home-drawer.20261220-161528.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_FOR_OFF
+  frame 13-home-after-off.20261220-161528.png deleted by the redaction check
+  TRIP_NOT_FOUND_AFTER_OFF
+=== price and caption lines, side by side ===
+  --- 10-trip-card-on ---
+    no price/distance line
+  --- 14-trip-card-off ---
+    no price/distance line
+  --- 04-settings captions ---
+    no state for 04-settings
+  --- 05-settings-toggled captions ---
+    no state for 05-settings-toggled
+  --- 07-settings-again captions ---
+    no state for 07-settings-again
+  --- 12-settings-off captions ---
+    no state for 12-settings-off
+  frames recorded: 0
+  redaction lines: 9
+VERDICT: SIKKA_ACTIVATION_DIAGNOSED_V4

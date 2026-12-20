@@ -1,0 +1,10 @@
+    y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+    y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+    y=202  x=226  TextView                              click=false checked=false كود التفعيل
+    y=234  x=42   EditText                              click=true  checked=false [CODE]
+    y=296  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+    y=344  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+    y=397  x=148  TextView                              click=false checked=false فعّل
+    y=468  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+    y=496  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+    y=576  x=99   TextView                              click=false checked=false بصمة الجهاز: 5836e2c1ad...
