@@ -1,0 +1,817 @@
+--------- beginning of main
+12-20 23:09:11.969 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138259_bbb626669e3a164d27de7b986e506921386635e0
+12-20 23:09:11.970 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138260_184320416a299bb8c20215068ffa5b34d6a6822e
+12-20 23:09:11.972 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con006_div025_emp_neg035.pb_1591622697782
+12-20 23:09:11.972 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con006_div025_emp_neg035.pb_1591622697782)
+12-20 23:09:11.973 I/ShHttp  ( 5102): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 23:09:11.973 I/ShNearest( 5102): sync: V=0 adapter=0
+12-20 23:09:11.973 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:11.973 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.973 I/ShNearest( 5102): fill: 2 row(s)
+12-20 23:09:11.974 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0042_div025_emp_neg035.pb_1591622697782
+12-20 23:09:11.974 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0042_div025_emp_neg035.pb_1591622697782)
+12-20 23:09:11.976 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.976 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.977 W/ShMarkers( 5102): could not read the marker state
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:733)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 W/ShMarkers( 5102): stored icon probe failed
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:750)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 W/ShMarkers( 5102): layer order probe failed
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getLayers when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.f(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:768)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 E/Mbgl-NativeMapView( 5102): You're calling `queryRenderedFeatures` after the `MapView` was destroyed, were you invoking it after `onDestroy()`?
+12-20 23:09:11.977 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=160 rendered=0
+12-20 23:09:11.977 E/Mbgl-NativeMapView( 5102): You're calling `queryRenderedFeatures` after the `MapView` was destroyed, were you invoking it after `onDestroy()`?
+12-20 23:09:11.977 I/ShMarkers( 5102): probe x=180 y=240 screen=360x800 sheetHalf=160 rendered=0
+12-20 23:09:11.977 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:11.977 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.977 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.977 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.977 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.978 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.978 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.978 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.978 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.978 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.978 I/ShTeachers( 5102): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 rows=2
+12-20 23:09:11.978 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:11.978 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.978 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.979 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.979 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.979 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.979 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.979 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.979 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.980 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:11.980 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.980 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.980 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.980 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.980 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.980 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.980 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.980 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.985 I/ShKeyboard( 5102): frame: screenH=800 visibleBottom=800 ime=0 last=0
+12-20 23:09:11.990 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:11.990 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.991 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.991 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.991 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.991 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.991 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.992 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138261_0c8c25505f400766db105ccca3ad746ed29cae13
+12-20 23:09:11.993 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138262_5073e94699f97bd335418bf3c345bc22ee80b0af
+12-20 23:09:11.993 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0046_div03_emp_neg035.pb_1591622697782
+12-20 23:09:11.993 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0046_div03_emp_neg035.pb_1591622697782)
+12-20 23:09:11.995 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0038_div025_emp_neg035.pb_1591622697782
+12-20 23:09:11.995 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0038_div025_emp_neg035.pb_1591622697782)
+12-20 23:09:12.001 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.001 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.001 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:12.001 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:12.002 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:12.002 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:12.002 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:12.002 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:12.002 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:12.002 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.002 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.004 I/ShKeyboard( 5102): frame: screenH=800 visibleBottom=800 ime=0 last=0
+12-20 23:09:12.226 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138263_ce00c8544e108c5f862b5159caacb39604a4717e
+12-20 23:09:12.228 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138264_bb9bee380c8d4cc4725e60df7b630a83e4e4af87
+12-20 23:09:12.229 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0055_div025_emp_neg035.pb_1591622697782
+12-20 23:09:12.229 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/multitask_experiment/smartreply_only_20200301_con0055_div025_emp_neg035.pb_1591622697782)
+12-20 23:09:12.229 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_065.pb_1568226528414
+12-20 23:09:12.229 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_065.pb_1568226528414)
+12-20 23:09:12.245 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137795_37cd062bf1aa62b44f60207f053c6e6599dcdbe3
+12-20 23:09:12.246 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_and_assistant_04162019.pb_1568226528414
+12-20 23:09:12.246 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_and_assistant_04162019.pb_1568226528414)
+12-20 23:09:12.254 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138265_7354c64d9c01297c7203a38a09927fcfac0e48b6
+12-20 23:09:12.254 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/multi_task_model_based_providers_config.pb_1568226528414
+12-20 23:09:12.254 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/multi_task_model_based_providers_config.pb_1568226528414)
+12-20 23:09:12.267 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137796_4f39c3014cba6e6046af596744453aeb5700c2e5
+12-20 23:09:12.267 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_055.pb_1568226528414
+12-20 23:09:12.267 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_055.pb_1568226528414)
+12-20 23:09:12.271 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137797_8506a26cc08fb71a3c15905e2b85e8d80d140fca
+12-20 23:09:12.274 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_085.pb_1568226528414
+12-20 23:09:12.274 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_085.pb_1568226528414)
+12-20 23:09:12.287 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137798_3fbcea1a6838dc9dc8c3d72dee0761133c6047a0
+12-20 23:09:12.287 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_075.pb_1568226528414
+12-20 23:09:12.287 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_075.pb_1568226528414)
+12-20 23:09:12.308 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137799_e53374c841b45c1f086170c4ed65a50733530d2c
+12-20 23:09:12.308 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_030.pb_1568226528414
+12-20 23:09:12.308 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_030.pb_1568226528414)
+12-20 23:09:12.323 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137800_2bc5fa3d3ff184fc294e4c5b64d3ab7e031d37a3
+12-20 23:09:12.323 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_020.pb_1568226528414
+12-20 23:09:12.323 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_020.pb_1568226528414)
+12-20 23:09:12.341 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137801_424adaefc76e4d31f3dd8baf45e30d8d39141bd1
+12-20 23:09:12.341 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_035.pb_1568226528414
+12-20 23:09:12.341 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_035.pb_1568226528414)
+12-20 23:09:12.357 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137802_21f9a300c2499b5ce56c9de73b2b8a6f55f5323b
+12-20 23:09:12.358 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_040.pb_1568226528414
+12-20 23:09:12.358 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_040.pb_1568226528414)
+12-20 23:09:12.372 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137803_7ca0e6ec6260790858496a6f6fcb76e1fb5f40c7
+12-20 23:09:12.372 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_050.pb_1568226528414
+12-20 23:09:12.372 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_050.pb_1568226528414)
+12-20 23:09:12.376 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:12.388 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137804_502de87de8c49c3f9770ad8672e068836a89734a
+12-20 23:09:12.388 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_095.pb_1568226528414
+12-20 23:09:12.388 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_095.pb_1568226528414)
+12-20 23:09:12.404 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137805_a11c4b87038997e3d8e1ed51ecaa7fd29f2a720b
+12-20 23:09:12.404 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/sr_loc_spam_and_no_assistant_04162019.pb_1568226528414
+12-20 23:09:12.404 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/sr_loc_spam_and_no_assistant_04162019.pb_1568226528414)
+12-20 23:09:12.419 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137806_83b734fff8de8314e9cb42aaafc0e86cbd9311fb
+12-20 23:09:12.419 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_025.pb_1568226528414
+12-20 23:09:12.419 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_025.pb_1568226528414)
+12-20 23:09:12.430 I/PeriodicStatsRunner( 1366): PeriodicStatsRunner.call():180 call()
+12-20 23:09:12.430 I/PeriodicStatsRunner( 1366): PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-20 23:09:12.434 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137807_32270e7178ebdcd23a26a8e6bd0002c4bb49fb9e
+12-20 23:09:12.435 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/FindRestaurants_android.far_1565913559556
+12-20 23:09:12.435 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/FindRestaurants_android.far_1565913559556)
+12-20 23:09:12.452 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137808_764202f4da92607d1c787a26ff73f85183e91de5
+12-20 23:09:12.452 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_no_about_movie_grammar_2019060600.pb_1565913559556
+12-20 23:09:12.452 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_no_about_movie_grammar_2019060600.pb_1565913559556)
+12-20 23:09:12.469 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137765
+12-20 23:09:12.470 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_no_about_movie_or_location_share_grammar_2019060600.pb_1565913559556
+12-20 23:09:12.470 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_no_about_movie_or_location_share_grammar_2019060600.pb_1565913559556)
+12-20 23:09:12.484 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137766
+12-20 23:09:12.484 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutEntity_android.far_1565913559556
+12-20 23:09:12.485 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutEntity_android.far_1565913559556)
+12-20 23:09:12.500 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137767
+12-20 23:09:12.500 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Weather_android.far_1565913559556
+12-20 23:09:12.500 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Weather_android.far_1565913559556)
+12-20 23:09:12.513 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137768
+12-20 23:09:12.514 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_with_scripted_reply_2019071500.pb_1565913559556
+12-20 23:09:12.514 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_with_scripted_reply_2019071500.pb_1565913559556)
+12-20 23:09:12.528 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137769
+12-20 23:09:12.532 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SpamClassification_android.far_1565913559556
+12-20 23:09:12.532 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SpamClassification_android.far_1565913559556)
+12-20 23:09:12.544 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137770
+12-20 23:09:12.544 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/MovieName_android.far_1565913559556
+12-20 23:09:12.544 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/MovieName_android.far_1565913559556)
+12-20 23:09:12.560 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137771
+12-20 23:09:12.560 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_no_about_movie_or_location_share_grammar_2019060600.pb_1565913559556
+12-20 23:09:12.560 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_no_about_movie_or_location_share_grammar_2019060600.pb_1565913559556)
+12-20 23:09:12.575 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137772
+12-20 23:09:12.578 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_with_scripted_reply_2019071500.pb_1565913559556
+12-20 23:09:12.578 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_with_scripted_reply_2019071500.pb_1565913559556)
+12-20 23:09:12.591 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137773
+12-20 23:09:12.592 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SharePhoneNumber_android.far_1565913559556
+12-20 23:09:12.592 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SharePhoneNumber_android.far_1565913559556)
+12-20 23:09:12.596 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137774
+12-20 23:09:12.596 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SendPaymentRequest_android.far_1565913559556
+12-20 23:09:12.596 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/SendPaymentRequest_android.far_1565913559556)
+12-20 23:09:12.609 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137775
+12-20 23:09:12.610 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/DuoCall_android.far_1565913559556
+12-20 23:09:12.611 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/DuoCall_android.far_1565913559556)
+12-20 23:09:12.613 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137776
+12-20 23:09:12.614 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ReminderClassification_android.far_1565913559556
+12-20 23:09:12.614 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ReminderClassification_android.far_1565913559556)
+12-20 23:09:12.625 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137777
+12-20 23:09:12.626 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin.pb_1565913559556
+12-20 23:09:12.626 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin.pb_1565913559556)
+12-20 23:09:12.631 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137778
+12-20 23:09:12.631 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/FindMovies_android.far_1565913559556
+12-20 23:09:12.631 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/FindMovies_android.far_1565913559556)
+12-20 23:09:12.649 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137779
+12-20 23:09:12.650 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ScriptedReply_android.far_1565913559556
+12-20 23:09:12.650 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ScriptedReply_android.far_1565913559556)
+12-20 23:09:12.665 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137780
+12-20 23:09:12.665 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/assistant_templates.pb_1565913559556
+12-20 23:09:12.665 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/assistant_templates.pb_1565913559556)
+12-20 23:09:12.679 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137781
+12-20 23:09:12.680 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutRestaurant_android.far_1565913559556
+12-20 23:09:12.680 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutRestaurant_android.far_1565913559556)
+12-20 23:09:12.693 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137782
+12-20 23:09:12.694 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_no_about_movie_grammar_2019060600.pb_1565913559556
+12-20 23:09:12.694 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_provider_configs_pumpkin_model_config_no_about_movie_grammar_2019060600.pb_1565913559556)
+12-20 23:09:12.709 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137783
+12-20 23:09:12.709 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Gif_android.far_1660064605222
+12-20 23:09:12.709 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Gif_android.far_1660064605222)
+12-20 23:09:12.723 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137784
+12-20 23:09:12.723 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutMovie_android.far_1565913559556
+12-20 23:09:12.723 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/AboutMovie_android.far_1565913559556)
+12-20 23:09:12.738 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137785
+12-20 23:09:12.741 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/UpdateContact_android.far_1565913559556
+12-20 23:09:12.741 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/UpdateContact_android.far_1565913559556)
+12-20 23:09:12.758 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137786
+12-20 23:09:12.758 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_delivery_dining_no_movies_20200317.pb_1584744512700
+12-20 23:09:12.758 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_delivery_dining_no_movies_20200317.pb_1584744512700)
+12-20 23:09:12.771 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137787
+12-20 23:09:12.772 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_wolfgang_20220601.pb_1654197847332
+12-20 23:09:12.772 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_wolfgang_20220601.pb_1654197847332)
+12-20 23:09:12.777 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:12.787 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137788
+12-20 23:09:12.789 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates.pb_1629397752516
+12-20 23:09:12.789 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates.pb_1629397752516)
+12-20 23:09:12.806 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137789
+12-20 23:09:12.806 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_no_dining_movies_20200317.pb_1629482891038
+12-20 23:09:12.807 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/suggestion_templates_no_dining_movies_20200317.pb_1629482891038)
+12-20 23:09:12.825 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137790
+12-20 23:09:12.826 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ShareLocationContinuation_android.far_1635555498975
+12-20 23:09:12.826 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ShareLocationContinuation_android.far_1635555498975)
+12-20 23:09:12.840 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137791
+12-20 23:09:12.841 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_location_sharing_20210810_experiment.pb_1629397752516
+12-20 23:09:12.841 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_location_sharing_20210810_experiment.pb_1629397752516)
+12-20 23:09:12.861 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137792
+12-20 23:09:12.863 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ShareLocationReply_android.far_1635555498975
+12-20 23:09:12.863 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/ShareLocationReply_android.far_1635555498975)
+12-20 23:09:12.878 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137793
+12-20 23:09:12.878 D/abkp    ( 7084): Starting download: https://www.gstatic.com/android/text_classifier/s/v903/en.fb
+12-20 23:09:12.878 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/android/text_classifier/s/v903/en.fb)
+12-20 23:09:12.902 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137794
+12-20 23:09:12.903 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/combined_pumpkin_config_appointment.pb_1599605151296
+12-20 23:09:12.903 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/combined_pumpkin_config_appointment.pb_1599605151296)
+12-20 23:09:12.919 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808137810
+12-20 23:09:13.067 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138267
+12-20 23:09:13.068 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/calendar_appointment_templates.pb_1599605151296
+12-20 23:09:13.068 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/calendar_appointment_templates.pb_1599605151296)
+12-20 23:09:13.086 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138268
+12-20 23:09:13.087 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/Appointment_android.far_1599605151296
+12-20 23:09:13.087 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/calendar_appointment_grammar/Appointment_android.far_1599605151296)
+12-20 23:09:13.102 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138269
+12-20 23:09:13.104 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/scripted_reply/model_based_provider_configs_pumpkin_model_config_scripted_reply_2020021300.pb_1581713444820
+12-20 23:09:13.104 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/scripted_reply/model_based_provider_configs_pumpkin_model_config_scripted_reply_2020021300.pb_1581713444820)
+12-20 23:09:13.119 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138204
+12-20 23:09:13.122 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/scripted_reply/regex_patterns.pb_1623954250394
+12-20 23:09:13.122 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/scripted_reply/regex_patterns.pb_1623954250394)
+12-20 23:09:13.134 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/scripted_reply/ScriptedReply_android.far_1674236595521
+12-20 23:09:13.134 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/scripted_reply/ScriptedReply_android.far_1674236595521)
+12-20 23:09:13.138 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138205
+12-20 23:09:13.139 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/scripted_reply/pumpkin_model_config_scripted_reply_2020021300.pb_1581713444820
+12-20 23:09:13.139 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/scripted_reply/pumpkin_model_config_scripted_reply_2020021300.pb_1581713444820)
+12-20 23:09:13.151 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138206
+12-20 23:09:13.153 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/scripted_reply/scripted_reply_templates.pb_1594412191210
+12-20 23:09:13.153 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/scripted_reply/scripted_reply_templates.pb_1594412191210)
+12-20 23:09:13.155 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138207
+12-20 23:09:13.155 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/SaveBirthday_android.far_1651275803119
+12-20 23:09:13.155 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/SaveBirthday_android.far_1651275803119)
+12-20 23:09:13.173 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138208
+12-20 23:09:13.175 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_template.pb_1651275803119
+12-20 23:09:13.175 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_template.pb_1651275803119)
+12-20 23:09:13.177 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:13.181 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138270
+12-20 23:09:13.182 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/pumpkin_model_config_save_birthday.pb_1644528477274
+12-20 23:09:13.182 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/pumpkin_model_config_save_birthday.pb_1644528477274)
+12-20 23:09:13.191 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138271
+12-20 23:09:13.192 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_model_config.pb_1644528477274
+12-20 23:09:13.192 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_model_config.pb_1644528477274)
+12-20 23:09:13.199 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138272
+12-20 23:09:13.199 D/abkp    ( 7084): Starting download: https://www.gstatic.com/messages/spam/spam_verdict_enforcement_policy_config/spam_verdict_enforcement_policy_config_2026100600.pb
+12-20 23:09:13.199 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/messages/spam/spam_verdict_enforcement_policy_config/spam_verdict_enforcement_policy_config_2026100600.pb)
+12-20 23:09:13.215 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138273
+12-20 23:09:13.216 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_0_percent_1554768285.pb
+12-20 23:09:13.216 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_0_percent_1554768285.pb)
+12-20 23:09:13.232 E/MDD     ( 7084): DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797808138266
+12-20 23:09:13.232 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_10_percent_1554768285.pb
+12-20 23:09:13.232 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_10_percent_1554768285.pb)
+12-20 23:09:13.238 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.239 I/chatty  ( 7084): uid=10131(com.google.android.apps.messaging) Blocking Thread identical 14 lines
+12-20 23:09:13.239 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@cae8df5} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@7e3b1fb} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@271471} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@7b172d7} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@4c786ad} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.240 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@4306573} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.240 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.240 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@182e0a9} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@aa1e5cf} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.241 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@f7fde65} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@1010feb} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@994fbe1} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.241 E/ailw    ( 7084): RuntimeException while executing runnable aioi{aauk@7debfc7} with executor MoreExecutors.directExecutor()
+12-20 23:09:13.241 E/ailw    ( 7084): java.lang.NullPointerException: Attempt to read from field 'java.lang.String aagb.b' on a null object reference
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aauk.a(PG:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aioi.run(PG:8)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aino.execute(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.b(PG:77)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at ailw.a(PG:29)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aiol.a(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaum.a(PG:18)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aajw.c(PG:129)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aaiy.a(Unknown Source:1)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.241 E/ailw    ( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.242 D/PhFileGroupPop( 7084): Failed to add file group 
+12-20 23:09:13.242 E/MDD     ( 7084): FileGroupManager: Trying to add expired group webref-model-local-index.
+12-20 23:09:13.242 W/MDD     ( 7084): MDDManager class aann
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): Failed to add file group
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): aann
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aaqt.a(Unknown Source:92)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aily.a(PG:3)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aima.run(PG:23)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aipd.run(PG:2)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aipo.run(PG:6)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aeua.run(PG:2)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at aesr.run(Unknown Source:4)
+12-20 23:09:13.242 E/PhFileGroupPop( 7084): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:13.243 D/PhFileGroupPop( 7084): Added file groups smart_actions_grammars
+12-20 23:09:13.243 D/PhFileGroupPop( 7084): Added file groups smart_actions_ml_models
+12-20 23:09:13.243 D/PhFileGroupPop( 7084): Added file groups text_classifier
+12-20 23:09:13.244 D/PhFileGroupPop( 7084): Added file groups smart_actions_emotive_models
+12-20 23:09:13.248 D/PhFileGroupPop( 7084): Added file groups smarts_expressive_content_scoped_v1
+12-20 23:09:13.248 D/PhFileGroupPop( 7084): Added file groups scripted_reply
+12-20 23:09:13.249 D/PhFileGroupPop( 7084): Added file groups multitask_experiment
+12-20 23:09:13.249 D/PhFileGroupPop( 7084): Added file groups spam_verdict_enforcement_policy_config
+12-20 23:09:13.249 D/PhFileGroupPop( 7084): Added file groups calendar_appointment_grammar
+12-20 23:09:13.249 D/PhFileGroupPop( 7084): Added file groups birthday_grammars
+12-20 23:09:13.251 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_0_percent_1554768285.pb
+12-20 23:09:13.251 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_15_percent_1554768285.pb
+12-20 23:09:13.251 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_15_percent_1554768285.pb)
+12-20 23:09:13.266 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_10_percent_1554768285.pb
+12-20 23:09:13.267 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_20_percent_1554768285.pb
+12-20 23:09:13.267 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_20_percent_1554768285.pb)
+12-20 23:09:13.283 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_15_percent_1554768285.pb
+12-20 23:09:13.284 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_35_percent_1554768285.pb
+12-20 23:09:13.284 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_35_percent_1554768285.pb)
+12-20 23:09:13.297 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_20_percent_1554768285.pb
+12-20 23:09:13.297 D/abkp    ( 7084): Starting download: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_50_percent_1554768285.pb
+12-20 23:09:13.297 V/abkp    ( 7084): Is http uri, downloading (uri: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_50_percent_1554768285.pb)
+12-20 23:09:13.313 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_35_percent_1554768285.pb
+12-20 23:09:13.327 E/abkp    ( 7084): Non-success http response code 416 for: https://www.gstatic.com/icing/idd/rewriter_rules/rewrite_config_50_percent_1554768285.pb
+12-20 23:09:13.333 I/WM-WorkerWrapper( 7084): Worker result SUCCESS for Work [ id=874162a6-40dc-48e2-b06b-5633cdb12f3c, tags={ MDD.CELLULAR.CHARGING.PERIODIC.TASK, com.google.android.libraries.mdi.download.workmanager.workers.PeriodicWorker } ]
+12-20 23:09:13.340 I/WM-WorkerWrapper( 7084): Worker result SUCCESS for Work [ id=8f2b25cb-57f2-45d0-bfd8-66c89dbd6c2f, tags={ MDD.WIFI.CHARGING.PERIODIC.TASK, com.google.android.libraries.mdi.download.workmanager.workers.PeriodicWorker } ]
+--------- beginning of system
+12-20 23:09:13.348 D/ConnectivityService(  486): releasing NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10131 AdministratorUids: [] RequestorUid: 10131 RequestorPackageName: com.google.android.apps.messaging] ] (release request)
+12-20 23:09:13.350 D/Telephony(  999): isEmergencyPreferredAccount: subId=1, activeData=1
+12-20 23:09:13.350 D/Telephony(  999): isEmergencyPreferredAccount: Device does not require preference.
+12-20 23:09:13.350 V/KeyguardUpdateMonitor(  691): onSubscriptionInfoChanged()
+12-20 23:09:13.351 V/KeyguardUpdateMonitor(  691): SubInfo:{id=1 iccId=89014103211118510720 simSlotIndex=0 carrierId=1 displayName=T-Mobile carrierName=T-Mobile nameSource=3 iconTint=-16746133 number=+15555215554 dataRoaming=0 iconBitmap=android.graphics.Bitmap@4769239 mcc=310 mnc=260 countryIso=us isEmbedded=false nativeAccessRules=null cardString=89014103211118510720 cardId=-1 isOpportunistic=false groupUUID=null isGroupDisabled=false profileClass=-1 ehplmns=null hplmns=null subscriptionType=0 groupOwner=null carrierConfigAccessRules=null areUiccApplicationsEnabled=true}
+12-20 23:09:13.860 I/Vision  ( 1449): Requesting optional module download of ocr.
+12-20 23:09:13.861 I/Vision  ( 1449): Checking for download completion for 270498 -- ocr
+12-20 23:09:15.381 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:18.159 I/ShHttp  ( 5102): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 23:09:18.159 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.159 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:18.159 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.159 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:18.160 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:18.160 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:18.160 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:18.160 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:18.160 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:18.160 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:18.165 I/ShKeyboard( 5102): frame: screenH=800 visibleBottom=800 ime=0 last=0
+12-20 23:09:18.558 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.959 I/chatty  ( 5102): uid=10167(com.shater.parent) identical 1 line
+12-20 23:09:19.359 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:21.211 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-20 23:09:21.212 I/Gralloc4( 7352): mapper 4.x is not supported
+12-20 23:09:21.215 D/HostConnection( 7352): createUnique: call
+12-20 23:09:21.215 D/HostConnection( 7352): HostConnection::get() New Host Connection established 0xf7180cc0, tid 7352
+12-20 23:09:21.231 D/HostConnection( 7352): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 23:09:21.267 I/cmd     ( 7356): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:21.279 I/cmd     ( 7361): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:21.291 I/cmd     ( 7366): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:22.305 I/MediaProvider( 1598): Deleted 1 items on external_primary due to com.android.shell
+12-20 23:09:22.351 D/AndroidRuntime( 7371): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 23:09:22.353 E/libc    ( 7371): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 23:09:22.353 E/libc    ( 7371): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 23:09:22.353 I/AndroidRuntime( 7371): Using default boot image
+12-20 23:09:22.353 E/libc    ( 7371): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 23:09:22.353 I/AndroidRuntime( 7371): Leaving lock profiling enabled
+12-20 23:09:22.353 E/libc    ( 7371): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 23:09:22.354 I/app_process( 7371): Core platform API reporting enabled, enforcing=false
+12-20 23:09:22.394 E/libc    ( 2886): Access denied finding property "persist.adb.tls_server.enable"
+12-20 23:09:22.394 E/libc    ( 2886): Access denied finding property "service.adb.tls.port"
+12-20 23:09:22.395 D/app_process( 7371): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 23:09:22.395 D/app_process( 7371): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 23:09:22.398 W/app_process( 7371): Unexpected CPU variant for X86 using defaults: x86
+12-20 23:09:22.398 I/app_process( 7371): The ClassLoaderContext is a special shared library.
+12-20 23:09:22.399 I/app_process( 7371): The ClassLoaderContext is a special shared library.
+12-20 23:09:22.348 W/app_process( 7371): type=1400 audit(0.0:248): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:22.405 W/app_process( 7371): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 23:09:22.407 D/AndroidRuntime( 7371): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 23:09:22.348 W/app_process( 7371): type=1400 audit(0.0:249): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:22.348 W/app_process( 7371): type=1400 audit(0.0:250): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:22.423 V/UiAutomation( 7371): Init UiAutomation@452190e[id=18, flags=0]
+12-20 23:09:22.348 W/app_process( 7371): type=1400 audit(0.0:251): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:22.388 W/Binder:2886_6( 2886): type=1400 audit(0.0:252): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=8262 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-20 23:09:22.388 W/Binder:2886_6( 2886): type=1400 audit(0.0:253): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=8122 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-20 23:09:22.485 W/GLSUser ( 1098): [AppCertManager] Failed to get security token.
+12-20 23:09:22.485 W/GLSUser ( 1098): java.io.IOException: Invalid scope
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at adac.b(:com.google.android.gms@201817022@20.18.17 (040700-311416286):23)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at adac.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):18)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at adac.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):11)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at huk.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):16)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at hui.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):41)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at hud.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at hug.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):10)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at fzn.call(:com.google.android.gms@201817022@20.18.17 (040700-311416286):5)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at sji.b(:com.google.android.gms@201817022@20.18.17 (040700-311416286):12)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at sji.run(:com.google.android.gms@201817022@20.18.17 (040700-311416286):7)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at spj.run(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 23:09:22.485 W/GLSUser ( 1098): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:22.509 W/GLSUser ( 1098): [AppCertManager] IOException while requesting key: 
+12-20 23:09:22.509 W/GLSUser ( 1098): java.io.IOException: Invalid device key response.
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at huk.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):46)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at hui.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):41)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at hud.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at hug.a(:com.google.android.gms@201817022@20.18.17 (040700-311416286):10)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at fzn.call(:com.google.android.gms@201817022@20.18.17 (040700-311416286):5)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at sji.b(:com.google.android.gms@201817022@20.18.17 (040700-311416286):12)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at sji.run(:com.google.android.gms@201817022@20.18.17 (040700-311416286):7)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at spj.run(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 23:09:22.509 W/GLSUser ( 1098): 	at java.lang.Thread.run(Thread.java:923)
+12-20 23:09:23.436 I/AccessibilityNodeInfoDumper( 7371): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@823c9; boundsInParent: Rect(0, 0 - 0, 26); boundsInScreen: Rect(247, 21 - 247, 47); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/shSearchPlaceholder; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:23.436 I/AccessibilityNodeInfoDumper( 7371): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9e280; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(301, 510 - 301, 531); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:23.437 I/AccessibilityNodeInfoDumper( 7371): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@a134d; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(91, 510 - 91, 531); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:23.437 I/AccessibilityNodeInfoDumper( 7371): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@a29d3; boundsInParent: Rect(0, 0 - 52, 25); boundsInScreen: Rect(0, 580 - -6, 605); packageName: com.shater.parent; className: android.widget.TextView; text: احجز; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/tcBook; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:23.438 W/AccessibilityNodeInfoDumper( 7371): Fetch time: 6ms
+12-20 23:09:15.400 I/chatty  (  486): uid=1000(system) Binder:486_A identical 4 lines
+12-20 23:09:15.400 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:23.438 W/WindowManager(  486): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@3d9b86f
+12-20 23:09:23.439 V/UiAutomation( 7371): Init UiAutomation@452190e[id=-1, flags=0]
+12-20 23:09:23.441 D/AndroidRuntime( 7371): Shutting down VM
+12-20 23:09:23.863 I/Vision  ( 1449): Requesting optional module download of ocr.
+12-20 23:09:23.863 I/Vision  ( 1449): Checking for download completion for 280501 -- ocr
+12-20 23:09:24.131 D/AndroidRuntime( 7395): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 23:09:24.133 E/libc    ( 7395): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 23:09:24.133 E/libc    ( 7395): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 23:09:24.133 I/AndroidRuntime( 7395): Using default boot image
+12-20 23:09:24.133 E/libc    ( 7395): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 23:09:24.133 I/AndroidRuntime( 7395): Leaving lock profiling enabled
+12-20 23:09:24.133 E/libc    ( 7395): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 23:09:24.134 I/app_process( 7395): Core platform API reporting enabled, enforcing=false
+12-20 23:09:24.128 W/app_process( 7395): type=1400 audit(0.0:254): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:24.128 I/chatty  ( 7395): uid=2000(shell) app_process identical 2 lines
+12-20 23:09:24.128 W/app_process( 7395): type=1400 audit(0.0:257): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:24.171 D/app_process( 7395): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 23:09:24.171 D/app_process( 7395): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 23:09:24.173 W/app_process( 7395): Unexpected CPU variant for X86 using defaults: x86
+12-20 23:09:24.174 I/app_process( 7395): The ClassLoaderContext is a special shared library.
+12-20 23:09:24.180 W/app_process( 7395): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 23:09:24.182 D/AndroidRuntime( 7395): Calling main entry com.android.commands.input.Input
+12-20 23:09:24.186 D/AndroidRuntime( 7395): Shutting down VM
+12-20 23:09:24.197 I/ShCam   ( 5102): before-tap-centre target=39.23626784570952,-123.15003166666668 zoom=17.5 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:24.198 I/ShCam   ( 5102): after-tap-centre-request target=39.23626784570952,-123.15003166666668 zoom=17.5 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:24.198 I/ShNearest( 5102): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+12-20 23:09:24.199 I/system_server(  486): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:24.199 I/system_server(  486): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:24.200 D/AudioFlinger(  369): mixer(0xea3f3030) throttle end: throttle time(34)
+12-20 23:09:24.255 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.255 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/49.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.255 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.256 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.273 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.274 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.334 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.335 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.351 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/37/26.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.352 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.367 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/74/52.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.368 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1674.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.386 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.386 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.422 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/597/418.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9558/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.440 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/1194/836.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.446 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.473 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.473 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.588 I/system_server(  486): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:24.598 I/ShCam   ( 5102): tap+400 target=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:25.398 I/ShCam   ( 5102): tap+1200 target=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:25.750 I/ShCam   ( 5102): before-lift target=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:25.750 I/ShCam   ( 5102): after-lift target=31.23641525775626,30.010088999999965 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:25.750 I/ShMarkers( 5102): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-168 appliedDy=-168.0 dLat=0.001089742 anchor=31.237505 want=31.236415258 alreadyMoved=false targetAfter=31.23641525775626,30.010088999999965
+12-20 23:09:25.750 I/ShCam   ( 5102): move reason=3 target=31.23641525775626,30.010088999999965 zoom=17.499999750390323
+12-20 23:09:26.149 I/ShCam   ( 5102): lift+400 target=31.23641525775626,30.010088999999965 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:26.950 I/ShCam   ( 5102): lift+1200 target=31.23641525775626,30.010088999999965 zoom=17.499999750390323 mapId=233194614 view=360x800 centred=true taken=false
+12-20 23:09:26.950 I/ShCam   ( 5102): lift held delta=3.552713678800501E-14
+12-20 23:09:27.244 I/system_server(  486): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:27.821 I/ShHttp  ( 5102): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 23:09:27.821 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:27.821 I/SH180_LIST( 5102): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 23:09:27.822 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:27.823 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:27.823 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:27.823 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:27.823 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:27.823 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:27.823 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:27.824 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:27.833 I/ShKeyboard( 5102): frame: screenH=800 visibleBottom=800 ime=0 last=0
+12-20 23:09:28.221 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:30.905 I/ActivityManager(  486): Killing 3473:com.google.android.calendar/u0a141 (adj 975): empty #17
+12-20 23:09:28.621 I/chatty  ( 5102): uid=10167(com.shater.parent) identical 1 line
+12-20 23:09:29.021 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:30.910 I/Zygote  (  284): Process 3473 exited due to signal 9 (Killed)
+12-20 23:09:30.922 I/libprocessgroup(  486): Successfully killed process cgroup uid 10141 pid 3473 in 13ms
+12-20 23:09:33.463 I/ActivityManager(  486): Killing 5351:com.google.android.configupdater/u0a120 (adj 975): empty #17
+12-20 23:09:33.465 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:33.468 I/Zygote  (  284): Process 5351 exited due to signal 9 (Killed)
+12-20 23:09:33.465 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:33.475 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:33.506 I/libprocessgroup(  486): Successfully killed process cgroup uid 10120 pid 5351 in 43ms
+12-20 23:09:33.658 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-20 23:09:33.659 I/Gralloc4( 7418): mapper 4.x is not supported
+12-20 23:09:33.662 D/HostConnection( 7418): createUnique: call
+12-20 23:09:33.663 D/HostConnection( 7418): HostConnection::get() New Host Connection established 0xf30813c0, tid 7418
+12-20 23:09:33.677 D/HostConnection( 7418): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 23:09:33.724 I/cmd     ( 7427): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:33.736 I/cmd     ( 7432): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 23:09:33.867 I/Vision  ( 1449): Requesting optional module download of ocr.
+12-20 23:09:33.868 I/Vision  ( 1449): Checking for download completion for 290505 -- ocr
+12-20 23:09:34.223 I/GmscoreIpa( 1449): Starting mediastore instant index
+12-20 23:09:34.751 I/MediaProvider( 1598): Deleted 1 items on external_primary due to com.android.shell
+12-20 23:09:34.807 D/AndroidRuntime( 7442): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 23:09:34.808 E/libc    ( 7442): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 23:09:34.808 E/libc    ( 7442): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 23:09:34.808 I/AndroidRuntime( 7442): Using default boot image
+12-20 23:09:34.808 E/libc    ( 7442): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 23:09:34.808 I/AndroidRuntime( 7442): Leaving lock profiling enabled
+12-20 23:09:34.808 E/libc    ( 7442): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 23:09:34.809 I/app_process( 7442): Core platform API reporting enabled, enforcing=false
+12-20 23:09:34.804 W/app_process( 7442): type=1400 audit(0.0:258): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:34.804 I/chatty  ( 7442): uid=2000(shell) app_process identical 1 line
+12-20 23:09:34.804 W/app_process( 7442): type=1400 audit(0.0:260): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:34.846 D/app_process( 7442): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 23:09:34.804 W/app_process( 7442): type=1400 audit(0.0:261): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8171 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 23:09:34.846 D/app_process( 7442): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 23:09:34.848 W/app_process( 7442): Unexpected CPU variant for X86 using defaults: x86
+12-20 23:09:34.849 I/app_process( 7442): The ClassLoaderContext is a special shared library.
+12-20 23:09:34.849 I/app_process( 7442): The ClassLoaderContext is a special shared library.
+12-20 23:09:34.855 W/app_process( 7442): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 23:09:34.857 D/AndroidRuntime( 7442): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 23:09:34.861 V/UiAutomation( 7442): Init UiAutomation@c989ff5[id=19, flags=0]
+12-20 23:09:35.870 I/AccessibilityNodeInfoDumper( 7442): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@823cb; boundsInParent: Rect(0, 0 - 0, 26); boundsInScreen: Rect(247, 21 - 247, 47); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/shSearchPlaceholder; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:35.871 I/AccessibilityNodeInfoDumper( 7442): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9e282; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(301, 510 - 301, 531); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:35.871 I/AccessibilityNodeInfoDumper( 7442): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@a134f; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(91, 510 - 91, 531); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:35.871 I/AccessibilityNodeInfoDumper( 7442): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@a29d5; boundsInParent: Rect(0, 0 - 52, 25); boundsInScreen: Rect(0, 580 - -6, 605); packageName: com.shater.parent; className: android.widget.TextView; text: احجز; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/tcBook; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 23:09:35.872 W/AccessibilityNodeInfoDumper( 7442): Fetch time: 7ms
+12-20 23:09:33.483 I/chatty  (  486): uid=1000(system) Binder:486_21 identical 2 lines
+12-20 23:09:33.483 W/UriGrantsManagerService(  486): No permission grants found for com.google.android.apps.photos
+12-20 23:09:35.872 W/WindowManager(  486): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@c3f3f1f
+12-20 23:09:35.873 V/UiAutomation( 7442): Init UiAutomation@c989ff5[id=-1, flags=0]
+12-20 23:09:35.877 D/AndroidRuntime( 7442): Shutting down VM
+--------- beginning of kernel
+12-20 23:09:36.868 D/logd    (    0): logdr: UID=2000 GID=2000 PID=7458 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

@@ -1,0 +1,144 @@
+12-20 23:09:11.973 I/ShNearest( 5102): sync: V=0 adapter=0
+12-20 23:09:11.973 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.973 I/ShNearest( 5102): fill: 2 row(s)
+12-20 23:09:11.976 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.976 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.977 W/ShMarkers( 5102): could not read the marker state
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:733)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 W/ShMarkers( 5102): stored icon probe failed
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:750)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 W/ShMarkers( 5102): layer order probe failed
+12-20 23:09:11.977 W/ShMarkers( 5102): java.lang.IllegalStateException: Calling getLayers when a newer style is loading/has loaded.
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at org.maplibre.android.maps.x.f(Unknown Source:2)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:768)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.os.Looper.loop(Looper.java:223)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 23:09:11.977 W/ShMarkers( 5102): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 23:09:11.977 E/Mbgl-NativeMapView( 5102): You're calling `queryRenderedFeatures` after the `MapView` was destroyed, were you invoking it after `onDestroy()`?
+12-20 23:09:11.977 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=160 rendered=0
+12-20 23:09:11.977 E/Mbgl-NativeMapView( 5102): You're calling `queryRenderedFeatures` after the `MapView` was destroyed, were you invoking it after `onDestroy()`?
+12-20 23:09:11.977 I/ShMarkers( 5102): probe x=180 y=240 screen=360x800 sheetHalf=160 rendered=0
+12-20 23:09:11.977 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.977 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.977 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.977 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.978 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.978 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.978 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.978 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.978 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.978 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.978 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.979 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.979 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.979 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.979 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.979 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.979 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.980 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.980 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.980 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.980 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.980 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.980 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:11.980 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.980 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:11.990 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:11.991 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.991 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:11.991 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:11.991 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:11.991 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:12.001 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.001 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.001 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:12.002 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:12.002 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:12.002 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:12.002 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:12.002 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:12.002 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.002 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:12.376 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:12.777 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:13.177 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.159 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.159 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:18.159 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:18.160 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:18.160 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:18.160 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:18.160 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:18.160 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:18.160 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:18.558 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:19.359 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:24.198 I/ShNearest( 5102): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+12-20 23:09:24.255 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.255 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/49.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.255 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.256 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.273 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.274 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.334 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.335 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.351 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/37/26.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.352 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.367 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/74/52.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.368 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1674.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.385 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.386 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.386 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.422 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/597/418.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9558/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.423 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.440 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/1194/836.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.446 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:24.473 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:09:24.473 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:09:25.750 I/ShMarkers( 5102): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-168 appliedDy=-168.0 dLat=0.001089742 anchor=31.237505 want=31.236415258 alreadyMoved=false targetAfter=31.23641525775626,30.010088999999965
+12-20 23:09:27.821 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:27.822 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:27.823 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:27.823 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:27.823 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:27.823 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:27.823 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:27.823 I/ShMarkers( 5102): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:27.824 I/ShMarkers( 5102): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 23:09:28.221 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:29.021 I/ShNearest( 5102): sync: V=2 adapter=2

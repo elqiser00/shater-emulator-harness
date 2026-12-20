@@ -1,0 +1,58 @@
+12-20 23:08:40.580 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:40.580 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:40.580 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:40.580 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:08:40.580 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:08:40.580 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:08:40.597 I/ShMarkers( 5102): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:40.597 I/ShMarkers( 5102): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:47.660 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:47.661 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:47.661 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:47.662 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:47.662 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:08:47.662 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:08:47.662 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:08:47.662 I/ShMarkers( 5102): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:47.662 I/ShMarkers( 5102): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:48.061 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:48.861 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:53.631 I/ShNearest( 5102): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+12-20 23:08:53.771 V/Mbgl-HttpRequest( 5102): [HTTP] Request was successful (code = 200).
+12-20 23:08:53.793 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.793 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.793 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/105.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.793 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.803 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.806 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: stream was reset: CANCEL 
+12-20 23:08:53.815 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.816 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.837 V/Mbgl-HttpRequest( 5102): [HTTP] Request was successful (code = 200).
+12-20 23:08:53.838 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/597/418.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.868 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/1194/836.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.869 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.871 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6694.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.873 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.874 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.874 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.887 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.888 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6694.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:53.888 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:53.889 W/Mbgl-HttpRequest( 5102): Request failed due to a permanent error: Canceled 
+12-20 23:08:54.073 V/Mbgl-HttpRequest( 5102): [HTTP] Request was successful (code = 200).
+12-20 23:08:54.075 V/Mbgl-HttpRequest( 5102): [HTTP] Request was successful (code = 200).
+12-20 23:08:54.075 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/4778/3347.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:54.079 D/Mbgl-HttpRequest( 5102): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6694.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 23:08:55.182 I/ShMarkers( 5102): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mpp=0.722084020 applied=yes dy=-132 appliedDy=-132.0 dLat=0.000856226 anchor=31.237505 want=31.236648774 alreadyMoved=false targetAfter=31.23664877388986,30.010089000000022
+12-20 23:08:57.201 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:57.202 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:57.202 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:57.202 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:08:57.203 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:08:57.203 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:08:57.203 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:08:57.203 I/ShMarkers( 5102): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:57.203 I/ShMarkers( 5102): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 23:08:57.601 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:58.001 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:08:58.401 I/ShNearest( 5102): sync: V=2 adapter=2

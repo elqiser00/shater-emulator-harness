@@ -1,0 +1,24 @@
+12-20 23:09:47.830 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:47.830 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:47.831 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:47.831 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:47.831 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:47.831 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:47.831 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:47.832 I/ShMarkers( 5102): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 23:09:47.832 I/ShMarkers( 5102): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
+12-20 23:09:48.230 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:49.030 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:54.714 I/ShNearest( 5102): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.499999750390323
+12-20 23:09:56.267 I/ShMarkers( 5102): band top=57 sheetTop=523 sheetTopRaw=523 sheetTy=0.0 centre=290 screenMid=457 dy=-167 targetBefore=31.237505000000024,30.010088999999965 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-167 appliedDy=-167.0 dLat=0.001083256 anchor=31.237505 want=31.236421744 alreadyMoved=false targetAfter=31.236421744317234,30.010088999999965
+12-20 23:09:58.238 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:58.239 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:58.239 I/ShMarkers( 5102): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:58.240 I/ShMarkers( 5102): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 23:09:58.240 I/ShMarkers( 5102): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 23:09:58.240 I/ShMarkers( 5102): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 23:09:58.240 I/ShMarkers( 5102): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 23:09:58.240 I/ShMarkers( 5102): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 23:09:58.240 I/ShMarkers( 5102): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
+12-20 23:09:58.639 I/ShNearest( 5102): sync: V=2 adapter=2
+12-20 23:09:59.438 I/ShNearest( 5102): sync: V=2 adapter=2
