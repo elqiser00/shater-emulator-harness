@@ -212,14 +212,40 @@ note "  focus: $(focus)"
 
 
 note "=== QA activation: read the code the build prints, then paste it ==="
+adb shell am force-stop "$PKG" >/dev/null 2>&1 || true
+sleep 2
 adb shell logcat -c >/dev/null 2>&1 || true
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
-sleep 12
+TRY=0; FRESH=0
+while [ "$TRY" -lt 3 ]; do
+  TRY=$((TRY+1))
+  adb shell am start -n "$PKG/com.sikka.driver.ui.MainActivity" >/dev/null 2>&1 || true
+  sleep 10
+  APID=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' | awk '{print $1}')
+  if [ -n "$APID" ] && adb shell logcat -d -v time 2>/dev/null | tr -d '\r' | grep -q "app_process.*$APID"; then
+    note "  attempt $TRY: fresh app_process for pid $APID"; FRESH=1; break
+  fi
+  note "  attempt $TRY: no fresh app_process (pid=${APID:-none}) - force-stopping and reopening"
+  adb shell am force-stop "$PKG" >/dev/null 2>&1 || true; sleep 2
+  adb shell logcat -c >/dev/null 2>&1 || true
+done
+note "  FRESH_PROCESS=$FRESH after $TRY attempt(s)"
+note "  android_id: $(adb shell settings get secure android_id 2>/dev/null | tr -d '\r')"
+note "  ro.serialno: $(adb shell getprop ro.serialno 2>/dev/null | tr -d '\r')"
 cap 01b-activation
 adb shell logcat -d -v time -s SIKKA-QA 2>/dev/null | tr -d '\r' > "$LOG/qa-code.txt" || true
 note "  SIKKA-QA lines: $(wc -l < "$LOG/qa-code.txt" 2>/dev/null || echo 0)"
 FP=$(grep -oE 'device=[^ ]+' "$LOG/qa-code.txt" 2>/dev/null | tail -1 | cut -d= -f2)
 CODE=$(grep -oE 'code=[^ ]+' "$LOG/qa-code.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+if [ -z "$CODE" ]; then
+  # fallback: the line may sit under the app's own pid rather than the tag filter
+  APID=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' | awk '{print $1}')
+  note "  tag filter empty - retrying by pid (${APID:-none})"
+  [ -n "$APID" ] && adb shell logcat -d -v time --pid="$APID" 2>/dev/null | tr -d '\r' > "$LOG/qa-pid.txt" || true
+  grep -iE 'code=|device=|hmac|activation' "$LOG/qa-pid.txt" 2>/dev/null | tail -5 >> "$LOG/qa-code.txt" || true
+  CODE=$(grep -oE 'code=[^ ]+' "$LOG/qa-code.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  FP=$(grep -oE 'device=[^ ]+' "$LOG/qa-code.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  note "  after pid fallback: device=${FP:-NOT_FOUND} code_len=${#CODE}"
+fi
 note "  device fingerprint: ${FP:-NOT_FOUND}"
 note "  code length: ${#CODE} chars, sha256(first 8)=$(printf '%s' "$CODE" | sha256sum | cut -c1-8)"
 if [ -n "$CODE" ]; then
