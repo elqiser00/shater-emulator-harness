@@ -1,0 +1,7 @@
+(151, 493, 169, 499)	View	click=true	scroll=false		''	'Apps list'
+(47, 32, 192, 123)	TextView	click=true	scroll=false	com.google.android.apps.nexuslauncher:id/clock	'Sunday, Dec 20'	'Sunday, Dec 20'
+(192, 32, 273, 123)	TextView	click=true	scroll=false	com.google.android.apps.nexuslauncher:id/title_weather_text	'35°F'	'Mostly cloudy, 35°F'
+(73, 499, 131, 577)	TextView	click=true	scroll=false		'Messages'	'Messages'
+(189, 499, 247, 577)	TextView	click=true	scroll=false		'Chrome'	'Chrome'
+(12, 574, 308, 630)	FrameLayout	click=true	scroll=false	com.google.android.apps.nexuslauncher:id/search_container_all_apps	''	'Search'
+(249, 574, 305, 630)	View	click=true	scroll=false	com.google.android.apps.nexuslauncher:id/mic_icon	''	'Voice search'

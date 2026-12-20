@@ -1,0 +1,351 @@
+--------- beginning of main
+12-20 11:05:18.423 W/m.shater.paren( 4943): Unexpected CPU variant for X86 using defaults: x86
+12-20 11:05:18.487 D/NetworkSecurityConfig( 4943): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 11:05:18.495 D/NetworkSecurityConfig( 4943): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 11:05:18.540 I/FirebaseApp( 4943): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 11:05:18.546 I/FirebaseInitProvider( 4943): FirebaseApp initialization successful
+12-20 11:05:18.548 W/m.shater.paren( 4943): Class j.b failed lock verification and will run slower.
+12-20 11:05:18.548 W/m.shater.paren( 4943): Common causes for lock verification issues are non-optimized dex code
+12-20 11:05:18.548 W/m.shater.paren( 4943): and incorrect proguard optimizations.
+12-20 11:05:18.586 W/m.shater.paren( 4943): Class n.d failed lock verification and will run slower.
+12-20 11:05:18.598 W/m.shater.paren( 4943): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-20 11:05:18.598 W/m.shater.paren( 4943): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-20 11:05:18.599 W/m.shater.paren( 4943): Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-20 11:05:18.599 W/m.shater.paren( 4943): Class a6.a failed lock verification and will run slower.
+12-20 11:05:18.618 I/TetheringManager( 4943): registerTetheringEventCallback:com.shater.parent
+12-20 11:05:18.679 I/ShPush  ( 4943): guard: session absent
+12-20 11:05:18.701 I/ShPush  ( 4943): no session yet, token not requested
+12-20 11:05:18.737 W/m.shater.paren( 4943): Class n.h failed lock verification and will run slower.
+12-20 11:05:18.739 W/m.shater.paren( 4943): Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-20 11:05:18.740 W/m.shater.paren( 4943): Class androidx.appcompat.widget.u0 failed lock verification and will run slower.
+12-20 11:05:18.742 D/AppCompatDelegate( 4943): Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 11:05:18.749 I/ShKeyboard( 4943): attach: activity=SplashActivity root=DecorView
+12-20 11:05:18.882 D/libEGL  ( 4943): loaded /vendor/lib/egl/libEGL_emulation.so
+12-20 11:05:18.883 D/libEGL  ( 4943): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-20 11:05:18.894 I/ShKeyboard( 4943): attach: activity=LanguageActivity root=DecorView
+12-20 11:05:18.932 D/libEGL  ( 4943): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-20 11:05:18.968 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:05:18.973 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:05:19.013 D/HostConnection( 4943): HostConnection::get() New Host Connection established 0xf66a5af0, tid 4999
+12-20 11:05:19.020 D/HostConnection( 4943): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 11:05:19.023 D/EGL_emulation( 4943): eglCreateContext: 0xf66a5310: maj 3 min 0 rcv 3
+12-20 11:05:19.024 D/EGL_emulation( 4943): eglMakeCurrent: 0xf66a5310: ver 3 0 (tinfo 0xf69fd370) (first time)
+12-20 11:05:19.036 I/Gralloc4( 4943): mapper 4.x is not supported
+12-20 11:05:19.036 D/HostConnection( 4943): createUnique: call
+12-20 11:05:19.036 D/HostConnection( 4943): HostConnection::get() New Host Connection established 0xf66a7ed0, tid 4999
+12-20 11:05:19.045 D/HostConnection( 4943): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 11:05:19.380 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:05:19.417 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:05:19.418 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:05:19.704 I/ShKeyboard( 4943): attach: activity=LanguageActivity root=DecorView
+12-20 11:05:19.718 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:05:19.721 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:05:20.387 I/ShPush  ( 4943): guard: session absent
+12-20 11:05:20.387 I/ShPush  ( 4943): no session yet, token not requested
+12-20 11:05:20.495 W/System  ( 4943): A resource failed to call dispose. 
+12-20 11:05:20.495 W/System  ( 4943): A resource failed to call release. 
+12-20 11:05:20.495 W/System  ( 4943): A resource failed to call release. 
+12-20 11:05:23.952 D/ProfileInstaller( 4943): Installing profile for com.shater.parent
+12-20 11:05:55.988 E/m.shater.paren( 4943): failed to connect to jdwp control socket: Connection refused
+12-20 11:06:04.582 W/m.shater.paren( 4943): Checksum mismatch for dex base.apk
+12-20 11:06:04.582 W/m.shater.paren( 4943): Could not add methods to the existing profiler. Clearing the profile data.
+12-20 11:06:04.628 I/ShKeyboard( 4943): attach: activity=PermissionsActivity root=DecorView
+12-20 11:06:04.675 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:04.685 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:04.802 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:06:04.803 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:04.803 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:06:04.817 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:04.819 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:04.819 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:04.820 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:12.039 I/ShKeyboard( 4943): attach: activity=SplashActivity root=DecorView
+12-20 11:06:12.125 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:12.134 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:12.299 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:06:12.299 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:12.300 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:12.317 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:12.321 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:12.321 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:12.322 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:13.188 V/MediaPlayer( 4943): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-20 11:06:13.188 V/MediaPlayer( 4943): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-20 11:06:14.120 I/ShKeyboard( 4943): attach: activity=LoginActivity root=DecorView
+12-20 11:06:14.166 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:14.170 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:20.116 I/ShKeyboard( 4943): chain: androidx.appcompat.widget.l > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > android.widget.LinearLayout#2131362224 > android.widget.ScrollView#-1 > androidx.appcompat.widget.ContentFrameLayout#16908290 > androidx.appcompat.widget.FitWindowsLinearLayout#2131361843 > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > com.android.internal.policy.DecorView#-1
+12-20 11:06:20.143 I/ShKeyboard( 4943): scroll: field=l bottom=352 margin=16 visible=640 delta=-272 before=0
+12-20 11:06:20.146 I/AssistStructure( 4943): Flattened final assist data: 3724 bytes, containing 1 windows, 21 views
+12-20 11:06:20.380 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:20.381 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:06:20.382 I/ShKeyboard( 4943): scroll: field=l bottom=352 margin=16 visible=640 delta=-272 before=0
+12-20 11:06:20.397 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:20.406 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:20.647 I/ShEdge  ( 4943): insets ime=233 bars=0 padBottom=233
+12-20 11:06:20.653 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 11:06:20.658 I/ShKeyboard( 4943): scroll: field=l bottom=352 margin=16 visible=407 delta=-39 before=0
+12-20 11:06:24.282 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:24.288 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 11:06:24.290 I/ShKeyboard( 4943): scroll: field=l bottom=352 margin=16 visible=640 delta=-272 before=0
+12-20 11:06:24.296 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:24.299 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:31.381 I/ShKeyboard( 4943): chain: androidx.appcompat.widget.l > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > android.widget.LinearLayout#2131362224 > android.widget.ScrollView#-1 > androidx.appcompat.widget.ContentFrameLayout#16908290 > androidx.appcompat.widget.FitWindowsLinearLayout#2131361843 > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > com.android.internal.policy.DecorView#-1
+12-20 11:06:31.397 I/ShKeyboard( 4943): scroll: field=l bottom=450 margin=16 visible=640 delta=-174 before=0
+12-20 11:06:31.430 I/ShEdge  ( 4943): insets ime=233 bars=0 padBottom=233
+12-20 11:06:31.431 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 11:06:31.431 I/ShKeyboard( 4943): scroll: field=l bottom=450 margin=16 visible=407 delta=59 before=0
+12-20 11:06:31.447 I/ShEdge  ( 4943): insets ime=233 bars=0 padBottom=233
+12-20 11:06:31.452 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=407 ime=233 last=233
+12-20 11:06:34.896 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:34.902 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 11:06:34.903 I/ShKeyboard( 4943): scroll: field=l bottom=450 margin=16 visible=640 delta=-174 before=59
+12-20 11:06:34.913 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:34.916 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:39.431 I/ShWait  ( 4943): attempt gen=1 screen=LoginActivity
+12-20 11:06:39.447 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:40.702 I/ShPush  ( 4943): guard: session present, length=64
+12-20 11:06:40.702 I/ShPush  ( 4943): register start, asking FirebaseMessaging for a token
+12-20 11:06:40.703 I/ShPush  ( 4943): getToken ok, length=142
+12-20 11:06:40.703 I/ShPush  ( 4943): listener: past the length check, creating the worker
+12-20 11:06:40.703 I/ShPush  ( 4943): worker started
+12-20 11:06:40.703 I/ShPush  ( 4943): worker running
+12-20 11:06:40.703 I/ShPush  ( 4943): worker: looking up the base url
+12-20 11:06:40.703 I/ShPush  ( 4943): device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-20 11:06:40.705 I/ShWait  ( 4943): result gen=1 status=200 retryAfter=0 ok
+12-20 11:06:40.717 I/ShKeyboard( 4943): attach: activity=HomeActivity root=DecorView
+12-20 11:06:40.723 W/m.shater.paren( 4943): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-20 11:06:40.779 I/ShZoom  ( 4943): zoom poll attached
+12-20 11:06:40.780 I/ShGuides( 4943): guide cards cycling
+12-20 11:06:40.780 I/ShNearest( 4943): attach called, activity=ok
+12-20 11:06:40.780 I/ShNearest( 4943): attach: watching the carousel list
+12-20 11:06:40.781 I/ShNearest( 4943): sync: V=0 adapter=-1
+12-20 11:06:40.789 D/ShSheet ( 4943): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-20 11:06:40.799 I/ShZoom  ( 4943): zoom not ready yet (first tick before the camera exists); marker keeps its static size
+12-20 11:06:40.800 V/Mbgl-ConnectivityReceiver( 4943): connected - true
+12-20 11:06:40.817 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:40.824 I/ShEdge  ( 4943): insets ime=0 bars=0 padBottom=0
+12-20 11:06:40.828 I/Mbgl-EGLConfigChooser( 4943): In emulator: false
+12-20 11:06:40.829 D/HostConnection( 4943): HostConnection::get() New Host Connection established 0xf66b9ba0, tid 6666
+12-20 11:06:40.835 D/HostConnection( 4943): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 11:06:40.841 D/EGL_emulation( 4943): eglCreateContext: 0xf66b94a0: maj 3 min 0 rcv 3
+12-20 11:06:40.938 D/EGL_emulation( 4943): eglMakeCurrent: 0xf66b94a0: ver 3 0 (tinfo 0xc4bef370) (first time)
+12-20 11:06:41.037 I/ShPush  ( 4943): device/register result: status=200
+12-20 11:06:41.276 I/Mbgl    ( 4943): {RenderThread 47}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-20 11:06:41.279 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 11:06:41.283 D/ShSheet ( 4943): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-20 11:06:41.311 I/ShMarkers( 4943): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 11:06:41.311 I/ShMarkers( 4943): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 11:06:41.311 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:41.312 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:41.312 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:41.317 I/ShZoom  ( 4943): zoom=0.32192808 icon-size=0.35 (first read after the camera existed)
+12-20 11:06:41.320 I/ShNearest( 4943): sync: V=0 adapter=0
+12-20 11:06:41.321 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:41.339 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:41.340 D/AutofillManager( 4943): onActivityFinishing(): calling cancelLocked()
+12-20 11:06:41.367 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:41.457 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.460 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.461 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.461 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.462 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.463 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.495 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.503 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/0/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.581 I/ShNearest( 4943): sync: V=0 adapter=0
+12-20 11:06:41.677 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.688 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.689 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Bold/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.695 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.695 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:41.698 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.699 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.700 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Bold/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:41.822 I/ShHttp  ( 4943): route=teachers&available=1&lat=31.2001&lon=29.9187 status=200 bytes=1158 rows=2
+12-20 11:06:41.822 I/ShNearest( 4943): sync: V=0 adapter=0
+12-20 11:06:41.824 I/SH180_LIST( 4943): rows before=0 incoming=2 copied=2 after=2 adapter=2
+12-20 11:06:41.824 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:41.824 I/ShNearest( 4943): fill: 2 row(s)
+12-20 11:06:41.831 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:06:41.831 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:06:41.831 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:06:41.832 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:42.210 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.221 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.222 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:06:42.222 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:42.223 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:06:42.223 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:06:42.223 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:06:42.223 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:42.235 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.235 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.235 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:06:42.236 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:42.236 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:42.236 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:06:42.237 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:06:42.237 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:06:42.237 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:42.251 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.251 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:42.251 I/ShTeachers( 4943): route=teachers&available=1&lat=31.2001&lon=29.9187 rows=2
+12-20 11:06:42.269 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:42.393 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:42.450 W/ShMarkers( 4943): band move refused
+12-20 11:06:42.450 W/ShMarkers( 4943): java.lang.IllegalArgumentException: latitude must be between -90 and 90
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at org.maplibre.android.geometry.LatLng.m(Unknown Source:36)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at org.maplibre.android.geometry.LatLng.<init>(Unknown Source:3)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at com.shater.parent.HomeActivity$5.run(HomeActivity.java:950)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at android.os.Looper.loop(Looper.java:223)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 11:06:42.450 W/ShMarkers( 4943): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 11:06:42.451 I/ShMarkers( 4943): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=0.0,0.0 zoom=0.32192809488736235 mpp=125234.427136000 dLat=148.499320715 anchor=0.0 want=-148.499320715 alreadyMoved=false targetAfter=0.0,0.0
+12-20 11:06:42.460 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:42.636 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:43.036 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 11:06:43.437 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:44.878 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.879 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.892 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.892 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.926 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.927 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/2.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.928 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.940 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.970 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/2/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.970 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/2/5.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.972 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.972 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:44.975 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:44.975 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.001 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.002 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.003 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/10/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.003 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/9/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.003 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.003 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.035 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.037 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.038 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.038 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/49.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.040 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.041 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.056 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.061 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/2/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.073 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.073 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.103 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.106 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.117 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.117 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.117 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.117 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.121 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.122 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/389.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.122 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/391.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.122 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.124 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.125 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.126 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.129 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.134 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.135 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.138 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.140 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/1536-1791.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.157 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/10/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.157 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.157 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.157 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.202 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.202 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.204 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.204 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.204 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.204 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 11:06:45.217 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.222 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.237 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.238 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.238 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.238 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.239 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.239 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.244 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.252 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.296 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.308 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.318 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: stream was reset: CANCEL 
+12-20 11:06:45.321 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.322 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.344 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.345 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.345 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.346 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.426 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.427 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.484 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 11:06:45.484 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:45.485 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:06:45.485 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:45.485 I/ShNearest( 4943): fill: 2 row(s)
+12-20 11:06:45.491 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:06:45.491 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:06:45.492 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:06:45.492 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:45.502 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:45.502 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:45.505 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:45.668 V/Mbgl-HttpRequest( 4943): [HTTP] Request was successful (code = 200).
+12-20 11:06:45.669 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:06:45.884 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:45.922 I/ShMarkers( 4943): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.500000000000004 mpp=0.654107236 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.2364793787717,-123.15003166666666
+12-20 11:06:46.284 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:46.685 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:51.214 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 11:06:51.214 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:51.215 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:06:51.215 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:51.215 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:06:51.216 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:06:51.216 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:06:51.216 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:06:51.216 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:51.216 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:06:51.239 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:06:51.614 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:06:52.015 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 11:06:52.415 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:01.482 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 11:07:01.483 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:01.483 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:07:01.483 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:01.484 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:07:01.484 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:07:01.484 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:07:01.485 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:07:01.485 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:07:01.485 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:07:01.501 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:07:01.883 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:02.284 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 11:07:02.683 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:11.224 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 11:07:11.224 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:11.225 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 11:07:11.225 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:11.226 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 11:07:11.227 I/ShMarkers( 4943): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 11:07:11.227 I/ShMarkers( 4943): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 11:07:11.227 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 11:07:11.227 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:07:11.227 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 11:07:11.232 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 11:07:11.625 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 11:07:12.025 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 11:07:12.424 I/ShNearest( 4943): sync: V=2 adapter=2

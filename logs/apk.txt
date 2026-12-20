@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/dl/shater-parent-273-signed.apk
+expected=639a6289102c8928f9ae6100e57e96626bf256af8539a536016c5aa1fd6046db
+got=639a6289102c8928f9ae6100e57e96626bf256af8539a536016c5aa1fd6046db
+bytes=16276069
