@@ -1,0 +1,470 @@
+--------- beginning of main
+12-20 14:15:06.099  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:06.099  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:06.099  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:06.100  2185  5098 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:15:06.100  1761  5171 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-20 14:15:06.102  2185  5083 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:15:06.102  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:06.102  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:06.102  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:06.102  2185  5020 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:15:06.103  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:06.103  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:06.103  1761  5088 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:06.104  2185  2792 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-20 14:15:06.124  1761  2683 W GLSUser : [AppCertManager] Failed to get security token.
+12-20 14:15:06.124  1761  2683 W GLSUser : java.io.IOException: Invalid scope
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at adiw.b(:com.google.android.gms@202414022@20.24.14 (040700-319035315):23)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at adiw.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):18)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at adiw.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):11)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at hwy.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):17)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):45)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at hwr.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at hwu.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):10)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at gbi.call(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at soy.b(:com.google.android.gms@202414022@20.24.14 (040700-319035315):12)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at soy.run(:com.google.android.gms@202414022@20.24.14 (040700-319035315):7)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at sux.run(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.124  1761  2683 W GLSUser : 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:15:06.127  1761  2683 I Auth    : [ReflectiveChannelBinder] Successfully bound channel!
+12-20 14:15:06.133  1761  2683 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:15:06.133  1761  2683 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:15:06.133  1761  2683 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.141  1761  2683 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:15:06.141  1761  2683 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:15:06.141  1761  2683 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.176  1761  2683 W GLSUser : [AppCertManager] IOException while requesting key: 
+12-20 14:15:06.176  1761  2683 W GLSUser : java.io.IOException: Invalid device key response.
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at hwy.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):49)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):45)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at hwr.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at hwu.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):10)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at gbi.call(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at soy.b(:com.google.android.gms@202414022@20.24.14 (040700-319035315):12)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at soy.run(:com.google.android.gms@202414022@20.24.14 (040700-319035315):7)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at sux.run(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:06.176  1761  2683 W GLSUser : 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:15:06.598  1632  5114 D WificondControl: Scan result ready event
+12-20 14:15:08.100  1761  4530 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:15:08.100  1761  4530 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:15:08.100  1761  4530 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:08.108  1761  4530 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:15:08.108  1761  4530 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:15:08.108  1761  4530 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:15:08.222  1761  1761 E BluetoothAdapter: Bluetooth binder is null
+12-20 14:15:08.225  1761  1761 I chatty  : uid=10014(u0_a14) com.google.android.gms.persistent identical 1 line
+12-20 14:15:08.225  1761  1761 E BluetoothAdapter: Bluetooth binder is null
+12-20 14:15:08.227  1761  4530 I aopq    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-20 14:15:08.230  1761  5183 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:08.230  1761  5183 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:08.230  1761  5183 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:08.232  1761  5171 I aorp    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-20 14:15:08.266  2185  5185 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:15:08.266  2185  5194 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:15:08.266  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:08.266  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:08.266  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:08.267  1761  5181 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-20 14:15:08.267  2185  5200 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:15:08.268  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:15:08.268  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:15:08.268  1761  5171 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:15:08.783  5133  5158 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-20 14:15:08.786  5133  5158 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-20 14:15:08.787  5133  5158 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-20 14:15:09.094  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:09.094  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:10.527  2527  2527 I MicroDetectionWorker: #updateMicroDetector [detectionMode: [mDetectionMode: [1]]]
+12-20 14:15:10.527  2527  2527 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-20 14:15:10.528  2527  2527 I AudioController: Using mInputStreamFactoryBuilder
+12-20 14:15:10.529  2527  2527 I MicroDetectionWorker: onReady
+12-20 14:15:10.530  2527  2696 I MicroRecognitionRunner: Starting detection.
+12-20 14:15:10.537  2527  4314 I MicrophoneInputStream: mic_starting com.google.android.apps.gsa.staticplugins.aa.c@3d3645
+12-20 14:15:10.538  2527  4314 I MicrophoneInputStream: mic_started com.google.android.apps.gsa.staticplugins.aa.c@3d3645
+--------- beginning of system
+12-20 14:15:10.538  2527  4314 E ActivityThread: Failed to find provider info for com.google.android.apps.gsa.testing.ui.audio.recorded
+12-20 14:15:10.539  2527  4314 I MicrophoneInputStream: mic_close com.google.android.apps.gsa.staticplugins.aa.c@3d3645
+12-20 14:15:10.540  2527  2696 I MicroRecognitionRunner: Detection finished
+12-20 14:15:10.540  2527  2696 W ErrorReporter: reportError [type: 211, code: 524300]: Error reading from input stream
+12-20 14:15:10.540  2527  2795 I MicroRecognitionRunner: Stopping hotword detection.
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: onFatalError, processing error from engine(4)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: com.google.android.apps.gsa.shared.speech.b.g: Error reading from input stream
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.a.a(SourceFile:28)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.b.run(SourceFile:15)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:457)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ax.run(SourceFile:14)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ai.run(SourceFile:6)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: Caused by: com.google.android.apps.gsa.shared.exception.GsaIOException: Error code: 393238 | Buffer overflow, no available space.
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.Tee.f(SourceFile:103)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.au.read(SourceFile:2)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at java.io.InputStream.read(InputStream.java:101)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.ao.run(SourceFile:18)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.an.run(SourceFile:2)
+12-20 14:15:10.540  2527  2696 W ErrorProcessor: 	... 9 more
+12-20 14:15:10.540  2527  2696 I AudioController: internalShutdown
+12-20 14:15:10.541  1495  5217 I AudioFlinger: AudioFlinger's thread 0xa4703540 tid=5217 ready to run
+12-20 14:15:10.543  2527  2527 I MicroDetectionWorker: onReady
+12-20 14:15:10.543  2527  2527 I MicroDetector: Keeping mic open: false
+12-20 14:15:10.543  2527  2527 I MicroDetectionWorker: #onError(false)
+12-20 14:15:10.543  2527  2700 I DeviceStateChecker: DeviceStateChecker cancelled
+12-20 14:15:10.569  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-20 14:15:10.569  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-20 14:15:10.615  5212  5212 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:10.638  5212  5212 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:10.646  5212  5212 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-20 14:15:10.647  5212  5212 W Monkey  : args: [-p, com.shater.teacher, -c, android.intent.category.LAUNCHER, 1]
+12-20 14:15:10.648  5212  5212 W Monkey  :  arg: "-p"
+12-20 14:15:10.648  5212  5212 W Monkey  :  arg: "com.shater.teacher"
+12-20 14:15:10.648  5212  5212 W Monkey  :  arg: "-c"
+12-20 14:15:10.648  5212  5212 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+12-20 14:15:10.648  5212  5212 W Monkey  :  arg: "1"
+12-20 14:15:10.648  5212  5212 W Monkey  : data="com.shater.teacher"
+12-20 14:15:10.649  5212  5212 W Monkey  : data="android.intent.category.LAUNCHER"
+12-20 14:15:10.653  1632  1647 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{56c1a38 u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{e546a11 5212 (unknown name)/0/u-1 remote:fb66aaa}: process gone or crashing
+12-20 14:15:10.656  1632  3834 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.teacher/.SplashActivity} from uid 0
+12-20 14:15:10.656  1632  3834 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-20 14:15:10.656  1632  3834 W Binder  : java.lang.Throwable
+12-20 14:15:10.656  1632  3834 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:736)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at android.app.IActivityController$Stub$Proxy.activityStarting(IActivityController.java:172)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityStarter.startActivity(ActivityStarter.java:445)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityLocked(ActivityStarter.java:273)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityMayWait(ActivityStarter.java:827)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivityAsUser(ActivityManagerService.java:4497)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivity(ActivityManagerService.java:4464)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:121)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2935)
+12-20 14:15:10.656  1632  3834 W Binder  : 	at android.os.Binder.execTransact(Binder.java:674)
+12-20 14:15:10.659  5212  5212 I Monkey  : Events injected: 1
+12-20 14:15:10.662  5227  5227 I zygote  : Late-enabling -Xcheck:jni
+12-20 14:15:10.666  5227  5227 W zygote  : Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:10.668  1632  3074 I ActivityManager: Start proc 5227:com.shater.teacher/u0a77 for activity com.shater.teacher/.SplashActivity
+12-20 14:15:10.670  5212  5212 I Monkey  : ## Network stats: elapsed time=11ms (0ms mobile, 0ms wifi, 11ms not connected)
+12-20 14:15:10.671  5212  5212 I com.android.commands.monkey: System.exit called, status: 0
+12-20 14:15:10.671  5212  5212 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:15:10.683  5227  5227 W zygote  : Class n.h failed lock verification and will run slower.
+12-20 14:15:10.683  5227  5227 W zygote  : Common causes for lock verification issues are non-optimized dex code
+12-20 14:15:10.683  5227  5227 W zygote  : and incorrect proguard optimizations.
+12-20 14:15:10.684  5227  5227 W zygote  : Class s3.b failed lock verification and will run slower.
+12-20 14:15:10.691  5227  5227 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 14:15:10.692  5227  5227 W zygote  : Class h4.n failed lock verification and will run slower.
+12-20 14:15:10.693  5227  5227 W zygote  : Class h4.n$a failed lock verification and will run slower.
+12-20 14:15:10.695  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:10.696  5227  5227 I FirebaseInitProvider: FirebaseApp initialization successful
+12-20 14:15:10.700  5227  5227 W zygote  : Class j.b failed lock verification and will run slower.
+12-20 14:15:10.702  5227  5227 W zygote  : Class n.d failed lock verification and will run slower.
+12-20 14:15:10.705  5227  5227 W zygote  : Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-20 14:15:10.705  5227  5227 W zygote  : Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-20 14:15:10.706  5227  5227 W zygote  : Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-20 14:15:10.706  5227  5227 W zygote  : Class e6.a failed lock verification and will run slower.
+12-20 14:15:10.712  2462  2615 D EGL_emulation: eglMakeCurrent: 0xa45058a0: ver 3 0 (tinfo 0xa45032c0)
+12-20 14:15:10.712  2527  2690 D EGL_emulation: eglMakeCurrent: 0xa1f9c8e0: ver 3 0 (tinfo 0xa2066c80)
+12-20 14:15:10.738  1632  1907 D ConnectivityService: requestNetwork for uid/pid:10077/5227 NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ]
+12-20 14:15:10.738  1632  1723 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:15:10.738  1632  1723 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:15:10.738  1873  1873 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:15:10.754  5227  5227 W zygote  : Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-20 14:15:10.755  5227  5227 W zygote  : Class androidx.appcompat.widget.v0 failed lock verification and will run slower.
+12-20 14:15:10.755  5227  5227 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 14:15:10.760  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:10.760  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:10.766  2527  2656 E ContentStoreEUAS: Failed to commit the deferred actions
+12-20 14:15:10.768  1632  3252 I ActivityManager: START u0 {cmp=com.shater.teacher/.LanguageActivity} from uid 10077
+12-20 14:15:10.784  5227  5244 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-20 14:15:10.812  1421  1981 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:10.812  5227  5279 D OpenGLRenderer: HWUI GL Pipeline
+12-20 14:15:10.834  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:10.835  1396  1396 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-20 14:15:10.835  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:10.846  5227  5279 D         : HostConnection::get() New Host Connection established 0x924de080, tid 5279
+12-20 14:15:10.848  5227  5279 I OpenGLRenderer: Initialized EGL, version 1.4
+12-20 14:15:10.848  5227  5279 D OpenGLRenderer: Swap behavior 1
+12-20 14:15:10.849  5227  5279 D EGL_emulation: eglCreateContext: 0xa4506140: maj 3 min 0 rcv 3
+12-20 14:15:10.850  5227  5279 D EGL_emulation: eglMakeCurrent: 0xa4506140: ver 3 0 (tinfo 0x92b46460)
+12-20 14:15:10.854  5227  5232 I zygote  : Do partial code cache collection, code=29KB, data=21KB
+12-20 14:15:10.855  5227  5232 I zygote  : After code cache collection, code=29KB, data=21KB
+12-20 14:15:10.855  5227  5232 I zygote  : Increasing code cache capacity to 128KB
+12-20 14:15:10.862  5227  5279 D EGL_emulation: eglMakeCurrent: 0xa4506140: ver 3 0 (tinfo 0x92b46460)
+12-20 14:15:10.878  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:11.149  1632  1655 I ActivityManager: Displayed com.shater.teacher/.LanguageActivity: +370ms (total +486ms)
+12-20 14:15:11.152  5227  5244 W System  : Ignoring header If-None-Match because its value was null.
+12-20 14:15:11.192  5227  5273 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:15:11.194  1421  1421 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-20 14:15:11.219  5227  5274 W ShHttp  : route=app-config code=200 body={"ok":true,"maintenance":false,"base":"qa"}
+12-20 14:15:11.274  2527  2527 W SearchService: Abort, client detached.
+12-20 14:15:11.274  2527  2527 I chatty  : uid=10030(u0_a30) com.google.android.googlequicksearchbox:search identical 1 line
+12-20 14:15:11.274  2527  2527 W SearchService: Abort, client detached.
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: Could not parse ABT experiments from the JSON response.
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: r3.a: The Analytics SDK is not available. Please check that the Analytics SDK is included in your app dependencies.
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at r3.c.d(Unknown Source:13)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at r3.c.c(Unknown Source:4)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at h4.f.a(f.java:55)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at q1.i0.run(Unknown Source:112)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at d.p.run(Unknown Source:134)
+12-20 14:15:11.277  5227  5251 E FirebaseRemoteConfig: 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:15:11.292  1632  5284 I BackgroundDexOptService: Pinning optimized code {}
+12-20 14:15:11.311  5227  5227 W zygote  : Class androidx.emoji2.text.g failed lock verification and will run slower.
+12-20 14:15:11.452  5227  5232 I zygote  : Do partial code cache collection, code=55KB, data=53KB
+12-20 14:15:11.453  5227  5232 I zygote  : After code cache collection, code=55KB, data=53KB
+12-20 14:15:11.453  5227  5232 I zygote  : Increasing code cache capacity to 256KB
+12-20 14:15:11.542  5227  5288 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:15:11.799  1632  3252 I ActivityManager: Killing 4551:com.google.android.youtube/u0a76 (adj 906): empty #17
+12-20 14:15:11.848  1632  3834 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND] ], android.os.BinderProxy@dc9f53f)
+12-20 14:15:11.850  1632  1727 E ConnectivityService: RemoteException caught trying to send a callback msg for NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND] ]
+12-20 14:15:12.437  2185  4505 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+12-20 14:15:12.437  2185  4505 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-20 14:15:12.441  2185  4505 I ChmraDebugLogger: [52] null
+12-20 14:15:12.445  2185  4505 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43200] seconds from now (1797776112445)
+12-20 14:15:12.456  2185  5200 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-20 14:15:12.465  2185  2190 I zygote  : Do full code cache collection, code=1002KB, data=677KB
+12-20 14:15:12.466  2185  2190 I zygote  : After code cache collection, code=877KB, data=542KB
+12-20 14:15:12.586  2198  3067 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-20 14:15:12.586  2198  2198 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-20 14:15:12.587  2198  2198 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-20 14:15:12.590  2198  2198 I Dialer  : VvmTaskReceiver - task received
+12-20 14:15:12.590  2198  2198 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-20 14:15:12.590  2198  2198 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-20 14:15:12.590  2198  2198 I Dialer  : RetryPolicy - retry #1 for com.android.voicemail.impl.ActivationTask@159b22c queued, executing in 5000
+12-20 14:15:12.590  2198  2198 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@159b22c added
+12-20 14:15:12.590  2198  2198 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-20 14:15:12.590  2198  2198 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-20 14:15:13.410  1414  1414 I boot-pipe: done populating /dev/random
+12-20 14:15:13.774  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:13.774  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:14.162  1632  1745 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-20 14:15:15.240  1632  3252 I ActivityManager: Killing 4752:com.google.android.videos/u0a71 (adj 906): empty #17
+12-20 14:15:15.721  1421  1983 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:15.725  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:15.726  5297  5297 D         : HostConnection::get() New Host Connection established 0xaf82f800, tid 5297
+12-20 14:15:15.798  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:15.798  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:16.114  5227  5315 D ProfileInstaller: Installing profile for com.shater.teacher
+12-20 14:15:16.276  2527  5316 I EventLogSendingHelper: Sending log events.
+12-20 14:15:16.282  5317  5317 W zygote  : Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:16.287  1632  4048 I ActivityManager: Start proc 5317:com.google.android.apps.wallpaper/u0a72 for broadcast com.google.android.apps.wallpaper/.module.DailyLoggingAlarmReceiver
+12-20 14:15:16.317  2462  2468 I zygote  : Do partial code cache collection, code=123KB, data=79KB
+12-20 14:15:16.317  2462  2468 I zygote  : After code cache collection, code=123KB, data=79KB
+12-20 14:15:16.317  2462  2468 I zygote  : Increasing code cache capacity to 512KB
+12-20 14:15:16.323  1761  5336 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:15:16.323  1632  5114 D CryptdConnector: SND -> {9 cryptfs getpwtype}
+12-20 14:15:16.323  1346  1351 D VoldCryptCmdListener: cryptfs getpwtype
+12-20 14:15:16.324  1632  1712 D CryptdConnector: RCV <- {213 9 default}
+12-20 14:15:16.328  1632  5114 I ActivityManager: Killing 4862:com.android.keychain/1000 (adj 906): empty #17
+12-20 14:15:16.332  2185  4505 I Vision  : Requesting optional module download of ocr.
+12-20 14:15:16.333  2185  4505 I Vision  : Checking for download completion for 89924 -- ocr
+12-20 14:15:16.341  1761  4011 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:15:16.345  1761  5126 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-20 14:15:16.345  1761  1761 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-20 14:15:16.345  1761  1761 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-20 14:15:16.347  1761  5126 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-20 14:15:16.354  1761  4011 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:15:16.360  1761  5336 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:15:16.365  1761  1761 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-20 14:15:16.381  2527  2640 I GservicesUpdateTask: Updating Gservices keys
+12-20 14:15:16.434  2527  2699 W CookieHeaderHelper: Auth token not ready, no auth header set.
+12-20 14:15:16.437  2527  2640 I GStaticConfiguration: #getNewConfigurationUrl [pref=2013_10_04_22_22_03, gservice=2018_04_18_16_50_26]
+12-20 14:15:16.504  2527  2699 E SuggestionOnlyFetcher: unrecognized content type: text/html; charset=UTF-8
+12-20 14:15:16.504  2527  2687 I zygote  : Deoptimizing int[] com.google.common.collect.gx.b(java.lang.Object[], int, int, int) due to JIT inline cache
+12-20 14:15:16.799  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:16.799  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:16.803  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:16.803  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:16.937  5350  5350 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:16.959  5350  5350 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:16.968  5350  5350 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:17.595  2198  3067 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@159b22c
+12-20 14:15:17.597  2198  3067 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, [e2f7d48dd2b5ca523e7313cf4ba0f6ea830b6281], UserHandle{0} already migrated
+12-20 14:15:17.607  2198  3067 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-20 14:15:17.607  2198  3067 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-20 14:15:17.612  2198  3067 I Dialer  : TelephonyMangerCompat.setVisualVoicemailSmsFilterSettings - using TelephonyManager
+12-20 14:15:17.613  2198  3067 I Dialer  : TelephonyMangerCompat.sendVisualVoicemailSms - using TelephonyManager
+12-20 14:15:17.979  5350  5350 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:17.980  1632  1644 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@a4462df
+12-20 14:15:17.987  5350  5350 D AndroidRuntime: Shutting down VM
+12-20 14:15:19.581  2527  2527 E WorkerRegistryImpl: getWorker() is called after WorkerRegistry disposal.
+12-20 14:15:19.581  2527  2527 E WorkerRegistryImpl: getWorker() is called after WorkerRegistry disposal.
+12-20 14:15:20.799  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:20.799  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:21.331  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-20 14:15:21.331  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-20 14:15:21.347  1761  1761 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-20 14:15:21.800  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:21.800  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:23.200  1421  1431 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:23.204  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:23.205  5374  5374 D         : HostConnection::get() New Host Connection established 0xa6d2f800, tid 5374
+12-20 14:15:24.414  5391  5391 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:24.435  5391  5391 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:24.443  5391  5391 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:25.256  1632  1651 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-20 14:15:25.452  5391  5391 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:25.453  1632  3252 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@b3c9e56
+12-20 14:15:25.455  5391  5391 D AndroidRuntime: Shutting down VM
+12-20 14:15:26.335  2185  5366 I Vision  : Requesting optional module download of ocr.
+12-20 14:15:26.335  2185  5366 I Vision  : Checking for download completion for 99927 -- ocr
+12-20 14:15:26.348  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-20 14:15:26.348  1632  1647 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-20 14:15:30.666  1421  1431 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:30.670  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:30.671  5410  5410 D         : HostConnection::get() New Host Connection established 0xb212f800, tid 5410
+12-20 14:15:31.319  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:31.319  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:31.886  5428  5428 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:31.907  5428  5428 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:31.917  5428  5428 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:32.926  5428  5428 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:32.927  1632  3074 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1fc49e2
+12-20 14:15:32.930  5428  5428 D AndroidRuntime: Shutting down VM
+12-20 14:15:35.800  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:35.800  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:35.805  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:35.805  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:35.809  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:35.809  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:35.813  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:35.813  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:35.817  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:35.817  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:38.100  1421  1981 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:38.104  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:38.106  5447  5447 D         : HostConnection::get() New Host Connection established 0xa62af800, tid 5447
+12-20 14:15:39.316  5464  5464 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:39.338  5464  5464 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:39.348  5464  5464 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:40.357  5464  5464 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:40.358  1632  3074 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@dcc5830
+12-20 14:15:40.361  5464  5464 D AndroidRuntime: Shutting down VM
+12-20 14:15:41.250  1632  1651 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-20 14:15:41.355  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:41.355  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:42.803  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:42.803  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:42.807  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:42.807  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:43.633  2185  5478 I Vision  : Requesting optional module download of ocr.
+12-20 14:15:43.633  2185  5478 I Vision  : Checking for download completion for 117225 -- ocr
+12-20 14:15:43.647  2527  2527 I zygote  : Deoptimizing void com.google.android.apps.gsa.search.core.service.worker.a.a.a(com.google.android.apps.gsa.search.core.state.qc) due to JIT inline cache
+12-20 14:15:43.650  2527  2527 I zygote  : Deoptimizing com.google.common.collect.dk com.google.common.collect.dk.c(int, java.lang.Object[]) due to JIT inline cache
+12-20 14:15:43.651  2527  2527 I zygote  : Deoptimizing void com.google.android.apps.gsa.search.core.service.workcontroller.a.b.cZ(boolean) due to JIT same target
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+12-20 14:15:43.665  2527  2640 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+12-20 14:15:43.699  1761  2646 I zygote  : Deoptimizing com.google.android.gms.phenotype.ExperimentTokens aooq.a(aond) due to JIT inline cache
+12-20 14:15:45.597  1421  1981 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:45.602  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:45.603  5484  5484 D         : HostConnection::get() New Host Connection established 0xb442f800, tid 5484
+12-20 14:15:45.803  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:45.803  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:46.278  2527  2697 W GmsLocationProvider: Error removing location updates: 16
+12-20 14:15:46.280  1632  1776 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@cf56389)
+12-20 14:15:46.281  1632  1646 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@cf56389)
+12-20 14:15:46.598  1632  4059 D WificondControl: Scan result ready event
+12-20 14:15:46.835  5502  5502 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:46.856  5502  5502 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:46.865  5502  5502 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:47.876  5502  5502 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:47.876  1632  4442 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@dc54f8e
+12-20 14:15:47.879  5502  5502 D AndroidRuntime: Shutting down VM
+12-20 14:15:48.180  5518  5518 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:48.202  5518  5518 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:48.211  5518  5518 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-20 14:15:48.212  5518  5518 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=231.0, y[0]=426.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=111803, downTime=111803, deviceId=0, source=0x1002 }
+12-20 14:15:48.215  5518  5518 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=231.0, y[0]=426.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=111803, downTime=111803, deviceId=0, source=0x1002 }
+12-20 14:15:48.215  5518  5518 D AndroidRuntime: Shutting down VM
+12-20 14:15:48.231  1632  4442 I ActivityManager: START u0 {flg=0x10008000 cmp=com.shater.teacher/.PermissionsActivity} from uid 10077
+12-20 14:15:48.236  1632  4442 W ActivityManager: Duplicate finish request for ActivityRecord{8bb5b5f u0 com.shater.teacher/.LanguageActivity t7 f}
+12-20 14:15:48.237  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:48.237  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:48.238  1632  1734 I AudioTrack: AUDIO_OUTPUT_FLAG_FAST successful; frameCount 4512 -> 4512
+12-20 14:15:48.243  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:15:48.243  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:15:48.261  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:48.298  1396  1396 I chatty  : uid=1000(system) allocator@2.0-s identical 2 lines
+12-20 14:15:48.299  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:48.301  5227  5279 D EGL_emulation: eglMakeCurrent: 0xa4506140: ver 3 0 (tinfo 0x92b46460)
+12-20 14:15:48.307  5227  5279 D EGL_emulation: eglMakeCurrent: 0xa4506140: ver 3 0 (tinfo 0x92b46460)
+12-20 14:15:48.311  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:48.319  5227  5232 I zygote  : Do full code cache collection, code=114KB, data=119KB
+12-20 14:15:48.319  5227  5232 I zygote  : After code cache collection, code=95KB, data=77KB
+12-20 14:15:48.443  1632  1655 I ActivityManager: Displayed com.shater.teacher/.PermissionsActivity: +207ms
+12-20 14:15:48.662  5227  5530 W ShHttp  : route=app-config code=200 body={"ok":true,"maintenance":false,"base":"qa"}
+12-20 14:15:48.662  5227  5272 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+12-20 14:15:48.663  5227  5529 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:15:48.974  5227  5535 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:15:51.592  1390  1584 W audio_hw_generic: Not supplying enough data to HAL, expected position 307523 , only wrote 154800
+12-20 14:15:51.737  1632  1745 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-20 14:15:52.464  2185  5200 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+12-20 14:15:52.464  2185  5200 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-20 14:15:52.465  2185  5200 I ChmraDebugLogger: [52] null
+12-20 14:15:52.465  2185  5200 W ChimeraConfigService: Retry attempt was throttled.
+12-20 14:15:53.262  1421  1983 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:15:53.267  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:15:53.267  5542  5542 D         : HostConnection::get() New Host Connection established 0xac2af800, tid 5542
+12-20 14:15:53.636  2185  5200 I Vision  : Requesting optional module download of ocr.
+12-20 14:15:53.636  2185  5200 I Vision  : Checking for download completion for 127228 -- ocr
+12-20 14:15:54.454  5559  5559 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:15:54.476  5559  5559 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:15:54.484  5559  5559 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:15:55.492  5559  5559 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:15:55.493  1632  3199 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@ad1301c
+12-20 14:15:55.497  5559  5559 D AndroidRuntime: Shutting down VM
+12-20 14:15:55.690  5227  5242 W zygote  : Checksum mismatch for dex base.apk
+12-20 14:15:55.690  5227  5242 W zygote  : Checksum mismatch for dex base.apk
+12-20 14:16:00.013  1397  1415 D hwcomposer: hw_composer sent 56 syncs in 61s
+12-20 14:16:00.837  1421  1983 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:16:00.842  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:16:00.843  5576  5576 D         : HostConnection::get() New Host Connection established 0xb192f800, tid 5576
+12-20 14:16:02.026  5593  5593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:16:02.048  5593  5593 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:16:02.056  5593  5593 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:16:03.063  5593  5593 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:16:03.064  1632  4059 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@9ebbbab
+12-20 14:16:03.066  5593  5593 D AndroidRuntime: Shutting down VM
+12-20 14:16:03.637  1632  1646 E memtrack: Couldn't load memtrack module
+12-20 14:16:03.637  1632  1646 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:16:03.644  2185  5607 I Vision  : Requesting optional module download of ocr.
+12-20 14:16:03.644  2185  5607 I Vision  : Exceeded maximum feature download tries for ocr
+12-20 14:16:03.644  2185  5607 W Vision  : Request of optional module download of ocr failed.
+12-20 14:16:03.644  2185  5607 I Vision  : Checking for download completion for 137236 -- ocr
+12-20 14:16:08.316  1421  1983 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:16:08.320  1396  1396 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:16:08.322  5613  5613 D         : HostConnection::get() New Host Connection established 0xad8af800, tid 5613
+12-20 14:16:09.508  5630  5630 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:16:09.529  5630  5630 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:16:09.539  5630  5630 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:16:10.547  5630  5630 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:16:10.547  1632  1776 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1286787
+12-20 14:16:10.550  5630  5630 D AndroidRuntime: Shutting down VM
