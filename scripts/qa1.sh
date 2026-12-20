@@ -304,15 +304,21 @@ for w in 5 10 15 20 25; do
 done
 # a fresh install stops on the language picker: pick one so the app can reach its first screen
 D=$(ls -t "$LOG"/ui-60-splash-25.xml 2>/dev/null | head -1 || true)
-if [ -n "$D" ] && grep -q 'LanguageActivity\|اللغة\|Language' "$LOG/texts-60-splash-25.txt" 2>/dev/null; then
-  for lbl in "العربية" "عربي" "English" "لاحقًا" "تخطّي"; do
-    T=$(btn_xy "$D" "$lbl" || true)
-    if [ -n "$T" ]; then
-      note "language screen: tap '$lbl' at $T"
-      adb shell input tap $T >/dev/null 2>&1 || true
-      break
-    fi
-  done
+if echo "$(focus)" | grep -q 'LanguageActivity' || grep -q 'اللغة\|Language' "$LOG/texts-60-splash-25.txt" 2>/dev/null; then
+  if [ -n "$D" ]; then
+    for lbl in "العربية" "عربي" "English" "لاحقًا" "تخطّي"; do
+      T=$(btn_xy "$D" "$lbl" || true)
+      if [ -n "$T" ]; then
+        note "language screen: tap '$lbl' at $T"
+        adb shell input tap $T >/dev/null 2>&1 || true
+        break
+      fi
+    done
+  fi
+  if [ -z "${T:-}" ]; then
+    note "language screen: no dump or no label found; tapping the العربية button by coordinate 231 423"
+    adb shell input tap 231 423 >/dev/null 2>&1 || true
+  fi
   for w in 30 35 40; do
     sleep 5
     note "+${w}s focus: $(focus)"
