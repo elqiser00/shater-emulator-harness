@@ -33,6 +33,10 @@ on:
         description: "Emulator arch"
         required: false
         default: "x86"
+      gpu:
+        description: "Emulator GPU mode (-gpu value: swiftshader_indirect, host, auto, off)"
+        required: false
+        default: "swiftshader_indirect"
       label:
         description: "Suffix for the evidence branch (screens-<label>)"
         required: false
@@ -95,7 +99,7 @@ jobs:
           arch: ${{ github.event.inputs.arch }}
           disable-animations: true
           emulator-boot-timeout: 900
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
           script: bash ${{ github.event.inputs.script }} out/app.apk
 
       - name: Verify redaction proofs
