@@ -347,7 +347,7 @@ reach_login(){ local want="$1"
     GO=$(id_xy "$D" "$PKG:id/go" || true)
     if [ -n "$GO" ]; then note "  tap متابعة at $GO"; adb shell input tap $GO >/dev/null 2>&1 || true; sleep 5; cap "02-step-$STEP"; continue; fi
     T=""; LBL=""
-    for lbl in "$want" "العربية" "English" "متابعة" "لاحقًا" "لاحقا" "تخطّي" "السماح" "Allow" "موافق" "حسنًا" "فهمت" "Continue"; do
+    for lbl in "$want" "العربية" "English" "متابعة" "لاحقًا" "لاحقا" "تخطّي" "السماح" "Allow" "While using the app" "Only this time" "موافق" "حسنًا" "فهمت" "Continue"; do
       T=$(btn_xy "$D" "$lbl" || true); if [ -n "$T" ]; then LBL="$lbl"; break; fi
     done
     if [ -n "$T" ]; then note "  tap '$LBL' at $T"; adb shell input tap $T >/dev/null 2>&1 || true; sleep 5; cap "02-step-$STEP-$LBL"; continue; fi
@@ -393,6 +393,12 @@ note "=== PHASE B: English mode, same app ==="
 # get it back; this app was installed fresh in this same run, so nothing is lost
 adb shell pm clear "$PKG" >/dev/null 2>&1 || true
 sleep 2
+# pm clear also wipes the runtime grants, and the OS permission dialog then blocks the
+# walk - so the same three permissions are granted again before the relaunch
+for perm in ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION POST_NOTIFICATIONS; do
+  adb shell pm grant "$PKG" "android.permission.$perm" >/dev/null 2>&1 || true
+done
+note "  runtime permissions re-granted after pm clear (the OS dialog would block the English walk)"
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 14
 cap 20-lang-screen
