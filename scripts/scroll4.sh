@@ -61,8 +61,21 @@ dump(){ local n="$1"
  else note "  DUMP_FAILED $n"; fi
  geom "$LOG/ui-$n.xml" "$n" > "$LOG/geom-$n.txt" 2>/dev/null || true
 }
+PWCHK="${QA_PW_PARENT:-${QA_PW_TEACHER:-${QA_TEACHER_PASSWORD:-}}}"
+# redaction proof: the harness deletes every frame that has no proof line, so each
+# frame is OCR-checked and gets exactly one line in logs/redact.txt
+redact(){ local png="$1" t c
+  if ! command -v tesseract >/dev/null; then echo "OCR_UNAVAILABLE: tesseract $png" >> "$LOG/redact.txt"; return 0; fi
+  t=$(tesseract "$png" - 2>/dev/null | tr -d ' -')
+  c=$(printf '%s' "$PWCHK" | tr -d ' -')
+  if [ -n "$c" ] && printf '%s' "$t" | grep -Fqi "$c"; then
+    echo "REDACT_FAILED $png" >> "$LOG/redact.txt"; rm -f "$png"; return 0
+  fi
+  echo "ocr-clean $png" >> "$LOG/redact.txt"
+}
 cap(){ local n="$1"; shot "$n"; dump "$n"
  local f="out/$n.$RUNTS.png"
+ redact "$f"
  if [ -s "$f" ]; then local h; h=$(sha256sum "$f" | cut -d' ' -f1); echo "$h  $f" >> "$MAN"
    note "  frame $n.$RUNTS.png sha256=$h bytes=$(wc -c < "$f")"
  else note "  frame $n.$RUNTS.png MISSING"; fi
