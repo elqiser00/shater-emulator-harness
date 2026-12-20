@@ -1,0 +1,18 @@
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=ERROR: null root node returned by UiTestAutomationBridge.
+  dump[] rc=0 out=ERROR: null root node returned by UiTestAutomationBridge.
+  dump GAVE UP for out/logs/ui-61-after-perm-1.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{27eabd7 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity EXITING}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml

@@ -1,0 +1,1163 @@
+--------- beginning of main
+12-20 14:38:10.668  2171  5149 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:10.668  2171  5149 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:10.668  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:10.668  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:10.668  2171  5140 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:10.668  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:10.683  1780  5110 I PTCommittedOperation: Receive new configuration for com.google.android.gms.car
+12-20 14:38:10.732  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:10.732  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:10.732  2171  5143 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:10.733  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:10.733  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:10.733  2171  5085 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:10.743  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gcm
+12-20 14:38:10.780  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:10.780  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:10.780  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:10.780  2171  5149 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:10.781  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:10.788  2171  5143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:10.810  5305  5305 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:10.812  1780  5097 I PTCommittedOperation: Receive new configuration for com.google.android.gms.ipa
+12-20 14:38:10.848  5305  5305 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:10.859  5305  5305 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:10.861  1621  1621 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@c9b3d31)
+12-20 14:38:10.864  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@c9b3d31)
+12-20 14:38:10.875  5305  5305 I app_process: System.exit called, status: 0
+12-20 14:38:10.875  5305  5305 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:38:10.886  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:10.886  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:10.886  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:10.891  2171  5140 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:10.891  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:10.898  1780  5195 I PTCommittedOperation: Receive new configuration for com.google.android.gms.ocr
+12-20 14:38:10.900  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:10.928  1389  1577 V EmulatedCamera_Camera: getCameraInfo
+12-20 14:38:10.929  1389  1577 V EmulatedCamera_BaseCamera: getCameraInfo
+12-20 14:38:10.929  2171  5140 I OcrModelUpStIntentOp: Updating ocr activity enabled=true (phenotypeFlag=true, lowRamDevice=false, prereqCheck=true)
+12-20 14:38:10.929  2171  5140 I OcrModelUpStIntentOp: Downloading text recognizer
+12-20 14:38:10.938  2171  5140 I Vision  : Requesting optional module download of ocr.
+12-20 14:38:10.938  2171  5140 I Vision  : Checking for download completion for 118762 -- ocr
+12-20 14:38:11.001  2171  5143 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.002  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.008  2171  5133 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.009  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.009  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.012  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.017  1780  5193 I PTCommittedOperation: Receive new configuration for com.google.android.gms.pay
+12-20 14:38:11.028  2171  5143 W PayUpdateIntentOperatio: Dropping unexpected action: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=198 ]
+12-20 14:38:11.050  5316  5316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:11.071  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.071  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.071  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.078  2171  5152 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.078  2171  5152 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.078  2171  5144 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.084  5316  5316 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:11.090  1780  5093 I PTCommittedOperation: Receive new configuration for com.google.android.gms.rcs
+12-20 14:38:11.098  5316  5316 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:11.100  1621  1621 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@8b78aab)
+12-20 14:38:11.100  5316  5316 I app_process: System.exit called, status: 0
+12-20 14:38:11.100  5316  5316 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:38:11.102  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@8b78aab)
+12-20 14:38:11.146  2171  5085 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.147  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.147  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.147  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.149  2171  5132 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.149  2171  5085 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.150  1780  5110 I PTCommittedOperation: Receive new configuration for com.google.android.gms.udc
+12-20 14:38:11.202  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.203  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.203  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.205  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.ulr
+12-20 14:38:11.206  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.206  2171  5150 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.211  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.263  2171  5143 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.263  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.264  2171  5140 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.265  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.265  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.265  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.272  1780  5110 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appinvite
+12-20 14:38:11.275  5327  5327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:11.305  5327  5327 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:11.314  5327  5327 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:11.316  1621  1621 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@a9f8952)
+12-20 14:38:11.316  5327  5327 I app_process: System.exit called, status: 0
+12-20 14:38:11.316  5327  5327 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:38:11.319  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@a9f8952)
+12-20 14:38:11.335  1780  5059 I GCoreUlr: DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 (has extras) } because ULR inactive
+12-20 14:38:11.338  1780  5059 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.gservices.intent.action.GSERVICES_CHANGED
+12-20 14:38:11.343  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.343  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.343  2171  5134 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.343  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.343  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.344  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.348  1780  5007 I PTCommittedOperation: Receive new configuration for com.google.android.gms.setupservices
+12-20 14:38:11.369  1780  5059 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-20 14:38:11.385  1780  5059 I GCoreUlr: Unbound from all signal providers.
+12-20 14:38:11.391  1780  1780 I GCoreUlr: Unbound from all signal providers.
+12-20 14:38:11.391  1780  1780 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-20 14:38:11.400  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.400  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.400  1780  5098 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.403  2171  5140 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.403  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.405  2171  5142 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.411  1780  5194 I PTCommittedOperation: Receive new configuration for com.google.android.gms.usagereporting
+12-20 14:38:11.465  2171  5134 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.466  5338  5338 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:11.468  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.469  2171  5153 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.473  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.constellation
+12-20 14:38:11.477  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.477  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.478  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.486  1780  2448 I zygote  : Deoptimizing bnid com.google.android.gms.framework.tracing.AbstractGmsTracer.a(java.lang.String, aabe, boolean, java.lang.Class) due to JIT inline cache
+12-20 14:38:11.486  1780  2448 I zygote  : Deoptimizing bnhw bnjb.a(java.lang.String, bnjc, bnia) due to JIT inline cache
+12-20 14:38:11.512  5338  5338 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:11.521  5338  5338 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:11.528  5338  5338 I app_process: System.exit called, status: 1
+12-20 14:38:11.528  5338  5338 I AndroidRuntime: VM exiting with result code 1.
+12-20 14:38:11.535  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.535  2171  5147 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.536  2171  5132 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.539  1780  5193 I PTCommittedOperation: Receive new configuration for com.google.android.gms.feedback
+12-20 14:38:11.546  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.546  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.546  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.585  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.586  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.586  2171  5154 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.587  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.587  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.587  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.589  1780  5110 I PTCommittedOperation: Receive new configuration for com.google.android.gms.analytics
+12-20 14:38:11.639  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.640  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.640  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.640  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.642  1780  5193 I PTCommittedOperation: Receive new configuration for com.google.android.libraries.personalization.footprints#com.google.android.gms
+12-20 14:38:11.643  2171  5147 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.643  2171  5132 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.676  5349  5349 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:11.691  2171  5147 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.691  2171  5147 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.691  2171  5151 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.692  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.692  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.693  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.694  1780  5156 I PTCommittedOperation: Receive new configuration for com.google.android.gms.subscribedfeeds
+12-20 14:38:11.712  5349  5349 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:11.732  5349  5349 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:11.733  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.733  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.733  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.738  2171  5145 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.739  2171  5146 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.740  2171  5138 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.743  5349  5349 I app_process: System.exit called, status: 1
+12-20 14:38:11.743  5349  5349 I AndroidRuntime: VM exiting with result code 1.
+12-20 14:38:11.752  1780  5156 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_cryptauth
+12-20 14:38:11.760  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.760  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.760  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.772  2171  5147 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.773  2171  5146 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.773  2171  5154 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.799  1780  5194 I PTCommittedOperation: Receive new configuration for com.google.android.gms.thunderbird
+12-20 14:38:11.828  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.828  2171  5132 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.829  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.829  1780  5156 I PTCommittedOperation: Receive new configuration for com.google.android.gms.magictether
+12-20 14:38:11.837  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.837  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.837  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.847  1780  5156 W MagicTether: [MagicTetherInitializer] Invalid account list.
+12-20 14:38:11.876  1780  5059 I MagicTether: [HostValidator] InvalidHost. MobileData: true, Tethering: false, whitelist: false, ble: false
+12-20 14:38:11.888  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.890  2171  5149 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.890  2171  5144 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.891  1780  5195 I PTCommittedOperation: Receive new configuration for com.google.android.metrics
+12-20 14:38:11.896  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.896  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.896  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.924  5360  5360 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:11.969  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:11.969  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:11.969  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:11.970  5360  5360 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:11.975  2171  5149 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:11.976  1780  5193 I PTCommittedOperation: Receive new configuration for com.google.android.gms.matchstick
+12-20 14:38:11.978  2171  5132 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:11.983  2171  5132 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:11.994  5360  5360 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-20 14:38:11.998  1621  1621 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@17ae50)
+12-20 14:38:12.000  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@17ae50)
+12-20 14:38:12.001  5360  5360 I app_process: System.exit called, status: 0
+12-20 14:38:12.001  5360  5360 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:38:12.019  2171  2827 I MS_RegisterService: Tachyon host: www.google.com, Tachyon port: 443
+12-20 14:38:12.038  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.038  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.038  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.050  2171  5150 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.053  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.053  2171  5151 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.056  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.mainline.release
+12-20 14:38:12.085  2171  5144 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.085  2171  5150 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.086  2171  5150 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.087  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.087  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.089  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.104  1780  5194 I PTCommittedOperation: Receive new configuration for com.google.android.gms.instantapps
+12-20 14:38:12.132  2171  5146 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.132  2171  5146 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.133  2171  5153 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.134  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.134  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.134  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.135  1780  5110 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-20 14:38:12.173  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.173  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.173  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.179  2171  5375 I LT_StubFactory: tachyonHostName = instantmessaging-pa.googleapis.com and tachyonPortNumber = 443
+12-20 14:38:12.180  2171  5375 D LT_OkHttpChannelBuilder: Using Spatula header keyless authentication.
+12-20 14:38:12.184  2171  5138 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.184  2171  5138 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.184  2171  5133 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.186  2171  5375 D LT_Lighter: finalizing
+12-20 14:38:12.186  2171  5375 D LT_LiMsgController: No accounts with open bind channel
+12-20 14:38:12.187  2171  5378 I LT_PhenotypeApiImplV12: Retrieve experiment configurations for: 
+12-20 14:38:12.192  1780  5374 I PTCommittedOperation: Receive new configuration for com.google.android.gms.fitness
+12-20 14:38:12.195  2171  2870 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-20 14:38:12.203  1780  3077 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-20 14:38:12.205  2171  2171 I LT_PhenotypeApiImplV12: Phenotype registration succeeded
+12-20 14:38:12.236  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.236  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.236  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.249  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.contextmanager
+12-20 14:38:12.250  2171  5140 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.251  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.251  2171  5137 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.349  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.349  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.349  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.351  2171  5141 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.351  2171  5133 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.353  1780  5098 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_early_update
+12-20 14:38:12.353  2171  5138 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.374  1780  5272 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:38:12.374  1780  5272 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.374  1780  5272 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:38:12.380  1780  1791 I zygote  : Background concurrent copying GC freed 108566(5MB) AllocSpace objects, 35(992KB) LOS objects, 36% free, 10MB/16MB, paused 397us total 114.831ms
+12-20 14:38:12.395  2171  5134 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.397  2171  5142 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.397  2171  5134 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.400  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_managed
+12-20 14:38:12.402  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.402  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.402  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.415  1780  5272 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:38:12.415  1780  5272 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.416  1780  5272 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:38:12.422  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.422  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.423  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.426  5255  5285 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-20 14:38:12.432  2171  5139 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.432  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.435  1780  5193 I PTCommittedOperation: Receive new configuration for com.google.android.gms.measurement
+12-20 14:38:12.437  2171  5142 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.453  5255  5285 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-20 14:38:12.454  5255  5285 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-20 14:38:12.477  1780  3077 W GLSUser : [AppCertManager] Failed to get security token.
+12-20 14:38:12.477  1780  3077 W GLSUser : java.io.IOException: Invalid scope
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at adiw.b(:com.google.android.gms@202414022@20.24.14 (040700-319035315):23)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at adiw.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):18)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at adiw.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):11)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at hwy.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):17)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):5)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):46)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at cpc.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):5)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at android.os.Binder.transact(Binder.java:604)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at cta.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at android.os.Binder.transact(Binder.java:604)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at aaeo.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):17)
+12-20 14:38:12.477  1780  3077 W GLSUser : 	at android.os.Binder.execTransact(Binder.java:674)
+12-20 14:38:12.486  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.486  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.486  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.487  1780  5392 I FA-SVC  : App measurement initialized, version: 202414
+12-20 14:38:12.489  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.493  1780  5097 I PTCommittedOperation: Receive new configuration for com.google.android.gms.common.download
+12-20 14:38:12.494  1780  3077 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:38:12.494  1780  3077 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.494  1780  3077 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:38:12.496  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.496  2171  5151 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.519  1780  3077 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 14:38:12.519  1780  3077 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.519  1780  3077 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:38:12.539  2171  5154 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.541  2171  5150 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.541  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.541  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.542  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.543  2171  5134 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.545  1780  5093 I PTCommittedOperation: Receive new configuration for com.google.android.gms.vision.sdk
+12-20 14:38:12.565  1780  3077 W GLSUser : [AppCertManager] IOException while requesting key: 
+12-20 14:38:12.565  1780  3077 W GLSUser : java.io.IOException: Invalid device key response.
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at hwy.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):49)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):5)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at hww.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):46)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at cpc.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):5)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at android.os.Binder.transact(Binder.java:604)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at cta.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at android.os.Binder.transact(Binder.java:604)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at aaeo.onTransact(:com.google.android.gms@202414022@20.24.14 (040700-319035315):17)
+12-20 14:38:12.565  1780  3077 W GLSUser : 	at android.os.Binder.execTransact(Binder.java:674)
+12-20 14:38:12.565  1780  3077 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-20 14:38:12.566  2171  2171 D LT_ClntIntrcptrFctryV12: Spatula header: CjYKFmNvbS5nb29nbGUuYW5kcm9pZC5nbXMaHFdPSEVFejkwUWV3OUxDY0NjS0ZJQXRwSHVnND0YvuCg7M3J6aM0
+12-20 14:38:12.571  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.571  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.572  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.578  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.580  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.580  2171  5148 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.583  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.security
+12-20 14:38:12.606  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.606  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.606  1780  5094 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.608  2171  5134 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.611  2171  5149 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.612  2171  5143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.617  1780  5092 I PTCommittedOperation: Receive new configuration for com.google.android.gms.locationsharing
+12-20 14:38:12.636  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.636  2171  5148 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.637  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.641  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.panorama
+12-20 14:38:12.643  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.643  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.644  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.664  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.664  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.664  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.668  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.668  2171  5148 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.669  2171  5151 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.675  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_place
+12-20 14:38:12.693  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.693  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.693  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.697  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.698  2171  5148 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.698  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.706  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.706  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.706  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.708  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appstate
+12-20 14:38:12.710  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.711  2171  5132 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.711  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.733  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_voiceunlock
+12-20 14:38:12.734  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.734  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.734  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.742  2171  5149 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.743  2171  5149 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.743  2171  5152 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.750  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.750  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.750  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.772  1780  5195 I PTCommittedOperation: Receive new configuration for com.google.android.gms.octarine
+12-20 14:38:12.775  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.775  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.775  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.775  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.782  2171  5132 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.793  2171  5136 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.793  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.793  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.794  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.798  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.googlehelp
+12-20 14:38:12.804  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.805  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.808  2171  5145 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.818  1780  5158 I PTCommittedOperation: Receive new configuration for com.google.android.gms.learning#com.google.android.gms
+12-20 14:38:12.820  2171  5140 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.821  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.821  2171  5133 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.831  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.chromesync
+12-20 14:38:12.854  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.854  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.854  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.856  2171  5154 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.856  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.857  2171  5133 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.860  1780  5374 I PTCommittedOperation: Receive new configuration for com.google.android.gms.credential_manager
+12-20 14:38:12.876  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.877  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.877  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.879  2171  5133 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.879  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.880  2171  5146 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.885  1780  5158 I PTCommittedOperation: Receive new configuration for com.google.android.gms.chimera_debug
+12-20 14:38:12.902  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.903  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.903  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.903  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.904  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.906  2171  5136 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.907  2171  5142 I zygote  : Deoptimizing java.lang.Object bpfq.a(int) due to JIT inline cache
+12-20 14:38:12.911  1780  5092 I PTCommittedOperation: Receive new configuration for com.google.android.gms.autofill
+12-20 14:38:12.928  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.928  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.928  1780  5110 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.933  2171  5154 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.934  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.935  2171  5085 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.939  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.cast
+12-20 14:38:12.957  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.957  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.958  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:12.961  2171  5085 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.962  2171  5133 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.962  2171  5145 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.965  1780  5195 I PTCommittedOperation: Receive new configuration for com.google.android.gms.fido
+12-20 14:38:12.997  2171  5142 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:12.997  2171  5136 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:12.997  2171  5085 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:12.998  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:12.998  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:12.999  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gass
+12-20 14:38:12.999  1780  5195 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.026  1780  5155 I PTCommittedOperation: Receive new configuration for com.google.android.gms.kids
+12-20 14:38:13.028  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.028  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.029  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.030  2171  5150 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.031  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.032  2171  5138 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.052  2171  5150 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.052  2171  5150 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.052  2171  5145 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.053  1780  5092 I PTCommittedOperation: Receive new configuration for com.google.android.gms.mdns
+12-20 14:38:13.060  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.060  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.061  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.081  1780  5097 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustagent
+12-20 14:38:13.082  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.082  2171  5136 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.082  2171  5148 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.084  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.084  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.085  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.105  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.105  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.106  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.106  2171  5150 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.107  2171  5150 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.107  2171  5142 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.113  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_onbody
+12-20 14:38:13.130  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.130  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.130  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.130  1780  5097 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.131  2171  5149 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.136  2171  5149 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.138  1780  5092 I PTCommittedOperation: Receive new configuration for com.google.android.gms.languageprofile
+12-20 14:38:13.164  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.164  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.164  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.165  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.166  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.167  2171  5146 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.169  1780  5097 I PTCommittedOperation: Receive new configuration for com.google.android.gms.mobile_data_plan
+12-20 14:38:13.190  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.190  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.191  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.192  2171  5140 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.193  2171  5141 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.193  2171  5142 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.195  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth.easyunlock
+12-20 14:38:13.199  1780  1780 E BluetoothAdapter: Bluetooth binder is null
+12-20 14:38:13.208  1780  5194 W EasyUnlock: [EasyUnlockSupportReporterIntentOperation] Invalid account list.
+12-20 14:38:13.223  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.223  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.224  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.225  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.226  2171  5151 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.229  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.231  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.contactinteractions
+12-20 14:38:13.250  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.250  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.250  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.252  2171  5148 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.252  2171  5142 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.252  2171  5140 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.254  1780  5374 I PTCommittedOperation: Receive new configuration for com.google.android.gms.checkin
+12-20 14:38:13.271  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.271  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.272  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.272  2171  5151 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.274  2171  5151 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.274  2171  5136 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.274  2171  5143 I TelephonySpam: SettingsChangedIntentOp - telephonyspam phenotype flag changed
+12-20 14:38:13.274  2171  5143 I TelephonySpam: SpamListSync - schedulePeriodicTask
+12-20 14:38:13.277  1780  5093 I PTCommittedOperation: Receive new configuration for com.google.android.gms.telephonyspam
+12-20 14:38:13.298  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.298  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.299  1780  5155 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.302  2171  5150 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.304  2171  5141 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.304  2171  5140 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.305  1780  5158 I PTCommittedOperation: Receive new configuration for com.google.android.gms.reachability
+12-20 14:38:13.327  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.327  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.327  1780  5092 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.327  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.328  2171  5150 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.330  1780  5374 I PTCommittedOperation: Receive new configuration for com.google.android.gms.mdisync
+12-20 14:38:13.337  2171  5136 I MdiSyncModule: handling relevant flag change...
+12-20 14:38:13.350  2171  2875 I GmsSyncPolicyEngine: Periodic sync 3 disabled
+12-20 14:38:13.350  2171  5136 I MdiSyncModule: flag handling completed
+12-20 14:38:13.358  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.358  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.358  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.359  2171  5152 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.361  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.362  2171  5138 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.366  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.admob
+12-20 14:38:13.391  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.391  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.391  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.392  2171  5142 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.393  2171  5145 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.394  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.audit
+12-20 14:38:13.396  2171  5132 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.401  2171  2180 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.google.android.gms/databases/lighter_registration.db' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-20 14:38:13.402  2171  2870 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-20 14:38:13.413  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.413  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.413  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.415  2171  5132 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.416  2171  5150 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.416  2171  5142 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.419  1780  5093 I PTCommittedOperation: Receive new configuration for com.google.android.gms.drive
+12-20 14:38:13.432  2171  5147 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.432  2171  5147 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.433  2171  5139 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.434  1780  5135 I PTCommittedOperation: Receive new configuration for com.google.android.gms.fonts
+12-20 14:38:13.439  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.439  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.439  1780  5374 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.454  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.454  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.454  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.454  2171  5152 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.456  2171  5133 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.457  2171  5139 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.458  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.games
+12-20 14:38:13.473  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.473  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.474  2171  5143 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.475  2171  5281 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.475  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.475  2171  5143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.480  1780  5007 I PTCommittedOperation: Receive new configuration for com.google.android.gms.icing
+12-20 14:38:13.483  2171  5152 I MobileDataHub: Scheduling periodic tasks
+12-20 14:38:13.483  2171  5152 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-20 14:38:13.502  2171  5152 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.503  2171  5143 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.504  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.504  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.505  1780  5374 I PTCommittedOperation: Receive new configuration for com.google.android.gms.payse
+12-20 14:38:13.507  2171  5143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.509  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.521  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.522  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.522  1780  5093 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.523  2171  5154 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.525  2171  5154 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.526  1780  5194 I PTCommittedOperation: Receive new configuration for com.google.android.gms.droidguard
+12-20 14:38:13.529  2171  5148 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.550  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.550  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.550  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.552  2171  5154 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.552  2171  5153 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.552  2171  5149 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.556  1780  5195 I PTCommittedOperation: Receive new configuration for com.google.android.gms.recaptcha
+12-20 14:38:13.571  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.571  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.571  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.572  2171  5139 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.574  2171  5133 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.576  2171  5149 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.577  1780  5094 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth.api.credentials
+12-20 14:38:13.581  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.581  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.582  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.599  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.599  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.600  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.600  2171  5141 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.600  2171  5141 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.601  2171  5141 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.603  1780  5194 I PTCommittedOperation: Receive new configuration for com.google.android.gms.smartdevice
+12-20 14:38:13.606  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.606  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.606  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.610  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.610  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.610  1780  5194 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.611  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.611  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.612  1780  5007 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.612  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.613  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.613  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.615  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.615  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.615  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.620  2465  2465 I MicroDetectionWorker: #updateMicroDetector [detectionMode: [mDetectionMode: [1]]]
+12-20 14:38:13.620  2465  2465 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-20 14:38:13.621  2465  2465 I AudioController: Using mInputStreamFactoryBuilder
+12-20 14:38:13.623  2465  2465 I MicroDetectionWorker: onReady
+12-20 14:38:13.625  2465  2631 I MicroRecognitionRunner: Starting detection.
+12-20 14:38:13.625  2465  2647 I MicrophoneInputStream: mic_starting com.google.android.apps.gsa.staticplugins.aa.c@9d5dd72
+12-20 14:38:13.627  2465  2647 I MicrophoneInputStream: mic_started com.google.android.apps.gsa.staticplugins.aa.c@9d5dd72
+12-20 14:38:13.632  2465  2631 E Tee     : Incorrect start position: startPosition: 2140443647, mBufferBegin: 320000, mBufferEnd: 739840
+12-20 14:38:13.632  1511  5401 I AudioFlinger: AudioFlinger's thread 0xb3383780 tid=5401 ready to run
+12-20 14:38:13.632  2465  2631 W ErrorReporter: reportError [type: 211, code: 524300]: Error reading from input stream
+12-20 14:38:13.633  2465  2855 I MicroRecognitionRunner: Stopping hotword detection.
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: onFatalError, processing error from engine(4)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: com.google.android.apps.gsa.shared.speech.b.g: Error reading from input stream
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.a.a(SourceFile:28)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.b.run(SourceFile:15)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:457)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ax.run(SourceFile:14)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.bl.run(SourceFile:4)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.shared.util.concurrent.a.ai.run(SourceFile:6)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: Caused by: com.google.android.apps.gsa.shared.exception.GsaIOException: Error code: 393241 | No splits possible, buffers rewound.
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.Tee.aED(SourceFile:31)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.speech.audio.am.mT(SourceFile:44)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	at com.google.android.apps.gsa.staticplugins.recognizer.j.b.run(SourceFile:4)
+12-20 14:38:13.633  2465  2631 W ErrorProcessor: 	... 9 more
+12-20 14:38:13.633  2465  2631 I AudioController: internalShutdown
+12-20 14:38:13.633  2465  2631 I MicrophoneInputStream: mic_close com.google.android.apps.gsa.staticplugins.aa.c@9d5dd72
+12-20 14:38:13.639  2171  5136 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 14:38:13.640  2465  2465 I MicroDetectionWorker: onReady
+12-20 14:38:13.640  2465  2465 I MicroDetector: Keeping mic open: false
+12-20 14:38:13.640  2465  2465 I MicroDetectionWorker: #onError(false)
+12-20 14:38:13.640  2465  2775 I DeviceStateChecker: DeviceStateChecker cancelled
+12-20 14:38:13.641  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 14:38:13.641  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 14:38:13.643  2171  5133 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-20 14:38:13.643  2171  5139 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 14:38:13.647  1780  5135 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 14:38:13.650  1780  5007 I PTCommittedOperation: Receive new configuration for com.google.android.gms
+12-20 14:38:13.650  1780  5007 I PTCommittedOperation: Running Fixer Framework for com.google.android.gms
+12-20 14:38:15.155  5402  5402 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:15.182  5402  5402 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:15.192  5402  5402 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-20 14:38:15.192  5402  5402 W Monkey  : args: [-p, com.shater.teacher, -c, android.intent.category.LAUNCHER, 1]
+12-20 14:38:15.193  5402  5402 W Monkey  :  arg: "-p"
+12-20 14:38:15.193  5402  5402 W Monkey  :  arg: "com.shater.teacher"
+12-20 14:38:15.193  5402  5402 W Monkey  :  arg: "-c"
+12-20 14:38:15.193  5402  5402 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+12-20 14:38:15.193  5402  5402 W Monkey  :  arg: "1"
+12-20 14:38:15.194  5402  5402 W Monkey  : data="com.shater.teacher"
+12-20 14:38:15.194  5402  5402 W Monkey  : data="android.intent.category.LAUNCHER"
+--------- beginning of system
+12-20 14:38:15.201  1621  1649 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{9eaa6ff u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{4fccc 5402 (unknown name)/0/u-1 remote:edf9259}: process gone or crashing
+12-20 14:38:15.209  1621  1938 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.teacher/.SplashActivity} from uid 0
+12-20 14:38:15.209  1621  1938 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-20 14:38:15.209  1621  1938 W Binder  : java.lang.Throwable
+12-20 14:38:15.209  1621  1938 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:736)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at android.app.IActivityController$Stub$Proxy.activityStarting(IActivityController.java:172)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityStarter.startActivity(ActivityStarter.java:445)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityLocked(ActivityStarter.java:273)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityMayWait(ActivityStarter.java:827)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivityAsUser(ActivityManagerService.java:4497)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivity(ActivityManagerService.java:4464)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:121)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2935)
+12-20 14:38:15.209  1621  1938 W Binder  : 	at android.os.Binder.execTransact(Binder.java:674)
+12-20 14:38:15.214  5402  5402 I Monkey  : Events injected: 1
+12-20 14:38:15.221  5412  5412 I zygote  : Late-enabling -Xcheck:jni
+12-20 14:38:15.223  1621  2761 I ActivityManager: Start proc 5412:com.shater.teacher/u0a77 for activity com.shater.teacher/.SplashActivity
+12-20 14:38:15.228  5402  5402 I Monkey  : ## Network stats: elapsed time=7ms (0ms mobile, 0ms wifi, 7ms not connected)
+12-20 14:38:15.231  5412  5412 W zygote  : Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:15.231  5402  5402 I com.android.commands.monkey: System.exit called, status: 0
+12-20 14:38:15.231  5402  5402 I AndroidRuntime: VM exiting with result code 0.
+12-20 14:38:15.244  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:15.258  2465  2728 D EGL_emulation: eglMakeCurrent: 0xa0e85d20: ver 3 0 (tinfo 0xa0e837a0)
+12-20 14:38:15.261  5412  5412 W zygote  : Class n.h failed lock verification and will run slower.
+12-20 14:38:15.261  5412  5412 W zygote  : Common causes for lock verification issues are non-optimized dex code
+12-20 14:38:15.261  5412  5412 W zygote  : and incorrect proguard optimizations.
+12-20 14:38:15.266  5412  5412 W zygote  : Class s3.b failed lock verification and will run slower.
+12-20 14:38:15.278  1621  1649 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-20 14:38:15.278  1621  1649 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-20 14:38:15.286  5412  5412 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 14:38:15.289  5412  5412 W zygote  : Class h4.n failed lock verification and will run slower.
+12-20 14:38:15.289  5412  5412 W zygote  : Class h4.n$a failed lock verification and will run slower.
+12-20 14:38:15.295  5412  5412 I FirebaseInitProvider: FirebaseApp initialization successful
+12-20 14:38:15.298  2384  2523 D EGL_emulation: eglMakeCurrent: 0xa0e855a0: ver 3 0 (tinfo 0xa0e83280)
+12-20 14:38:15.303  5412  5412 W zygote  : Class j.b failed lock verification and will run slower.
+12-20 14:38:15.305  5412  5412 W zygote  : Class n.d failed lock verification and will run slower.
+12-20 14:38:15.312  5412  5412 W zygote  : Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-20 14:38:15.313  5412  5412 W zygote  : Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-20 14:38:15.313  5412  5412 W zygote  : Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-20 14:38:15.313  5412  5412 W zygote  : Class e6.a failed lock verification and will run slower.
+12-20 14:38:15.329  2465  2641 E ContentStoreEUAS: Failed to commit the deferred actions
+12-20 14:38:15.355  1621  4260 D ConnectivityService: requestNetwork for uid/pid:10077/5412 NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ]
+12-20 14:38:15.356  1621  1741 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:38:15.356  1621  1741 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:38:15.356  1906  1906 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 60
+12-20 14:38:15.371  5412  5412 W zygote  : Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-20 14:38:15.372  5412  5412 W zygote  : Class androidx.appcompat.widget.v0 failed lock verification and will run slower.
+12-20 14:38:15.373  5412  5412 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 14:38:15.387  5412  5436 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-20 14:38:15.388  1621  4260 I ActivityManager: START u0 {cmp=com.shater.teacher/.LanguageActivity} from uid 10077
+12-20 14:38:15.439  1404  1426 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:15.439  5412  5467 D OpenGLRenderer: HWUI GL Pipeline
+12-20 14:38:15.456  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:15.457  1394  1394 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-20 14:38:15.458  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:15.471  5412  5467 D         : HostConnection::get() New Host Connection established 0x8e40efc0, tid 5467
+12-20 14:38:15.471  5412  5467 I OpenGLRenderer: Initialized EGL, version 1.4
+12-20 14:38:15.471  5412  5467 D OpenGLRenderer: Swap behavior 1
+12-20 14:38:15.473  5412  5467 D EGL_emulation: eglCreateContext: 0x9e256c20: maj 3 min 0 rcv 3
+12-20 14:38:15.473  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:38:15.494  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:38:15.496  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:15.510  5412  5418 I zygote  : Do partial code cache collection, code=30KB, data=21KB
+12-20 14:38:15.511  5412  5418 I zygote  : After code cache collection, code=30KB, data=21KB
+12-20 14:38:15.511  5412  5418 I zygote  : Increasing code cache capacity to 128KB
+12-20 14:38:15.823  1621  1661 I ActivityManager: Displayed com.shater.teacher/.LanguageActivity: +424ms (total +607ms)
+12-20 14:38:15.827  5412  5436 W System  : Ignoring header If-None-Match because its value was null.
+12-20 14:38:15.866  1404  1404 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-20 14:38:15.926  5412  5461 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:38:15.940  5412  5412 W zygote  : Class androidx.emoji2.text.g failed lock verification and will run slower.
+12-20 14:38:15.946  5412  5462 W ShHttp  : route=app-config code=200 body={"ok":true,"maintenance":false,"base":"qa"}
+12-20 14:38:15.947  2465  2465 W SearchService: Abort, client detached.
+12-20 14:38:15.947  2465  2465 I chatty  : uid=10030(u0_a30) com.google.android.googlequicksearchbox:search identical 1 line
+12-20 14:38:15.947  2465  2465 W SearchService: Abort, client detached.
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: Could not parse ABT experiments from the JSON response.
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: r3.a: The Analytics SDK is not available. Please check that the Analytics SDK is included in your app dependencies.
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at r3.c.d(Unknown Source:13)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at r3.c.c(Unknown Source:4)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at h4.f.a(f.java:55)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at q1.i0.run(Unknown Source:112)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at d.p.run(Unknown Source:134)
+12-20 14:38:15.998  5412  5431 E FirebaseRemoteConfig: 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:38:16.262  5412  5418 I zygote  : Do partial code cache collection, code=54KB, data=56KB
+12-20 14:38:16.262  5412  5418 I zygote  : After code cache collection, code=54KB, data=56KB
+12-20 14:38:16.262  5412  5418 I zygote  : Increasing code cache capacity to 256KB
+12-20 14:38:16.357  5412  5473 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:38:17.313  1621  4260 I ActivityManager: Killing 4648:com.google.android.youtube/u0a76 (adj 906): empty #17
+12-20 14:38:17.375  1621  4260 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND] ], android.os.BinderProxy@6b35e1)
+12-20 14:38:17.378  1621  1745 E ConnectivityService: RemoteException caught trying to send a callback msg for NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND] ]
+12-20 14:38:18.010  2465  2465 E WorkerRegistryImpl: getWorker() is called after WorkerRegistry disposal.
+12-20 14:38:18.010  2465  2465 E WorkerRegistryImpl: getWorker() is called after WorkerRegistry disposal.
+12-20 14:38:18.021  1780  5272 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:38:18.023  1780  5289 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:38:18.027  1780  5216 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+12-20 14:38:18.027  1780  1780 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-20 14:38:18.028  1780  1780 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+12-20 14:38:18.029  1780  5216 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+12-20 14:38:18.035  1780  5059 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:38:18.039  1780  5273 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+12-20 14:38:18.039  1780  1780 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+12-20 14:38:18.716  1621  1763 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-20 14:38:19.680  1621  1727 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-20 14:38:19.693  1621  1621 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.google.android.dialer: DDC.oR@AG8
+12-20 14:38:19.706  1780  5007 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-20 14:38:19.710  2171  3346 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-20 14:38:19.710  1780  2815 I zygote  : Deoptimizing int czc.a(bttm, cyu, java.lang.Comparable) due to JIT inline cache
+12-20 14:38:19.711  1906  1906 D CarrierSvcBindHelper: No carrier app for: 0
+12-20 14:38:19.712  1906  1906 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-20 14:38:19.712  2171  2876 I Icing   : updateResources: need to parse acek{com.google.android.gms}
+12-20 14:38:19.714  1780  5007 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-20 14:38:19.732  5196  5234 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-20 14:38:19.757  1621  1648 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-20 14:38:19.757  1621  1648 W Binder  : java.lang.Throwable
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:736)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at com.android.internal.location.ILocationProvider$Stub$Proxy.getProperties(ILocationProvider.java:232)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at com.android.server.location.LocationProviderProxy$1.run(LocationProviderProxy.java:119)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:789)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Looper.loop(Looper.java:164)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-20 14:38:19.757  1621  1648 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-20 14:38:19.757  1621  1648 W Binder  : java.lang.Throwable
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:736)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at com.android.internal.location.ILocationProvider$Stub$Proxy.getProperties(ILocationProvider.java:232)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at com.android.server.location.LocationProviderProxy$1.run(LocationProviderProxy.java:119)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Handler.handleCallback(Handler.java:789)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.Looper.loop(Looper.java:164)
+12-20 14:38:19.757  1621  1648 W Binder  : 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-20 14:38:19.775  2171  2876 W Icing   : No valid account for uploading user actions
+12-20 14:38:19.790  2171  3346 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-20 14:38:19.812  2171  2876 I Icing   : Usage reports ok 1, Failed Usage reports 0, indexed 0, rejected 0
+12-20 14:38:19.813  2171  2876 W Icing   : No valid account for uploading user actions
+12-20 14:38:19.818  2171  2876 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-20 14:38:20.289  1404  1430 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:20.295  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:20.296  5490  5490 D         : HostConnection::get() New Host Connection established 0xb422f800, tid 5490
+12-20 14:38:20.813  2171  2876 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-20 14:38:20.815  2171  2876 I Icing   : Indexing done com.google.android.gms-apps
+12-20 14:38:20.946  2171  5154 I Vision  : Requesting optional module download of ocr.
+12-20 14:38:20.947  2171  5154 I Vision  : Checking for download completion for 128771 -- ocr
+12-20 14:38:20.949  2465  5508 I EventLogSendingHelper: Sending log events.
+12-20 14:38:20.973  5412  5509 D ProfileInstaller: Installing profile for com.shater.teacher
+12-20 14:38:21.560  5512  5512 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:21.586  5512  5512 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:21.596  5512  5512 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:38:22.610  5512  5512 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:38:22.610  1621  4479 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@55b486
+12-20 14:38:22.613  5512  5512 D AndroidRuntime: Shutting down VM
+12-20 14:38:23.031  1780  1780 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+12-20 14:38:23.906  1621  4479 D WificondControl: Scan result ready event
+12-20 14:38:24.752  1621  4260 I ActivityManager: Killing 3650:com.google.android.configupdater/u0a7 (adj 906): empty #17
+12-20 14:38:25.281  1621  4864 I ActivityManager: Killing 3176:com.android.providers.calendar/u0a3 (adj 906): empty #17
+12-20 14:38:25.282  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:25.282  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:27.818  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:27.823  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:27.824  5531  5531 D         : HostConnection::get() New Host Connection established 0xb002f800, tid 5531
+12-20 14:38:27.997  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:27.997  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:28.118  1621  1652 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-20 14:38:29.093  5549  5549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:29.118  5549  5549 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:29.129  5549  5549 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:38:29.679  1780  2777 W Nearby  : Failed attempt #3 out of 3 for RestoreDeviceName [CONTEXT service_id=49 ]
+12-20 14:38:29.679  1780  2777 W Nearby  : java.lang.IllegalStateException: BluetoothAdapter not ready yet!
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at ajpy.d(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at ajpx.run(Unknown Source:0)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at bwuj.call(Unknown Source:0)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at bwuo.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):2)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at bwuo.a(:com.google.android.gms@202414022@20.24.14 (040700-319035315):9)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at ajpw.run(Unknown Source:0)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at sow.run(Unknown Source:0)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at sux.run(:com.google.android.gms@202414022@20.24.14 (040700-319035315):0)
+12-20 14:38:29.679  1780  2777 W Nearby  : 	at java.lang.Thread.run(Thread.java:764)
+12-20 14:38:30.140  5549  5549 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:38:30.141  1621  4479 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e67bd74
+12-20 14:38:30.145  5549  5549 D AndroidRuntime: Shutting down VM
+12-20 14:38:30.149  1395  1419 D hwcomposer: hw_composer sent 64 syncs in 62s
+12-20 14:38:30.946  1621  1719 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-20 14:38:30.949  2171  5562 I Vision  : Requesting optional module download of ocr.
+12-20 14:38:30.950  2171  5562 I Vision  : Checking for download completion for 138774 -- ocr
+12-20 14:38:34.017  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:34.017  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:35.282  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:35.282  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:35.351  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:35.356  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:35.357  5571  5571 D         : HostConnection::get() New Host Connection established 0xadd2f800, tid 5571
+12-20 14:38:36.283  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:36.283  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:36.625  5588  5588 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:36.652  5588  5588 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:36.663  5588  5588 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:38:37.675  5588  5588 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:38:37.675  1621  4479 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7224ae3
+12-20 14:38:37.678  5588  5588 D AndroidRuntime: Shutting down VM
+12-20 14:38:39.284  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.284  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.290  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.290  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.294  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.294  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.299  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.299  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.303  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.303  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.307  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.307  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.312  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.312  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:39.317  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:39.317  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:40.953  2171  5601 I Vision  : Requesting optional module download of ocr.
+12-20 14:38:40.953  2171  5601 I Vision  : Checking for download completion for 148778 -- ocr
+12-20 14:38:42.885  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:42.891  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:42.892  5607  5607 D         : HostConnection::get() New Host Connection established 0xb3c2f800, tid 5607
+12-20 14:38:44.127  1621  1652 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-20 14:38:44.169  5624  5624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:44.196  5624  5624 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:44.208  5624  5624 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:38:45.220  5624  5624 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-20 14:38:45.221  1621  4260 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@218ce5e
+12-20 14:38:45.225  5624  5624 D AndroidRuntime: Shutting down VM
+12-20 14:38:45.284  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:45.284  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:47.822  2171  4205 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+12-20 14:38:47.822  2171  4205 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-20 14:38:47.823  2171  4205 I ChmraDebugLogger: [52] null
+12-20 14:38:47.823  2171  4205 W ChimeraConfigService: Retry attempt was throttled.
+12-20 14:38:47.824  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:47.824  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:47.831  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:47.831  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:48.019  2465  2774 W GmsLocationProvider: Error removing location updates: 16
+12-20 14:38:48.022  1621  4260 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@e011855)
+12-20 14:38:48.024  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@e011855)
+12-20 14:38:49.028  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:49.028  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:50.482  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:50.488  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:50.489  5644  5644 D         : HostConnection::get() New Host Connection established 0xaf9af800, tid 5644
+12-20 14:38:50.954  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:50.954  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:50.956  2171  4205 I Vision  : Requesting optional module download of ocr.
+12-20 14:38:50.956  2171  4205 I Vision  : Exceeded maximum feature download tries for ocr
+12-20 14:38:50.956  2171  4205 W Vision  : Request of optional module download of ocr failed.
+12-20 14:38:50.957  2171  4205 I Vision  : Checking for download completion for 158781 -- ocr
+12-20 14:38:51.767  5661  5661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:51.795  5661  5661 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:51.807  5661  5661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:38:52.816  5661  5661 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:38:52.817  1621  4864 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@880aa37
+12-20 14:38:52.820  5661  5661 D AndroidRuntime: Shutting down VM
+12-20 14:38:53.023  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:38:53.023  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:38:53.203  5676  5676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:53.232  5676  5676 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:53.244  5676  5676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-20 14:38:53.246  5676  5676 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=231.0, y[0]=426.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=151069, downTime=151069, deviceId=0, source=0x1002 }
+12-20 14:38:53.250  5676  5676 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=231.0, y[0]=426.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=151069, downTime=151069, deviceId=0, source=0x1002 }
+12-20 14:38:53.250  5676  5676 D AndroidRuntime: Shutting down VM
+12-20 14:38:53.270  1621  4479 I ActivityManager: START u0 {flg=0x10008000 cmp=com.shater.teacher/.PermissionsActivity} from uid 10077
+12-20 14:38:53.275  1621  4260 W ActivityManager: Duplicate finish request for ActivityRecord{6267f83 u0 com.shater.teacher/.LanguageActivity t7 f}
+12-20 14:38:53.279  1621  1752 I AudioTrack: AUDIO_OUTPUT_FLAG_FAST successful; frameCount 4512 -> 4512
+12-20 14:38:53.299  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:53.348  1394  1394 I chatty  : uid=1000(system) allocator@2.0-s identical 3 lines
+12-20 14:38:53.349  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:53.355  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:38:53.362  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:38:53.379  5412  5418 I zygote  : Do full code cache collection, code=113KB, data=120KB
+12-20 14:38:53.379  5412  5418 I zygote  : After code cache collection, code=94KB, data=77KB
+12-20 14:38:53.528  1621  1661 I ActivityManager: Displayed com.shater.teacher/.PermissionsActivity: +251ms
+12-20 14:38:53.811  5412  5688 W ShHttp  : route=app-config code=200 body={"ok":true,"maintenance":false,"base":"qa"}
+12-20 14:38:53.811  5412  5460 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+12-20 14:38:53.824  5412  5687 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:38:54.222  5412  5693 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:38:54.249  1402  1402 I boot-pipe: done populating /dev/random
+12-20 14:38:56.634  1388  1594 W audio_hw_generic: Not supplying enough data to HAL, expected position 307537 , only wrote 154800
+12-20 14:38:56.776  1621  1763 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-20 14:38:58.311  1404  1426 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:38:58.316  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:38:58.317  5701  5701 D         : HostConnection::get() New Host Connection established 0xa912f800, tid 5701
+12-20 14:38:59.547  5718  5718 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:38:59.573  5718  5718 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:38:59.584  5718  5718 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:00.002  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:39:00.002  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:39:00.253  5412  5428 W zygote  : Checksum mismatch for dex base.apk
+12-20 14:39:00.253  5412  5428 W zygote  : Checksum mismatch for dex base.apk
+12-20 14:39:00.594  5718  5718 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:39:00.594  1621  1938 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d2f9017
+12-20 14:39:00.597  5718  5718 D AndroidRuntime: Shutting down VM
+12-20 14:39:00.971  2171  5731 I Vision  : Requesting optional module download of ocr.
+12-20 14:39:00.975  2171  5731 I Vision  : Checking for download completion for 168799 -- ocr
+12-20 14:39:00.976  2171  5732 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-20 14:39:01.015  1780  2777 I zygote  : Deoptimizing void aoob.a(android.content.Context, long, java.lang.Exception) due to JIT same target
+12-20 14:39:01.058  2171  2876 I TelephonySpam: TelephonySpamChimeraService - Running Telephony Spam Chimera Service
+12-20 14:39:03.987  2225  3276 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-20 14:39:03.987  2225  2225 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-20 14:39:03.988  2225  2225 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-20 14:39:03.991  2225  2225 I Dialer  : VvmTaskReceiver - task received
+12-20 14:39:03.991  2225  2225 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-20 14:39:03.991  2225  2225 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-20 14:39:03.991  2225  2225 I Dialer  : RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@afbb18 queued, executing in 5000
+12-20 14:39:03.991  2225  2225 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@afbb18 added
+12-20 14:39:03.991  2225  2225 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-20 14:39:03.991  2225  2225 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-20 14:39:05.883  1404  1430 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:39:05.888  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:39:05.889  5738  5738 D         : HostConnection::get() New Host Connection established 0xac3af800, tid 5738
+12-20 14:39:07.124  5756  5756 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:07.151  5756  5756 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:07.161  5756  5756 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:07.724  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:39:07.724  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:39:07.741  2465  2465 I zygote  : Deoptimizing void com.google.android.apps.gsa.search.core.service.worker.a.a.a(com.google.android.apps.gsa.search.core.state.qc) due to JIT inline cache
+12-20 14:39:07.744  2465  2465 I zygote  : Deoptimizing com.google.common.collect.dk com.google.common.collect.dk.c(int, java.lang.Object[]) due to JIT inline cache
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-20 14:39:07.769  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__bloblobber_blob to integer.
+12-20 14:39:07.770  2465  2774 W PhenotypeToGsaConfigs: Can't format flag bindle_flags__velour_jar to integer.
+12-20 14:39:08.170  5756  5756 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-20 14:39:08.170  1621  4864 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e7635ff
+12-20 14:39:08.173  5756  5756 D AndroidRuntime: Shutting down VM
+12-20 14:39:08.997  2225  3276 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@afbb18
+12-20 14:39:08.998  2225  3276 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, [e2f7d48dd2b5ca523e7313cf4ba0f6ea830b6281], UserHandle{0} already migrated
+12-20 14:39:09.009  2225  3276 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-20 14:39:09.010  2225  3276 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-20 14:39:09.018  2225  3276 I Dialer  : TelephonyMangerCompat.setVisualVoicemailSmsFilterSettings - using TelephonyManager
+12-20 14:39:09.020  2225  3276 I Dialer  : TelephonyMangerCompat.sendVisualVoicemailSms - using TelephonyManager
+12-20 14:39:10.977  2171  5768 I Vision  : Requesting optional module download of ocr.
+12-20 14:39:10.978  2171  5768 I Vision  : Checking for download completion for 178802 -- ocr
+12-20 14:39:13.428  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:39:13.433  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:39:13.434  5774  5774 D         : HostConnection::get() New Host Connection established 0xaf02f800, tid 5774
+12-20 14:39:14.659  5791  5791 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:14.683  5791  5791 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:14.694  5791  5791 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:15.703  5791  5791 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:39:15.704  1621  4864 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@c2d7132
+12-20 14:39:15.707  5791  5791 D AndroidRuntime: Shutting down VM
+12-20 14:39:16.044  5803  5803 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:16.069  5803  5803 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:16.080  5803  5803 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-20 14:39:16.082  5803  5803 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=160.0, y[0]=471.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173905, downTime=173905, deviceId=0, source=0x1002 }
+12-20 14:39:16.084  5803  5803 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=160.0, y[0]=471.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173905, downTime=173905, deviceId=0, source=0x1002 }
+12-20 14:39:16.085  5803  5803 D AndroidRuntime: Shutting down VM
+12-20 14:39:16.099  1621  4260 I ActivityManager: START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity (has extras)} from uid 10077
+12-20 14:39:16.101  1388  5692 W audio_hw_generic: Not supplying enough data to HAL, expected position 154963 , only wrote 154800
+12-20 14:39:16.107  5813  5813 W zygote  : Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:16.114  1621  4479 I ActivityManager: Start proc 5813:com.google.android.packageinstaller/u0a18 for activity com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity
+12-20 14:39:16.118  1621  1652 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-20 14:39:16.136  5813  5818 I zygote  : Do partial code cache collection, code=0B, data=0B
+12-20 14:39:16.137  5813  5818 I zygote  : After code cache collection, code=0B, data=0B
+12-20 14:39:16.137  5813  5818 I zygote  : Increasing code cache capacity to 128KB
+12-20 14:39:16.138  5813  5818 I zygote  : Do partial code cache collection, code=0B, data=0B
+12-20 14:39:16.138  5813  5818 I zygote  : After code cache collection, code=0B, data=0B
+12-20 14:39:16.138  5813  5818 I zygote  : Increasing code cache capacity to 256KB
+12-20 14:39:16.139  5813  5818 I zygote  : Method exceeds compiler instruction limit: 25337 in void org.ccil.cowan.tagsoup.HTMLSchema.<init>()
+12-20 14:39:16.149  1621  1621 I GnssLocationProvider: WakeLock acquired by sendMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@abdf48a)
+12-20 14:39:16.150  1621  1648 I GnssLocationProvider: WakeLock released by handleMessage(SET_REQUEST, 0, com.android.server.location.GnssLocationProvider$GpsRequest@abdf48a)
+12-20 14:39:16.237  1404  1404 D SurfaceFlinger: duplicate layer name: changing com.shater.teacher/com.shater.teacher.PermissionsActivity to com.shater.teacher/com.shater.teacher.PermissionsActivity#1
+12-20 14:39:16.239  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 696320
+12-20 14:39:16.240  1394  1394 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-20 14:39:16.241  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 696320
+12-20 14:39:16.248  5412  5418 I zygote  : Do partial code cache collection, code=119KB, data=119KB
+12-20 14:39:16.248  5412  5418 I zygote  : After code cache collection, code=119KB, data=119KB
+12-20 14:39:16.248  5412  5418 I zygote  : Increasing code cache capacity to 512KB
+12-20 14:39:16.257  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:39:16.724  5412  5830 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:39:16.740  5412  5460 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+12-20 14:39:16.740  5412  5460 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+12-20 14:39:16.741  5412  5831 W ShHttp  : route=app-config code=200 body={"ok":true,"maintenance":false,"base":"qa"}
+12-20 14:39:17.015  5412  5412 E WindowManager: 
+12-20 14:39:17.015  5412  5412 E WindowManager: android.view.WindowLeaked: Activity com.shater.teacher.PermissionsActivity has leaked window DecorView@39c81c1[] that was originally added here
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.view.ViewRootImpl.<init>(ViewRootImpl.java:485)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.view.WindowManagerGlobal.addView(WindowManagerGlobal.java:346)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.view.WindowManagerImpl.addView(WindowManagerImpl.java:92)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.Dialog.show(Dialog.java:330)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at androidx.appcompat.app.d$a.c(Unknown Source:4)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at w4.f3.b(f3.java:100)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at com.shater.teacher.PermissionsActivity.F(PermissionsActivity.java:20)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at com.shater.teacher.PermissionsActivity.onRequestPermissionsResult(PermissionsActivity.java:34)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:7388)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.Activity.dispatchActivityResult(Activity.java:7239)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.ActivityThread.deliverResults(ActivityThread.java:4320)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.ActivityThread.handleSendResult(ActivityThread.java:4367)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.ActivityThread.-wrap19(Unknown Source:0)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1649)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.os.Looper.loop(Looper.java:164)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at android.app.ActivityThread.main(ActivityThread.java:6541)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-20 14:39:17.015  5412  5412 E WindowManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-20 14:39:17.016  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:39:17.037  5412  5418 I zygote  : JIT allocated 56KB for compiled code of void android.view.View.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-20 14:39:17.049  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:39:17.150  5412  5833 W ShPolicy: policy HTTP 404, keeping the cached policy
+12-20 14:39:19.311  1388  1594 W audio_hw_generic: Not supplying enough data to HAL, expected position 460912 , only wrote 308880
+12-20 14:39:20.981  2171  5834 I Vision  : Requesting optional module download of ocr.
+12-20 14:39:20.981  2171  5834 I Vision  : Checking for download completion for 188806 -- ocr
+12-20 14:39:21.126  1404  1940 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:39:21.132  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:39:21.133  5837  5837 D         : HostConnection::get() New Host Connection established 0xa7baf800, tid 5837
+12-20 14:39:22.361  5854  5854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:22.386  5854  5854 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:22.397  5854  5854 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:22.866  1621  4479 I ActivityManager: Killing 4929:com.google.android.apps.wallpaper/u0a72 (adj 906): empty #17
+12-20 14:39:23.403  1621  2062 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e415f65
+12-20 14:39:23.406  5854  5854 D AndroidRuntime: Shutting down VM
+12-20 14:39:23.548  5869  5869 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:23.573  5869  5869 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:23.584  5869  5869 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:24.590  1621  4864 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7f8f8eb
+12-20 14:39:24.592  5869  5869 D AndroidRuntime: Shutting down VM
+12-20 14:39:25.773  5896  5896 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:25.799  5896  5896 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:25.810  5896  5896 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:26.816  1621  4479 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@96d8ce1
+12-20 14:39:26.819  5896  5896 D AndroidRuntime: Shutting down VM
+12-20 14:39:27.290  5925  5925 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:27.315  5925  5925 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:27.326  5925  5925 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-20 14:39:27.327  5925  5925 I Input   : injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=160.0, y[0]=471.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=185151, downTime=185151, deviceId=0, source=0x1002 }
+12-20 14:39:27.330  5925  5925 I Input   : injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=160.0, y[0]=471.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=185151, downTime=185151, deviceId=0, source=0x1002 }
+12-20 14:39:27.330  5925  5925 D AndroidRuntime: Shutting down VM
+12-20 14:39:27.339  1388  5692 W audio_hw_generic: Not supplying enough data to HAL, expected position 308950 , only wrote 308880
+12-20 14:39:27.354  5412  5418 I zygote  : Do full code cache collection, code=249KB, data=182KB
+12-20 14:39:27.354  5412  5418 I zygote  : After code cache collection, code=218KB, data=107KB
+12-20 14:39:27.377  1404  1404 D SurfaceFlinger: duplicate layer name: changing com.shater.teacher/com.shater.teacher.PermissionsActivity to com.shater.teacher/com.shater.teacher.PermissionsActivity#1
+12-20 14:39:27.379  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 696320
+12-20 14:39:27.380  1394  1394 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+12-20 14:39:27.381  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 696320
+12-20 14:39:27.392  5412  5467 D EGL_emulation: eglMakeCurrent: 0x9e256c20: ver 3 0 (tinfo 0x9e266df0)
+12-20 14:39:29.185  1395  1419 D hwcomposer: hw_composer sent 109 syncs in 60s
+12-20 14:39:30.564  1388  1594 W audio_hw_generic: Not supplying enough data to HAL, expected position 616439 , only wrote 463680
+12-20 14:39:30.982  1621  1649 I ActivityManager: Killing 5036:com.google.process.gapps/u0a45 (adj 906): empty #17
+12-20 14:39:30.983  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:39:30.983  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:39:30.986  2171  5935 I Vision  : Requesting optional module download of ocr.
+12-20 14:39:30.986  2171  5935 I Vision  : Checking for download completion for 198811 -- ocr
+12-20 14:39:30.992  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:39:30.992  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:39:30.997  1621  1648 E memtrack: Couldn't load memtrack module
+12-20 14:39:30.997  1621  1648 W android.os.Debug: failed to get memory consumption info: -1
+12-20 14:39:32.395  1404  1426 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-20 14:39:32.401  1394  1394 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-20 14:39:32.402  5939  5939 D         : HostConnection::get() New Host Connection established 0xa782f800, tid 5939
+12-20 14:39:33.637  5956  5956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-20 14:39:33.664  5956  5956 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-20 14:39:33.675  5956  5956 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-20 14:39:34.688  5956  5956 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-20 14:39:34.688  1621  1794 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e57092
+12-20 14:39:34.694  5956  5956 D AndroidRuntime: Shutting down VM
