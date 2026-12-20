@@ -165,8 +165,8 @@ PYP
 pin_centroid(){ local png="$1" bandtop="$2"
  if ! command -v convert >/dev/null; then echo "no_image_tool"; return 0; fi
  convert "$png" txt:- 2>/dev/null | awk -F'[,:() ]+' -v bt="$bandtop" '
-   NR>1 { x=$1; y=$2; r=$4; g=$5; b=$6;
-     if (y>=bt+0 && r>=10 && r<=30 && g>=23 && g<=43 && b>=51 && b<=71) { n++; sx+=x; sy+=y; if(miny==""||y<miny)miny=y; if(y>maxy)maxy=y; if(minx==""||x<minx)minx=x; if(x>maxx)maxx=x } }
+   NR>1 { x=$1; y=$2; r=$3; g=$4; b=$5;
+     if (y>=bt+0 && r>=12 && r<=28 && g>=25 && g<=41 && b>=53 && b<=69) { n++; sx+=x; sy+=y; if(miny==""||y<miny)miny=y; if(y>maxy)maxy=y; if(minx==""||x<minx)minx=x; if(x>maxx)maxx=x } }
    END { if(n>0) printf "%d %.1f %d %d %d %d\n", n, sy/n, minx, maxx, miny, maxy; else print "0 0 0 0 0 0" }'
 }
 
@@ -191,7 +191,7 @@ PYC
   local bands="n/a"
   if command -v convert >/dev/null; then
     bands=$(convert "$png" -crop $((x2-x1))x$((y2-y1))+$x1+$y1 txt:- 2>/dev/null | awk -F'[,:() ]+' '
-      NR>1 { y=$2; r=$4; g=$5; b=$6; if (r<110 && g<110 && b<110) dark[y]++ }
+      NR>1 { y=$2; r=$3; g=$4; b=$5; if (r<110 && g<110 && b<110) dark[y]++ }
       END { n=0; in=0; for (y=0; y<10000; y++) { if (dark[y]>2) { if (!in) { n++; in=1 } } else in=0 } printf "%d", n }')
   fi
   echo "CARD rect=$x1,$y1-$x2,$y2 node_h=$((y2-y1)) text_chars=$tl text_bands=$bands text=$txt"
@@ -426,7 +426,7 @@ for sz in 320x640 360x800 412x915; do
   [ -s "$LOG/markers-$sz.txt" ] || grep -iE 'band top=|sheetTop=|screenMid=' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
   note "  --- $sz ---"
   note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
-  grep -E 'band top=|liftApplied|appliedDy' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
+  grep -E 'band top=|liftApplied|appliedDy|band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   note "    band top=${BT:-?} centre=${CT:-?}"
@@ -440,6 +440,9 @@ for sz in 320x640 360x800 412x915; do
     note "    PIN_NOT_MEASURED"
   fi
   note "    liftApplied sequence: $(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || echo none)"
+  note "    band lift skipped lines: $(grep -c 'band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
+  grep -oE 'band lift skipped.*' "$LOG/markers-$sz.txt" 2>/dev/null | tail -2 | sed 's/^/      /' >> "$NOTES" || true
+  note "    latitude exception lines: $(grep -c 'latitude must be between' "$LOG/markers-$sz.txt" "$LOG/logcat-$sz.txt" 2>/dev/null | awk -F: '{s+=$2} END{print s+0}')"
 done
 adb shell wm size reset >/dev/null 2>&1 || true
 sleep 3
@@ -495,7 +498,7 @@ for sz in 320x640 360x800 412x915; do
   [ -s "$LOG/markers-$sz.txt" ] || grep -iE 'band top=|sheetTop=|screenMid=' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
   note "  --- $sz ---"
   note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
-  grep -E 'band top=|liftApplied|appliedDy' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
+  grep -E 'band top=|liftApplied|appliedDy|band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   note "    band top=${BT:-?} centre=${CT:-?}"
@@ -509,6 +512,9 @@ for sz in 320x640 360x800 412x915; do
     note "    PIN_NOT_MEASURED"
   fi
   note "    liftApplied sequence: $(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || echo none)"
+  note "    band lift skipped lines: $(grep -c 'band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
+  grep -oE 'band lift skipped.*' "$LOG/markers-$sz.txt" 2>/dev/null | tail -2 | sed 's/^/      /' >> "$NOTES" || true
+  note "    latitude exception lines: $(grep -c 'latitude must be between' "$LOG/markers-$sz.txt" "$LOG/logcat-$sz.txt" 2>/dev/null | awk -F: '{s+=$2} END{print s+0}')"
 done
 adb shell wm size reset >/dev/null 2>&1 || true
 sleep 3
