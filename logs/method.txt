@@ -1,0 +1,8 @@
+01-startup-5s uiautomator
+01-startup-10s uiautomator
+01-startup-15s uiautomator
+01-launch uiautomator
+02-step-1-العربية uiautomator
+02-perm-2 uiautomator
+03b-login-open uiautomator
+03c-login-password-focused uiautomator
