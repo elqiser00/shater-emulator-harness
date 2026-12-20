@@ -1,0 +1,5 @@
+01-launch uiautomator
+04-after-restart uiautomator
+06-home-before-trip uiautomator
+09-home-for-settings uiautomator
+12-home-after-off uiautomator

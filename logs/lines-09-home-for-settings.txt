@@ -1,0 +1,6 @@
+    y=32   x=66   TextView             Sunday, Dec 20
+    y=493  x=151  View                 Apps list
+    y=499  x=73   TextView             Messages
+    y=499  x=189  TextView             Chrome
+    y=574  x=12   FrameLayout          Search
+    y=574  x=249  View                 Voice search

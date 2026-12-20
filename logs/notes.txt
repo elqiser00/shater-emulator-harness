@@ -1,0 +1,54 @@
+package: com.sikka.driver
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/afrit-0.6.57.apk
+run timestamp: 20261220-152403 (every frame name carries it)
+no login needed for this test: the driver app opens straight to its home screen
+=== install 0.6.57 (fresh, so the switch default is genuine) ===
+  old build before install: 
+none
+  ok: app installed
+  installed:     versionCode=64 minSdk=26 targetSdk=34     versionName=0.6.57
+  apk sha256 on device side: a7c5d9f031a5615c0fa8a76c5d2373c12483a5d92120703d5fe6e82e984a111a
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== 01: launch ===
+  focus:   mCurrentFocus=Window{cd9afbf u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+  frame 01-launch.20261220-152403.png sha256=9879dd771ed9590bc708b4884f1ca039145c7c947b2405b042040f4cb0594f6e bytes=25126
+=== 02: settings, switch untouched ===
+  no settings label on 01-launch; menu button at none
+  SETTINGS_NOT_REACHED
+=== 03: tap the switch ===
+  SWITCH_NOT_FOUND: nothing to tap; the caption comparison cannot run
+=== 04: force-stop, reopen, settings again (does it persist?) ===
+  frame 04-after-restart.20261220-152403.png sha256=0707c63bf60a5397054b044d6bf4c77b0a5e05f0ea408a89c1e7bbeb6691cde4 bytes=24728
+  no settings label on 04-after-restart; menu button at none
+  SETTINGS_NOT_REACHED_AFTER_RESTART
+=== 06: a trip card while the switch is ON ===
+  frame 06-home-before-trip.20261220-152403.png sha256=8003155268059911c8b876661901fe09b832362c33e178448292efdbc049750a bytes=107367
+  no trips tab label found on the home screen
+  first trip row at NOT FOUND
+  TRIP_NOT_FOUND: no trip row on this screen, so no price can be read
+=== 09: switch OFF, same card again ===
+  frame 09-home-for-settings.20261220-152403.png sha256=d16541ae1b2dded50cf255bc01e30e65428051479c2b7a2807950799237ad2e4 bytes=107389
+  no settings label on 09-home-for-settings; menu button at none
+  SETTINGS_NOT_REACHED_FOR_OFF
+  frame 12-home-after-off.20261220-152403.png sha256=d16541ae1b2dded50cf255bc01e30e65428051479c2b7a2807950799237ad2e4 bytes=107389
+  TRIP_NOT_FOUND_AFTER_OFF: the card cannot be re-read from this screen
+=== price lines, side by side ===
+  --- 08-trip-card-switch-on ---
+    no dump for 08-trip-card-switch-on
+  --- 13-trip-card-switch-off ---
+    no dump for 13-trip-card-switch-off
+--- captions under the switch, all three states ---
+  --- 02-settings-default ---
+    no state for 02-settings-default
+  --- 03-settings-toggled ---
+    no state for 03-settings-toggled
+  --- 05-settings-again ---
+    no state for 05-settings-again
+  --- 11-settings-off-after-tap ---
+    no state for 11-settings-off-after-tap
+=== device name the app could send ===
+  Build.MODEL=sdk_gphone_x86
+  frames: 5 with a run timestamp of 20261220-152403
+VERDICT: AFRIT_RETURN_TRIP_TEST_DONE

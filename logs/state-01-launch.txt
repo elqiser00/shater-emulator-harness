@@ -1,0 +1,5 @@
+  EDIT FIELDS:
+    value='' hint='' bounds=(42, 234, 278, 290)
+  SWITCHES / CHECKABLES:
+    none
+  CAPTION LINES AROUND EACH SWITCH:
