@@ -1,0 +1,9 @@
+    y=72   x=65   Terms of service and Privacy policy
+    y=113  x=24   Google assistant
+    y=137  x=24   Hi. Your Google Assistant here. There's a lot I can help wit
+    y=265  x=30   Try saying
+    y=509  x=74   Voice search button, tap to speak
+    y=509  x=170  Type mode
+    y=525  x=272  Open explore page
+    y=589  x=16   Unlock more Assistant features
+    y=597  x=197  GET STARTED

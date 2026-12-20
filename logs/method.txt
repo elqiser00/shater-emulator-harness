@@ -1,0 +1,16 @@
+01-start uiautomator nodes=6
+02-step-1 uiautomator nodes=7
+02-step-2 uiautomator nodes=15
+03-login uiautomator nodes=15
+fill-1 uiautomator nodes=15
+fill-2 uiautomator nodes=10
+fill-2b uiautomator nodes=10
+fill-3 uiautomator nodes=10
+04-login-filled uiautomator nodes=10
+lang-1 uiautomator nodes=10
+en-screen-1 uiautomator nodes=10
+en-screen-2 uiautomator nodes=10
+en-screen-3 uiautomator nodes=10
+06-home-320x640 uiautomator nodes=21
+06-home-360x800 uiautomator nodes=23
+06-home-412x915 uiautomator nodes=23

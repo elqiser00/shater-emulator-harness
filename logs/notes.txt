@@ -1,0 +1,91 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-185552
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  not granted here: POST_NOTIFICATIONS
+  soft keyboard disabled: 0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-185552.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-185552.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-185552.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  login reached at step 3
+  focus:   mCurrentFocus=Window{c6a66e1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-185552.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 160 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=-1 match=no
+  pw field at NOT FOUND
+  PW_FIELD_NOT_FOUND
+  phone final: len=-1 match=no
+  pw final: len=-1 match=no
+  FIELDS_FILLED=0
+  frame 04-login-filled.20261220-185552.png sha256=291986ea425bfe509b7e75ad7af82a2b0a1ebcbee3f3b66776a1b47ecd9c9ba7 bytes=107486
+  login button at NOT FOUND
+  focus after login:   mCurrentFocus=Window{727f867 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  LOGIN_CONFIRMED
+=== language: switch to English and capture three main screens ===
+  no language path button at step 1
+  language switch attempted: no
+  screen 320 x 640
+  frame en-screen-1.20261220-185552.png sha256=291986ea425bfe509b7e75ad7af82a2b0a1ebcbee3f3b66776a1b47ecd9c9ba7 bytes=107486
+  en-screen-1 lines:
+        y=32   x=66   Sunday, Dec 20
+        y=493  x=151  Apps list
+        y=499  x=73   Messages
+        y=499  x=189  Chrome
+        y=574  x=12   Search
+        y=574  x=249  Voice search
+  frame en-screen-2.20261220-185552.png sha256=bdfcfcbce39d901e5eb10bfc48fcd22179bfee9c5d8a6e69c0105c625c22d8a3 bytes=107326
+  en-screen-2 lines:
+        y=32   x=66   Sunday, Dec 20
+        y=493  x=151  Apps list
+        y=499  x=73   Messages
+        y=499  x=189  Chrome
+        y=574  x=12   Search
+        y=574  x=249  Voice search
+  frame en-screen-3.20261220-185552.png sha256=bdfcfcbce39d901e5eb10bfc48fcd22179bfee9c5d8a6e69c0105c625c22d8a3 bytes=107326
+  en-screen-3 lines:
+        y=32   x=66   Sunday, Dec 20
+        y=493  x=151  Apps list
+        y=499  x=73   Messages
+        y=499  x=189  Chrome
+        y=574  x=12   Search
+        y=574  x=249  Voice search
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-185552.png sha256=95c1807223dc5a278af7abb188b040f67aef32a6b6b96dbbda14911285b0bc3b bytes=41375
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-360x800.20261220-185552.png sha256=255f52ab4001feb4c15d381ef60fa316475feccd9e367d5351877a6a2533ac91 bytes=56484
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-412x915.20261220-185552.png sha256=ca2a9bae7b3ed986b8ae4f31ff5dac00d07a7ce06d668198ceef3fa05ebb0241 bytes=60542
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 11
+VERDICT: MAP_PIN_MEASURED
