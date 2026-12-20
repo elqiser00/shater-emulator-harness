@@ -450,6 +450,27 @@ for n in r.iter('node'):
 PYS
 )
 note "  card body at ${CXY:-NOT_FOUND}"
+CARD_TXT=$(python3 - "$LOG/ui-05b-before-card.xml" <<'PYCT'
+import sys
+import xml.etree.ElementTree as ET
+try: root = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+parent = {c: p for p in root.iter() for c in p}
+node = None
+for n in root.iter('node'):
+    if 'ج/ساعة' in (n.get('text') or ''): node = n; break
+if node is None: sys.exit(0)
+card = None; cur = node
+for _ in range(4):
+    cur = parent.get(cur)
+    if cur is None: break
+    if 'CardView' in (cur.get('class') or ''): card = cur; break
+tgt = card if card is not None else node
+texts = [ (n.get('text') or '').strip() for n in tgt.iter('node') if (n.get('text') or '').strip() ]
+print(' | '.join(texts)[:200])
+PYCT
+)
+note "  CARD_TEXTS=$CARD_TXT"
 FOCUS_BEFORE=$(focus)
 if [ -n "$CXY" ]; then
   adb shell input tap $CXY >/dev/null 2>&1 || true
@@ -498,6 +519,25 @@ if [ -n "$BXY" ]; then
   sleep 8
   cap 05e-after-book
   note "  focus after احجز: $(focus)"
+  PROF_TXT=$(python3 - "$LOG/ui-05e-after-book.xml" <<'PYPT'
+import sys
+import xml.etree.ElementTree as ET
+try: root = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+texts = [ (n.get('text') or '').strip() for n in root.iter('node') if (n.get('text') or '').strip() ]
+print(' | '.join(texts)[:400])
+PYPT
+)
+  note "  PROFILE_TEXTS=$PROF_TXT"
+  MATCH=no
+  OLDIFS="$IFS"; IFS='|'
+  for piece in $CARD_TXT; do
+    p=$(printf '%s' "$piece" | sed 's/^ *//;s/ *$//')
+    [ ${#p} -ge 6 ] || continue
+    case "$PROF_TXT" in *"$p"*) MATCH=yes ;; esac
+  done
+  IFS="$OLDIFS"
+  note "  SELECTED_TEACHER_ON_PROFILE=$MATCH"
   adb shell input keyevent 4 >/dev/null 2>&1 || true; sleep 4
   cap 05f-back-home
   note "  focus after back: $(focus)"
