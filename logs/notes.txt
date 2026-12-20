@@ -1,0 +1,156 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-292-ks09-signed.apk
+run timestamp: 20261220-210659
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=292 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 266bb27d3fac4770b1de6d820b5f484e408636b033246d7fc263f711516b47a2
+  not granted here: POST_NOTIFICATIONS
+  sign-in screen size: Physical size: 320x640
+Override size: 412x915
+  ime auto settings: 0/0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-210659.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  tap 'العربية' at 300 560
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-210659.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+  tap متابعة at 205 626
+  frame 02-step-2.20261220-210659.png sha256=eec06378ab8205b80aaf3ea70a977d479b732365f5db93cc4ba105e88931d37e bytes=39542
+  login reached at step 3
+  focus:   mCurrentFocus=Window{13dff80 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-210659.png sha256=eec06378ab8205b80aaf3ea70a977d479b732365f5db93cc4ba105e88931d37e bytes=39542
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 206 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=7 match=yes
+  pw field at 206 452
+  tap pw field at 206 474
+  pw field length after typing: 24 (expected 24)
+  PW_FIELD_FULL
+  phone final: len=7 match=yes
+  pw final: len=24 match=no
+  phone still holds the whole number
+  FIELDS_FILLED=1
+  frame 04-login-filled.20261220-210659.png sha256=cdb8debe7b931f1632972834cd6a6ce1cd8bf4a6c3b67e93bd10f7bfc5413c49 bytes=40787
+  login button at 206 877
+  frame 05-after-login.20261220-210659.png sha256=29c5502514d050b7ddd5f5e7b15add4a266206b781d176a2b1bcae67a7a9ac3c bytes=43148
+  focus 8s after the tap:   mCurrentFocus=Window{13dff80 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  focus after login:   mCurrentFocus=Window{13dff80 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  still on the form - sending ENTER as a fallback
+  focus after ENTER:   mCurrentFocus=Window{13dff80 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  LOGIN_NOT_CONFIRMED - the screen after the tap:
+        y=28   x=170  الشاطر لولي الأمر
+        y=116  x=154  تطبيق ولي الأمر
+        y=156  x=104  أهلًا بيك في الشاطر
+        y=237  x=0    سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+        y=297  x=152  رقم الموبايل أو الإيميل أو اسم المستخدم
+        y=327  x=20   [PHONE]
+        y=395  x=334  كلمة السر
+        y=425  x=20   ••••••••••••••••••••••••
+        y=430  x=25   كلمة السر
+        y=489  x=20   بيانات الدخول غير صحيحة
+        y=550  x=20   لسه معندكش حساب؟ سجّل دلوقتي
+        y=618  x=151  استخدم البصمة
+        y=749  x=20   الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+        y=796  x=265  نسيت كلمة السر؟
+        y=808  x=20   الإصدار ١.٠.١ (٢٩٢)
+        y=851  x=20   دخول
+=== the app's own ShMarkers log, straight after sign-in ===
+  logcat lines total: 36513
+  ShMarkers lines after sign-in: 0
+=== select a teacher from the card (the tab that logs ShNearest.select) ===
+  frame 05b-before-select.20261220-210659.png sha256=e4402e9cb65aa4c0e48965b1ea53ba1996787643a1b2d64356f420311ea1f7a7 bytes=42823
+  card line at NOT_FOUND
+  CARD_NOT_FOUND - nothing to select
+=== map on the frame captured straight after sign-in ===
+  out/05-after-login.20261220-210659.png -> pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=412 h=129 px=48241
+=== map measured before any language walk ===
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-210659.png sha256=854115393b9dbfff890879ffec738ab2cbe19f6cbea4e383f0a6b02873897399 bytes=31672
+    
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=320 h=129 px=36372
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+  frame 06-home-360x800.20261220-210659.png sha256=b314f0126778bb906711e8396b1fea4ed62211ecbae70c53c7e803d935351f44 bytes=37665
+    
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=360 h=129 px=41533
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+  frame 06-home-412x915.20261220-210659.png sha256=679fe32955bd4d37a604680c19e1f1cfbcaa396131179a1a189947260714a7ea bytes=39456
+    
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=412 h=129 px=48241
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 10
+=== language: moved to its own run (a run that does everything loses everything) ===
+  LANGUAGE_PASS_SKIPPED_BY_DESIGN
+=== map on the frame captured straight after sign-in ===
+  out/05-after-login.20261220-210659.png -> pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=412 h=129 px=48241
+=== map measured before any language walk ===
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-210659.png sha256=dce7929ef23a3ffd1a6a2b9ce7768d14a1fba4713030d9a96651f21d966c95b4 bytes=31702
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=320 h=129 px=36372
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+  frame 06-home-360x800.20261220-210659.png sha256=b314f0126778bb906711e8396b1fea4ed62211ecbae70c53c7e803d935351f44 bytes=37665
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=360 h=129 px=41533
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+  frame 06-home-412x915.20261220-210659.png sha256=679fe32955bd4d37a604680c19e1f1cfbcaa396131179a1a189947260714a7ea bytes=39456
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=412 h=129 px=48241
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+    band lift skipped lines: 0
+0
+    latitude exception lines: 0
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 13
+=== language: switch to English and capture three main screens ===
+  LANGUAGE_PASS_SKIPPED: not signed in
+VERDICT: MAP_PIN_MEASURED

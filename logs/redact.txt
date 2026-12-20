@@ -1,0 +1,13 @@
+ocr-clean out/01-start.20261220-210659.png
+ocr-clean out/02-step-1.20261220-210659.png
+ocr-clean out/02-step-2.20261220-210659.png
+ocr-clean out/03-login.20261220-210659.png
+ocr-clean out/04-login-filled.20261220-210659.png
+ocr-clean out/05-after-login.20261220-210659.png
+ocr-clean out/05b-before-select.20261220-210659.png
+ocr-clean out/06-home-320x640.20261220-210659.png
+ocr-clean out/06-home-360x800.20261220-210659.png
+ocr-clean out/06-home-412x915.20261220-210659.png
+ocr-clean out/06-home-320x640.20261220-210659.png
+ocr-clean out/06-home-360x800.20261220-210659.png
+ocr-clean out/06-home-412x915.20261220-210659.png
