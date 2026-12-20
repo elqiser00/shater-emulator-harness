@@ -1,0 +1,3 @@
+(49, 243, 270, 271)	TextView	click=false	scroll=false		'التطبيق مقفول لحماية حسابك'	''
+(28, 285, 292, 326)	TextView	click=false	scroll=false	com.shater.parent:id/blockMsg	'يرجى غلق تصحيح USB من إعدادات وضع المطور.'	''
+(116, 348, 204, 396)	Button	click=true	scroll=false	com.shater.parent:id/blockClose	'إغلاق'	''

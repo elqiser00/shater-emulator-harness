@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/dl/qa/vc275-parent.apk
+expected=0dd246db208dc2e791d2eff3a2ff22dda9acdaf02b0810efd09c59bbc23aa7f0
+got=0dd246db208dc2e791d2eff3a2ff22dda9acdaf02b0810efd09c59bbc23aa7f0
+bytes=21474565

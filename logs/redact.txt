@@ -1,0 +1,5 @@
+ocr-clean out/01-startup-5s.png
+ocr-clean out/01-startup-10s.png
+ocr-clean out/01-startup-15s.png
+ocr-clean out/01-launch.png
+ocr-clean out/03-no-login.png

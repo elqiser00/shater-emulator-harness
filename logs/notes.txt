@@ -1,0 +1,41 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/dl/qa/vc275-parent.apk
+phone: 01000000901 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{cef71a u0 com.shater.parent/com.shater.parent.BlockActivity}
+  +10s focus:   mCurrentFocus=Window{cef71a u0 com.shater.parent/com.shater.parent.BlockActivity}
+  +15s focus:   mCurrentFocus=Window{cef71a u0 com.shater.parent/com.shater.parent.BlockActivity}
+  ANR/FATAL lines: 0
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 3
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+=== app files dir: last crash dump ===
+  total 104
+  -rw------- 1 u0_a167 u0_a167   576 2026-12-20 11:36 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw-rw---- 1 u0_a167 u0_a167   246 2026-12-20 11:36 frc_1:1029906654069:android:8890da528552093a83293c_firebase_activate.json
+  -rw-rw---- 1 u0_a167 u0_a167   275 2026-12-20 11:36 frc_1:1029906654069:android:8890da528552093a83293c_firebase_defaults.json
+  -rw------- 1 u0_a167 u0_a167     0 2026-12-20 11:36 generatefid.lock
+  -rw------- 1 u0_a167 u0_a167 65536 2026-12-20 11:36 mbgl-offline.db
+  -rw------- 1 u0_a167 u0_a167     8 2026-12-20 11:36 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.parent/files
+focus:   mCurrentFocus=Window{cef71a u0 com.shater.parent/com.shater.parent.BlockActivity}
+NO_PATH_BUTTON at step 1
+=== login ===
+pid before typing: 3894
+LOGIN_FORM_NOT_REACHED
+VERDICT: LOGIN_FORM_NOT_REACHED
