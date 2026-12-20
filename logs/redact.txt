@@ -1,0 +1,4 @@
+ocr-clean out/01-start.20261220-180411.png
+ocr-clean out/02-step-1.20261220-180411.png
+ocr-clean out/02-step-2.20261220-180411.png
+ocr-clean out/03-login.20261220-180411.png

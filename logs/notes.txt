@@ -1,0 +1,24 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-180411
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  not granted here: POST_NOTIFICATIONS
+  THIN_DUMP 01-start nodes=6 (try 1)
+  THIN_DUMP 01-start nodes=6 (try 2)
+  THIN_DUMP 01-start nodes=6 (try 3)
+  frame 01-start.20261220-180411.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  THIN_DUMP 02-step-1 nodes=7 (try 1)
+  THIN_DUMP 02-step-1 nodes=7 (try 2)
+  THIN_DUMP 02-step-1 nodes=7 (try 3)
+  frame 02-step-1.20261220-180411.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-180411.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  login reached at step 3
+  focus:   mCurrentFocus=Window{38498d5 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-180411.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 160 354 (try 1)
