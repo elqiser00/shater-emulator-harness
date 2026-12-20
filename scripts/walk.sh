@@ -67,8 +67,16 @@ for p in sys.argv[1:]:
         open(p, 'w', encoding='utf-8').write(s.replace(pw, '<PW>'))
 PY
 }
-dump(){ adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
- adb pull /sdcard/ui.xml "$LOG/ui-$1.xml" >/dev/null 2>&1 || true
+dump(){ adb shell rm -f /sdcard/ui.xml >/dev/null 2>&1 || true
+ local try_i=0 ok=0
+ while [ $try_i -lt 2 ]; do
+   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+   rm -f "$LOG/ui-$1.xml"
+   adb pull /sdcard/ui.xml "$LOG/ui-$1.xml" >/dev/null 2>&1 || true
+   if grep -q '<hierarchy' "$LOG/ui-$1.xml" 2>/dev/null; then ok=1; break; fi
+   try_i=$((try_i+1)); sleep 2
+ done
+ [ "$ok" = "1" ] || note "  DUMP_FAILED for $1 (no fresh ui.xml after 2 tries)"
  python3 scripts/ui.py texts "$LOG/ui-$1.xml" 2>/dev/null > "$LOG/texts-$1.txt" || true
  mask "$LOG/texts-$1.txt" "$LOG/ui-$1.xml"; }
 focus(){ adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tr -d '\r' || true; }
