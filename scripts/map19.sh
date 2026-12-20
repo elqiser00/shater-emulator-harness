@@ -192,6 +192,43 @@ pin_centroid(){ local png="$1" bandtop="${2:-0}" sheetbot="${3:-99999}"
    }'
 }
 
+# the teacher card: container height, text node height, and how many text rows it renders
+card_measure(){ local png="$1" xml="$2" rect ch
+  rect=$(python3 - "$xml" <<'PYC'
+import sys, re
+import xml.etree.ElementTree as ET
+try: root = ET.parse(sys.argv[1]).getroot()
+except Exception: print("CARD_NO_TREE"); raise SystemExit
+parent = {c: p for p in root.iter() for c in p}
+node = None
+for n in root.iter('node'):
+    if 'ج/ساعة' in (n.get('text') or ''): node = n; break
+if node is None: print("CARD_LINE_NOT_IN_TREE"); raise SystemExit
+m = [int(v) for v in re.findall(r'-?\d+', node.get('bounds'))]
+card = None; cur = node
+for _ in range(4):
+    cur = parent.get(cur)
+    if cur is None: break
+    if 'CardView' in (cur.get('class') or ''): card = cur; break
+ch = -1
+if card is not None:
+    cm = [int(v) for v in re.findall(r'-?\d+', card.get('bounds'))]
+    ch = cm[3] - cm[1]
+print("%d %d %d %d %d %d %s" % (m[0], m[1], m[2], m[3], ch, len(node.get('text') or ''), (node.get('text') or '').replace(' ', '_')[:60]))
+PYC
+)
+  case "$rect" in CARD_*) echo "$rect"; return 0 ;; esac
+  set -- $rect
+  local x1=$1 y1=$2 x2=$3 y2=$4
+  local bands=n/a
+  if command -v convert >/dev/null; then
+    bands=$(convert "$png" -crop $((x2-x1))x$((y2-y1))+$x1+$y1 txt:- 2>/dev/null | awk -F'[,:() ]+' '
+      NR>1 { y=$2; r=$3; g=$4; b=$5; if (r+g+b<450) dark[y]++ }
+      END { n=0; on=0; for (y=0; y<10000; y++) { if (dark[y]>2) { if (!on) { n++; on=1 } } else on=0 } printf "%d", n }')
+  fi
+  echo "CARD card_h=$5 text_h=$((y2-y1)) text_chars=$6 text_bands=$bands rect=$x1,$y1-$x2,$y2 text=$7"
+}
+
 note "=== install and sign in ==="
 adb uninstall "$PKG" >/dev/null 2>&1 || true
 INST=$(adb install -r -g out/app.apk 2>&1 | tr -d '\r' || true); echo "$INST" >> "$CMDS"
