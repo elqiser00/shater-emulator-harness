@@ -1,0 +1,200 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/dl/shater-parent-273-signed.apk
+phone: 01000000901 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{6c0a298 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +10s focus:   mCurrentFocus=Window{6c0a298 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +15s focus:   mCurrentFocus=Window{6c0a298 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  ANR/FATAL lines: 0
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 7
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 11:26:32.436  4669  4669 I ShPush  : guard: session absent
+  12-20 11:26:32.436  4669  4669 I ShPush  : no session yet, token not requested
+  12-20 11:26:34.129  4669  4926 I ShPush  : guard: session absent
+  12-20 11:26:34.129  4669  4926 I ShPush  : no session yet, token not requested
+=== app files dir: last crash dump ===
+  total 88
+  -rw------- 1 u0_a167 u0_a167   576 2026-12-20 11:26 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167     0 2026-12-20 11:26 generatefid.lock
+  -rw------- 1 u0_a167 u0_a167 65536 2026-12-20 11:26 mbgl-offline.db
+  -rw------- 1 u0_a167 u0_a167     8 2026-12-20 11:26 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.parent/files
+focus:   mCurrentFocus=Window{6c0a298 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+tap 'العربية' at 233 422
+tap متابعة (permissions explainer, id/go) at 159 501
+login screen reached at step 3
+=== login ===
+pid before typing: 4669
+phone field at 160 325; login button (pre-fill) at 160 598
+tap the password field via its label at 271 378
+password nodes in tree: 1 | focused nodes: 1
+  focused: android.widget.EditText com.shater.parent:id/phone false
+password row anchor: eye at 47 423 -> tapping 120 423
+filled screen captured before submit (values masked in the dump)
+tap login at 160 539
+focus after login:   mCurrentFocus=Window{5e64671 u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== rotate the QA password: one-shot -> ours (the API is app-only, so this happens in the app) ===
+ QA_NEW_PASSWORD_EMPTY: rotation skipped
+=== home: wait for the token request ===
+ focus:   mCurrentFocus=Window{5e64671 u0 com.shater.parent/com.shater.parent.HomeActivity}
+ app pid: 4669
+ focus:   mCurrentFocus=Window{5e64671 u0 com.shater.parent/com.shater.parent.HomeActivity}
+--- our pid only: firebase installations / instance id / messaging ---
+  app logcat lines: 267
+  firebase/token lines from our pid: 4
+  12-20 11:26:32.314 I/FirebaseApp( 4669): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+  12-20 11:26:32.316 I/FirebaseInitProvider( 4669): FirebaseApp initialization successful
+  12-20 11:27:50.054 I/ShPush  ( 4669): register start, asking FirebaseMessaging for a token
+  12-20 11:27:50.055 I/ShPush  ( 4669): getToken ok, length=142
+--- TLS / pinning errors from our pid ---
+  ssl/network-error lines: 0
+  SSL_ERRORS=ABSENT (no pinning/handshake/cert line from our pid)
+--- our pid only: ShHttp / ShWait routes (no bodies) ---
+  12-20 11:27:48.931 I/ShWait  ( 4669): attempt gen=1 screen=LoginActivity
+  12-20 11:27:50.056 I/ShWait  ( 4669): result gen=1 status=200 retryAfter=0 ok
+  12-20 11:27:51.466 I/ShHttp  ( 4669): route=teachers&available=1&lat=31.2001&lon=29.9187 status=200 bytes=1158 rows=2
+  12-20 11:27:54.970 I/ShHttp  ( 4669): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 11:28:00.528 I/ShHttp  ( 4669): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 11:28:10.793 I/ShHttp  ( 4669): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 11:28:20.554 I/ShHttp  ( 4669): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+--- did OUR app call a device/register route? ---
+  matching routes: 0
+--- firebase install id / persisted installation for our package ---
+  -rw------- 1 u0_a167 u0_a167    576 2026-12-20 11:26 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167      0 2026-12-20 11:26 generatefid.lock
+--- ShPush tag (after login: the full chain) ---
+  ShPush payload lines: 13
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 11:26:32.436  4669  4669 I ShPush  : guard: session absent
+  12-20 11:26:32.436  4669  4669 I ShPush  : no session yet, token not requested
+  12-20 11:26:34.129  4669  4926 I ShPush  : guard: session absent
+  12-20 11:26:34.129  4669  4926 I ShPush  : no session yet, token not requested
+  12-20 11:27:50.054  4669  5978 I ShPush  : guard: session present, length=64
+  12-20 11:27:50.054  4669  5978 I ShPush  : register start, asking FirebaseMessaging for a token
+  12-20 11:27:50.055  4669  4669 I ShPush  : getToken ok, length=142
+  12-20 11:27:50.055  4669  4669 I ShPush  : listener: past the length check, creating the worker
+  12-20 11:27:50.055  4669  4669 I ShPush  : worker started
+  12-20 11:27:50.055  4669  5982 I ShPush  : worker running
+  12-20 11:27:50.055  4669  5982 I ShPush  : worker: looking up the base url
+  12-20 11:27:50.055  4669  5982 I ShPush  : device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+  12-20 11:27:50.448  4669  5982 I ShPush  : device/register result: status=200
+=== map screen diagnostics: logcat around the Home map, 15s ===
+  full logcat lines: 168
+  map/network/error lines: 135
+  focus after 15s:   mCurrentFocus=Window{9abf50d u0 com.shater.parent/com.shater.parent.HomeActivity}
+  12-20 11:28:20.954  4669  4669 I ShNearest: sync: V=2 adapter=2
+  12-20 11:28:21.355  4669  4669 I chatty  : uid=10167(com.shater.parent) identical 1 line
+  12-20 11:28:21.755  4669  4669 I ShNearest: sync: V=2 adapter=2
+  12-20 11:28:21.966   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+  12-20 11:28:21.966  6103  6103 I Gralloc4: mapper 4.x is not supported
+  12-20 11:28:21.978  6103  6103 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+  12-20 11:28:22.049  6105  6105 I app_process: The ClassLoaderContext is a special shared library.
+  12-20 11:28:22.050  6105  6105 I app_process: The ClassLoaderContext is a special shared library.
+  12-20 11:28:23.067  6105  6105 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3f976; boundsInParent: Rect(0, 0 - 0, 15); boundsInScreen: Rect(259, 426 - 259, 441); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+  12-20 11:28:23.068  6105  6105 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@4087a; boundsInParent: Rect(0, 0 - 184, 0); boundsInScreen: Rect(110, 478 - 294, 478); packageName: com.shater.parent; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+  12-20 11:28:23.068  6105  6105 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a43; boundsInParent: Rect(0, 0 - 0, 15); boundsInScreen: Rect(53, 426 - 53, 441); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+  12-20 11:28:23.068  6105  6105 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@43947; boundsInParent: Rect(0, 0 - 184, 0); boundsInScreen: Rect(0, 478 - 88, 478); packageName: com.shater.parent; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+  12-20 11:28:23.069   489   671 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@8d5f4c8
+  12-20 11:28:23.825     0     0 D logd    : logdr: UID=0 GID=0 PID=6125 n tail=0 logMask=99 pid=4669 start=0ns timeout=0ns
+  12-20 11:28:23.774   489   671 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.shater.parent/.HomeActivity} from uid 0
+  12-20 11:28:23.774   489   523 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+  12-20 11:28:23.775   416   416 I perfetto: ing_service_impl.cc:758 Configured tracing session 9, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+  12-20 11:28:23.775   415   415 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=9)
+  12-20 11:28:23.776   489   671 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (115345)
+  12-20 11:28:23.779   489   523 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+  12-20 11:28:23.783  4669  4669 I ShKeyboard: attach: activity=HomeActivity root=DecorView
+  12-20 11:28:23.798   415   415 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+  12-20 11:28:23.801  4669  4669 I ShZoom  : zoom poll attached
+  12-20 11:28:23.801  4669  4669 I ShGuides: guide cards cycling
+  12-20 11:28:23.801  4669  4669 I ShNearest: attach called, activity=ok
+  12-20 11:28:23.801  4669  4669 I ShNearest: attach: watching the carousel list
+  12-20 11:28:23.801  4669  4669 I ShNearest: sync: V=0 adapter=-1
+  12-20 11:28:23.805  4669  4669 D ShSheet : inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+  12-20 11:28:23.832  4669  4669 I ShZoom  : zoom not ready yet (first tick before the camera exists); marker keeps its static size
+  12-20 11:28:23.847  4669  4669 I ShEdge  : insets ime=0 bars=0 padBottom=0
+  12-20 11:28:23.849  4669  4669 I ShEdge  : insets ime=0 bars=0 padBottom=0
+  12-20 11:28:23.851  4669  6147 I Mbgl-EGLConfigChooser: In emulator: false
+  12-20 11:28:23.851  4669  6147 D HostConnection: HostConnection::get() New Host Connection established 0xc34883c0, tid 6147
+  12-20 11:28:23.853  4669  6147 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+  12-20 11:28:23.853  4669  6147 D EGL_emulation: eglCreateContext: 0xc3488970: maj 3 min 0 rcv 3
+  12-20 11:28:23.858  4669  6147 D EGL_emulation: eglMakeCurrent: 0xc3488970: ver 3 0 (tinfo 0xc44dd3f0) (first time)
+  12-20 11:28:23.863  4669  4669 I ShKeyboard: frame: screenH=640 visibleBottom=640 ime=0 last=-1
+  12-20 11:28:23.904  4669  4669 D ShSheet : inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+  12-20 11:28:23.911   489   528 I ActivityTaskManager: Displayed com.shater.parent/.HomeActivity: +137ms
+  12-20 11:28:23.915  4669  4669 I ShMarkers: features=0 firstIcon= imagePresent=false layerPresent=true
+  12-20 11:28:23.915  4669  4669 I ShMarkers: layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+  12-20 11:28:23.915  4669  4669 I ShMarkers: teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+  12-20 11:28:23.919  4669  4669 I ShMarkers: probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+  12-20 11:28:23.932  4669  4669 I ShMarkers: probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+  12-20 11:28:23.935  4669  4669 I ShKeyboard: frame: screenH=640 visibleBottom=640 ime=0 last=0
+  12-20 11:28:23.940  4669  5996 E EGL_emulation: tid 5996: eglMakeCurrent(1779): error 0x3009 (EGL_BAD_MATCH)
+  12-20 11:28:23.940  4669  5996 E libEGL  : eglMakeCurrentImpl:1100 error 3009 (EGL_BAD_MATCH)
+  12-20 11:28:23.945  4669  4669 I ShKeyboard: frame: screenH=640 visibleBottom=640 ime=0 last=0
+  12-20 11:28:23.962  4669  4669 I ShKeyboard: frame: screenH=640 visibleBottom=640 ime=0 last=0
+  12-20 11:28:24.082  4669  4669 I ShZoom  : zoom=17.5 icon-size=1.0 (first read after the camera existed)
+  12-20 11:28:24.202  4669  4669 I ShNearest: sync: V=0 adapter=0
+  12-20 11:28:24.601  4669  4669 I chatty  : uid=10167(com.shater.parent) identical 1 line
+  12-20 11:28:25.002  4669  4669 I ShNearest: sync: V=0 adapter=0
+  12-20 11:28:25.015  4669  4669 I ShMarkers: band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+  12-20 11:28:26.511   489  1289 D WifiNl80211Manager: Scan result ready event
+  12-20 11:28:26.511   489  1289 D WifiNative: Scan result ready event
+  12-20 11:28:26.754   489  1289 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=2480 uid=10136 pkg=com.google.android.apps.messaging startFg?=false
+  12-20 11:28:26.754  2480  6100 I BugleDataModel: ParticipantRefresh: Start participant refresh. refreshMode: SELF_ONLY
+  12-20 11:28:26.763  2480  6100 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+  12-20 11:28:26.768  2480  6100 W BugleDataModel: SelfParticipantsData: Failed to update self participants' subscription info. updateCount: 0
+  12-20 11:28:26.787  1653  1653 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+  12-20 11:28:26.788  1653  1653 I Dialer  : RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@440bdaa queued, executing in 5000
+  12-20 11:28:26.788  1653  1653 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@440bdaa added
+  12-20 11:28:26.788  1653  1653 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+  12-20 11:28:26.788  1653  1653 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+  12-20 11:28:26.806  2480  6100 I BugleDataModel: ParticipantRefresh: Number of participants refreshed: 0
+  12-20 11:28:28.775   415   415 I perfetto: probes_producer.cc:329  Producer stop (id=9)
+  12-20 11:28:28.776   415   415 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+  12-20 11:28:28.777   416   416 I perfetto: ng_service_impl.cc:1948 Tracing session 9 ended, total sessions:0
+  12-20 11:28:30.106  1772  6163 I Vision  : Checking for download completion for 165391 -- ocr
+  12-20 11:28:30.234  4669  6148 I ShHttp  : route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 11:28:30.234  4669  6148 I ShNearest: sync: V=0 adapter=0
+  12-20 11:28:30.235  4669  4669 I SH180_LIST: rows before=0 incoming=2 copied=2 after=2 adapter=2
+  12-20 11:28:30.235  4669  4669 I ShNearest: sync: V=2 adapter=2
+  12-20 11:28:30.235  4669  4669 I ShNearest: fill: 2 row(s)
+  12-20 11:28:30.237  4669  4669 I ShMarkers: icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+  12-20 11:28:30.237  4669  4669 I ShMarkers: features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+  12-20 11:28:30.237  4669  4669 I ShMarkers: stored icon-t5800792 36x36 mid=#ff14213d
+  12-20 11:28:30.237  4669  4669 I ShMarkers: teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+  12-20 11:28:30.237  4669  4669 I ShMarkers: probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+=== walk every reachable screen (screenshot + dump per screen) ===
+  walk 60-menu: tapped [القائمة] at 285 34 ->   mCurrentFocus=Window{95800cb u0 com.shater.parent/com.shater.parent.DrawerActivity}
+  walk 61-settings: tapped [الإعدادات] at 34 34 ->   mCurrentFocus=Window{f039644 u0 com.shater.parent/com.shater.parent.SettingsActivity}
+  walk 62-seeall: tapped [اعرض الكل] at 49 354 ->   mCurrentFocus=Window{dead572 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  walk 63-filter: tapped [متاح دلوقتي] at 95 34 ->   mCurrentFocus=Window{9d26f2c u0 com.shater.parent/com.shater.parent.HomeActivity}
+  walk 64-search: tapped [دوّر على مدرّس أو مادة] at 160 34 ->   mCurrentFocus=Window{e05a8f0 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  walk 65-booking: tapped [ابدأ الحجز] at 139 608 ->   mCurrentFocus=Window{6c09483 u0 com.shater.parent/com.shater.parent.HomeActivity}
+walk done: frames=6
+=== referral screen read (corrected: labels from ui xml, targets from the dump) ===
+ opening candidate control at 160 320
+ opening candidate control at 160 320
+ REFERRAL_ENTRY_NOT_FOUND after trying the menu and the first clickable control
+REFERRAL_READ entry=none
+state: screens=19
+FIREBASE_INSTALL_FILE=PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json (an FID is not a messaging token)
+FCM_PID_EVIDENCE=PRESENT (firebase lines above are from pid 4669 only)
+DEVICE_REGISTER_HTTP=NOT_SEEN (no device/register route from our pid)
+VERDICT: FCM_DONE pkg=com.shater.parent

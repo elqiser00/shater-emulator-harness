@@ -1,0 +1,5 @@
+(112, 192, 208, 288)	ImageView	click=false	scroll=false		''	'الشاطر لولي الأمر'
+(24, 306, 296, 337)	TextView	click=false	scroll=false		'Choose your language'	''
+(24, 341, 296, 372)	TextView	click=false	scroll=false		'اختار لغتك'	''
+(171, 398, 296, 447)	Button	click=true	scroll=false	com.shater.parent:id/arabic	'العربية'	''
+(24, 398, 159, 447)	Button	click=true	scroll=false	com.shater.parent:id/english	'English'	''

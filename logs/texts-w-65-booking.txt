@@ -1,0 +1,8 @@
+(85, 110, 272, 141)	TextView	click=false	scroll=false	com.shater.parent:id/alertTitle	'اطلب أقرب مدرس متاح'	''
+(92, 177, 276, 205)	TextView	click=false	scroll=false	android:id/text1	'من غير طالب'	''
+(92, 241, 276, 269)	TextView	click=false	scroll=false	android:id/text1	'مطروح'	''
+(44, 289, 276, 343)	TextView	click=true	scroll=false		'اختار المنطقة'	''
+(92, 367, 276, 395)	TextView	click=false	scroll=false	android:id/text1	'أي مادة'	''
+(92, 431, 276, 459)	TextView	click=false	scroll=false	android:id/text1	'أي مدرس'	''
+(152, 486, 216, 534)	Button	click=true	scroll=false	android:id/button2	'لغي'	''
+(48, 486, 144, 534)	Button	click=true	scroll=false	android:id/button1	'ابعت الطلب'	''
