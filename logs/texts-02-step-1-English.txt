@@ -1,0 +1,6 @@
+(48, 114, 272, 177)	TextView	click=false	scroll=false		'الأذونات اللي التطبيق محتاجها'	''
+(48, 191, 272, 251)	TextView	click=false	scroll=false		'الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء'	''
+(48, 261, 272, 321)	TextView	click=false	scroll=false		'الإشعارات - عشان توصلك حالة الطلب أول بأول'	''
+(48, 335, 272, 395)	TextView	click=false	scroll=false		'أرقام الهاتف: عشان نملا رقم موبايلك تلقائي من شرائحك.'	''
+(48, 409, 272, 461)	TextView	click=false	scroll=false		'التطبيق هيشتغل حتى لو رفضت، بس بعض المميزات هتقل.'	''
+(96, 477, 223, 525)	Button	click=true	scroll=false	com.shater.parent:id/go	'متابعة'	''
