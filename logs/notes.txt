@@ -1,0 +1,131 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-201656
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  not granted here: POST_NOTIFICATIONS
+  sign-in screen size: Physical size: 320x640
+Override size: 412x915
+  ime auto settings: 0/0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-201656.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  tap 'العربية' at 300 560
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-201656.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+  tap متابعة at 205 626
+  frame 02-step-2.20261220-201656.png sha256=fc35aa579e00643865bad40035c7136031c34250d707cccfe608e3e2305c55fb bytes=39655
+  login reached at step 3
+  focus:   mCurrentFocus=Window{43a34a9 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-201656.png sha256=fc35aa579e00643865bad40035c7136031c34250d707cccfe608e3e2305c55fb bytes=39655
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 206 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=7 match=yes
+  pw field at 206 452
+  tap pw field at 206 474
+  pw field length after typing: 24 (expected 24)
+  PW_FIELD_FULL
+  phone final: len=7 match=yes
+  pw final: len=24 match=no
+  phone still holds the whole number
+  FIELDS_FILLED=1
+  frame 04-login-filled.20261220-201656.png sha256=7b646bf9e694f52daf1b97d97eeb08df0dc0f66547fa2134ee8e1460bf4d4f58 bytes=40902
+  login button at 206 877
+  frame 05-after-login.20261220-201656.png sha256=c543996598b2876203bcdae4535ccbfdcc5571f91243206aec2d3c2fe7464c05 bytes=41547
+  focus 8s after the tap:   mCurrentFocus=Window{44395 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{44395 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_CONFIRMED
+=== language: switch to English and capture three main screens ===
+  tap 'الإعدادات' at 34 34
+  frame lang-step-1.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-2.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-3.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-4.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-5.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-6.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-7.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-8.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  language switch attempted: no
+  screen 320 x 640
+  frame en-screen-1.20261220-201656.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  en-screen-1 lines:
+        y=12   x=0    حسابي
+        y=12   x=263  القائمة
+        y=93   x=44   TEST - ولي أمر (walk 11-12)
+        y=107  x=228  حسابي
+        y=124  x=44   [PHONE]
+        y=151  x=107  موبايل متأكد منه
+        y=212  x=251  الطلاب
+        y=269  x=64   أولادي
+        y=276  x=248  أولادي
+        y=285  x=36   أولادي
+        y=299  x=64   سارة ويوسف · تعديل بياناتهم
+        y=352  x=243  الحساب
+  frame en-screen-2.20261220-201656.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-2 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+  frame en-screen-3.20261220-201656.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-3 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-201656.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-360x800.20261220-201656.png sha256=8f38bd2e5a901648af1b13c1c4a9010363f92ff4ec840a30a11e500af6128cd4 bytes=48545
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-412x915.20261220-201656.png sha256=d19ce0a1ac41514176b7cc2526f7411424997af3199cc03b113fff346afd8ff0 bytes=50473
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 20
+VERDICT: MAP_PIN_MEASURED
