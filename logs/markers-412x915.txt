@@ -1,0 +1,277 @@
+12-20 20:32:01.775 I/ShMarkers( 5364): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 20:32:01.775 I/ShMarkers( 5364): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 20:32:01.775 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:01.776 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:01.776 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:02.875 W/ShMarkers( 5364): band move refused
+12-20 20:32:02.875 W/ShMarkers( 5364): java.lang.IllegalArgumentException: latitude must be between -90 and 90
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at org.maplibre.android.geometry.LatLng.m(Unknown Source:36)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at org.maplibre.android.geometry.LatLng.<init>(Unknown Source:3)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at com.shater.parent.HomeActivity$5.run(HomeActivity.java:962)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at android.os.Looper.loop(Looper.java:223)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 20:32:02.875 W/ShMarkers( 5364): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 20:32:02.875 I/ShMarkers( 5364): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=153.441921056 anchor=0.0 want=-153.441921056 alreadyMoved=false targetAfter=0.0,0.0
+12-20 20:32:04.362 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:04.363 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:04.363 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:04.363 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:04.363 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:04.363 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:04.364 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:04.364 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:04.364 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:04.364 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:04.367 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:04.375 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:04.376 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:04.376 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:04.376 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:04.376 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:04.389 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:04.389 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:06.360 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:06.360 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:06.360 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:06.360 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:06.373 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:06.388 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:06.641 I/ShMarkers( 5364): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+12-20 20:32:11.988 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:11.988 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:11.988 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:11.988 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:11.989 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:11.989 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:22.281 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:22.281 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:22.282 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:22.282 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:22.282 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:22.282 I/ShMarkers( 5364): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+12-20 20:32:24.460 I/ShMarkers( 5364): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 20:32:24.460 I/ShMarkers( 5364): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 20:32:24.460 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:24.492 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:24.492 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.282 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:25.282 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:25.282 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:25.283 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:25.283 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.283 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.294 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:25.294 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:25.294 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:25.294 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:25.302 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.302 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.306 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:25.306 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:25.306 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:25.306 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:25.321 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.322 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.322 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:25.322 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:25.322 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:25.322 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:25.338 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.339 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:25.560 I/ShMarkers( 5364): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+12-20 20:32:28.546 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:28.546 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:28.546 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:28.546 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:28.556 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:28.557 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:35.314 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:35.314 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:35.314 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:35.314 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:35.314 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:35.314 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:45.013 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:45.014 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:45.014 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:45.014 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:45.014 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:45.014 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:32:46.407 I/ShMarkers( 5364): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 20:32:46.407 I/ShMarkers( 5364): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 20:32:46.407 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:46.413 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:46.413 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.165 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:47.165 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:47.165 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:47.165 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:47.201 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.203 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.212 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:47.213 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:47.213 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:47.213 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:47.230 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.231 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.231 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:47.232 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:47.232 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:47.232 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:47.243 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.256 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.256 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:47.257 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:47.257 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:47.257 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:47.271 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.271 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:47.508 I/ShMarkers( 5364): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+12-20 20:32:50.550 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:50.550 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:50.550 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:50.550 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:50.551 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:50.551 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:56.943 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:32:56.944 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:32:56.944 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:32:56.944 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:32:56.944 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:32:56.944 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:33:08.472 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:08.472 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:08.472 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:08.472 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:08.473 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:33:08.473 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:33:16.902 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:16.902 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:16.902 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:16.902 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:16.903 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:33:16.903 I/ShMarkers( 5364): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:33:27.241 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:27.241 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:27.241 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:27.241 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:27.242 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:33:27.242 I/ShMarkers( 5364): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:33:31.467 I/ShMarkers( 5364): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 20:33:31.467 I/ShMarkers( 5364): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 20:33:31.467 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:31.467 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:31.467 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:31.920 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:31.921 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:31.921 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:31.921 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:32.185 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.185 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.197 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:32.197 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:32.197 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:32.197 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:32.205 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.221 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.222 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:32.222 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:32.222 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:32.222 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:32.238 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.239 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.248 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:32.249 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:32.249 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:32.249 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:32.256 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.256 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:32.567 I/ShMarkers( 5364): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+12-20 20:33:35.554 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:35.554 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:35.554 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:35.554 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:35.555 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:35.555 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:42.273 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:42.274 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:42.274 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:42.274 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:42.274 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:42.274 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:51.953 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:33:51.953 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:33:51.953 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:33:51.953 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:33:51.954 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:33:51.954 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:34:02.230 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:02.230 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:02.230 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:02.230 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:02.230 I/ShMarkers( 5364): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:34:02.230 I/ShMarkers( 5364): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 20:34:03.672 I/ShMarkers( 5364): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 20:34:03.672 I/ShMarkers( 5364): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 20:34:03.672 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:03.714 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:03.717 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:04.772 I/ShMarkers( 5364): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+12-20 20:34:05.797 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:05.797 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:05.798 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:05.798 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:05.799 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.800 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.801 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:05.801 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:05.801 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:05.801 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:05.802 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.802 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.803 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:05.803 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:05.803 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:05.803 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:05.803 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.804 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.804 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:05.804 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:05.804 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:05.804 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:05.805 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:05.805 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:07.559 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:07.560 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:07.560 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:07.560 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:07.574 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:07.574 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:14.583 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:14.583 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:14.583 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:14.584 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:14.584 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:14.584 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:24.197 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:24.197 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:24.197 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:24.197 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:24.197 I/ShMarkers( 5364): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:24.197 I/ShMarkers( 5364): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 20:34:34.482 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:34.483 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:34.483 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:34.483 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:34.483 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:34:34.483 I/ShMarkers( 5364): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:34:44.233 I/ShMarkers( 5364): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 20:34:44.233 I/ShMarkers( 5364): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 20:34:44.233 I/ShMarkers( 5364): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 20:34:44.233 I/ShMarkers( 5364): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 20:34:44.234 I/ShMarkers( 5364): probe x=206 y=458 screen=412x915 sheetHalf=196 rendered=0
+12-20 20:34:44.234 I/ShMarkers( 5364): probe x=206 y=262 screen=412x915 sheetHalf=196 rendered=0
