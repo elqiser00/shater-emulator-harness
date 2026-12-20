@@ -1,0 +1,78 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.86.apk
+run timestamp: 20261220-221755
+=== install and open ===
+  ok: installed
+  on device:     versionCode=93 minSdk=26 targetSdk=34     versionName=0.6.86-qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+  frame 01-launch.20261220-221755.png sha256=dbd1b33256247b0a3048f1e883817b8328818d72e3ccda7211d862aac33b7bbe bytes=39137
+  focus:   mCurrentFocus=Window{2bf3395 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261220-221755.png sha256=dbd1b33256247b0a3048f1e883817b8328818d72e3ccda7211d862aac33b7bbe bytes=39137
+  android_id: 8130945e10cdbc5f
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=7efb1a43
+  code field at NOT_FOUND
+  CODE_FIELD_NOT_FOUND
+=== walk whatever onboarding shows, capturing every step ===
+  onboarding stopped at step 1, focus:   mCurrentFocus=Window{1468191 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-01b-activation.xml
+        y=88   x=122  عفريت التطبيقات
+        y=132  x=141  فعّل النسخة على الجهاز ده
+        y=202  x=42   QA — تفعيل محلي
+    البصمة: 6c138de15daa817d41f400a97b50d1429342
+        y=332  x=318  كود التفعيل
+        y=380  x=68   <CODE>
+        y=426  x=94   الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+        y=450  x=154  الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+        y=503  x=194  فعّل
+        y=574  x=256  غيّرت التليفون أو الجهاز باظ؟
+        y=602  x=58   كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة ب
+        y=851  x=144  بصمة الجهاز: 6c138de15d...
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=378
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+  round 2: logcat lines=579
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_CANDIDATE بصمة الجهاز: 6c138de15d...  bounds=[144,851][268,875]
+  ALL TEXTS ON THIS SCREEN (verbatim):
+        y=88   x=122  عفريت التطبيقات
+        y=132  x=141  فعّل النسخة على الجهاز ده
+        y=202  x=42   QA — تفعيل محلي
+        y=332  x=318  كود التفعيل
+        y=380  x=68   <CODE>
+        y=426  x=94   الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+        y=450  x=154  الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+        y=503  x=194  فعّل
+        y=574  x=256  غيّرت التليفون أو الجهاز باظ؟
+        y=602  x=58   كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة ب
+        y=851  x=144  بصمة الجهاز: 6c138de15d...
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== C) there is no floating bubble or circle any more: prove it from the window list ===
+  frame 04-overlay-check.20261220-221755.png sha256=9e1ea72e1e512f361d97e725e3adc6173c81c661733da6d402e424e622077b98 bytes=39092
+  overlay windows for the package: 0
+0
+  services declared on the device: 
+  OVERLAY_WINDOW_PRESENT
+=== D) stop / start the service ===
+  frame 06-before-stop.20261220-221755.png sha256=9e1ea72e1e512f361d97e725e3adc6173c81c661733da6d402e424e622077b98 bytes=39092
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== E) the map and the pin, at 412x915 ===
+  frame 10-map-412x915.20261220-221755.png sha256=c5e1c699a1a8b02e66553ee70a2fb416f551343db691e1850a0f7264a4454240 bytes=39072
+  ShMarkers lines: 0
+  pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=332 h=1 px=332
+  app centre=? · target on 915 = 232
+  frames recorded: 5
+VERDICT: SIKKA_UI_CAPTURED

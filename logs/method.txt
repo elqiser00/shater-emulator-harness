@@ -1,0 +1,5 @@
+01-launch uiautomator nodes=17
+01b-activation uiautomator nodes=17
+04-overlay-check uiautomator nodes=17
+06-before-stop uiautomator nodes=17
+10-map-412x915 uiautomator nodes=17
