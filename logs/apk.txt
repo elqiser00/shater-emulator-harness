@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-0.6.84.apk
+expected=9b9ecaaf3ba2ad6927ed8b06265fa4829582514ddfb2851c97f246dc025b0047
+got=9b9ecaaf3ba2ad6927ed8b06265fa4829582514ddfb2851c97f246dc025b0047
+bytes=15564163
