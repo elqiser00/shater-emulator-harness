@@ -170,6 +170,33 @@ pin_centroid(){ local png="$1" bandtop="$2"
    END { if(n>0) printf "%d %.1f %d %d %d %d\n", n, sy/n, minx, maxx, miny, maxy; else print "0 0 0 0 0 0" }'
 }
 
+
+# the teacher card line: how many text rows it renders and how far the text reaches, in pixels
+card_measure(){ local png="$1" xml="$2"
+  local rect; rect=$(python3 - "$xml" <<'PYC'
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+for n in r.iter('node'):
+    t = (n.get('text') or '')
+    if 'ج/ساعة' in t or 'ج / ساعة' in t:
+        m = re.findall(r'-?\d+', n.get('bounds') or '')
+        if len(m) == 4:
+            print("%d %d %d %d %d %s" % (int(m[0]), int(m[1]), int(m[2]), int(m[3]), len(t), t.replace(' ', '_')[:70])); sys.exit(0)
+PYC
+)
+  if [ -z "$rect" ]; then echo "CARD_LINE_NOT_IN_TREE"; return 0; fi
+  local x1 y1 x2 y2 tl txt; set -- $rect; x1=$1; y1=$2; x2=$3; y2=$4; tl=$5; txt=$6
+  local bands="n/a"
+  if command -v convert >/dev/null; then
+    bands=$(convert "$png" -crop $((x2-x1))x$((y2-y1))+$x1+$y1 txt:- 2>/dev/null | awk -F'[,:() ]+' '
+      NR>1 { y=$2; r=$4; g=$5; b=$6; if (r<110 && g<110 && b<110) dark[y]++ }
+      END { n=0; in=0; for (y=0; y<10000; y++) { if (dark[y]>2) { if (!in) { n++; in=1 } } else in=0 } printf "%d", n }')
+  fi
+  echo "CARD rect=$x1,$y1-$x2,$y2 node_h=$((y2-y1)) text_chars=$tl text_bands=$bands text=$txt"
+}
+
 note "=== install and sign in ==="
 adb uninstall "$PKG" >/dev/null 2>&1 || true
 INST=$(adb install -r -g out/app.apk 2>&1 | tr -d '\r' || true); echo "$INST" >> "$CMDS"
@@ -366,6 +393,14 @@ else
   note "  QA_CREDENTIALS_MISSING: the map needs a signed-in session"
 fi
 
+note "=== the app's own ShMarkers log, straight after sign-in ==="
+adb shell logcat -d -v time > "$LOG/logcat-postlogin.txt" 2>/dev/null || true
+grep -iE 'ShMarkers|band top=|sheetTop=|screenMid=|appliedDy=|liftApplied=' "$LOG/logcat-postlogin.txt" > "$LOG/markers-postlogin.txt" 2>/dev/null || true
+note "  logcat lines total: $(wc -l < "$LOG/logcat-postlogin.txt" 2>/dev/null || echo 0)"
+note "  ShMarkers lines after sign-in: $(wc -l < "$LOG/markers-postlogin.txt" 2>/dev/null || echo 0)"
+sed 's/^/    /' "$LOG/markers-postlogin.txt" 2>/dev/null | head -12 >> "$NOTES" || true
+grep -oE 'ShMarkers.*' "$LOG/logcat-postlogin.txt" 2>/dev/null | tail -4 | sed 's/^/    RAW: /' >> "$NOTES" || true
+
 note "=== map on the frame captured straight after sign-in ==="
 POSTF=$(ls -t out/05-after-login.*.png 2>/dev/null | head -1 || true)
 if [ -n "$POSTF" ]; then
@@ -379,14 +414,85 @@ for sz in 320x640 360x800 412x915; do
   ensure_home
   adb shell wm size "$sz" >/dev/null 2>&1 || true
   sleep 4
-  adb shell logcat -c >/dev/null 2>&1 || true
+  sleep 14
+  cap "06-home-$sz"
+  note "    $(card_measure "out/06-home-$sz.$RUNTS.png" "$LOG/ui-06-home-$sz.xml")"
+  if grep -qE "كود الدعوة|invite" "$LOG/lines-06-home-$sz.txt" 2>/dev/null; then
+    note "    INVITE_SCREEN_VISIBLE - not the map, re-asserting home and recapturing"
+    ensure_home; sleep 6; cap "06b-home-$sz"
+  fi
+  adb shell logcat -d -v time 2>/dev/null | tr -d '\r' > "$LOG/logcat-$sz.txt" || true
+  grep -iE 'ShMarkers' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
+  [ -s "$LOG/markers-$sz.txt" ] || grep -iE 'band top=|sheetTop=|screenMid=' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
+  note "  --- $sz ---"
+  note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
+  grep -E 'band top=|liftApplied|appliedDy' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
+  BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  note "    band top=${BT:-?} centre=${CT:-?}"
+  PIN=$(pin_centroid "out/06-home-$sz.$RUNTS.png" "${BT:-57}")
+  note "    pin measure (count centroid_y minx maxx miny maxy): $PIN"
+  CY=$(echo "$PIN" | awk '{print $2}')
+  if [ -n "${CT:-}" ] && [ "${CY:-0}" != "0" ]; then
+    DIFF=$(awk -v a="$CY" -v b="$CT" 'BEGIN{printf "%.1f", a-b}')
+    note "    centroid_y=$CY vs centre=$CT -> diff=$DIFF"
+  else
+    note "    PIN_NOT_MEASURED"
+  fi
+  note "    liftApplied sequence: $(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || echo none)"
+done
+adb shell wm size reset >/dev/null 2>&1 || true
+sleep 3
+
+note "=== acceptance ==="
+for sz in 320x640 360x800 412x915; do
+  F="out/06-home-$sz.$RUNTS.png"
+  BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  PIN=$(pin_centroid "$F" "${BT:-57}")
+  CY=$(echo "$PIN" | awk '{print $2}'); MINY=$(echo "$PIN" | awk '{print $5}')
+  LIFTS=$(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || true)
+  if [ -z "${CT:-}" ] || [ "${CY:-0}" = "0" ]; then
+    note "  $sz ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)"
+    continue
+  fi
+  DIFF=$(awk -v a="$CY" -v b="$CT" 'BEGIN{d=a-b; if(d<0)d=-d; printf "%.1f", d}')
+  CLIPPED="no"; [ -n "${MINY:-}" ] && [ "${MINY}" -le "${BT:-57}" ] && CLIPPED="yes"
+  if awk -v d="$DIFF" 'BEGIN{exit !(d<=12)}' && [ "$CLIPPED" = "no" ]; then
+    note "  $sz ACCEPTANCE=PIN_FULL centroid_y=$CY centre=$CT diff=$DIFF clipped=$CLIPPED liftApplied=$LIFTS"
+  else
+    note "  $sz ACCEPTANCE=PIN_OFF centroid_y=$CY centre=$CT diff=$DIFF clipped=$CLIPPED liftApplied=$LIFTS"
+  fi
+done
+note "  frames recorded: $(wc -l < "$MAN")"
+
+adb shell wm size reset >/dev/null 2>&1 || true
+sleep 3
+note "=== language: moved to its own run (a run that does everything loses everything) ==="
+note "  LANGUAGE_PASS_SKIPPED_BY_DESIGN"
+
+note "=== map on the frame captured straight after sign-in ==="
+POSTF=$(ls -t out/05-after-login.*.png 2>/dev/null | head -1 || true)
+if [ -n "$POSTF" ]; then
+  PPOST=$(pin_centroid "$POSTF" 57)
+  note "  $POSTF -> pin (count centroid_y minx maxx miny maxy): $PPOST"
+else note "  no post-login frame"; fi
+
+note "=== map measured before any language walk ==="
+note "=== screen 06 at three sizes: pin centroid against the band centre ==="
+for sz in 320x640 360x800 412x915; do
+  ensure_home
+  adb shell wm size "$sz" >/dev/null 2>&1 || true
+  sleep 4
   sleep 14
   cap "06-home-$sz"
   if grep -qE "كود الدعوة|invite" "$LOG/lines-06-home-$sz.txt" 2>/dev/null; then
     note "    INVITE_SCREEN_VISIBLE - not the map, re-asserting home and recapturing"
     ensure_home; sleep 6; cap "06b-home-$sz"
   fi
-  adb shell logcat -d 2>/dev/null | tr -d '\r' | grep -E 'ShMarkers' > "$LOG/markers-$sz.txt" || true
+  adb shell logcat -d -v time 2>/dev/null | tr -d '\r' > "$LOG/logcat-$sz.txt" || true
+  grep -iE 'ShMarkers' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
+  [ -s "$LOG/markers-$sz.txt" ] || grep -iE 'band top=|sheetTop=|screenMid=' "$LOG/logcat-$sz.txt" > "$LOG/markers-$sz.txt" 2>/dev/null || true
   note "  --- $sz ---"
   note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
   grep -E 'band top=|liftApplied|appliedDy' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
