@@ -1,0 +1,2 @@
+ocr-clean out/69-old-running.png
+ocr-clean out/70-after-upgrade.png

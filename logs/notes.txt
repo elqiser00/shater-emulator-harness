@@ -1,0 +1,21 @@
+package: com.sikka.driver
+old apk: out/old.apk (c2ca760817a8868acc3481ea6404ca972219fec9099fee846e04a9974ed91dd1)
+new apk: out/new.apk (331ccf0e4d4ee525280542d7a1bca0a718e0f460f0199ddfba4f97ce8cd159ef)
+=== clean slate: uninstall both packages ===
+=== install OLD (fresh) ===
+old install rc=0 out=Performing Streamed Install
+Success
+old versionCode:     versionCode=74 minSdk=26 targetSdk=34
+=== create state on the OLD build before upgrading ===
+old focus:   mCurrentFocus=Window{28b3b09 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+old files dir: profileinstaller_profileWrittenFor_lastUpdateTime.dat 
+=== install NEW over OLD (no uninstall, -r) ===
+new install rc=0 out=Performing Streamed Install
+Success
+new versionCode:     versionCode=87 minSdk=26 targetSdk=34
+signatures:     signatures=PackageSignatures{f755046 version:2, signatures:[19a33293], past signatures:[]}
+VERDICT: UPGRADE_OK (installed over the old build without uninstalling)
+focus after upgrade launch:   mCurrentFocus=Window{580b00e u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+redaction proofs: 2 for 2 images
+new files dir: profileinstaller_profileWrittenFor_lastUpdateTime.dat 
+DATA_SURVIVED: the files dir is identical before and after the upgrade
