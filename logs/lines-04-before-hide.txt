@@ -1,0 +1,6 @@
+    y=32   x=112  Sunday, Dec 20
+    y=717  x=197  Apps list
+    y=723  x=92   Messages
+    y=723  x=244  Chrome
+    y=833  x=21   Search
+    y=833  x=332  Voice search

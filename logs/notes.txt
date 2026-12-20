@@ -1,0 +1,63 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.85.apk
+run timestamp: 20261220-213415
+=== install and open ===
+  ok: installed
+  on device:     versionCode=92 minSdk=26 targetSdk=34     versionName=0.6.85-qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+  frame 01-launch.20261220-213415.png sha256=315dfed8cfbf4ec11f23df0c0db07932d1b860b7b761e6c2df0cd73bbda6694f bytes=29816
+  focus:   mCurrentFocus=Window{d3f9671 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== QA activation: read the code the build prints, then paste it ===
+  attempt 1: no fresh app_process (pid=5324) - force-stopping and reopening
+  attempt 2: no fresh app_process (pid=5394) - force-stopping and reopening
+  attempt 3: no fresh app_process (pid=5519) - force-stopping and reopening
+  FRESH_PROCESS=0 after 3 attempt(s)
+  android_id: ca2f114c994894f3
+  ro.serialno: EMULATOR37X3X10X0
+  frame 01b-activation.20261220-213415.png sha256=3bfd8dc6d97244437f81e78126702284ae97988151b8d77788948763e057c0d0 bytes=166325
+  SIKKA-QA lines: 3
+  tag filter empty - retrying by pid (none)
+  after pid fallback: device=NOT_FOUND code_len=0
+  device fingerprint: NOT_FOUND
+  code length: 0 chars, sha256(first 8)=e3b0c442
+  QA_CODE_NOT_LOGGED - the build did not print device=/code=<MASKED> SIKKA-QA
+=== walk whatever onboarding shows, capturing every step ===
+  onboarding stopped at step 1, focus:   mCurrentFocus=Window{328d116 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-01b-activation.xml
+        y=32   x=112  Sunday, Dec 20
+        y=717  x=197  Apps list
+        y=723  x=92   Messages
+        y=723  x=244  Chrome
+        y=833  x=21   Search
+        y=833  x=332  Voice search
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=236
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+  round 2: logcat lines=960
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_PRICE_NOT_IN_TREE
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== C) the floating bubble: hide it and prove it by pixels ===
+  frame 04-before-hide.20261220-213415.png sha256=3bfd8dc6d97244437f81e78126702284ae97988151b8d77788948763e057c0d0 bytes=166325
+  HIDE_CONTROL_NOT_FOUND (no إخفاء node on screen)
+=== D) stop / start the service ===
+  frame 06-before-stop.20261220-213415.png sha256=3bfd8dc6d97244437f81e78126702284ae97988151b8d77788948763e057c0d0 bytes=166325
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== E) the map and the pin, at 412x915 ===
+  frame 10-map-412x915.20261220-213415.png sha256=ce280c9d00affe052a2c954a7562f41e22c0930e9ccafc027c64614bd3e7cc87 bytes=29905
+  ShMarkers lines: 0
+  pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=332 h=1 px=332
+  app centre=? · target on 915 = 232
+  frames recorded: 5
+VERDICT: SIKKA_UI_CAPTURED
