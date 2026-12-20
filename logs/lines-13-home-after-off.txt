@@ -1,0 +1,8 @@
+    y=0    x=0    FrameLayout    tooltip_root           click=false checked=false 
+    y=0    x=0    RecyclerView   recycler_view          click=false checked=false 
+    y=42   x=8    LinearLayout   goldbox                click=true  checked=false Go to Upcoming
+    y=42   x=252  FrameLayout    particle_disc          click=true  checked=false Sign in
+    y=48   x=103  ImageView      logo                   click=false checked=false Google
+    y=128  x=26   TextView       title                  click=false checked=false Keep up with your favorite topics
+    y=179  x=26   TextView       text                   click=false checked=false Turn on Discover to get updates on sports, music, movies, and more
+    y=238  x=234  TextView       sign_in_button         click=true  checked=false TURN ON

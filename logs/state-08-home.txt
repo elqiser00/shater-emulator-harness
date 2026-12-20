@@ -1,0 +1,5 @@
+  EDIT FIELDS:
+    none
+  SWITCHES:
+    none
+  CAPTION LINES AROUND EACH SWITCH:

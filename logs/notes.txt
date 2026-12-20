@@ -1,0 +1,121 @@
+package: com.sikka.driver
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-0.6.62.apk
+run timestamp: 20261220-164213
+activation code: present (len=30) - value never logged
+=== install and open ===
+  ok: app installed
+  on device:     versionCode=69 minSdk=26 targetSdk=34     versionName=0.6.62
+  apk sha256: 979744e6730322f92c7025e39053e985981b390c1cb4a5460c768648bc2fb8e1
+=== pm clear: no stale stored code may survive from an earlier run ===
+  pm clear output: Success
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== is any activation code stored inside the app before we type? ===
+  shared_prefs listing:
+    ls: /data/data/com.sikka.driver/shared_prefs: No such file or directory
+  PULL_FAILED shared_prefs (expected right after pm clear)
+  stored code-like values: 0 (none - nothing stored before typing)
+  focus:   mCurrentFocus=Window{5fbcca6 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+=== 01: activation screen, captured BEFORE the code is typed (no frame ever shows it) ===
+  frame 01-activation-empty.20261220-164213.png deleted by the redaction check
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=250  x=58   TextView                              click=false checked=false XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      y=320  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+      y=368  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=421  x=148  TextView                              click=false checked=false فعّل
+      y=492  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=520  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=576  x=101  TextView                              click=false checked=false بصمة الجهاز: ef5fcb3bb2...
+=== 02: type the code, verify it landed, and only then activate ===
+  logcat cleared so the activation exchange is the only thing in the window
+  code field at 160 274 314
+  activate button at 160 432
+  --- code entry attempt 1 ---
+  frame 02-code-attempt-1.20261220-164213.png deleted by the redaction check
+  verify: ok 30 yes field_sha=79d30c47ebd0 code_sha=79d30c47ebd0  (field_chars matches_code ; the code is 30 chars)
+  activate button now at 160 408
+  FIELD_MISMATCH: not tapping فعّل with a wrong value
+  --- code entry attempt 2 ---
+  frame 02-code-attempt-2.20261220-164213.png deleted by the redaction check
+  verify: ok 30 yes field_sha=79d30c47ebd0 code_sha=79d30c47ebd0  (field_chars matches_code ; the code is 30 chars)
+  activate button now at 160 408
+  FIELD_MISMATCH: not tapping فعّل with a wrong value
+  --- code entry attempt 3 ---
+  frame 02-code-attempt-3.20261220-164213.png deleted by the redaction check
+  verify: ok 30 yes field_sha=79d30c47ebd0 code_sha=79d30c47ebd0  (field_chars matches_code ; the code is 30 chars)
+  activate button now at 160 408
+  FIELD_MISMATCH: not tapping فعّل with a wrong value
+  CODE_ENTRY_FAILED after 3 attempts: the field never held the whole code, so فعّل was NOT tapped and the code was not spent
+VERDICT: BLOCKED_CODE_ENTRY
+--- what the app said to the server about the activation (masked) ---
+  activation-window logcat: 3947 lines total, 37 from the app or its HTTP tag
+    12-20 16:42:47.015  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:12.282   485   571 D InputDispatcher: Waiting to send key to Window{5fbcca6 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity} because there are unprocessed events that may cause focus to change
+    12-20 16:43:27.017  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:27.043  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:51.762  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:51.771  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:51.812  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:51.818  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:51.849  4614  4614 I chatty  : uid=10167(com.sikka.driver) identical 1 line
+    12-20 16:43:51.862  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:51.868  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:54.379  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:54.387  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:54.414  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:54.420  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:43:54.463  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:43:54.468  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:06.312  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:44:06.331  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:28.498   485   571 D InputDispatcher: Waiting to send key to Window{5fbcca6 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity} because there are unprocessed events that may cause focus to change
+    12-20 16:44:31.080  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:44:31.086  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:31.111  4614  4614 I chatty  : uid=10167(com.sikka.driver) identical 1 line
+    12-20 16:44:31.128  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:44:31.132  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:31.161  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:44:31.166  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:31.195  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:44:31.200  1370  1370 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver] not in whitelist
+    12-20 16:44:31.229  1370  1370 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+=== 03: settings ===
+  trying a left-edge drawer swipe on 03-after-activate
+  frame 03-after-activate-drawer.20261220-164213.png deleted by the redaction check
+  SETTINGS_NOT_REACHED
+=== 04: toggle the switch on ===
+  SWITCH_NOT_FOUND
+=== 05: force-stop, reopen, settings again ===
+  frame 06-after-restart.20261220-164213.png deleted by the redaction check
+  trying a left-edge drawer swipe on 06-after-restart
+  frame 06-after-restart-drawer.20261220-164213.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_AFTER_RESTART
+=== 06: a trip card with the switch ON ===
+  frame 08-home.20261220-164213.png deleted by the redaction check
+  trip row at NOT FOUND
+  TRIP_NOT_FOUND
+=== 07: switch OFF, same card again ===
+  trying a left-edge drawer swipe on 08-home
+  frame 08-home-drawer.20261220-164213.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_FOR_OFF
+  frame 13-home-after-off.20261220-164213.png deleted by the redaction check
+  TRIP_NOT_FOUND_AFTER_OFF
+=== price and caption lines, side by side ===
+  --- 10-trip-card-on ---
+    no price/distance line
+  --- 14-trip-card-off ---
+    no price/distance line
+  --- 04-settings captions ---
+    no state for 04-settings
+  --- 05-settings-toggled captions ---
+    no state for 05-settings-toggled
+  --- 07-settings-again captions ---
+    no state for 07-settings-again
+  --- 12-settings-off captions ---
+    no state for 12-settings-off
+  frames recorded: 0
+  redaction lines: 10
+VERDICT: SIKKA_ACTIVATION_DIAGNOSED_V5
