@@ -302,6 +302,23 @@ for w in 5 10 15 20 25; do
   note "+${w}s focus: $(focus)"
   cap "60-splash-$w"
 done
+# a fresh install stops on the language picker: pick one so the app can reach its first screen
+D=$(ls -t "$LOG"/ui-60-splash-25.xml 2>/dev/null | head -1 || true)
+if [ -n "$D" ] && grep -q 'LanguageActivity\|اللغة\|Language' "$LOG/texts-60-splash-25.txt" 2>/dev/null; then
+  for lbl in "العربية" "عربي" "English" "لاحقًا" "تخطّي"; do
+    T=$(btn_xy "$D" "$lbl" || true)
+    if [ -n "$T" ]; then
+      note "language screen: tap '$lbl' at $T"
+      adb shell input tap $T >/dev/null 2>&1 || true
+      break
+    fi
+  done
+  for w in 30 35 40; do
+    sleep 5
+    note "+${w}s focus: $(focus)"
+    cap "60-splash-$w"
+  done
+fi
 note "=== logcat: lines mentioning the QA key ==="
 adb shell logcat -d 2>/dev/null | tr -d '\r' > "$LOG/qa-logcat-full.txt" || true
 note "full logcat saved to qa-logcat-full.txt: $(wc -l < "$LOG/qa-logcat-full.txt" 2>/dev/null || echo 0) lines"
@@ -342,9 +359,12 @@ hits = [c for c in cands if c and c in screen]
 print("  qa body candidates: %d | on screen: %d" % (len(cands), len(hits)))
 for c in list(hits)[:8]:
     print("    ONSCREEN: %s" % c)
-if body.strip():
-    print("  VERDICT: QA_BODY_ON_SCREEN" if hits else "  VERDICT: QA_RESPONSE_SEEN_BUT_NOTHING_ON_SCREEN")
+real = [l for l in body.splitlines() if (key in l or "/qa-" in l)]
+if not real:
+    print("  VERDICT: QA_CALL_NOT_SEEN (no logcat line carries the qa key or /qa- path; other elqiser lines are noise)")
+elif hits:
+    print("  VERDICT: QA_BODY_ON_SCREEN")
 else:
-    print("  VERDICT: QA_CALL_NOT_SEEN")
+    print("  VERDICT: QA_RESPONSE_SEEN_BUT_NOTHING_ON_SCREEN")
 PYQA
 note "VERDICT: QA_PROBE_DONE"
