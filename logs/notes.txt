@@ -1,0 +1,78 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-288-ks09-signed.apk
+run timestamp: 20261220-174619
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=288 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 1da6e7befe1432aecd8d6eecff7b7367cc04ba26062bb1e01cebe2765754dc4f
+  not granted here: POST_NOTIFICATIONS
+  THIN_DUMP 01-start nodes=6 (try 1)
+  THIN_DUMP 01-start nodes=6 (try 2)
+  THIN_DUMP 01-start nodes=6 (try 3)
+  frame 01-start.20261220-174619.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  THIN_DUMP 02-step-1 nodes=7 (try 1)
+  THIN_DUMP 02-step-1 nodes=7 (try 2)
+  THIN_DUMP 02-step-1 nodes=7 (try 3)
+  frame 02-step-1.20261220-174619.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-174619.png sha256=785c8cef632cfb9ecb715e3d8e050da02fd6f4a92be0a114fd09547dbab35aa2 bytes=31674
+  login reached at step 3
+  focus:   mCurrentFocus=Window{1af3c72 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-174619.png sha256=785c8cef632cfb9ecb715e3d8e050da02fd6f4a92be0a114fd09547dbab35aa2 bytes=31674
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 160 354 (try 1)
+  phone field length after typing: -1 (expected 11)
+  phone field NOT_IN_TREE (try 2)
+  phone field NOT_IN_TREE (try 3)
+  pw field NOT_IN_TREE (try 1)
+  pw field NOT_IN_TREE (try 2)
+  pw field NOT_IN_TREE (try 3)
+  FIELDS_FILLED=0
+  ime before closing: mInputShown=true
+  frame 04-login-filled.20261220-174619.png sha256=919d63162bc64a98a0be2d784489651fe72d5334cc2b8bff91ce75365bcf153e bytes=27811
+  login button at 160 602
+  focus after login:   mCurrentFocus=Window{1af3c72 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  LOGIN_NOT_CONFIRMED - the screen after the tap:
+        y=28   x=124  الشاطر لولي الأمر
+        y=116  x=108  تطبيق ولي الأمر
+        y=156  x=58   أهلًا بيك في الشاطر
+        y=237  x=0    سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+        y=343  x=242  كلمة السر
+        y=378  x=25   كلمة السر
+        y=437  x=20   اكتب رقم الموبايل أو الإيميل أو اسم المستخدم
+        y=458  x=20   الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+        y=521  x=173  نسيت كلمة السر؟
+        y=533  x=20   الإصدار ١.٠.١ (٢٨٨)
+        y=576  x=20   دخول
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-174619.png sha256=14cb626bb27989d9c5a658f325263887e5824a1e15f0171f5598339076558e49 bytes=28724
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-360x800.20261220-174619.png sha256=34d9962a5861207e4646da7d845f027cc83a5d87f8d49e52ebc5d4c0cafab061 bytes=35507
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-412x915.20261220-174619.png sha256=3890af4ee8a9e62c111fbf76863cf4b483a262a6ba006a13ad82284453b9c9ed bytes=39494
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 8
+VERDICT: MAP_PIN_MEASURED
