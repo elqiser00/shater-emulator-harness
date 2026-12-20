@@ -313,6 +313,8 @@ sed 's/^/    /' "$LOG/qa-probe.txt" >> "$NOTES"
 if [ "$QA_LINES" -gt 0 ]; then
   note "qa status codes seen: $(grep -oE 'status[=: ]+[0-9]{3}|HTTP/[0-9.]+ [0-9]{3}|code[=: ]+[0-9]{3}' "$LOG/qa-probe.txt" | tr '\n' ' ')"
   note "qa url lines: $(grep -oE 'https?://[^ ]*'"$QA_KEY"'[^ ]*' "$LOG/qa-probe.txt" | head -2 | tr '\n' ' ')"
+  note "qa body (first 200 chars): $(grep -oE '(body|resp|response|payload)[=: ]+.{0,200}' "$LOG/qa-probe.txt" | head -1)"
+  note "qa first 200 chars of the matching line: $(head -1 "$LOG/qa-probe.txt" | cut -c1-200)"
 fi
 note "=== first screen after the splash: what is written on it ==="
 FIRST=$(ls -t "$LOG"/ui-60-splash-25.xml 2>/dev/null | head -1 || true)
