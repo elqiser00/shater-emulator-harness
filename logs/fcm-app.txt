@@ -1,0 +1,7 @@
+12-20 11:50:17.033 I/FirebaseApp( 4689): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 11:50:17.039 I/FirebaseInitProvider( 4689): FirebaseApp initialization successful
+12-20 11:50:18.326 E/FirebaseMessaging( 4689): Topic sync or token retrieval failed on hard failure exceptions: java.util.concurrent.ExecutionException: java.io.IOException: AUTHENTICATION_FAILED. Won't retry the operation.
+12-20 11:51:36.183 I/ShPush  ( 4689): register start, asking FirebaseMessaging for a token
+12-20 11:51:41.632 I/ShPush  ( 4689): getToken ok, length=142
+12-20 11:51:41.633 I/ShPush  ( 4689): register start, asking FirebaseMessaging for a token
+12-20 11:51:41.634 I/ShPush  ( 4689): getToken ok, length=142
