@@ -142,6 +142,13 @@ for n in r.iter('node'):
         print("    %r bounds=%s h=%d clickable=%s complete_in_screen=%s overlaps_login=%s" % (
             t, b, b[3]-b[1], n.get('clickable'), full, ov))
 if not seen: print("    NOT_IN_TREE")
+print("  ALL TEXT NODES (y, height, bounds) - so nothing above or below the button is left unmeasured:")
+rows = []
+for n in r.iter('node'):
+    t = (n.get('text') or '').strip(); b = bb(n)
+    if t and b: rows.append((b[1], t, b, b[3]-b[1]))
+for y, t, b, h in sorted(rows)[:30]:
+    print("    y=%-4d h=%-4d %-46r %s" % (y, h, t[:46], b))
 PYG
 }
 
@@ -288,11 +295,13 @@ note "=== verdict lines per size ==="
 for sz in 320x640 360x800 412x915; do
   for st in 10-login-$sz 11-login-$sz-kbd; do
     H=$(grep -m1 'login h=' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
-    B=$(grep -m1 'login bounds=' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
+    B=$(grep -m1 'login *bounds=' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
     C=$(grep -m1 'login CLIPPED' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
     I=$(grep -m1 'login inside ScrollView' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
     S=$(grep -m1 'overlaps_login' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
-    note "  $st :: ${B:-login NOT_IN_TREE} :: ${H:-no height} :: ${C:-no clip} :: ${I:-?} :: ${S:-signup line NOT_IN_TREE}"
+    SH=$(grep -m1 'SIGNUP' "$LOG/geom-$st.txt" 2>/dev/null | sed 's/^ *//' || true)
+    note "  $st :: ${B:-login NOT_IN_TREE} :: ${H:-no height} :: ${C:-no clip} :: ${I:-?}"
+    note "    signup :: ${S:-line NOT_IN_TREE}"
   done
 done
 note "  frames recorded: $(wc -l < "$MAN") (all with run timestamp $RUNTS)"
