@@ -143,6 +143,7 @@ jobs:
           git init -q
           git config user.email "actions@users.noreply.github.com"
           git config user.name "screens-harness"
+          bash scripts/lib/mask.sh --tree out/logs || true   # SH_MASK: nothing captured reaches the commit unmasked
           git add -A
           git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
           BR="upgrade${LABEL:+-$LABEL}"
