@@ -1,0 +1,6 @@
+    y=56   x=48   Permissions the app needs
+    y=133  x=48   Location - to show the nearest teachers and set your pickup point
+    y=233  x=48   Notifications - so request updates reach you right away
+    y=337  x=48   Phone numbers: so we can fill in your number automatically from your SIM.
+    y=441  x=48   The app still works if you decline, but some features will be limited.
+    y=536  x=85   Continue

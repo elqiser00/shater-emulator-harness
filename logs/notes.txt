@@ -1,0 +1,184 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-284-ks09-signed.apk
+run timestamp: 20261220-160501
+=== install ===
+  ok: app installed
+  on device:     versionCode=284 minSdk=26 targetSdk=33     versionName=1.0.3
+  apk sha256: cd854e7567a5622930b18e69369d44ca13144afc05c219a58599f6bbde6048ea
+  granted ACCESS_FINE_LOCATION
+  granted ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== PHASE A: Arabic, geometry per size, before and after the keyboard ===
+  frame 01-start.20261220-160501.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  frame 02-step-1-العربية.20261220-160501.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-160501.png sha256=ff9912600d7b6b6ba0632257724b62a903a04907688f34528712f56c41c3bcf0 bytes=27363
+  login reached at step 3
+  focus:   mCurrentFocus=Window{540e1ee u0 com.shater.parent/com.shater.parent.LoginActivity}
+  original wm size: 320x640
+  --- 320x640 : untouched ---
+  frame 10-login-320x640.20261220-160501.png sha256=ff9912600d7b6b6ba0632257724b62a903a04907688f34528712f56c41c3bcf0 bytes=27363
+    screen bounds: (0, 0, 320, 640)
+    login bounds=(20, 576, 300, 628) h=52 bottom=628 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=628 vs screen height=640)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد' h=38 bounds=(20, 237, 300, 275) complete_in_screen=YES overlaps_login=NO
+      'نسيت كلمة السر؟' h=47 bounds=(173, 521, 300, 568) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (108, 116, 211, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (58, 156, 261, 195)
+      y=237  h=38   'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلبات' (20, 237, 300, 275)
+      y=289  h=24   'رقم الموبايل أو الإيميل أو اسم المستخدم'    (60, 289, 300, 313)
+      y=387  h=24   'كلمة السر'                                  (242, 387, 300, 411)
+      y=521  h=47   'نسيت كلمة السر؟'                            (173, 521, 300, 568)
+      y=576  h=52   'دخول'                                       (20, 576, 300, 628)
+  ime shown: mInputShown=true
+  --- 320x640 : keyboard up ---
+  frame 11-login-320x640-kbd.20261220-160501.png sha256=81c45d3b8dec49596c30bfa920e2a9d0f278d1777ecac3ec0329754b43143711 bytes=32113
+    screen bounds: (0, 0, 320, 640)
+    login bounds=(20, 343, 300, 395) h=52 bottom=395 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=395 vs screen height=640)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'نسيت كلمة السر؟' h=47 bounds=(173, 288, 300, 335) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (108, 116, 211, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (58, 156, 261, 195)
+      y=288  h=47   'نسيت كلمة السر؟'                            (173, 288, 300, 335)
+      y=343  h=52   'دخول'                                       (20, 343, 300, 395)
+  login in tree with keyboard: YES
+  --- 360x800 : untouched ---
+  frame 10-login-360x800.20261220-160501.png sha256=2f67c8f58df7ddfa4acb5199e1e56cb91a4ecd4dfa7d1b286c67bb5cfe2e2d0e bytes=34061
+    screen bounds: (0, 0, 360, 800)
+    login bounds=(20, 736, 340, 788) h=52 bottom=788 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=788 vs screen height=800)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد' h=9 bounds=(20, 215, 340, 224) complete_in_screen=YES overlaps_login=NO
+      'لسه معندكش حساب؟ سجّل دلوقتي' h=45 bounds=(20, 491, 340, 536) complete_in_screen=YES overlaps_login=NO
+      'نسيت كلمة السر؟' h=47 bounds=(213, 681, 340, 728) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (128, 116, 231, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (78, 156, 281, 195)
+      y=215  h=9    'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلبات' (20, 215, 340, 224)
+      y=238  h=24   'رقم الموبايل أو الإيميل أو اسم المستخدم'    (100, 238, 340, 262)
+      y=336  h=24   'كلمة السر'                                  (282, 336, 340, 360)
+      y=491  h=45   'لسه معندكش حساب؟ سجّل دلوقتي'               (20, 491, 340, 536)
+      y=559  h=25   'استخدم البصمة'                              (125, 559, 227, 584)
+      y=596  h=70   'الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك' (0, 596, 360, 666)
+      y=681  h=47   'نسيت كلمة السر؟'                            (213, 681, 340, 728)
+      y=736  h=52   'دخول'                                       (20, 736, 340, 788)
+  ime shown: mInputShown=true
+  --- 360x800 : keyboard up ---
+  frame 11-login-360x800-kbd.20261220-160501.png sha256=b930b63c86e38461542c81709d5996637273cdb99e9d18c2ec85c9d8720e5b1c bytes=36252
+    screen bounds: (0, 0, 360, 800)
+    login bounds=(20, 487, 340, 539) h=52 bottom=539 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=539 vs screen height=800)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'نسيت كلمة السر؟' h=47 bounds=(213, 432, 340, 479) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (128, 116, 231, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (78, 156, 281, 195)
+      y=266  h=24   'كلمة السر'                                  (282, 266, 340, 290)
+      y=432  h=47   'نسيت كلمة السر؟'                            (213, 432, 340, 479)
+      y=487  h=52   'دخول'                                       (20, 487, 340, 539)
+  login in tree with keyboard: YES
+  --- 412x915 : untouched ---
+  frame 10-login-412x915.20261220-160501.png sha256=f66ea24921e6e5a19a706c2ce026f22927cc97fc4c7741bc83f6070101bdd9ef bytes=38225
+    screen bounds: (0, 0, 412, 915)
+    login bounds=(20, 851, 392, 903) h=52 bottom=903 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=903 vs screen height=915)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد' h=38 bounds=(20, 237, 392, 275) complete_in_screen=YES overlaps_login=NO
+      'لسه معندكش حساب؟ سجّل دلوقتي' h=45 bounds=(20, 542, 392, 587) complete_in_screen=YES overlaps_login=NO
+      'نسيت كلمة السر؟' h=47 bounds=(265, 796, 392, 843) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (154, 116, 257, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (104, 156, 307, 195)
+      y=237  h=38   'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلبات' (20, 237, 392, 275)
+      y=289  h=24   'رقم الموبايل أو الإيميل أو اسم المستخدم'    (152, 289, 392, 313)
+      y=387  h=24   'كلمة السر'                                  (334, 387, 392, 411)
+      y=542  h=45   'لسه معندكش حساب؟ سجّل دلوقتي'               (20, 542, 392, 587)
+      y=610  h=25   'استخدم البصمة'                              (151, 610, 253, 635)
+      y=647  h=54   'الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك' (0, 647, 412, 701)
+      y=796  h=47   'نسيت كلمة السر؟'                            (265, 796, 392, 843)
+      y=851  h=52   'دخول'                                       (20, 851, 392, 903)
+  ime shown: mInputShown=true
+  --- 412x915 : keyboard up ---
+  frame 11-login-412x915-kbd.20261220-160501.png sha256=9e9f6914dbe58a921d0e962179b5c43084fb35e213c367cad7f4416fa20eb377 bytes=47008
+    screen bounds: (0, 0, 412, 915)
+    login bounds=(20, 569, 392, 621) h=52 bottom=621 inside_ScrollView=NO chain=FrameLayout < 
+    login CLIPPED: NO (bottom=621 vs screen height=915)
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد' h=38 bounds=(20, 237, 392, 275) complete_in_screen=YES overlaps_login=NO
+      'نسيت كلمة السر؟' h=47 bounds=(265, 514, 392, 561) complete_in_screen=YES overlaps_login=NO
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=116  h=28   'تطبيق ولي الأمر'                            (154, 116, 257, 144)
+      y=156  h=39   'أهلًا بيك في الشاطر'                        (104, 156, 307, 195)
+      y=237  h=38   'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلبات' (20, 237, 392, 275)
+      y=289  h=24   'رقم الموبايل أو الإيميل أو اسم المستخدم'    (152, 289, 392, 313)
+      y=387  h=24   'كلمة السر'                                  (334, 387, 392, 411)
+      y=514  h=47   'نسيت كلمة السر؟'                            (265, 514, 392, 561)
+      y=569  h=52   'دخول'                                       (20, 569, 392, 621)
+  login in tree with keyboard: YES
+  wm size restored: Physical size: 320x640
+=== PHASE B: English mode, same app ===
+  frame 20-lang-screen.20261220-160501.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  --- language choices on that screen (the names themselves must read correctly) ---
+    'العربية' h=48 bounds=(166, 399, 296, 447) clickable=true
+    'English' h=48 bounds=(24, 399, 154, 447) clickable=true
+  English label at 89 423
+  frame 21-after-english.20261220-160501.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'English' at 89 423
+  frame 02-step-1-English.20261220-160501.png sha256=814297e29fc3cbfd80524969fe6948febe7bb6ab2602a6d47e9f4c9c2eb277b3 bytes=36941
+  tap متابعة at 159 560
+  frame 02-step-2.20261220-160501.png sha256=0aab5bc2e058f4a2b33adb29f0828e7ce117bf86013069ad214240cfb5658e14 bytes=26290
+  NO_PATH_BUTTON at step 3
+  LOGIN_NOT_REACHED_EN
+  focus:   mCurrentFocus=Window{dd3b0d3 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  frame 22-login-en.20261220-160501.png sha256=0aab5bc2e058f4a2b33adb29f0828e7ce117bf86013069ad214240cfb5658e14 bytes=26290
+    screen bounds: (8, 12, 312, 628)
+    login NOT_IN_TREE
+    SECONDARY LINES (every sentence under or beside the button, measured):
+      none
+    VERSION / FOOTER LINES:
+      none
+    ALL TEXT NODES (y, height, bounds, text):
+      y=211  h=76   'Allow Shater for Teachers to access this dev' (48, 211, 272, 287)
+      y=312  h=56   'While using the app'                        (24, 312, 296, 368)
+      y=369  h=56   'Only this time'                             (24, 369, 296, 425)
+      y=426  h=56   'Deny'                                       (24, 426, 296, 482)
+=== PHASE C: sign in with the QA account (read-only walk, no booking) ===
+  phone field at NOT FOUND
+=== summary per size ===
+  10-login-320x640 :: login bounds=(20, 576, 300, 628) h=52 bottom=628 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(173, 521, 300, 568) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  11-login-320x640-kbd :: login bounds=(20, 343, 300, 395) h=52 bottom=395 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(173, 288, 300, 335) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  10-login-360x800 :: login bounds=(20, 736, 340, 788) h=52 bottom=788 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(213, 681, 340, 728) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  11-login-360x800-kbd :: login bounds=(20, 487, 340, 539) h=52 bottom=539 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(213, 432, 340, 479) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  10-login-412x915 :: login bounds=(20, 851, 392, 903) h=52 bottom=903 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(265, 796, 392, 843) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  11-login-412x915-kbd :: login bounds=(20, 569, 392, 621) h=52 bottom=621 inside_ScrollView=NO chain=FrameLayout < 
+    forgot :: 'نسيت كلمة السر؟' h=47 bounds=(265, 514, 392, 561) complete_in_screen=YES overlaps_login=NO
+    version :: none
+  frames recorded: 14 (run timestamp 20261220-160501)
+VERDICT: LOGIN_GEOMETRY_AND_ENGLISH_MEASURED

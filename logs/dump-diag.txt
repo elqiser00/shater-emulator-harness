@@ -1,0 +1,14 @@
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml

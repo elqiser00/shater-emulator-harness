@@ -1,0 +1,13 @@
+  screen bounds: (0, 0, 320, 640)
+  login NOT_IN_TREE
+  SECONDARY LINES (every sentence under or beside the button, measured):
+    none
+  VERSION / FOOTER LINES:
+    none
+  ALL TEXT NODES (y, height, bounds, text):
+    y=56   h=63   'Permissions the app needs'                  (48, 56, 272, 119)
+    y=133  h=90   'Location - to show the nearest teachers and ' (48, 133, 272, 223)
+    y=233  h=90   'Notifications - so request updates reach you' (48, 233, 272, 323)
+    y=337  h=90   'Phone numbers: so we can fill in your number' (48, 337, 272, 427)
+    y=441  h=79   'The app still works if you decline, but some' (48, 441, 272, 520)
+    y=536  h=48   'Continue'                                   (85, 536, 234, 584)

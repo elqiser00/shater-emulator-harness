@@ -1,0 +1,11 @@
+  screen bounds: (8, 12, 312, 628)
+  login NOT_IN_TREE
+  SECONDARY LINES (every sentence under or beside the button, measured):
+    none
+  VERSION / FOOTER LINES:
+    none
+  ALL TEXT NODES (y, height, bounds, text):
+    y=211  h=76   'Allow Shater for Teachers to access this dev' (48, 211, 272, 287)
+    y=312  h=56   'While using the app'                        (24, 312, 296, 368)
+    y=369  h=56   'Only this time'                             (24, 369, 296, 425)
+    y=426  h=56   'Deny'                                       (24, 426, 296, 482)

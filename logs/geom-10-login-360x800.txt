@@ -1,0 +1,20 @@
+  screen bounds: (0, 0, 360, 800)
+  login bounds=(20, 736, 340, 788) h=52 bottom=788 inside_ScrollView=NO chain=FrameLayout < 
+  login CLIPPED: NO (bottom=788 vs screen height=800)
+  SECONDARY LINES (every sentence under or beside the button, measured):
+    'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد' h=9 bounds=(20, 215, 340, 224) complete_in_screen=YES overlaps_login=NO
+    'لسه معندكش حساب؟ سجّل دلوقتي' h=45 bounds=(20, 491, 340, 536) complete_in_screen=YES overlaps_login=NO
+    'نسيت كلمة السر؟' h=47 bounds=(213, 681, 340, 728) complete_in_screen=YES overlaps_login=NO
+  VERSION / FOOTER LINES:
+    none
+  ALL TEXT NODES (y, height, bounds, text):
+    y=116  h=28   'تطبيق ولي الأمر'                            (128, 116, 231, 144)
+    y=156  h=39   'أهلًا بيك في الشاطر'                        (78, 156, 281, 195)
+    y=215  h=9    'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلبات' (20, 215, 340, 224)
+    y=238  h=24   'رقم الموبايل أو الإيميل أو اسم المستخدم'    (100, 238, 340, 262)
+    y=336  h=24   'كلمة السر'                                  (282, 336, 340, 360)
+    y=491  h=45   'لسه معندكش حساب؟ سجّل دلوقتي'               (20, 491, 340, 536)
+    y=559  h=25   'استخدم البصمة'                              (125, 559, 227, 584)
+    y=596  h=70   'الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك' (0, 596, 360, 666)
+    y=681  h=47   'نسيت كلمة السر؟'                            (213, 681, 340, 728)
+    y=736  h=52   'دخول'                                       (20, 736, 340, 788)

@@ -1,0 +1,4 @@
+    y=211  x=48   Allow Shater for Teachers to access this device’s location?
+    y=312  x=24   While using the app
+    y=369  x=24   Only this time
+    y=426  x=24   Deny

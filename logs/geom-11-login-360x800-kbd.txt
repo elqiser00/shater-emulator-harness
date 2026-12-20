@@ -1,0 +1,13 @@
+  screen bounds: (0, 0, 360, 800)
+  login bounds=(20, 487, 340, 539) h=52 bottom=539 inside_ScrollView=NO chain=FrameLayout < 
+  login CLIPPED: NO (bottom=539 vs screen height=800)
+  SECONDARY LINES (every sentence under or beside the button, measured):
+    'نسيت كلمة السر؟' h=47 bounds=(213, 432, 340, 479) complete_in_screen=YES overlaps_login=NO
+  VERSION / FOOTER LINES:
+    none
+  ALL TEXT NODES (y, height, bounds, text):
+    y=116  h=28   'تطبيق ولي الأمر'                            (128, 116, 231, 144)
+    y=156  h=39   'أهلًا بيك في الشاطر'                        (78, 156, 281, 195)
+    y=266  h=24   'كلمة السر'                                  (282, 266, 340, 290)
+    y=432  h=47   'نسيت كلمة السر؟'                            (213, 432, 340, 479)
+    y=487  h=52   'دخول'                                       (20, 487, 340, 539)
