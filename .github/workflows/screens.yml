@@ -93,6 +93,7 @@ jobs:
           QA_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
           QA_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
           QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+          SIKKA_CODE: ${{ secrets.SIKKA_ACTIVATION_CODE }}
         with:
           api-level: ${{ github.event.inputs.api_level }}
           target: google_apis
