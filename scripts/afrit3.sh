@@ -13,6 +13,10 @@
 set -uo pipefail
 APK="${1:-out/app.apk}"
 LOG=out/logs
+
+# SH_MASK: one shared masker for every capture; installed here so no call site can forget it.
+source "$(dirname "$0")/lib/mask.sh"
+sh_mask_install
 mkdir -p "$LOG"
 NOTES="$LOG/notes.txt"
 : > "$NOTES"
