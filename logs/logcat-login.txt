@@ -1,0 +1,40 @@
+12-20 11:21:12.603 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.633 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.634 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.677 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/10/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.679 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.727 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.727 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.764 V/Mbgl-HttpRequest( 4839): [HTTP] Request was successful (code = 200).
+12-20 11:21:12.767 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.795 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.795 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.796 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.796 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.838 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.838 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.847 I/chatty  ( 4839): uid=10167(com.shater.teacher) FinalizerDaemon identical 1 line
+12-20 11:21:12.854 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.854 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3124.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.855 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.855 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.920 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.922 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.929 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.929 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.929 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.929 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.944 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.944 W/Mbgl-HttpRequest( 4839): Request failed due to a permanent error: Canceled 
+12-20 11:21:12.961 V/Mbgl-HttpRequest( 4839): [HTTP] Request was successful (code = 200).
+12-20 11:21:12.965 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:12.965 V/Mbgl-HttpRequest( 4839): [HTTP] Request was successful (code = 200).
+12-20 11:21:12.966 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:13.076 V/Mbgl-HttpRequest( 4839): [HTTP] Request was successful (code = 200).
+12-20 11:21:13.077 D/Mbgl-HttpRequest( 4839): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 11:21:16.047 W/ShHttp  ( 4839): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 11:21:16.273 W/ShHttp  ( 4839): route=teacher/earnings code=200 body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+12-20 11:21:16.612 W/ShHttp  ( 4839): route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+12-20 11:21:18.912 W/ShHttp  ( 4839): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 11:21:25.979 W/OpaSSRequestSender( 1769): Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+12-20 11:21:29.006 W/ShHttp  ( 4839): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
