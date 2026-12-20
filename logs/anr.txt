@@ -1,0 +1,1 @@
+12-20 13:29:24.492  1637  1637 E UsbPortManager: connectToProxy: usb hal service not responding

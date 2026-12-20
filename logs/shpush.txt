@@ -1,0 +1,6 @@
+--------- beginning of main
+--------- beginning of system
+12-20 13:29:52.836  4418  4418 I ShPush  : guard: session absent
+12-20 13:29:52.836  4418  4418 I ShPush  : no session yet, token not requested
+12-20 13:29:54.255  4418  4513 I ShPush  : guard: session absent
+12-20 13:29:54.255  4418  4513 I ShPush  : no session yet, token not requested

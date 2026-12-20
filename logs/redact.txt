@@ -1,0 +1,16 @@
+ocr-clean out/01-startup-5s.png
+ocr-clean out/01-startup-10s.png
+ocr-clean out/01-startup-15s.png
+ocr-clean out/01-launch.png
+ocr-clean out/02-step-1-العربية.png
+ocr-clean out/02-perm-2.png
+ocr-clean out/04a-phone-typed.png
+ocr-clean out/04b-kbd-open.png
+ocr-clean out/04-login-filled.png
+ocr-clean out/05-after-login.png
+ocr-clean out/06-home.png
+ocr-clean out/07-home-15s.png
+ocr-clean out/90-drawer.png
+ocr-clean out/91-referral.png
+ocr-clean out/92-referral-copied.png
+ocr-clean out/93-referral-share.png

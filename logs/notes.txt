@@ -1,0 +1,180 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/dl/shater-parent-279-signed.apk
+phone: 01000000901 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+pre-install uninstall of com.shater.parent and com.shater.teacher done
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{923f230 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +10s focus:   mCurrentFocus=Window{923f230 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +15s focus:   mCurrentFocus=Window{923f230 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  ANR/FATAL lines: 1
+    12-20 13:29:24.492  1637  1637 E UsbPortManager: connectToProxy: usb hal service not responding
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 6
+  --------- beginning of main
+  --------- beginning of system
+  12-20 13:29:52.836  4418  4418 I ShPush  : guard: session absent
+  12-20 13:29:52.836  4418  4418 I ShPush  : no session yet, token not requested
+  12-20 13:29:54.255  4418  4513 I ShPush  : guard: session absent
+  12-20 13:29:54.255  4418  4513 I ShPush  : no session yet, token not requested
+=== app files dir: last crash dump ===
+  total 72
+  -rw------- 1 u0_a77 u0_a77   576 2026-12-20 13:29 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a77 u0_a77     0 2026-12-20 13:29 generatefid.lock
+  -rw------- 1 u0_a77 u0_a77 65536 2026-12-20 13:29 mbgl-offline.db
+  -rw------- 1 u0_a77 u0_a77     8 2026-12-20 13:29 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.parent/files
+focus:   mCurrentFocus=Window{923f230 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+tap 'العربية' at 231 423
+tap متابعة (permissions explainer, id/go) at 159 513
+login screen reached at step 3
+=== login ===
+pid before typing: 4418
+phone field at 160 346; login button (pre-fill) at 160 620
+tap the password field via its label at 271 401
+password nodes in tree: 1 | focused nodes: 1
+  focused: android.widget.EditText com.shater.parent:id/phone false
+password row anchor: eye at 47 446 -> tapping 120 446
+ime shown (password focused): mInputShown=true
+ime target:   mInputMethodTarget=Window{64d806d u0 com.shater.parent/com.shater.parent.LoginActivity}
+filled screen captured before submit (values masked in the dump)
+tap login at 160 441
+focus after login:   mCurrentFocus=Window{6f0974b u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== rotate the QA password: one-shot -> ours (the API is app-only, so this happens in the app) ===
+ QA_NEW_PASSWORD_EMPTY: rotation skipped
+=== home: wait for the token request ===
+ focus:   mCurrentFocus=Window{6f0974b u0 com.shater.parent/com.shater.parent.HomeActivity}
+ app pid: 4418
+ focus:   mCurrentFocus=Window{6f0974b u0 com.shater.parent/com.shater.parent.HomeActivity}
+--- our pid only: firebase installations / instance id / messaging ---
+  app logcat lines: 273
+  firebase/token lines from our pid: 4
+  12-20 13:29:52.732 I/FirebaseApp( 4418): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+  12-20 13:29:52.749 I/FirebaseInitProvider( 4418): FirebaseApp initialization successful
+  12-20 13:31:21.882 I/ShPush  ( 4418): register start, asking FirebaseMessaging for a token
+  12-20 13:31:21.883 I/ShPush  ( 4418): getToken ok, length=142
+--- TLS / pinning errors from our pid ---
+  ssl/network-error lines: 0
+  SSL_ERRORS=ABSENT (no pinning/handshake/cert line from our pid)
+--- our pid only: ShHttp / ShWait routes (no bodies) ---
+  12-20 13:31:20.442 I/ShWait  ( 4418): attempt gen=1 screen=LoginActivity
+  12-20 13:31:21.886 I/ShWait  ( 4418): result gen=1 status=200 retryAfter=0 ok
+  12-20 13:31:23.069 I/ShHttp  ( 4418): route=teachers&available=1&lat=39.237255&lon=-123.15003166666665 status=200 bytes=1184 rows=2
+  12-20 13:31:32.489 I/ShHttp  ( 4418): route=teachers&available=1&lat=39.237255&lon=-123.15003166666665 status=200 bytes=1184 rows=2
+  12-20 13:31:42.749 I/ShHttp  ( 4418): route=teachers&available=1&lat=39.237255&lon=-123.15003166666665 status=200 bytes=1184 rows=2
+  12-20 13:31:52.514 I/ShHttp  ( 4418): route=teachers&available=1&lat=39.237255&lon=-123.15003166666665 status=200 bytes=1184 rows=2
+--- did OUR app call a device/register route? ---
+  matching routes: 0
+--- firebase install id / persisted installation for our package ---
+  -rw------- 1 u0_a77 u0_a77    576 2026-12-20 13:29 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a77 u0_a77      0 2026-12-20 13:29 generatefid.lock
+--- ShPush tag (after login: the full chain) ---
+  ShPush payload lines: 13
+  --------- beginning of main
+  --------- beginning of system
+  12-20 13:29:52.836  4418  4418 I ShPush  : guard: session absent
+  12-20 13:29:52.836  4418  4418 I ShPush  : no session yet, token not requested
+  12-20 13:29:54.255  4418  4513 I ShPush  : guard: session absent
+  12-20 13:29:54.255  4418  4513 I ShPush  : no session yet, token not requested
+  12-20 13:31:21.882  4418  5571 I ShPush  : guard: session present, length=64
+  12-20 13:31:21.882  4418  5571 I ShPush  : register start, asking FirebaseMessaging for a token
+  12-20 13:31:21.883  4418  4418 I ShPush  : getToken ok, length=142
+  12-20 13:31:21.883  4418  4418 I ShPush  : listener: past the length check, creating the worker
+  12-20 13:31:21.883  4418  4418 I ShPush  : worker started
+  12-20 13:31:21.883  4418  5572 I ShPush  : worker running
+  12-20 13:31:21.883  4418  5572 I ShPush  : worker: looking up the base url
+  12-20 13:31:21.883  4418  5572 I ShPush  : device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+  12-20 13:31:22.416  4418  5572 I ShPush  : device/register result: status=200
+=== referral screen read: drawer -> invite -> copy -> share ===
+--- open the drawer ---
+  drawer control: 285 34
+--- drawer labels ---
+    drawer: QA ولي أمر (اختبار)
+    drawer: 01000000901
+    drawer: موبايل متأكد منه
+    drawer: ادعو صاحبك
+    drawer: ابعت كود الدعوة لأصحابك، ولكل صاحب يسجل بالكود مكافأة.
+    drawer: اعرف المزايا
+    drawer: ٠
+    drawer: عدد الحجوزات
+    drawer: ١٠
+    drawer: عدد الطلبات
+    drawer: الرئيسية
+    drawer: الحجوزات
+    drawer: أولادي
+    drawer: طلباتي
+--- open the invite/referral entry ---
+  invite entry: اعرف المزايا at 233 330
+  focus:   mCurrentFocus=Window{a1e2fa9 u0 com.shater.parent/com.shater.parent.ReferralActivity}
+  drawer side: RIGHT panel_x=88..320
+  menu button side: bounds="[263,12][308,57]"
+--- referral screen labels, character for character ---
+--- clipboard before copy ---
+--- press copy ---
+  copy control: نسخ الكود at 245 98
+--- clipboard AFTER copy (exact) ---
+  clipboard has http: 0
+0
+  clipboard has elqiser: 0
+0
+--- press share ---
+  share control: not found
+  share focus:   mCurrentFocus=Window{a1e2fa9 u0 com.shater.parent/com.shater.parent.ReferralActivity}
+--- share sheet labels (the text that will be sent) ---
+    share: نسخ الكود
+    share: LHP٧E٦GY
+    share: ٠
+    share: سجّلوا بالكود
+    share: ٠
+    share: أول حصة خلصت
+    share: ١
+    share: ابعت الكود لصاحبك
+    share: ٢
+    share: يكتبه في خانة كود الدعوة وقت التسجيل
+    share: ٣
+    share: لما يخلص أول حصة، يتحط لك ٢٠ جنيه رصيد
+    share: ابعت لصاحبك
+    share: شروط الخصم
+    share: الكود بيشتغل مرة واحدة لكل صاحب
+    share: الرصيد بيتحط بعد أول حصة مكتملة لصاحبك
+    share: الرصيد بيتخصم من حجزك الجاي
+    share: بتوصلك رسالة أول ما صاحبك يسجل بالكود، وتقدر تتابع حالته من القائمة اللي فوق.
+    share: كود الدعوة
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.parent/.SplashActivity}
+    intent:           Intent { flg=0x20000 cmp=com.shater.parent/.ReferralActivity }
+    intent:           Intent { flg=0x10000000 cmp=com.shater.parent/.HomeActivity }
+    intent:           Intent { cmp=com.shater.parent/.HomeActivity (has extras) }
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+    intent:           Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+  share text has http: 0
+0
+REFERRAL_READ done entry=اعرف المزايا at 233 330 copy=نسخ الكود at 245 98 share=none
+state: screens=16
+FIREBASE_INSTALL_FILE=PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json (an FID is not a messaging token)
+FCM_PID_EVIDENCE=PRESENT (firebase lines above are from pid 4418 only)
+DEVICE_REGISTER_HTTP=NOT_SEEN (no device/register route from our pid)
+VERDICT: FCM_DONE pkg=com.shater.parent
+=== MEASUREMENTS from the dumps (numbers, not impressions) ===
+  card.meta: NOT FOUND
+  card.subjects: id=com.shater.parent:id/subjects bounds=(112, 446, 296, 458) w=184 h=12 text=رياضيات
+  search.edit: id=com.shater.parent:id/search bounds=(66, 12, 247, 57) w=181 h=45 text=دوّر على مدرّس أو مادة
+  search.filterBtn: id=com.shater.parent:id/shFilterBtn bounds=(20, 12, 65, 57) w=45 h=45 text=
+  logo.passwordFocused: id=- bounds=(124, 52, 196, 128) w=72 h=76 text=
+  logo.unfocused: id=- bounds=(124, 28, 196, 104) w=72 h=76 text=
+  headline.passwordFocused: id=- bounds=(58, 180, 261, 219) w=203 h=39 text=أهلًا بيك في الشاطر
+  headline.unfocused: id=- bounds=(58, 156, 261, 195) w=203 h=39 text=أهلًا بيك في الشاطر
+  logo.kbdOpen: id=- bounds=(124, 52, 196, 128) w=72 h=76 text=
+  headline.kbdOpen: id=- bounds=(58, 180, 261, 219) w=203 h=39 text=أهلًا بيك في الشاطر
+  loginBtn.kbdOpen: NOT FOUND
