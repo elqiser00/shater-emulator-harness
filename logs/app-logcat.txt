@@ -1,0 +1,345 @@
+--------- beginning of main
+12-20 13:36:37.986 W/.shater.teache( 4775): Unexpected CPU variant for X86 using defaults: x86
+12-20 13:36:38.087 D/NetworkSecurityConfig( 4775): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 13:36:38.093 D/NetworkSecurityConfig( 4775): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 13:36:38.098 I/FirebaseApp( 4775): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 13:36:38.101 I/FirebaseInitProvider( 4775): FirebaseApp initialization successful
+12-20 13:36:38.113 W/.shater.teache( 4775): Class j.b failed lock verification and will run slower.
+12-20 13:36:38.113 W/.shater.teache( 4775): Common causes for lock verification issues are non-optimized dex code
+12-20 13:36:38.113 W/.shater.teache( 4775): and incorrect proguard optimizations.
+12-20 13:36:38.114 W/.shater.teache( 4775): Class n.d failed lock verification and will run slower.
+12-20 13:36:38.117 W/.shater.teache( 4775): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-20 13:36:38.117 W/.shater.teache( 4775): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-20 13:36:38.117 W/.shater.teache( 4775): Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-20 13:36:38.117 W/.shater.teache( 4775): Class e6.a failed lock verification and will run slower.
+12-20 13:36:38.204 I/TetheringManager( 4775): registerTetheringEventCallback:com.shater.teacher
+12-20 13:36:38.222 I/ShPush  ( 4775): guard: session absent
+12-20 13:36:38.236 I/ShPush  ( 4775): no session yet, token not requested
+12-20 13:36:38.261 W/.shater.teache( 4775): Class n.h failed lock verification and will run slower.
+12-20 13:36:38.280 W/.shater.teache( 4775): Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-20 13:36:38.281 W/.shater.teache( 4775): Class androidx.appcompat.widget.v0 failed lock verification and will run slower.
+12-20 13:36:38.282 D/AppCompatDelegate( 4775): Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 13:36:38.284 D/libEGL  ( 4775): loaded /vendor/lib/egl/libEGL_emulation.so
+12-20 13:36:38.285 D/libEGL  ( 4775): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-20 13:36:38.286 D/libEGL  ( 4775): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-20 13:36:38.346 I/ShEdge  ( 4775): ShEdge: apply on SplashActivity
+12-20 13:36:38.368 I/ShEdge  ( 4775): ShEdge: apply on LanguageActivity
+12-20 13:36:38.441 D/HostConnection( 4775): HostConnection::get() New Host Connection established 0xeb927c30, tid 4837
+12-20 13:36:38.445 D/HostConnection( 4775): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 13:36:38.447 D/EGL_emulation( 4775): eglCreateContext: 0xeb927220: maj 3 min 0 rcv 3
+12-20 13:36:38.447 D/EGL_emulation( 4775): eglMakeCurrent: 0xeb927220: ver 3 0 (tinfo 0xebc7a830) (first time)
+12-20 13:36:38.462 I/Gralloc4( 4775): mapper 4.x is not supported
+12-20 13:36:38.462 D/HostConnection( 4775): createUnique: call
+12-20 13:36:38.463 D/HostConnection( 4775): HostConnection::get() New Host Connection established 0xeb926ff0, tid 4837
+12-20 13:36:38.479 D/HostConnection( 4775): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 13:36:39.099 I/Choreographer( 4775): Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-20 13:36:39.112 W/.shater.teache( 4775): Class androidx.emoji2.text.g failed lock verification and will run slower.
+12-20 13:36:39.536 W/ShHttp  ( 4775): route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+12-20 13:36:40.055 I/ShEdge  ( 4775): ShEdge: apply on LanguageActivity
+12-20 13:36:40.347 I/ShPush  ( 4775): guard: session absent
+12-20 13:36:40.347 I/ShPush  ( 4775): no session yet, token not requested
+12-20 13:36:44.247 D/ProfileInstaller( 4775): Installing profile for com.shater.teacher
+12-20 13:37:18.935 E/.shater.teache( 4775): failed to connect to jdwp control socket: Connection refused
+12-20 13:37:28.367 W/.shater.teache( 4775): Checksum mismatch for dex base.apk
+12-20 13:37:28.367 W/.shater.teache( 4775): Could not add methods to the existing profiler. Clearing the profile data.
+12-20 13:37:28.592 I/ShEdge  ( 4775): ShEdge: apply on PermissionsActivity
+12-20 13:37:28.618 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:37:29.049 W/ShHttp  ( 4775): route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+12-20 13:37:29.346 I/ShEdge  ( 4775): ShEdge: apply on PermissionsActivity
+12-20 13:37:29.351 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:37:46.321 I/ShEdge  ( 4775): ShEdge: apply on SplashActivity
+12-20 13:37:46.536 I/ShEdge  ( 4775): ShEdge: applied padBottom=0 ime=0 bars=0
+12-20 13:37:46.568 I/ShEdge  ( 4775): ShEdge: applied padBottom=0 ime=0 bars=0
+12-20 13:37:47.458 V/MediaPlayer( 4775): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-20 13:37:47.458 V/MediaPlayer( 4775): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-20 13:37:47.461 W/MediaPlayer( 4775): mediaplayer went away with unhandled events
+12-20 13:37:47.503 W/ShHttp  ( 4775): route=app-version&app=teacher code=200 body={"ok":true,"version_code":108,"version_name":"1.0.1","min_version_code":0,"apk_url":"https:\/\/elqiser.alwaysdata.net\/dl\/shater-teacher-latest.apk","message":""}
+12-20 13:37:47.960 W/ShHttp  ( 4775): route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+12-20 13:37:48.380 I/ShEdge  ( 4775): ShEdge: apply on LoginActivity
+12-20 13:37:48.406 I/ShKeyboard( 4775): attach: activity=LoginActivity root=DecorView
+12-20 13:37:48.696 I/ShKeyboard( 4775): attach: scroll=ScrollView
+12-20 13:37:54.713 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-247 before=0
+12-20 13:37:54.722 I/AssistStructure( 4775): Flattened final assist data: 3492 bytes, containing 1 windows, 20 views
+12-20 13:37:54.975 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 13:37:54.978 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-247 before=0
+12-20 13:37:54.993 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 13:37:55.155 I/ShEdge  ( 4775): ShEdge: applied padBottom=233 ime=233 bars=0
+12-20 13:37:55.156 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 13:37:55.162 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-14 before=0
+12-20 13:37:55.162 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-14 before=0
+12-20 13:37:58.539 I/ShEdge  ( 4775): ShEdge: applied padBottom=0 ime=0 bars=0
+12-20 13:37:58.545 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 13:37:58.547 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-247 before=0
+12-20 13:37:58.547 I/ShKeyboard( 4775): scroll: field=l bottom=377 margin=16 delta=-247 before=0
+12-20 13:37:58.568 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 13:38:06.508 I/ShKeyboard( 4775): scroll: field=l bottom=474 margin=16 delta=-150 before=0
+12-20 13:38:06.539 I/ShEdge  ( 4775): ShEdge: applied padBottom=233 ime=233 bars=0
+12-20 13:38:06.542 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 13:38:06.543 I/ShKeyboard( 4775): scroll: field=l bottom=474 margin=16 delta=83 before=0
+12-20 13:38:06.543 I/ShKeyboard( 4775): scroll: field=l bottom=474 margin=16 delta=83 before=83
+12-20 13:38:06.559 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=407 ime=233 last=233
+12-20 13:38:09.872 I/.shater.teache( 4775): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 13:38:15.689 I/ShEdge  ( 4775): ShEdge: applied padBottom=0 ime=0 bars=0
+12-20 13:38:15.695 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 13:38:15.696 I/ShKeyboard( 4775): scroll: field=l bottom=474 margin=16 delta=-150 before=69
+12-20 13:38:15.702 I/ShKeyboard( 4775): scroll: field=l bottom=474 margin=16 delta=-150 before=69
+12-20 13:38:15.709 I/ShKeyboard( 4775): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 13:38:22.599 W/ShHttp  ( 4775): route=login code=200 body={"ok":true,"user":{"id":5860794,"role":"teacher","name":"QA مدرس (اختبار)","phone":"***","email":"***","email_verified":1,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+12-20 13:38:22.625 I/ShPush  ( 4775): guard: session present, length=64
+12-20 13:38:22.625 I/ShPush  ( 4775): register start, asking FirebaseMessaging for a token
+12-20 13:38:22.626 I/ShPush  ( 4775): getToken ok, length=142
+12-20 13:38:22.626 I/ShPush  ( 4775): listener: past the length check, creating the worker
+12-20 13:38:22.626 I/ShPush  ( 4775): worker started
+12-20 13:38:22.626 I/ShPush  ( 4775): worker running
+12-20 13:38:22.626 I/ShPush  ( 4775): worker: looking up the base url
+12-20 13:38:22.626 I/ShPush  ( 4775): device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-20 13:38:22.638 I/ShEdge  ( 4775): ShEdge: apply on HomeActivity
+12-20 13:38:22.643 W/.shater.teache( 4775): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-20 13:38:22.672 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:38:22.673 I/chatty  ( 4775): uid=10167(com.shater.teacher) identical 4 lines
+12-20 13:38:22.673 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:38:22.681 V/Mbgl-ConnectivityReceiver( 4775): connected - true
+12-20 13:38:22.700 I/Mbgl-EGLConfigChooser( 4775): In emulator: false
+12-20 13:38:22.700 D/HostConnection( 4775): HostConnection::get() New Host Connection established 0xeb93e4b0, tid 6516
+12-20 13:38:22.708 D/HostConnection( 4775): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 13:38:22.709 D/EGL_emulation( 4775): eglCreateContext: 0xeb93e600: maj 3 min 0 rcv 3
+12-20 13:38:22.904 D/EGL_emulation( 4775): eglMakeCurrent: 0xeb93e600: ver 3 0 (tinfo 0xba431690) (first time)
+12-20 13:38:23.193 W/ShHttp  ( 4775): route=device/register code=200 body={"ok":true}
+12-20 13:38:23.193 I/ShPush  ( 4775): device/register result: status=200
+12-20 13:38:23.207 I/Mbgl    ( 4775): {RenderThread 47}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-20 13:38:23.225 D/AutofillManager( 4775): onActivityFinishing(): calling cancelLocked()
+12-20 13:38:23.417 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.418 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/styles/positron). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.437 D/CompatibilityChangeReporter( 4775): Compat change id reported: ١٤٧٧٩٨٩١٩; UID ١٠١٦٧; state: ENABLED
+12-20 13:38:23.445 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.448 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.480 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.535 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.536 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.538 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.594 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.598 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.611 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/4/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.612 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.617 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:23.632 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/2/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.632 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/2/2.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.634 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.634 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.648 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.648 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.648 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.648 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.834 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.848 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.866 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.869 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: stream was reset: CANCEL 
+12-20 13:38:23.869 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.871 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:23.879 W/ShHttp  ( 4775): route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+12-20 13:38:23.905 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/0/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.937 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.937 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.937 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.938 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.938 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.977 W/ShHttp  ( 4775): route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+12-20 13:38:23.992 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.992 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.992 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:23.993 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.994 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:23.997 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.044 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.044 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.044 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.044 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.044 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.044 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.045 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.046 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.046 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.048 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.097 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.097 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.097 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3124.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.097 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.098 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.101 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.176 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.176 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.183 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.183 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.183 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.184 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.198 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.198 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.200 W/ShHttp  ( 4775): route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+12-20 13:38:24.312 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.312 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.312 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.313 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.664 W/ShHttp  ( 4775): route=me code=200 body={"ok":true,"me":{"id":5860794,"name":"QA مدرس (اختبار)","phone":"***","role":"teacher","email":"***","email_verified":true,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"completion_ter
+12-20 13:38:24.670 W/ShHttp  ( 4775): route=teacher/earnings code=200 body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+12-20 13:38:24.744 E/EGL_emulation( 4775): tid 6516: eglMakeCurrent(1779): error 0x3009 (EGL_BAD_MATCH)
+12-20 13:38:24.744 E/libEGL  ( 4775): eglMakeCurrentImpl:1100 error 3009 (EGL_BAD_MATCH)
+12-20 13:38:24.752 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.752 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.752 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.753 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.754 E/Surface ( 4775): getSlotFromBufferLocked: unknown buffer: 0x0
+12-20 13:38:24.764 I/ShEdge  ( 4775): ShEdge: apply on HomeActivity
+12-20 13:38:24.784 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:38:24.785 I/chatty  ( 4775): uid=10167(com.shater.teacher) identical 4 lines
+12-20 13:38:24.785 I/MaterialCardView( 4775): Setting a custom background is not supported.
+12-20 13:38:24.800 I/Mbgl-EGLConfigChooser( 4775): In emulator: false
+12-20 13:38:24.801 D/HostConnection( 4775): HostConnection::get() New Host Connection established 0xb774dbb0, tid 6553
+12-20 13:38:24.803 D/HostConnection( 4775): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 13:38:24.804 D/EGL_emulation( 4775): eglCreateContext: 0xb774d3d0: maj 3 min 0 rcv 3
+12-20 13:38:24.816 D/EGL_emulation( 4775): eglMakeCurrent: 0xb774d3d0: ver 3 0 (tinfo 0xb6cf7e10) (first time)
+12-20 13:38:24.817 V/Mbgl-ConnectivityReceiver( 4775): connected - true
+12-20 13:38:24.931 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:24.979 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/18/13.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.979 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/298/208.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.979 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/298/209.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.980 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.980 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.983 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.995 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.995 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.995 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/105.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:24.995 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.996 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:24.997 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.015 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/4/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.015 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/74/52.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.015 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.015 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.030 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/2/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.030 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/37/26.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.030 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.032 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.047 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.047 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/18/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.047 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/18/13.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.048 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.048 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.048 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.066 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.066 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/9/7.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.066 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.067 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.085 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/4/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.086 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.338 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.338 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/0/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.340 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.343 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.343 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.343 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.343 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.344 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.344 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.344 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.365 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.366 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.366 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.366 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.366 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.366 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.366 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.366 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.367 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.367 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.381 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/389.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.381 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/391.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.381 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/162/389.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.381 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/162/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.381 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/162/391.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.381 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.381 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.382 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.382 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.385 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.413 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/10/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.414 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.415 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.415 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.485 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.485 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.485 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.487 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.487 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.487 W/ShHttp  ( 4775): route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+12-20 13:38:25.487 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.502 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.504 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.504 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.504 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.504 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/647/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.504 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.504 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.504 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.505 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.507 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.522 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:25.553 W/ShHttp  ( 4775): route=teacher/earnings code=200 body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+12-20 13:38:25.583 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.583 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.583 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3124.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.583 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.587 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.587 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.646 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.647 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.652 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.652 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.653 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.654 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.763 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.764 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:25.764 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:25.764 W/Mbgl-HttpRequest( 4775): Request failed due to a permanent error: Canceled 
+12-20 13:38:26.017 W/ShHttp  ( 4775): route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+12-20 13:38:26.096 W/System  ( 4775): A resource failed to call dispose. 
+12-20 13:38:26.096 W/System  ( 4775): A resource failed to call release. 
+12-20 13:38:26.097 I/chatty  ( 4775): uid=10167(com.shater.teacher) FinalizerDaemon identical 3 lines
+12-20 13:38:26.099 W/System  ( 4775): A resource failed to call release. 
+12-20 13:38:26.122 W/System  ( 4775): A resource failed to call dispose. 
+12-20 13:38:26.125 W/System  ( 4775): A resource failed to call release. 
+12-20 13:38:26.125 I/chatty  ( 4775): uid=10167(com.shater.teacher) FinalizerDaemon identical 1 line
+12-20 13:38:26.125 W/System  ( 4775): A resource failed to call release. 
+12-20 13:38:26.588 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+12-20 13:38:26.596 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:27.557 W/ShHttp  ( 4775): route=teacher/earnings code=200 body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+12-20 13:38:27.793 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:27.794 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:27.796 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:27.797 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:27.960 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:27.967 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:27.968 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:27.974 V/Mbgl-HttpRequest( 4775): [HTTP] Request was successful (code = 200).
+12-20 13:38:27.981 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:27.984 D/Mbgl-HttpRequest( 4775): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 13:38:28.581 W/ShHttp  ( 4775): route=teacher/earnings code=200 body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+12-20 13:38:28.582 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+12-20 13:38:28.585 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+12-20 13:38:29.116 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+12-20 13:38:35.478 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:45.440 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:38:55.459 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:05.492 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:15.365 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:25.512 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:35.543 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:45.554 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:39:55.593 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:40:05.607 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:40:15.631 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 13:40:25.636 W/ShHttp  ( 4775): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}

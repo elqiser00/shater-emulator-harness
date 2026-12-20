@@ -1,0 +1,202 @@
+package: com.shater.teacher
+source apk url: https://elqiser.alwaysdata.net/dl/shater-teacher-281-signed.apk
+phone: 01000000902 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+pre-install uninstall of com.shater.parent and com.shater.teacher done
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{e680a8b u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  +10s focus:   mCurrentFocus=Window{e680a8b u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  +15s focus:   mCurrentFocus=Window{e680a8b u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  ANR/FATAL lines: 0
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 7
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 13:36:38.222  4775  4775 I ShPush  : guard: session absent
+  12-20 13:36:38.236  4775  4775 I ShPush  : no session yet, token not requested
+  12-20 13:36:40.347  4775  4954 I ShPush  : guard: session absent
+  12-20 13:36:40.347  4775  4954 I ShPush  : no session yet, token not requested
+=== app files dir: last crash dump ===
+  total 88
+  -rw------- 1 u0_a167 u0_a167   576 2026-12-20 13:36 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167     0 2026-12-20 13:36 generatefid.lock
+  -rw------- 1 u0_a167 u0_a167 65536 2026-12-20 13:36 mbgl-offline.db
+  -rw------- 1 u0_a167 u0_a167     8 2026-12-20 13:36 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.teacher/files
+focus:   mCurrentFocus=Window{e680a8b u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+tap 'العربية' at 231 407
+tap متابعة (permissions explainer, id/go) at 159 476
+tap 'لاحقًا' at 80 449
+login screen reached at step 4
+=== login ===
+pid before typing: 4775
+phone field at 160 352; login button (pre-fill) at 160 573
+tap the password field via its label at 276 404
+password nodes in tree: 1 | focused nodes: 1
+  focused: android.widget.EditText com.shater.teacher:id/phone false
+password row anchor: eye at 47 449 -> tapping 120 449
+ime shown (password focused): mInputShown=true
+ime target:   mInputMethodTarget in display# 0 Window{76216de u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+filled screen captured before submit (values masked in the dump)
+tap login at 160 504
+  dump retry after stopping animations
+  DUMP_FAILED for 05-after-login
+focus after login:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+=== rotate the QA password: one-shot -> ours (the API is app-only, so this happens in the app) ===
+ QA_NEW_PASSWORD_EMPTY: rotation skipped
+=== home: wait for the token request ===
+  dump retry after stopping animations
+  DUMP_FAILED for 06-home
+ focus:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+ app pid: 4775
+  dump retry after stopping animations
+  DUMP_FAILED for 07-home-15s
+ focus:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+--- our pid only: firebase installations / instance id / messaging ---
+  app logcat lines: 345
+  firebase/token lines from our pid: 4
+  12-20 13:36:38.098 I/FirebaseApp( 4775): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+  12-20 13:36:38.101 I/FirebaseInitProvider( 4775): FirebaseApp initialization successful
+  12-20 13:38:22.625 I/ShPush  ( 4775): register start, asking FirebaseMessaging for a token
+  12-20 13:38:22.626 I/ShPush  ( 4775): getToken ok, length=142
+--- TLS / pinning errors from our pid ---
+  ssl/network-error lines: 0
+  SSL_ERRORS=ABSENT (no pinning/handshake/cert line from our pid)
+--- our pid only: ShHttp / ShWait routes (no bodies) ---
+  12-20 13:36:39.536 W/ShHttp  ( 4775): route=app-config code=<masked> body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  12-20 13:37:29.049 W/ShHttp  ( 4775): route=app-config code=<masked> body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  12-20 13:37:47.503 W/ShHttp  ( 4775): route=app-version&app=teacher code=<masked> body={"ok":true,"version_code":108,"version_name":"1.0.1","min_version_code":0,"apk_url":"https:\/\/elqiser.alwaysdata.net\/dl\/shater-teacher-latest.apk","message":""}
+  12-20 13:37:47.960 W/ShHttp  ( 4775): route=app-config code=<masked> body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  12-20 13:38:22.599 W/ShHttp  ( 4775): route=login code=<masked> body={"ok":true,"user":{"id":5860794,"role":"teacher","name":"QA مدرس (اختبار)","phone":"***","email":"***","email_verified":1,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+  12-20 13:38:23.193 W/ShHttp  ( 4775): route=device/register code=<masked> body={"ok":true}
+  12-20 13:38:23.617 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:23.879 W/ShHttp  ( 4775): route=teacher/profile code=<masked> body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+  12-20 13:38:23.977 W/ShHttp  ( 4775): route=teacher/profile code=<masked> body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+  12-20 13:38:24.200 W/ShHttp  ( 4775): route=app-config code=<masked> body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  12-20 13:38:24.664 W/ShHttp  ( 4775): route=me code=<masked> body={"ok":true,"me":{"id":5860794,"name":"QA مدرس (اختبار)","phone":"***","role":"teacher","email":"***","email_verified":true,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"completion_ter
+  12-20 13:38:24.670 W/ShHttp  ( 4775): route=teacher/earnings code=<masked> body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+  12-20 13:38:24.931 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:25.487 W/ShHttp  ( 4775): route=teacher/profile code=<masked> body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+  12-20 13:38:25.522 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:25.553 W/ShHttp  ( 4775): route=teacher/earnings code=<masked> body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+  12-20 13:38:26.017 W/ShHttp  ( 4775): route=teacher/profile code=<masked> body={"ok":true,"profile":{"qualification":null,"bio":null,"governorate":"الإسكندرية","city":null,"is_available":0,"age":null,"years_experience":null,"photo_path":null,"lesson_price":null,"approved":0,"review_status":"not_submitted","review_note":null,"reviewed_at":null,"gender":null,"documents":[{"id":540012,"kind":"id_front","status":"approved","note":"حساب QA — رفعها الفريق مع تفعيل الحساب","created
+  12-20 13:38:26.588 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=<masked> body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+  12-20 13:38:26.596 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:27.557 W/ShHttp  ( 4775): route=teacher/earnings code=<masked> body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+  12-20 13:38:28.581 W/ShHttp  ( 4775): route=teacher/earnings code=<masked> body={"ok":true,"count":4,"total":3270,"recent":[{"id":720043,"district":"سيدي جابر","expected_total":2493,"cash_received":2493,"updated_at":"2026-12-20 08:10:30","ref_credit_deduct":0,"ref_credit_reason":null,"parent_name":"QA ولي أمر (اختبار)","amount":2493,"lesson":2468,"commission":0,"net":2493},{"id":750034,"district":"سيدي جابر","expected_total":325,"cash_received":325,"updated_at":"2026-12-20 07
+  12-20 13:38:28.582 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=<masked> body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+  12-20 13:38:28.585 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=<masked> body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+  12-20 13:38:29.116 W/ShHttp  ( 4775): route=teacher/earnings/monthly code=<masked> body={"ok":true,"this_month":{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[{"month":"2026-12","sessions":4,"amount":3270,"lesson":3195,"transport":100,"commission":0,"net":3270}],"totals":{"cash_received":3270,"commission":0,"net":32
+  12-20 13:38:35.478 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:45.440 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:38:55.459 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:05.492 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:15.365 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:25.512 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:35.543 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:45.554 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:39:55.593 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:40:05.607 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:40:15.631 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+  12-20 13:40:25.636 W/ShHttp  ( 4775): route=offers code=<masked> body={"ok":true,"offers":[],"has_more":false}
+--- did OUR app call a device/register route? ---
+  matching routes: 1
+  12-20 13:38:23.193 W/ShHttp  ( 4775): route=device/register code=<masked> body={"ok":true}
+--- firebase install id / persisted installation for our package ---
+  -rw------- 1 u0_a167 u0_a167    576 2026-12-20 13:36 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167      0 2026-12-20 13:36 generatefid.lock
+--- ShPush tag (after login: the full chain) ---
+  ShPush payload lines: 13
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 13:36:38.222  4775  4775 I ShPush  : guard: session absent
+  12-20 13:36:38.236  4775  4775 I ShPush  : no session yet, token not requested
+  12-20 13:36:40.347  4775  4954 I ShPush  : guard: session absent
+  12-20 13:36:40.347  4775  4954 I ShPush  : no session yet, token not requested
+  12-20 13:38:22.625  4775  6497 I ShPush  : guard: session present, length=64
+  12-20 13:38:22.625  4775  6497 I ShPush  : register start, asking FirebaseMessaging for a token
+  12-20 13:38:22.626  4775  4775 I ShPush  : getToken ok, length=142
+  12-20 13:38:22.626  4775  4775 I ShPush  : listener: past the length check, creating the worker
+  12-20 13:38:22.626  4775  4775 I ShPush  : worker started
+  12-20 13:38:22.626  4775  6502 I ShPush  : worker running
+  12-20 13:38:22.626  4775  6502 I ShPush  : worker: looking up the base url
+  12-20 13:38:22.626  4775  6502 I ShPush  : device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+  12-20 13:38:23.193  4775  6502 I ShPush  : device/register result: status=200
+=== referral screen read: drawer -> invite -> copy -> share ===
+  dump retry after stopping animations
+  DUMP_FAILED ref-home
+--- open the drawer ---
+  drawer control: not found
+  dump retry after stopping animations
+  DUMP_FAILED ref-drawer
+  dump retry after stopping animations
+  DUMP_FAILED for 90-drawer
+--- drawer labels ---
+--- open the invite/referral entry ---
+  invite entry: not found
+  dump retry after stopping animations
+  DUMP_FAILED ref-screen
+  dump retry after stopping animations
+  DUMP_FAILED for 91-referral
+  focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  drawer side: unknown
+  menu button side: 
+--- referral screen labels, character for character ---
+--- clipboard before copy ---
+--- press copy ---
+  copy control: not found
+  dump retry after stopping animations
+  DUMP_FAILED for 92-referral-copied
+--- clipboard AFTER copy (exact) ---
+  clipboard has http: 0
+0
+  clipboard has elqiser: 0
+0
+  dump retry after stopping animations
+  DUMP_FAILED ref-copied
+--- press share ---
+  share control: not found
+  dump retry after stopping animations
+  DUMP_FAILED ref-share
+  dump retry after stopping animations
+  DUMP_FAILED for 93-referral-share
+  share focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+--- share sheet labels (the text that will be sent) ---
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.teacher/.SplashActivity}
+    intent:           Intent { flg=0x10000000 cmp=com.shater.teacher/.HomeActivity }
+    intent:           Intent { cmp=com.shater.teacher/.HomeActivity (has extras) }
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+    intent:           Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+  share text has http: 0
+REFERRAL_READ done entry=none copy=none share=none
+state: screens=17
+FIREBASE_INSTALL_FILE=PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.json (an FID is not a messaging token)
+FCM_PID_EVIDENCE=PRESENT (firebase lines above are from pid 4775 only)
+DEVICE_REGISTER_HTTP=SEEN (route lines above)
+VERDICT: FCM_DONE pkg=com.shater.teacher
+=== MEASUREMENTS from the dumps (numbers, not impressions) ===
+  card.meta: NOT FOUND
+  card.subjects: NOT FOUND
+  search.edit: NOT FOUND
+  search.filterBtn: NOT FOUND
+  logo.passwordFocused: id=- bounds=(124, 30, 196, 106) w=72 h=76 text=
+  logo.unfocused: NOT FOUND
+  headline.passwordFocused: id=- bounds=(80, 158, 240, 197) w=160 h=39 text=أهلًا بيك في الشاطر
+  headline.unfocused: NOT FOUND
+  logo.kbdOpen: id=- bounds=(124, 30, 196, 106) w=72 h=76 text=
+  headline.kbdOpen: id=- bounds=(80, 158, 240, 197) w=160 h=39 text=أهلًا بيك في الشاطر
+  loginBtn.kbdOpen: id=com.shater.teacher:id/login bounds=(20, 381, 300, 407) w=280 h=26 text=دخول

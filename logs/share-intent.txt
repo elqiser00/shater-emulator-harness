@@ -1,0 +1,5 @@
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.teacher/.SplashActivity}
+          Intent { flg=0x10000000 cmp=com.shater.teacher/.HomeActivity }
+          Intent { cmp=com.shater.teacher/.HomeActivity (has extras) }
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+          Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }

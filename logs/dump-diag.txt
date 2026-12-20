@@ -1,0 +1,83 @@
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=UI hierchary dumped to: /sdcard/ui.xml
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-05-after-login.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-06-home.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-07-home-15s.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{693f6d4 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-ref-home.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-ref-drawer.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-90-drawer.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-ref-screen.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-91-referral.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-92-referral-copied.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-ref-copied.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-ref-share.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
+  dump[--compressed] rc=0 out=ERROR: could not get idle state.
+  dump[] rc=0 out=ERROR: could not get idle state.
+  dump GAVE UP for out/logs/ui-93-referral-share.xml
+    file on device: ls: /sdcard/ui.xml: No such file or directory
+    focus:   mCurrentFocus=Window{c10d4f1 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+    anim scales: 0/0/0
