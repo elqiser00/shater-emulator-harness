@@ -397,6 +397,26 @@ adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
 sleep 14
 cap 20-lang-screen
 arabic_scan "$LOG/ui-20-lang-screen.xml" "20-lang-screen"
+ellipsis_scan "$LOG/ui-20-lang-screen.xml" "20-lang-screen"
+note "  --- language choices on that screen (the names themselves must read correctly) ---"
+python3 - "$LOG/ui-20-lang-screen.xml" >> "$NOTES" 2>&1 <<'PYLANG' || true
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception:
+    print("    (no tree)"); raise SystemExit
+def bb(n):
+    m = re.findall(r'-?\d+', n.get('bounds') or '')
+    return tuple(map(int, m)) if len(m) == 4 else None
+found = False
+for n in r.iter('node'):
+    t = (n.get('text') or '').strip()
+    if not t: continue
+    if 'العربية' in t or 'English' in t or 'عربي' in t or 'انجليزي' in t or 'إنجليزي' in t:
+        b = bb(n); found = True
+        print("    %r h=%d bounds=%s clickable=%s" % (t, b[3]-b[1] if b else -1, b, n.get('clickable')))
+if not found: print("    no language labels found on this screen")
+PYLANG
 EN=$(btn_xy "$LOG/ui-20-lang-screen.xml" "English" || true)
 note "  English label at ${EN:-NOT FOUND}"
 if [ -n "$EN" ]; then tap_g "English" "$EN"; sleep 6; cap 21-after-english; else note "  ENGLISH_NOT_FOUND"; fi
