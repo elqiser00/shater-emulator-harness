@@ -188,7 +188,8 @@ def c(b):
     m = re.findall(r'\d+', b or '')
     return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m) == 4 else None
 for n in root.iter('node'):
-    if (n.get('resource-id') or '').split('/')[-1] == want:
+    rid = n.get('resource-id') or ''
+    if rid == want or rid.split('/')[-1] == want:
         p = c(n.get('bounds'))
         if p: print(p[0], p[1]); break
 PYI
@@ -232,7 +233,7 @@ adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
 sleep 12
 cap 01-start
 STEP=0
-while [ "$STEP" -lt 8 ]; do
+while [ "$STEP" -lt 12 ]; do
   STEP=$((STEP+1))
   D=$(ls -t "$LOG"/ui-0*.xml 2>/dev/null | head -1 || true)
   [ -z "$D" ] && break
@@ -240,7 +241,7 @@ while [ "$STEP" -lt 8 ]; do
   GO=$(id_xy "$D" "$PKG:id/go" || true)
   if [ -n "$GO" ]; then note "  tap متابعة at $GO"; adb shell input tap $GO >/dev/null 2>&1 || true; sleep 5; cap "02-step-$STEP"; continue; fi
   T=""; LBL=""
-  for lbl in "العربية" "عربي" "English" "لاحقًا" "لاحقا" "تخطّي"; do
+  for lbl in "العربية" "عربي" "English" "متابعة" "لاحقًا" "لاحقا" "تخطّي" "السماح" "Allow" "موافق" "حسنًا" "فهمت"; do
     T=$(btn_xy "$D" "$lbl" || true); if [ -n "$T" ]; then LBL="$lbl"; break; fi
   done
   if [ -n "$T" ]; then note "  tap '$LBL' at $T"; adb shell input tap $T >/dev/null 2>&1 || true; sleep 5; cap "02-step-$STEP-$LBL"; continue; fi
