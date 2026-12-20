@@ -1,0 +1,59 @@
+package: com.shater.teacher
+source apk url: https://elqiser.alwaysdata.net/dl/t-1892040-0297e797-debug.apk
+phone: 01000000902 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+pre-install uninstall of com.shater.parent and com.shater.teacher done
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{8aeea6 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  +10s focus:   mCurrentFocus=Window{8aeea6 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  +15s focus:   mCurrentFocus=Window{8aeea6 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  ANR/FATAL lines: 1
+    12-20 13:58:30.468  1646  1646 E UsbPortManager: connectToProxy: usb hal service not responding
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 2
+  --------- beginning of main
+  --------- beginning of system
+=== app files dir: last crash dump ===
+  total 80
+  -rw------- 1 u0_a77 u0_a77   575 2026-12-20 13:59 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.json
+  -rw-rw---- 1 u0_a77 u0_a77   246 2026-12-20 13:59 frc_1:1029906654069:android:c455d7773ff6b0de83293c_firebase_activate.json
+  -rw-rw---- 1 u0_a77 u0_a77   275 2026-12-20 13:59 frc_1:1029906654069:android:c455d7773ff6b0de83293c_firebase_defaults.json
+  -rw------- 1 u0_a77 u0_a77     0 2026-12-20 13:59 generatefid.lock
+  -rw------- 1 u0_a77 u0_a77 65536 2026-12-20 13:59 mbgl-offline.db
+  -rw------- 1 u0_a77 u0_a77     8 2026-12-20 13:59 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.teacher/files
+=== QA response probe (ticket 17856665): does the QA body text reach the screen? ===
+qa key under test: qa-4d7c1b9ae2f60c58
+cleared app data and logcat; launching cold
++5s focus:   mCurrentFocus=Window{3c8a655 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
++10s focus:   mCurrentFocus=Window{3c8a655 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
++15s focus:   mCurrentFocus=Window{3c8a655 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
++20s focus:   mCurrentFocus=Window{3c8a655 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
++25s focus:   mCurrentFocus=Window{3c8a655 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+=== logcat: lines mentioning the QA key ===
+full logcat saved to qa-logcat-full.txt: 1204 lines
+base64 form of the qa url in the logcat: 0
+0 line(s)
+qa lines: 1
+    12-20 13:59:59.541  5424  5472 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+qa status codes seen: 
+qa url lines: 
+qa body (first 200 chars): response body?
+qa first 200 chars of the matching line: 12-20 13:59:59.541  5424  5472 W OkHttpClient: A connection to https://elqiser.alwaysdata.net/ was leaked. Did you forget to close a response body?
+=== first screen after the splash: what is written on it ===
+=== QA key / body text on screen? ===
+  qa body candidates: 0 | on screen: 0
+  VERDICT: QA_RESPONSE_SEEN_BUT_NOTHING_ON_SCREEN
+VERDICT: QA_PROBE_DONE
