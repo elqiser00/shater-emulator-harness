@@ -1,0 +1,4 @@
+12-20 14:47:12.410 I/FirebaseApp( 4841): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 14:47:12.418 I/FirebaseInitProvider( 4841): FirebaseApp initialization successful
+12-20 14:48:48.706 I/ShPush  ( 4841): register start, asking FirebaseMessaging for a token
+12-20 14:48:48.707 I/ShPush  ( 4841): getToken ok, length=142

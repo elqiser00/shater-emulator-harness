@@ -1,0 +1,7 @@
+12-20 14:48:47.485 I/ShWait  ( 4841): attempt gen=1 screen=LoginActivity
+12-20 14:48:48.708 I/ShWait  ( 4841): result gen=1 status=200 retryAfter=0 ok
+12-20 14:48:53.653 I/ShHttp  ( 4841): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 14:48:56.881 I/ShHttp  ( 4841): route=teachers&available=1&lat=31.2001&lon=29.9187 status=200 bytes=1158 rows=2
+12-20 14:48:59.277 I/ShHttp  ( 4841): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 14:49:09.526 I/ShHttp  ( 4841): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 14:49:19.284 I/ShHttp  ( 4841): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2

@@ -1,0 +1,17 @@
+01-startup-5s uiautomator
+01-startup-10s uiautomator
+01-startup-15s uiautomator
+01-launch uiautomator
+02-step-1-العربية uiautomator
+02-perm-2 uiautomator
+04a-phone-typed uiautomator
+04b-kbd-open uiautomator
+04b-kbd-open uiautomator
+04-login-filled uiautomator
+05-after-login uiautomator
+06-home uiautomator
+07-home-15s uiautomator
+90-drawer uiautomator
+91-referral uiautomator
+92-referral-copied uiautomator
+93-referral-share uiautomator
