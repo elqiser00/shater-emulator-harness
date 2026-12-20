@@ -82,16 +82,44 @@ jobs:
           convert -version | head -1
           tesseract --version | head -1
 
+      - name: QA credential bootstrap
+        env:
+          TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+          PKG: ${{ github.event.inputs.app_package }}
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          OLD_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
+          OLD_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
+          OLD_PH_PARENT: ${{ secrets.QA_PHONE_PARENT }}
+          OLD_PH_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
+        run: |
+          set -uo pipefail
+          case "${PKG}${APK_URL}" in
+            *teacher*) ROLE=teacher; ACC=5650791; PHONE=01000000057 ;;
+            *)         ROLE=parent;  ACC=4440224; PHONE=01000000055 ;;
+          esac
+          PW=$(python3 -c "import secrets,string;a=string.ascii_letters+string.digits;print(''.join(secrets.choice(a) for _ in range(24)))")
+          echo "::add-mask::$PW"
+          [ -n "${TEAM_KEY:-}" ] && echo "::add-mask::$TEAM_KEY"
+          BODY=$(python3 -c "import json,sys;print(json.dumps({'account_id':int(sys.argv[1]),'password':sys.argv[2]}))" "$ACC" "$PW")
+          CODE=$(curl -sS -o /tmp/bootstrap.json -w '%{http_code}' -X POST https://elqiser.alwaysdata.net/qa/pw-bootstrap.php -H "X-Team-Key: ${TEAM_KEY:-}" -H "X-Run-Id: ${GITHUB_RUN_ID}" -H 'Content-Type: application/json' --data "$BODY" 2>/dev/null || echo 000)
+          echo "bootstrap role=$ROLE account=$ACC http=$CODE body=$(head -c 200 /tmp/bootstrap.json 2>/dev/null)"
+          rm -f /tmp/bootstrap.json
+          PW_PARENT="${OLD_PW_PARENT:-}"; PW_TEACHER="${OLD_PW_TEACHER:-}"
+          PH_PARENT="${OLD_PH_PARENT:-}"; PH_TEACHER="${OLD_PH_TEACHER:-}"
+          if [ "$CODE" = "200" ]; then
+            if [ "$ROLE" = "parent" ]; then PW_PARENT="$PW"; PH_PARENT="$PHONE"; else PW_TEACHER="$PW"; PH_TEACHER="$PHONE"; fi
+            echo "QA_BOOTSTRAP=ok"
+          else
+            echo "BOOTSTRAP_FAILED http=$CODE role=$ROLE - falling back to the stored secret"
+            echo "QA_BOOTSTRAP=failed"
+          fi
+          { echo "QA_PW_PARENT=$PW_PARENT"; echo "QA_PW_TEACHER=$PW_TEACHER"; echo "QA_PHONE_PARENT=$PH_PARENT"; echo "QA_PHONE_TEACHER=$PH_TEACHER"; echo "QA_PHONE=$PHONE"; } >> "$GITHUB_ENV"
+
       - name: Boot emulator and walk the screens
         uses: reactivecircus/android-emulator-runner@v2
         env:
           APK_URL: ${{ github.event.inputs.apk_url }}
           APP_PACKAGE: ${{ github.event.inputs.app_package }}
-          QA_PHONE: ${{ github.event.inputs.qa_phone }}
-          QA_PHONE_PARENT: ${{ secrets.QA_PHONE_PARENT }}
-          QA_PHONE_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
-          QA_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
-          QA_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
           QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
           SIKKA_CODE: ${{ secrets.SIKKA_ACTIVATION_CODE }}
         with:
