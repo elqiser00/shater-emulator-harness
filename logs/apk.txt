@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/dl/shater-teacher-276-signed.apk
+expected=d612aeb634250734bee71cb7c2755c664ae84201c9825e5118461f9b9e815d1c
+got=d612aeb634250734bee71cb7c2755c664ae84201c9825e5118461f9b9e815d1c
+bytes=32218579

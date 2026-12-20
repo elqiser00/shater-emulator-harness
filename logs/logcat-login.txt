@@ -1,0 +1,40 @@
+12-20 12:01:39.951 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:39.951 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:39.951 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:39.976 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:39.976 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: stream was reset: CANCEL 
+12-20 12:01:39.980 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:40.032 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.035 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.036 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.036 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.037 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.037 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/81/194.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.037 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:40.037 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:40.047 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: stream was reset: CANCEL 
+12-20 12:01:40.048 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:40.049 W/Mbgl-HttpRequest( 4799): Request failed due to a permanent error: Canceled 
+12-20 12:01:40.060 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.077 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.078 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.079 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/6/10/24.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.138 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.144 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.225 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.226 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/9/80/195.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.229 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.229 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.229 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3124.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.230 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.291 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.291 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.296 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.299 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.347 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.351 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:40.473 V/Mbgl-HttpRequest( 4799): [HTTP] Request was successful (code = 200).
+12-20 12:01:40.474 D/Mbgl-HttpRequest( 4799): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:01:46.207 W/ShHttp  ( 4799): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+12-20 12:01:51.299 W/OpaSSRequestSender( 1845): Failed to get ZeroStateResponse from AssistantClientSyncWorker with error java.util.concurrent.TimeoutException
+12-20 12:01:56.183 W/ShHttp  ( 4799): route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
