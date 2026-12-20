@@ -1,0 +1,6 @@
+    y=24   x=0    ViewGroup      coordinator            click=false checked=false 
+    y=491  x=0    FrameLayout    design_bottom_sheet    click=false checked=false 
+    y=507  x=68   TextView       uos_intro              click=false checked=false Sign in to get started
+    y=526  x=68   TextView       uos_details            click=false checked=false Get customized search results and updates on topics that interest you
+    y=584  x=145  TextView       close_uos              click=true  checked=false NO THANKS
+    y=584  x=238  TextView       uos_button             click=true  checked=false SIGN IN

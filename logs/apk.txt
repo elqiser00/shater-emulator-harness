@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/afrit-0.6.60.apk
+expected=ef9043855e84b6c1eff58494b0fc8877741f86cf8f9c6d521cede5a3af2879e8
+got=ef9043855e84b6c1eff58494b0fc8877741f86cf8f9c6d521cede5a3af2879e8
+bytes=15554991
