@@ -1,0 +1,77 @@
+package: com.sikka.driver
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/afrit-0.6.57.apk
+run timestamp: 20261220-153700
+activation code: present (len=30) - value never logged
+=== install and open ===
+  ok: app installed
+  on device:     versionCode=64 minSdk=26 targetSdk=34     versionName=0.6.57
+  apk sha256: a7c5d9f031a5615c0fa8a76c5d2373c12483a5d92120703d5fe6e82e984a111a
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  focus:   mCurrentFocus=Window{5473668 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+=== 01: activation screen, captured BEFORE the code is typed (no frame ever shows it) ===
+  frame 01-activation-empty.20261220-153700.png sha256=e2adb521c0e34066f03db794852f68c5c17d146dee56c494c8cc810e33541ba4 bytes=24278
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=250  x=177  TextView                              click=false checked=false XXXXXXXX
+      y=296  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=349  x=148  TextView                              click=false checked=false فعّل
+      y=420  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=448  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=576  x=98   TextView                              click=false checked=false بصمة الجهاز: e1961966d2...
+=== 02: type the code and activate (authorised for this run only) ===
+  code field at 160 262 290
+  activate button at 160 360
+  tap 'فعّل (authorised for this run)' at 160 360
+  focus after activate:   mCurrentFocus=Window{5473668 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+  frame 02-after-activate.20261220-153700.png sha256=26d1c0ac47f05beb7cbc3b279579ecaa76075a65118a02e35ded01e5a393148c bytes=28576
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=234  x=42   EditText                              click=true  checked=false VGLEFFRG
+      y=296  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=349  x=148  TextView                              click=false checked=false فعّل
+      y=410  x=82   TextView                              click=false checked=false الكود مش صح. راجع الحروف وجرّب تاني.
+      y=480  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=508  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=576  x=98   TextView                              click=false checked=false بصمة الجهاز: e1961966d2...
+  ACTIVATION_MAYBE_FAILED: the code field is still on screen
+=== 03: settings ===
+  trying a left-edge drawer swipe on 02-after-activate
+  frame 02-after-activate-drawer.20261220-153700.png sha256=4741818e38f5443fff42efb174f34c0bfefa8a1d370ea856185b950ff7429ee2 bytes=28697
+  SETTINGS_NOT_REACHED
+=== 04: toggle the switch on ===
+  SWITCH_NOT_FOUND
+=== 05: force-stop, reopen, settings again ===
+  frame 05-after-restart.20261220-153700.png sha256=ade37e51392e6b8d50d4bf77a114a548c7fe4fcbd2999bc67f0a9126d58244e1 bytes=24397
+  trying a left-edge drawer swipe on 05-after-restart
+  frame 05-after-restart-drawer.20261220-153700.png sha256=ade37e51392e6b8d50d4bf77a114a548c7fe4fcbd2999bc67f0a9126d58244e1 bytes=24397
+  SETTINGS_NOT_REACHED_AFTER_RESTART
+=== 06: a trip card with the switch ON ===
+  frame 07-home.20261220-153700.png sha256=c8b109665e4b78ec21131895e922bb0dc47f4be707da5ad95071b1fc575b36d3 bytes=107007
+  trip row at NOT FOUND
+  TRIP_NOT_FOUND
+=== 07: switch OFF, same card again ===
+  trying a left-edge drawer swipe on 07-home
+  frame 07-home-drawer.20261220-153700.png sha256=283fba9194f3be672a20fbf9348d315bdad760b0d7efe757684672eee944fb1f bytes=31571
+  SETTINGS_NOT_REACHED_FOR_OFF
+  frame 12-home-after-off.20261220-153700.png sha256=610008e27769e1c31820a6a1fc15c81a197f3b43cf06b53cf03dcd23826faf78 bytes=38890
+  TRIP_NOT_FOUND_AFTER_OFF
+=== price and caption lines, side by side ===
+  --- 09-trip-card-on ---
+    no price/distance line
+  --- 13-trip-card-off ---
+    no price/distance line
+  --- 03-settings captions ---
+    no state for 03-settings
+  --- 04-settings-toggled captions ---
+    no state for 04-settings-toggled
+  --- 06-settings-again captions ---
+    no state for 06-settings-again
+  --- 11-settings-off captions ---
+    no state for 11-settings-off
+  frames recorded: 8
+  redaction lines: 8
+VERDICT: SIKKA_ACTIVATION_AND_SWITCH_TEST_DONE

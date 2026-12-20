@@ -1,0 +1,8 @@
+01-activation-empty uiautomator
+02-after-activate uiautomator
+02-after-activate-drawer uiautomator
+05-after-restart uiautomator
+05-after-restart-drawer uiautomator
+07-home uiautomator
+07-home-drawer uiautomator
+12-home-after-off uiautomator

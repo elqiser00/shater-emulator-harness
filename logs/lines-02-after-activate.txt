@@ -1,0 +1,10 @@
+    y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+    y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+    y=202  x=226  TextView                              click=false checked=false كود التفعيل
+    y=234  x=42   EditText                              click=true  checked=false VGLEFFRG
+    y=296  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+    y=349  x=148  TextView                              click=false checked=false فعّل
+    y=410  x=82   TextView                              click=false checked=false الكود مش صح. راجع الحروف وجرّب تاني.
+    y=480  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+    y=508  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+    y=576  x=98   TextView                              click=false checked=false بصمة الجهاز: e1961966d2...

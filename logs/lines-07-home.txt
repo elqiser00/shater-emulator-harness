@@ -1,0 +1,10 @@
+    y=0    x=0    ScrollView     workspace              click=false checked=false 
+    y=0    x=0    View           scrim_view             click=false checked=false 
+    y=32   x=15   FrameLayout    universal_smartspace_c click=true  checked=false 
+    y=32   x=47   TextView       clock                  click=true  checked=false Sunday, Dec 20
+    y=32   x=192  TextView       title_weather_text     click=true  checked=false 27°F
+    y=493  x=151  View                                  click=true  checked=false Apps list
+    y=499  x=73   TextView                              click=true  checked=false Messages
+    y=499  x=189  TextView                              click=true  checked=false Chrome
+    y=574  x=12   FrameLayout    search_container_all_a click=true  checked=false Search
+    y=574  x=249  View           mic_icon               click=true  checked=false Voice search

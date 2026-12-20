@@ -1,0 +1,8 @@
+ocr-clean out/01-activation-empty.20261220-153700.png
+ocr-clean out/02-after-activate.20261220-153700.png
+ocr-clean out/02-after-activate-drawer.20261220-153700.png
+ocr-clean out/05-after-restart.20261220-153700.png
+ocr-clean out/05-after-restart-drawer.20261220-153700.png
+ocr-clean out/07-home.20261220-153700.png
+ocr-clean out/07-home-drawer.20261220-153700.png
+ocr-clean out/12-home-after-off.20261220-153700.png
