@@ -1,0 +1,10 @@
+01-activation-empty uiautomator
+02-code-attempt-1 uiautomator
+02-code-attempt-2 uiautomator
+02-code-attempt-3 uiautomator
+03-after-activate-drawer uiautomator
+06-after-restart uiautomator
+06-after-restart-drawer uiautomator
+08-home uiautomator
+08-home-drawer uiautomator
+13-home-after-off uiautomator

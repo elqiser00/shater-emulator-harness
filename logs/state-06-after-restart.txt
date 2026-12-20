@@ -1,0 +1,5 @@
+  EDIT FIELDS:
+    value='' bounds=(42, 234, 278, 314)
+  SWITCHES:
+    none
+  CAPTION LINES AROUND EACH SWITCH:
