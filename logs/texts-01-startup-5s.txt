@@ -1,0 +1,4 @@
+(112, 213, 208, 309)	ImageView	click=false	scroll=false		''	'الشاطر للمدرسين'
+(28, 327, 291, 352)	TextView	click=false	scroll=false		'اختار لغتك · Choose your language'	''
+(166, 378, 296, 426)	Button	click=true	scroll=false	com.shater.teacher:id/arabic	'العربية'	''
+(24, 378, 154, 426)	Button	click=true	scroll=false	com.shater.teacher:id/english	'English'	''
