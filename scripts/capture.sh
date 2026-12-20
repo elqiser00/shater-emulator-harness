@@ -172,6 +172,12 @@ fi
 note "old build before install: $(adb shell dumpsys package "$PKG" 2>/dev/null | grep -m2 -E 'versionCode|versionName' | tr -d '\r' | paste -sd' ' - || echo none)"
 
 note "=== install ==="
+# vc275 and later are signed with the real app keys. A QA-signed build cannot be
+# installed over a differently signed one, so clear both packages first.
+adb uninstall com.shater.parent >/dev/null 2>&1 || true
+adb uninstall com.shater.teacher >/dev/null 2>&1 || true
+note "pre-install uninstall of com.shater.parent and com.shater.teacher done"
+
 INST=$(adb install -r -g out/app.apk 2>&1 | tr -d '\r' || true)
 echo "$INST" >> "$CMDS"
 if printf '%s' "$INST" | grep -qi 'Success'; then note "ok: app installed"; else
