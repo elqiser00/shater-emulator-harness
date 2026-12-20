@@ -1,0 +1,473 @@
+--------- beginning of main
+12-20 21:23:50.565 D/CompatibilityChangeReporter( 4856): Compat change id reported: 150939131; UID 10137; state: ENABLED
+12-20 21:23:50.597 W/YouTubeMusic( 5004): Could not register for notifications with InnerTube: 
+12-20 21:23:50.597 W/YouTubeMusic( 5004): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at rex.b(PG:18)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at uqp.f(PG:65)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at uqp.g(PG:134)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at uqp.b(PG:99)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at uqn.run(Unknown Source:1)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at ywx.run(Unknown Source:1)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at pqt.run(PG:13)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at java.lang.Thread.run(Thread.java:923)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at zsp.a(PG:135)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at zsp.get(PG:91)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at rex.b(PG:17)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	... 11 more
+12-20 21:23:50.597 W/YouTubeMusic( 5004): Caused by: qjl: Precondition check failed.
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at rdu.b(PG:106)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at pyo.a(PG:61)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at pxo.run(Unknown Source:17)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	... 4 more
+12-20 21:23:50.597 W/YouTubeMusic( 5004): Caused by: bjj
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	at pxo.run(Unknown Source:13)
+12-20 21:23:50.597 W/YouTubeMusic( 5004): 	... 4 more
+12-20 21:23:50.719 E/ReportEncoder(  487): No watchlist hash
+--------- beginning of system
+12-20 21:23:50.720 I/WatchlistLoggingHandler(  487): Milliseconds spent on tryAggregateRecords(): 46120
+12-20 21:23:50.725 I/DropBoxManagerService(  487): add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-20 21:23:50.861 I/FirebaseCrash( 5206): Sending crashes
+12-20 21:23:50.730 I/chatty  (  487): uid=1000(system) android.io identical 8 lines
+12-20 21:23:50.731 I/DropBoxManagerService(  487): add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-20 21:23:51.156 I/ActivityManager(  487): Killing 4557:com.google.android.syncadapters.contacts/u0a134 (adj 975): empty #17
+12-20 21:23:51.175 I/Zygote  (  283): Process 4557 exited due to signal 9 (Killed)
+12-20 21:23:51.216 I/libprocessgroup(  487): Successfully killed process cgroup uid 10134 pid 4557 in 59ms
+12-20 21:23:51.309 D/AndroidRuntime( 5514): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 21:23:51.318 E/libc    ( 5514): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 21:23:51.318 E/libc    ( 5514): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 21:23:51.318 I/AndroidRuntime( 5514): Using default boot image
+12-20 21:23:51.319 E/libc    ( 5514): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 21:23:51.319 I/AndroidRuntime( 5514): Leaving lock profiling enabled
+12-20 21:23:51.319 E/libc    ( 5514): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 21:23:51.316 W/app_process( 5514): type=1400 audit(0.0:61): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:23:51.316 I/chatty  ( 5514): uid=2000(shell) app_process identical 2 lines
+12-20 21:23:51.316 W/app_process( 5514): type=1400 audit(0.0:64): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:23:51.350 I/app_process( 5514): Core platform API reporting enabled, enforcing=false
+12-20 21:23:51.436 D/app_process( 5514): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 21:23:51.437 D/app_process( 5514): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 21:23:51.444 W/app_process( 5514): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:23:51.447 I/app_process( 5514): The ClassLoaderContext is a special shared library.
+12-20 21:23:51.449 I/app_process( 5514): The ClassLoaderContext is a special shared library.
+12-20 21:23:51.461 W/app_process( 5514): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 21:23:51.466 D/AndroidRuntime( 5514): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 21:23:51.491 V/UiAutomation( 5514): Init UiAutomation@ec848d7[id=1, flags=0]
+12-20 21:23:51.753 I/ActivityManager(  487): Killing 4682:com.google.android.gms.ui/u0a123 (adj 985): empty #17
+12-20 21:23:51.757 I/Zygote  (  283): Process 4682 exited due to signal 9 (Killed)
+12-20 21:23:51.796 I/libprocessgroup(  487): Successfully killed process cgroup uid 10123 pid 4682 in 40ms
+12-20 21:23:52.520 D/CompatibilityChangeReporter(  487): Compat change id reported: 149924527; UID 2000; state: ENABLED
+12-20 21:23:52.521 D/CompatibilityChangeReporter(  487): Compat change id reported: 132649864; UID 2000; state: DISABLED
+12-20 21:23:52.532 W/AccessibilityNodeInfoDumper( 5514): Fetch time: 14ms
+12-20 21:23:52.535 W/WindowManager(  487): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@99cac11
+12-20 21:23:52.535 V/UiAutomation( 5514): Init UiAutomation@ec848d7[id=-1, flags=0]
+12-20 21:23:52.544 D/AndroidRuntime( 5514): Shutting down VM
+12-20 21:23:52.727 W/BroadcastQueue(  487): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-20 21:23:52.727 W/BroadcastQueue(  487): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-20 21:23:52.774 W/YouTube ( 4655): Could not register for notifications with InnerTube: 
+12-20 21:23:52.774 W/YouTube ( 4655): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-20 21:23:52.774 W/YouTube ( 4655): 	at abwa.b(PG:18)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at aicr.f(PG:65)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at aicr.g(PG:133)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at aicr.b(PG:99)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at ahyh.run(Unknown Source:1)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at aosv.run(Unknown Source:1)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at zdm.run(PG:13)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at java.lang.Thread.run(Thread.java:923)
+12-20 21:23:52.774 W/YouTube ( 4655): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-20 21:23:52.774 W/YouTube ( 4655): 	at apmr.a(PG:135)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at apmr.get(PG:89)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at abwa.b(PG:17)
+12-20 21:23:52.774 W/YouTube ( 4655): 	... 11 more
+12-20 21:23:52.774 W/YouTube ( 4655): Caused by: aacl: Precondition check failed.
+12-20 21:23:52.774 W/YouTube ( 4655): 	at abuo.c(PG:106)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at znq.a(PG:62)
+12-20 21:23:52.774 W/YouTube ( 4655): 	at zmp.run(Unknown Source:18)
+12-20 21:23:52.774 W/YouTube ( 4655): 	... 4 more
+12-20 21:23:52.774 W/YouTube ( 4655): Caused by: btc
+12-20 21:23:52.774 W/YouTube ( 4655): 	at zmp.run(Unknown Source:6)
+12-20 21:23:52.774 W/YouTube ( 4655): 	... 4 more
+12-20 21:23:53.080 I/RoleManagerService(  487): Granting default roles...
+12-20 21:23:53.081 V/AvrcpMediaPlayerList(  678): mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-20 21:23:53.081 D/AvrcpMediaPlayerList(  678): Name of package changed: com.google.android.gms
+12-20 21:23:53.096 D/CarrierSvcBindHelper(  997): No carrier app for: 0
+12-20 21:23:53.106 I/InputReader(  487): Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-20 21:23:53.124 I/Fitness ( 1097): OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gms flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-20 21:23:53.129 I/Icing   ( 1407): updateResources: need to parse abvr{com.google.android.gms} [CONTEXT service_id=21 ]
+12-20 21:23:53.140 I/Fitness ( 1097): FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-20 21:23:53.157 I/NearbyDiscovery( 1097): Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=49 ]
+12-20 21:23:53.159 I/Telecom (  487): DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJs
+12-20 21:23:53.187 I/GeofencerStateMachine( 1097): sendQueryLocationOptIn
+12-20 21:23:53.189 I/PermissionControllerServiceImpl(  708): Updating user sensitive for uid 10123
+12-20 21:23:53.193 I/GeofencerStateMachine( 1097): sendQueryLocationOptIn
+12-20 21:23:53.198 I/system_server(  487): Background young concurrent copying GC freed 100828(4602KB) AllocSpace objects, 47(1188KB) LOS objects, 8% free, 27MB/29MB, paused 91us total 120.510ms
+12-20 21:23:53.217 I/GCoreUlr( 1097): WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-20 21:23:53.220 I/GCoreUlr( 1097): WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-20 21:23:53.223 I/GCoreUlr( 1097): Unbound from all signal providers.
+12-20 21:23:53.241 I/GCoreUlr( 1097): DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x44000010 (has extras) } because ULR inactive
+12-20 21:23:53.246 I/GCoreUlr( 1097): WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-20 21:23:53.250 I/GCoreUlr( 1097): WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-20 21:23:53.251 I/GCoreUlr( 1097): Unbound from all signal providers.
+12-20 21:23:53.255 I/GCoreUlr( 1097): Unbound from all signal providers.
+12-20 21:23:53.255 I/GCoreUlr( 1097): Stopping handler for UlrDispSvcFast
+12-20 21:23:53.271 I/BeaconBle( 1097): Client requested scan, settings=BleSettings [scanMode=LOW_LATENCY, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+12-20 21:23:53.276 I/BeaconBle( 1097): 'L' hardware scan: 5 filters, scanMode=2, reportdelay=0, callback type=1, #clients=1, workSource=WorkSource{10123 com.google.android.gms} [CONTEXT service_id=111 ]
+12-20 21:23:53.277 I/BeaconBle( 1097): Starting scan on OS scanner. BT state: 12 [CONTEXT service_id=111 ]
+12-20 21:23:53.277 D/BluetoothAdapter( 1097): isLeEnabled(): ON
+12-20 21:23:53.278 I/bt_stack(  678): [INFO:gatt_api.cc(947)] GATT_Register 59339878-5f3d-2109-7f90-7057f5b65545
+12-20 21:23:53.278 I/bt_stack(  678): [INFO:gatt_api.cc(967)] allocated gatt_if=5
+12-20 21:23:53.278 D/BluetoothLeScanner( 1097): onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+12-20 21:23:53.628 D/AndroidRuntime( 5553): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 21:23:53.629 E/libc    ( 5553): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 21:23:53.629 E/libc    ( 5553): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 21:23:53.629 I/AndroidRuntime( 5553): Using default boot image
+12-20 21:23:53.629 E/libc    ( 5553): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 21:23:53.629 I/AndroidRuntime( 5553): Leaving lock profiling enabled
+12-20 21:23:53.629 E/libc    ( 5553): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 21:23:53.630 W/app_process( 5553): Could not reserve sentinel fault page
+12-20 21:23:53.630 I/app_process( 5553): Core platform API reporting enabled, enforcing=false
+12-20 21:23:53.628 W/app_process( 5553): type=1400 audit(0.0:65): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:23:53.628 I/chatty  ( 5553): uid=2000(shell) app_process identical 2 lines
+12-20 21:23:53.628 W/app_process( 5553): type=1400 audit(0.0:68): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:23:53.667 D/app_process( 5553): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 21:23:53.667 D/app_process( 5553): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 21:23:53.670 W/app_process( 5553): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:23:53.672 I/app_process( 5553): The ClassLoaderContext is a special shared library.
+12-20 21:23:53.678 W/app_process( 5553): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 21:23:53.680 D/AndroidRuntime( 5553): Calling main entry com.android.commands.monkey.Monkey
+12-20 21:23:53.681 W/Monkey  ( 5553): args: [-p, com.sikka.driver.qa, -c, android.intent.category.LAUNCHER, 1]
+12-20 21:23:53.681 W/Monkey  ( 5553):  arg: "-p"
+12-20 21:23:53.681 W/Monkey  ( 5553):  arg: "com.sikka.driver.qa"
+12-20 21:23:53.681 W/Monkey  ( 5553):  arg: "-c"
+12-20 21:23:53.681 W/Monkey  ( 5553):  arg: "android.intent.category.LAUNCHER"
+12-20 21:23:53.681 W/Monkey  ( 5553):  arg: "1"
+12-20 21:23:53.681 W/Monkey  ( 5553): data="com.sikka.driver.qa"
+12-20 21:23:53.681 W/Monkey  ( 5553): data="android.intent.category.LAUNCHER"
+12-20 21:23:53.698 W/BroadcastQueue(  487): Skipping deliver [background] BroadcastRecord{5a3ca2b u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{6985e88 5553 (unknown name)/2000/u-1 remote:6d6fea5}: process gone or crashing
+12-20 21:23:53.706 I/ActivityTaskManager(  487): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+12-20 21:23:53.706 D/EventSequenceValidator(  487): Transition from ACTIVITY_FINISHED to INTENT_STARTED
+12-20 21:23:53.709 D/EventSequenceValidator(  487): Transition from INTENT_STARTED to INTENT_FAILED
+12-20 21:23:53.710 I/Monkey  ( 5553): Events injected: 1
+12-20 21:23:53.714 I/perfetto(  413): ing_service_impl.cc:758 Configured tracing session 6, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+12-20 21:23:53.714 I/perfetto(  412): probes_producer.cc:230  Ftrace setup (target_buf=6)
+12-20 21:23:53.715 I/Monkey  ( 5553): ## Network stats: elapsed time=12ms (0ms mobile, 0ms wifi, 12ms not connected)
+12-20 21:23:53.716 I/app_process( 5553): System.exit called, status: 0
+12-20 21:23:53.716 I/AndroidRuntime( 5553): VM exiting with result code 0.
+12-20 21:23:53.738 I/perfetto(  412): ftrace_procfs.cc:176    enabled ftrace
+--------- beginning of kernel
+12-20 21:23:53.963 W/perfetto(    0): enabled ftrace
+12-20 21:23:54.232 I/Icing   ( 1407): Indexing com.google.android.gms-apps from com.google.android.gms [CONTEXT service_id=21 ]
+12-20 21:23:54.233 I/Icing   ( 1407): Indexing done com.google.android.gms-apps [CONTEXT service_id=21 ]
+12-20 21:23:54.678 I/NearbyDiscovery( 1097): Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=49 ]
+12-20 21:23:55.364 D/CompatibilityChangeReporter( 5206): Compat change id reported: 150939131; UID 10115; state: DISABLED
+12-20 21:23:55.731 W/SystemServiceRegistry( 1097): No service published for: persistent_data_block
+12-20 21:23:56.059 D/CompatibilityChangeReporter( 5342): Compat change id reported: 150939131; UID 10111; state: DISABLED
+12-20 21:23:56.469 W/YouTubeMusic( 5004): Could not register for notifications with InnerTube: 
+12-20 21:23:56.469 W/YouTubeMusic( 5004): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at rex.b(PG:18)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at uqp.f(PG:65)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at uqp.g(PG:134)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at uqp.b(PG:99)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at uqn.run(Unknown Source:1)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at ywx.run(Unknown Source:1)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at pqt.run(PG:13)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at java.lang.Thread.run(Thread.java:923)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at zsp.a(PG:135)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at zsp.get(PG:91)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at rex.b(PG:17)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	... 11 more
+12-20 21:23:56.469 W/YouTubeMusic( 5004): Caused by: qjl: Precondition check failed.
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at rdu.b(PG:106)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at pyo.a(PG:61)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at pxo.run(Unknown Source:17)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	... 4 more
+12-20 21:23:56.469 W/YouTubeMusic( 5004): Caused by: bjj
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	at pxo.run(Unknown Source:13)
+12-20 21:23:56.469 W/YouTubeMusic( 5004): 	... 4 more
+12-20 21:23:56.779 I/Vision  ( 1407): Requesting optional module download of ocr.
+12-20 21:23:56.780 I/Vision  ( 1407): Checking for download completion for 81267 -- ocr
+12-20 21:23:56.829 D/WifiNl80211Manager(  487): Scan result ready event
+12-20 21:23:56.829 D/WifiNative(  487): Scan result ready event
+12-20 21:23:56.983 I/ActivityManager(  487): Killing 4924:com.google.android.cellbroadcastreceiver/u0a163 (adj 975): empty #17
+12-20 21:23:56.986 I/Zygote  (  283): Process 4924 exited due to signal 9 (Killed)
+12-20 21:23:57.029 I/libprocessgroup(  487): Successfully killed process cgroup uid 10163 pid 4924 in 42ms
+12-20 21:23:57.409 D/CompatibilityChangeReporter( 5251): Compat change id reported: 150939131; UID 10143; state: DISABLED
+12-20 21:23:57.564 D/CompatibilityChangeReporter( 4655): Compat change id reported: 150939131; UID 10144; state: DISABLED
+12-20 21:23:57.565 D/CompatibilityChangeReporter( 5004): Compat change id reported: 150939131; UID 10127; state: DISABLED
+12-20 21:23:58.716 I/perfetto(  412): probes_producer.cc:329  Producer stop (id=6)
+12-20 21:23:58.717 I/perfetto(  413): ng_service_impl.cc:1948 Tracing session 6 ended, total sessions:0
+12-20 21:23:58.718 I/perfetto(  412): ftrace_procfs.cc:183    disabled ftrace
+12-20 21:23:58.943 W/perfetto(    0): disabled ftrace
+12-20 21:23:58.976 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-20 21:23:59.273 I/BeaconBle( 1097): Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+12-20 21:23:59.274 I/BeaconBle( 1097): Stopping scan on delegate scanner. BT state: 12 [CONTEXT service_id=111 ]
+12-20 21:23:59.274 D/BluetoothAdapter( 1097): isLeEnabled(): ON
+12-20 21:23:59.275 I/BeaconBle( 1097): Resetting - new scanner available: true [CONTEXT service_id=111 ]
+12-20 21:23:59.276 I/BeaconBle( 1097): ZERO_POWER is disabled. [CONTEXT service_id=111 ]
+12-20 21:23:59.276 I/BeaconBle( 1097): 'L' hardware scan: scan stopped, no powered clients [CONTEXT service_id=111 ]
+12-20 21:23:59.445 I/ActivityManager(  487): Killing 1693:android.process.acore/u0a77 (adj 985): empty #17
+12-20 21:23:59.451 D/CountryDetector(  487): No listener is left
+12-20 21:23:59.676 I/binder  (    0): undelivered transaction 388742, process died.
+12-20 21:23:59.451 I/Zygote  (  283): Process 1693 exited due to signal 9 (Killed)
+12-20 21:23:59.476 I/libprocessgroup(  487): Successfully killed process cgroup uid 10077 pid 1693 in 30ms
+12-20 21:24:00.004 D/KeyguardClockSwitch(  695): Updating clock: 924
+12-20 21:24:00.049 I/FirebaseCrash( 5342): Sending crashes
+12-20 21:24:01.797 I/ActivityManager(  487): Killing 4419:com.google.android.packageinstaller/u0a78 (adj 985): empty #17
+12-20 21:24:01.800 I/Zygote  (  283): Process 4419 exited due to signal 9 (Killed)
+12-20 21:24:01.839 I/libprocessgroup(  487): Successfully killed process cgroup uid 10078 pid 4419 in 41ms
+12-20 21:24:02.295 I/ActivityManager(  487): Killing 5004:com.google.android.apps.youtube.music/u0a127 (adj 985): empty #17
+12-20 21:24:02.302 D/ConnectivityService(  487): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ], android.os.BinderProxy@d652f73)
+12-20 21:24:02.302 D/ConnectivityService(  487): releasing NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ] (release request)
+12-20 21:24:02.302 D/ConnectivityService(  487): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=38, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ], android.os.BinderProxy@e7c6e30)
+12-20 21:24:02.303 I/Zygote  (  283): Process 5004 exited due to signal 9 (Killed)
+12-20 21:24:02.306 V/KeyguardUpdateMonitor(  695): onSubscriptionInfoChanged()
+12-20 21:24:02.306 D/Telephony(  997): isEmergencyPreferredAccount: subId=1, activeData=1
+12-20 21:24:02.306 D/Telephony(  997): isEmergencyPreferredAccount: Device does not require preference.
+12-20 21:24:02.306 V/KeyguardUpdateMonitor(  695): SubInfo:{id=1 iccId=89014103211118510720 simSlotIndex=0 carrierId=1 displayName=T-Mobile carrierName=T-Mobile nameSource=3 iconTint=-16746133 number=+15555215554 dataRoaming=0 iconBitmap=android.graphics.Bitmap@7c29fff mcc=310 mnc=260 countryIso=us isEmbedded=false nativeAccessRules=null cardString=89014103211118510720 cardId=-1 isOpportunistic=false groupUUID=null isGroupDisabled=false profileClass=-1 ehplmns=null hplmns=null subscriptionType=0 groupOwner=null carrierConfigAccessRules=null areUiccApplicationsEnabled=true}
+12-20 21:24:02.328 I/libprocessgroup(  487): Successfully killed process cgroup uid 10127 pid 5004 in 31ms
+12-20 21:24:02.604 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:02.604 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:02.609 D/CompatibilityChangeReporter(  487): Compat change id reported: 149924527; UID 10133; state: ENABLED
+12-20 21:24:02.609 D/CompatibilityChangeReporter(  487): Compat change id reported: 132649864; UID 10133; state: DISABLED
+12-20 21:24:02.627 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:02.627 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:02.647 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:02.647 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:04.621 I/ActivityManager(  487): Killing 3045:com.android.providers.calendar/u0a89 (adj 975): empty #17
+12-20 21:24:04.624 I/Zygote  (  283): Process 3045 exited due to signal 9 (Killed)
+12-20 21:24:04.660 I/libprocessgroup(  487): Successfully killed process cgroup uid 10089 pid 3045 in 39ms
+12-20 21:24:05.151 D/PackageManager(  487): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-20 21:24:05.151 D/PackageManager(  487): Clear ephemeral installer activity
+12-20 21:24:05.783 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-20 21:24:05.783 I/Gralloc4( 5586): mapper 4.x is not supported
+12-20 21:24:05.786 D/HostConnection( 5586): createUnique: call
+12-20 21:24:05.787 D/HostConnection( 5586): HostConnection::get() New Host Connection established 0xf7040010, tid 5586
+12-20 21:24:05.797 D/HostConnection( 5586): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 21:24:05.837 I/system_server(  487): The ClassLoaderContext is a special shared library.
+12-20 21:24:05.880 I/chatty  (  487): uid=1000(system) Binder:487_3 identical 23 lines
+12-20 21:24:05.881 I/system_server(  487): The ClassLoaderContext is a special shared library.
+12-20 21:24:05.892 V/installd(  420): DexInv: --- BEGIN '/apex/com.android.os.statsd/javalib/service-statsd.jar' ---
+12-20 21:24:05.905 W/dex2oat32( 5606): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:24:05.905 W/dex2oat32( 5606): Mismatch between dex2oat instruction set features to use (ISA: X86 Feature string: -ssse3,-sse4.1,-sse4.2,-avx,-avx2,-popcnt) and those from CPP defines (ISA: X86 Feature string: ssse3,-sse4.1,-sse4.2,-avx,-avx2,-popcnt) for the command line:
+12-20 21:24:05.905 W/dex2oat32( 5606): /apex/com.android.art/bin/dex2oat32 --zip-fd=7 --zip-location=service-statsd.jar --input-vdex-fd=-1 --output-vdex-fd=9 --oat-fd=8 --oat-location=/data/dalvik-cache/x86/apex@com.android.os.statsd@javalib@service-statsd.jar@classes.dex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --swap-fd=10 --classpath-dir=/apex/com.android.os.statsd/javalib --class-loader-context=PCL[];PCL[/system/framework/com.android.location.provider.jar:/system/framework/services.jar:/system/framework/ethernet-service.jar:/apex/com.android.permission/javalib/service-permission.jar:/apex/com.android.wifi/javalib/service-wifi.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-20 21:24:05.905 I/dex2oat32( 5606): /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --classpath-dir=/apex/com.android.os.statsd/javalib --class-loader-context=PCL[];PCL[/system/framework/com.android.location.provider.jar:/system/framework/services.jar:/system/framework/ethernet-service.jar:/apex/com.android.permission/javalib/service-permission.jar:/apex/com.android.wifi/javalib/service-wifi.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-20 21:24:05.906 I/dex2oat32( 5606): setting boot class path to /apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar
+12-20 21:24:05.933 I/dex2oat32( 5606): dex2oat took 29.448ms (25.591ms cpu) (threads: 2) arena alloc=0B (0B) java alloc=32KB (33728B) native alloc=1005KB (1029200B) free=1502KB (1538208B)
+12-20 21:24:05.935 V/installd(  420): DexInv: --- END '/apex/com.android.os.statsd/javalib/service-statsd.jar' (success) ---
+12-20 21:24:05.936 I/system_server(  487): The ClassLoaderContext is a special shared library.
+12-20 21:24:06.047 I/chatty  (  487): uid=1000(system) Binder:487_3 identical 86 lines
+12-20 21:24:06.047 I/system_server(  487): The ClassLoaderContext is a special shared library.
+12-20 21:24:06.047 I/BackgroundDexOptService(  487): Pinning optimized code {android}
+12-20 21:24:06.048 D/IorapForwardingService(  487): onPackagesUpdated: android
+12-20 21:24:06.050 I/ActivityManager(  487): Killing 4580:com.google.android.videos/u0a146 (adj 985): empty #17
+12-20 21:24:06.055 I/Zygote  (  283): Process 4580 exited due to signal 9 (Killed)
+12-20 21:24:06.069 V/AvrcpMediaPlayerList(  678): onActiveSessionsChanged: number of controllers: 0
+12-20 21:24:06.099 I/libprocessgroup(  487): Successfully killed process cgroup uid 10146 pid 4580 in 44ms
+12-20 21:24:06.178 W/YouTube ( 4655): Could not register for notifications with InnerTube: 
+12-20 21:24:06.178 W/YouTube ( 4655): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-20 21:24:06.178 W/YouTube ( 4655): 	at abwa.b(PG:18)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at aicr.f(PG:65)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at aicr.g(PG:133)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at aicr.b(PG:99)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at ahyh.run(Unknown Source:1)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at aosv.run(Unknown Source:1)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at zdm.run(PG:13)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at java.lang.Thread.run(Thread.java:923)
+12-20 21:24:06.178 W/YouTube ( 4655): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+12-20 21:24:06.178 W/YouTube ( 4655): 	at apmr.a(PG:135)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at apmr.get(PG:89)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at abwa.b(PG:17)
+12-20 21:24:06.178 W/YouTube ( 4655): 	... 11 more
+12-20 21:24:06.178 W/YouTube ( 4655): Caused by: aacl: Precondition check failed.
+12-20 21:24:06.178 W/YouTube ( 4655): 	at abuo.c(PG:106)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at znq.a(PG:62)
+12-20 21:24:06.178 W/YouTube ( 4655): 	at zmp.run(Unknown Source:18)
+12-20 21:24:06.178 W/YouTube ( 4655): 	... 4 more
+12-20 21:24:06.178 W/YouTube ( 4655): Caused by: btc
+12-20 21:24:06.178 W/YouTube ( 4655): 	at zmp.run(Unknown Source:6)
+12-20 21:24:06.178 W/YouTube ( 4655): 	... 4 more
+12-20 21:24:06.192 I/RoleManagerService(  487): Granting default roles...
+12-20 21:24:06.193 E/system_server(  487): No package ID 7f found for ID 0x7f080205.
+12-20 21:24:06.193 E/system_server(  487): No package ID 7f found for ID 0x7f130252.
+12-20 21:24:06.196 V/AvrcpMediaPlayerList(  678): mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-20 21:24:06.196 D/AvrcpMediaPlayerList(  678): Name of package changed: com.google.android.gm
+12-20 21:24:06.198 I/InputReader(  487): Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-20 21:24:06.200 I/PermissionControllerServiceImpl(  708): Updating user sensitive for uid 10131
+12-20 21:24:06.206 I/Telecom (  487): DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJw
+12-20 21:24:06.216 D/CarrierSvcBindHelper(  997): No carrier app for: 0
+12-20 21:24:06.223 I/Fitness ( 1097): OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.google.android.gm flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-20 21:24:06.225 I/Fitness ( 1097): FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-20 21:24:06.262 I/Icing   ( 1407): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36 [CONTEXT service_id=21 ]
+12-20 21:24:06.273 W/Icing   ( 1407): No valid account for uploading user actions [CONTEXT service_id=21 ]
+12-20 21:24:06.284 I/Icing   ( 1407): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+12-20 21:24:06.284 I/Icing   ( 1407): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30 [CONTEXT service_id=21 ]
+12-20 21:24:06.287 W/Icing   ( 1407): No valid account for uploading user actions [CONTEXT service_id=21 ]
+12-20 21:24:06.290 I/Icing   ( 1407): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+12-20 21:24:06.783 I/Vision  ( 1407): Requesting optional module download of ocr.
+12-20 21:24:06.783 I/Vision  ( 1407): Checking for download completion for 91270 -- ocr
+12-20 21:24:06.901 I/MediaProvider( 1525): Deleted 1 items on external_primary due to com.android.shell
+12-20 21:24:06.956 D/AndroidRuntime( 5626): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 21:24:06.957 E/libc    ( 5626): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 21:24:06.957 E/libc    ( 5626): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 21:24:06.957 I/AndroidRuntime( 5626): Using default boot image
+12-20 21:24:06.957 E/libc    ( 5626): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 21:24:06.957 I/AndroidRuntime( 5626): Leaving lock profiling enabled
+12-20 21:24:06.957 E/libc    ( 5626): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 21:24:06.959 W/app_process( 5626): Could not reserve sentinel fault page
+12-20 21:24:06.959 I/app_process( 5626): Core platform API reporting enabled, enforcing=false
+12-20 21:24:06.956 W/app_process( 5626): type=1400 audit(0.0:69): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:24:06.956 I/chatty  ( 5626): uid=2000(shell) app_process identical 2 lines
+12-20 21:24:06.956 W/app_process( 5626): type=1400 audit(0.0:72): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8174 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 21:24:06.990 D/app_process( 5626): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 21:24:06.990 D/app_process( 5626): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 21:24:06.993 W/app_process( 5626): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:24:06.993 I/app_process( 5626): The ClassLoaderContext is a special shared library.
+12-20 21:24:06.994 I/app_process( 5626): The ClassLoaderContext is a special shared library.
+12-20 21:24:07.000 W/app_process( 5626): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 21:24:07.002 D/AndroidRuntime( 5626): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 21:24:07.008 V/UiAutomation( 5626): Init UiAutomation@93fcc7d[id=2, flags=0]
+12-20 21:24:07.286 I/Icing   ( 1407): Indexing com.google.android.gms-apps from com.google.android.gms [CONTEXT service_id=21 ]
+12-20 21:24:07.293 I/Icing   ( 1407): Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms [CONTEXT service_id=21 ]
+12-20 21:24:07.296 I/Icing   ( 1407): Indexing done com.google.android.gms-apps [CONTEXT service_id=21 ]
+12-20 21:24:07.297 I/Icing   ( 1407): Indexing done com.google.android.gms-internal.3p:MobileApplication [CONTEXT service_id=21 ]
+12-20 21:24:07.446 D/CompatibilityChangeReporter(  487): Compat change id reported: 135634846; UID 10113; state: DISABLED
+12-20 21:24:07.446 D/CompatibilityChangeReporter(  487): Compat change id reported: 143937733; UID 10113; state: ENABLED
+12-20 21:24:07.450 D/Zygote  (  283): Forked child process 5641
+12-20 21:24:07.451 I/ActivityManager(  487): Start proc 5641:com.google.android.setupwizard/u0a113 for service {com.google.android.setupwizard/com.google.android.setupwizard.logging.ClearcutLogsUploaderService}
+12-20 21:24:07.453 W/oid.setupwizar( 5641): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:24:07.455 I/adbd    (  393): jdwp connection from 5641
+12-20 21:24:07.461 I/oid.setupwizar( 5641): The ClassLoaderContext is a special shared library.
+12-20 21:24:07.462 I/oid.setupwizar( 5641): The ClassLoaderContext is a special shared library.
+12-20 21:24:07.462 D/nativeloader( 5641): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/SetupWizardPrebuilt/lib/x86:/product/priv-app/SetupWizardPrebuilt/SetupWizardPrebuilt.apk!/lib/x86:/product/lib:/system/product/lib
+12-20 21:24:07.466 D/NetworkSecurityConfig( 5641): No Network Security Config specified, using platform default
+12-20 21:24:07.466 D/NetworkSecurityConfig( 5641): No Network Security Config specified, using platform default
+12-20 21:24:07.472 I/SetupWizard( 5641): [bea] Start loading FRP status
+12-20 21:24:07.496 I/SetupWizard( 5641): [bea] frpStatus=supported=false challengeRequired=false duration=23ms
+12-20 21:24:07.501 I/SetupWizard( 5641): [ClearcutLogsUploaderService] User did not optin for usage reporting.
+12-20 21:24:07.501 I/SetupWizard( 5641): [ary] Deleting metrics of sessionType = 0
+12-20 21:24:07.504 I/ActivityManager(  487): Killing 4655:com.google.android.youtube/u0a144 (adj 925): empty #17
+12-20 21:24:07.509 D/ConnectivityService(  487): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=34, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.youtube] ], android.os.BinderProxy@dfa4647)
+12-20 21:24:07.510 D/ConnectivityService(  487): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=35, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.youtube] ], android.os.BinderProxy@6e3be74)
+12-20 21:24:07.510 D/ConnectivityService(  487): releasing NetworkRequest [ TRACK_DEFAULT id=34, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.youtube] ] (release request)
+12-20 21:24:07.510 I/Zygote  (  283): Process 4655 exited due to signal 9 (Killed)
+12-20 21:24:07.513 D/Telephony(  997): isEmergencyPreferredAccount: subId=1, activeData=1
+12-20 21:24:07.513 D/Telephony(  997): isEmergencyPreferredAccount: Device does not require preference.
+12-20 21:24:07.515 V/KeyguardUpdateMonitor(  695): onSubscriptionInfoChanged()
+12-20 21:24:07.516 V/KeyguardUpdateMonitor(  695): SubInfo:{id=1 iccId=89014103211118510720 simSlotIndex=0 carrierId=1 displayName=T-Mobile carrierName=T-Mobile nameSource=3 iconTint=-16746133 number=+15555215554 dataRoaming=0 iconBitmap=android.graphics.Bitmap@8d801cc mcc=310 mnc=260 countryIso=us isEmbedded=false nativeAccessRules=null cardString=89014103211118510720 cardId=-1 isOpportunistic=false groupUUID=null isGroupDisabled=false profileClass=-1 ehplmns=null hplmns=null subscriptionType=0 groupOwner=null carrierConfigAccessRules=null areUiccApplicationsEnabled=true}
+12-20 21:24:07.549 I/libprocessgroup(  487): Successfully killed process cgroup uid 10144 pid 4655 in 40ms
+12-20 21:24:08.023 W/AccessibilityNodeInfoDumper( 5626): Fetch time: 7ms
+12-20 21:24:08.024 W/WindowManager(  487): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@536e309
+12-20 21:24:08.024 V/UiAutomation( 5626): Init UiAutomation@93fcc7d[id=-1, flags=0]
+12-20 21:24:08.027 D/AndroidRuntime( 5626): Shutting down VM
+12-20 21:24:09.076 D/logd    (    0): logdr: UID=2000 GID=2000 PID=5669 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-20 21:24:09.415 D/logd    (    0): logdr: UID=2000 GID=2000 PID=5675 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-20 21:24:12.499 I/oid.setupwizar( 5641): Waiting for a blocking GC ProfileSaver
+12-20 21:24:15.888 I/GmscoreIpa( 1407): Starting mediastore instant index
+12-20 21:24:15.896 D/CompatibilityChangeReporter(  487): Compat change id reported: 149924527; UID 10123; state: ENABLED
+12-20 21:24:15.896 D/CompatibilityChangeReporter(  487): Compat change id reported: 132649864; UID 10123; state: DISABLED
+12-20 21:24:16.187 D/CompatibilityChangeReporter(  487): Compat change id reported: 135634846; UID 10127; state: DISABLED
+12-20 21:24:16.187 D/CompatibilityChangeReporter(  487): Compat change id reported: 143937733; UID 10127; state: DISABLED
+12-20 21:24:16.190 D/Zygote  (  283): Forked child process 5681
+12-20 21:24:16.191 I/ActivityManager(  487): Start proc 5681:com.google.android.apps.youtube.music/u0a127 for service {com.google.android.apps.youtube.music/androidx.work.impl.background.systemjob.SystemJobService}
+12-20 21:24:16.193 W/s.youtube.musi( 5681): Unexpected CPU variant for X86 using defaults: x86
+12-20 21:24:16.195 I/adbd    (  393): jdwp connection from 5681
+12-20 21:24:16.200 D/ApplicationLoaders( 5681): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-20 21:24:16.201 I/s.youtube.musi( 5681): The ClassLoaderContext is a special shared library.
+12-20 21:24:16.202 I/s.youtube.musi( 5681): The ClassLoaderContext is a special shared library.
+12-20 21:24:16.202 D/nativeloader( 5681): classloader namespace configured for unbundled product apk. library_path=/product/app/YouTubeMusicPrebuilt/lib/x86:/product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk!/lib/x86:/product/lib:/system/product/lib
+12-20 21:24:16.205 D/NetworkSecurityConfig( 5681): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 21:24:16.205 D/NetworkSecurityConfig( 5681): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 21:24:16.241 W/DynamiteModule( 5681): Local module descriptor class for providerinstaller not found.
+12-20 21:24:16.242 W/ProviderHelper( 1097): Unknown dynamite feature providerinstaller
+12-20 21:24:16.243 I/TetheringManager( 5681): registerTetheringEventCallback:com.google.android.apps.youtube.music
+12-20 21:24:16.249 W/ProviderInstaller( 5681): Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+12-20 21:24:16.253 D/ConnectivityService(  487): requestNetwork for uid/pid:10127/5681 NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ]
+12-20 21:24:16.253 D/ConnectivityService(  487): NetReassign [39 : null → 101]
+12-20 21:24:16.253 D/UntrustedWifiNetworkFactory(  487): got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ] with score 60 and providerId 3
+12-20 21:24:16.253 D/WifiNetworkFactory(  487): got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ] with score 60 and providerId 3
+12-20 21:24:16.254 D/ConnectivityService(  487): NetReassign [no changes]
+12-20 21:24:16.255 D/PhoneSwitcherNetworkRequstListener(  997): got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10127 AdministratorUids: [] RequestorUid: 10127 RequestorPackageName: com.google.android.apps.youtube.music] ] with score 60 and providerId 3
+12-20 21:24:16.257 E/GEL_DELAYED_EVENT_DEBUG( 5681): Failed delayed event dispatch, no dispatchers.
+12-20 21:24:16.258 D/Telephony(  997): isEmergencyPreferredAccount: subId=1, activeData=1
+12-20 21:24:16.258 D/Telephony(  997): isEmergencyPreferredAccount: Device does not require preference.
+12-20 21:24:16.258 V/KeyguardUpdateMonitor(  695): onSubscriptionInfoChanged()
+12-20 21:24:16.260 V/KeyguardUpdateMonitor(  695): SubInfo:{id=1 iccId=89014103211118510720 simSlotIndex=0 carrierId=1 displayName=T-Mobile carrierName=T-Mobile nameSource=3 iconTint=-16746133 number=+15555215554 dataRoaming=0 iconBitmap=android.graphics.Bitmap@44d1c15 mcc=310 mnc=260 countryIso=us isEmbedded=false nativeAccessRules=null cardString=89014103211118510720 cardId=-1 isOpportunistic=false groupUUID=null isGroupDisabled=false profileClass=-1 ehplmns=null hplmns=null subscriptionType=0 groupOwner=null carrierConfigAccessRules=null areUiccApplicationsEnabled=true}
+12-20 21:24:16.267 E/AwarenessClientProvider( 5681): Account associated with identity was null
+12-20 21:24:16.278 I/s.youtube.musi( 5681): The ClassLoaderContext is a special shared library.
+12-20 21:24:16.281 W/GoogleTagManager( 5681): Failed to extract the container from the resource file. Resource is a UTF-8 encoded string but doesn't contain a JSON container
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): Exception while syncing fences
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Account associated with identity was null
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zsp.a(PG:135)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zsp.get(PG:82)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zwj.a(PG:1)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zuv.a(PG:4)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at fyf.run(Unknown Source:1)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:301)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at pqt.run(PG:13)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at java.lang.Thread.run(Thread.java:923)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): Caused by: java.lang.IllegalStateException: Account associated with identity was null
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at fxj.a(Unknown Source:3)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zsr.a(PG:3)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zst.run(PG:23)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	at zvn.run(PG:2)
+12-20 21:24:16.282 E/AwarenessRouterSyncMgr( 5681): 	... 7 more
+12-20 21:24:16.309 V/MediaRouter( 5681): Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-20 21:24:16.311 W/s.youtube.musi( 5681): Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (greylist-max-o, reflection, denied)
+12-20 21:24:16.311 W/s.youtube.musi( 5681): Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-20 21:24:16.311 W/s.youtube.musi( 5681): Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-20 21:24:16.319 V/MediaRouter( 5681): Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-20 21:24:16.321 E/libprocessgroup(  487): AddTidToCgroup failed to write '5763'; fd=67: Invalid argument
+12-20 21:24:16.321 E/libprocessgroup(  487): Failed to add task into cgroup
+12-20 21:24:16.321 W/libprocessgroup(  487): ExecuteForTask failed for aggregate profile: Invalid argument
+12-20 21:24:16.329 I/s.youtube.musi( 5681): The ClassLoaderContext is a special shared library.
+12-20 21:24:16.329 D/nativeloader( 5681): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86:/product/lib:/system/product/lib
+12-20 21:24:16.351 I/DynamiteModule( 5681): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:21400
+12-20 21:24:16.351 I/ActivityManager(  487): Killing 4856:com.google.android.apps.maps/u0a137 (adj 975): empty #17
+12-20 21:24:16.351 I/DynamiteModule( 5681): Selected remote version of com.google.android.gms.ads.dynamite, version >= 21400
+12-20 21:24:16.356 V/NativeCrypto( 5681): Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-20 21:24:16.357 I/Zygote  (  283): Process 4856 exited due to signal 9 (Killed)
+12-20 21:24:16.382 I/ProviderInstaller( 5681): Installed default security provider GmsCore_OpenSSL
+12-20 21:24:16.396 I/libprocessgroup(  487): Successfully killed process cgroup uid 10137 pid 4856 in 45ms
+12-20 21:24:16.397 W/s.youtube.musi( 5681): Unsupported class loader
+12-20 21:24:16.460 W/s.youtube.musi( 5681): Unsupported class loader
+12-20 21:24:16.460 E/system_server(  487): Invalid class loader spec: =UnsupportedClassLoaderContext=
+12-20 21:24:16.460 E/PackageDexUsage(  487): Unsupported context?
+12-20 21:24:16.467 D/DynamitePackage( 5681): Instantiated singleton DynamitePackage.
+12-20 21:24:16.467 D/DynamitePackage( 5681): Instantiating com.google.android.gms.ads.adshield.ChimeraAdShieldCreatorImpl
+12-20 21:24:16.487 E/GoogleTagManager( 5681): Invalid macro: _gtm.loadEventEnabled
+12-20 21:24:16.550 W/SQLiteLog( 1407): (28) double-quoted string literal: "1797629056549"
+12-20 21:24:16.550 W/SQLiteLog( 1407): (28) double-quoted string literal: "1"
+12-20 21:24:16.553 E/GoogleTagManager( 5681): Invalid macro: _gtm.loadEventEnabled
+12-20 21:24:16.567 I/FA      ( 5681): App measurement disabled by setAnalyticsCollectionEnabled(false)
+12-20 21:24:16.569 I/FA      ( 5681): App measurement initialized, version: 28015
+12-20 21:24:16.569 I/FA      ( 5681): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-20 21:24:16.569 I/FA      ( 5681): To enable faster debug mode event logging run:
+12-20 21:24:16.569 I/FA      ( 5681):   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-20 21:24:16.599 E/GoogleTagManager( 5681): Unsupported Value Escaping: 3
+12-20 21:24:16.600 I/chatty  ( 5681): uid=10127(com.google.android.apps.youtube.music) yt-background8- identical 1 line
+12-20 21:24:16.610 E/GoogleTagManager( 5681): Unsupported Value Escaping: 3
+12-20 21:24:16.784 I/Vision  ( 1407): Requesting optional module download of ocr.
+12-20 21:24:16.784 I/Vision  ( 1407): Checking for download completion for 101272 -- ocr
+12-20 21:24:18.047 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:18.047 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 21:24:18.066 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
