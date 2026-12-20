@@ -1,0 +1,4 @@
+02-step-2 uiautomator nodes=15
+03-login uiautomator nodes=15
+06-home-360x800 uiautomator nodes=14
+06-home-412x915 uiautomator nodes=15
