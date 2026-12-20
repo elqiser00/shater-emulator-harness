@@ -1,0 +1,118 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-190642
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  not granted here: POST_NOTIFICATIONS
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-190642.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-190642.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-190642.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  login reached at step 3
+  focus:   mCurrentFocus=Window{13cab9 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-190642.png sha256=f88d1d124a5f49110c6e8f9283b872a7a456b796d210f9e1cfd685274c8c1d96 bytes=31770
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 160 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=7 match=yes
+  pw field at 160 386
+  tap pw field at 160 408 (offset 22)
+  pw after attempt offset 22: len=0 match=no
+  tap pw field at 160 418 (offset 32)
+  pw after attempt offset 32: len=9 match=no
+  tap pw field at 160 428 (offset 42)
+  pw after attempt offset 42: len=9 match=no
+  tap pw field at 160 438 (offset 52)
+  pw after attempt offset 52: len=9 match=no
+  phone final: len=24 match=no
+  pw final: len=9 match=no
+  phone damaged while filling the password (len=24 match=no) - re-filling it
+  phone after refill: len=7 match=yes
+  pw after refill: len=9 match=no
+  FIELDS_FILLED=0
+  frame 04-login-filled.20261220-190642.png sha256=38836a0ce0b0b95d966f246df41827160bb38f5dcacf9db5f332f7493f20e0a7 bytes=39981
+  login button at NOT FOUND
+  focus after login:   mCurrentFocus=Window{7fdacec u0 com.shater.parent/com.shater.parent.RegisterActivity}
+  LOGIN_CONFIRMED
+=== language: switch to English and capture three main screens ===
+  no language path button at step 1
+  language switch attempted: no
+  screen 320 x 640
+  frame en-screen-1.20261220-190642.png sha256=38836a0ce0b0b95d966f246df41827160bb38f5dcacf9db5f332f7493f20e0a7 bytes=39981
+  en-screen-1 lines:
+        y=0    x=47   حساب جديد لولي الأمر
+        y=33   x=47   دقيقة واحدة وتبدأ تدور على مدرس
+        y=79   x=42   [PHONE]
+        y=133  x=42   رقم الموبايل
+        y=191  x=42   مثال: ٠١xxxxxxxxx
+        y=217  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=271  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=329  x=42   إنجليزي، بدون مسافات
+        y=355  x=42   كلمة السر
+        y=413  x=42   ٨ حروف على الأقل
+        y=449  x=42   كود الإحالة (اختياري)
+        y=475  x=42   اكتب كود الإحالة هنا
+  frame en-screen-2.20261220-190642.png sha256=a4e16e47ecb7f65f86596fef18490de1323f4cacb4054e4b47eaadde876d8e17 bytes=40065
+  en-screen-2 lines:
+        y=0    x=47   حساب جديد لولي الأمر
+        y=33   x=47   دقيقة واحدة وتبدأ تدور على مدرس
+        y=79   x=42   [PHONE]
+        y=133  x=42   رقم الموبايل
+        y=191  x=42   مثال: ٠١xxxxxxxxx
+        y=217  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=271  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=329  x=42   إنجليزي، بدون مسافات
+        y=355  x=42   كلمة السر
+        y=413  x=42   ٨ حروف على الأقل
+        y=449  x=42   كود الإحالة (اختياري)
+        y=475  x=42   اكتب كود الإحالة هنا
+  frame en-screen-3.20261220-190642.png sha256=300f391a5cf5e0090118e7903950330c0270b5134f6350d95e05fe168003299e bytes=42386
+  en-screen-3 lines:
+        y=0    x=47   حساب جديد لولي الأمر
+        y=33   x=47   دقيقة واحدة وتبدأ تدور على مدرس
+        y=79   x=42   [PHONE]
+        y=133  x=42   رقم الموبايل
+        y=191  x=42   مثال: ٠١xxxxxxxxx
+        y=217  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=271  x=42   DrTZbO٠١ncJXcusBdfvBFjd٣
+        y=329  x=42   إنجليزي، بدون مسافات
+        y=355  x=42   كلمة السر
+        y=413  x=42   ٨ حروف على الأقل
+        y=449  x=42   كود الإحالة (اختياري)
+        y=475  x=42   اكتب كود الإحالة هنا
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-190642.png sha256=c36e81df44852af2a65e77985bfd262ae8cae5495286380915071886aa7b2053 bytes=42475
+  --- 320x640 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-360x800.20261220-190642.png sha256=aea7b81a5d8137fac5433022164138d3ac8b1b437b2ac3b4a997ae4c81eff193 bytes=44001
+  --- 360x800 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+  frame 06-home-412x915.20261220-190642.png sha256=c2fc80854044f79d840f915109c063f62fa82e5b442818a1f2457aa8c9890eec bytes=48047
+  --- 412x915 ---
+    ShMarkers lines: 0
+    band top=? centre=?
+    pin measure (count centroid_y minx maxx miny maxy): 0 0 0 0 0 0
+    PIN_NOT_MEASURED
+    liftApplied sequence: 
+none
+=== acceptance ===
+  320x640 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  360x800 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  412x915 ACCEPTANCE=NOT_MEASURED (no band line or no pin pixels)
+  frames recorded: 11
+VERDICT: MAP_PIN_MEASURED
