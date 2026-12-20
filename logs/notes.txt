@@ -1,0 +1,17 @@
+package: com.shater.parent
+old apk: out/old.apk (231892b71b640ad21012ac9ec83b0ac1026c13c9078be58a0cc9378a925bb920)
+new apk: out/new.apk (9a54b6285fcf9fdd5a7b4fd21133112585e05654e83c15397bef9d2fa00999c8)
+=== clean slate: uninstall both packages ===
+=== install OLD (fresh) ===
+old install rc=0 out=Performing Streamed Install
+Success
+old versionCode:     versionCode=214 minSdk=26 targetSdk=33
+=== install NEW over OLD (no uninstall, -r) ===
+new install rc=0 out=Performing Streamed Install
+Success
+new versionCode:     versionCode=280 minSdk=26 targetSdk=33
+signatures:     signatures=PackageSignatures{427bf72 version:3, signatures:[5634b6aa], past signatures:[]}
+VERDICT: UPGRADE_OK (installed over the old build without uninstalling)
+focus after upgrade launch:   mCurrentFocus=Window{454b3a u0 com.shater.parent/com.shater.parent.LanguageActivity}
+redaction proofs: 1 for 1 images
+app data survived? files dir listing:
