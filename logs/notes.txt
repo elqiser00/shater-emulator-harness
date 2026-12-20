@@ -1,0 +1,202 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-294-ks09-signed.apk
+run timestamp: 20261220-222545
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=294 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: a99d7374fe367bc5a6fa50956fb97e5e1f98b534ba59dde508288ee726132608
+  not granted here: POST_NOTIFICATIONS
+  sign-in screen size: Physical size: 320x640
+Override size: 412x915
+  ime auto settings: 0/0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-222545.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  tap 'العربية' at 300 560
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-222545.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+  tap متابعة at 205 626
+  frame 02-step-2.20261220-222545.png sha256=dc2cdd7697c09c7cf5a4e23ad69de4f2dca4739b96e6f97bbcfaa93de1d761a7 bytes=39705
+  login reached at step 3
+  focus:   mCurrentFocus=Window{eaac8a1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-222545.png sha256=dc2cdd7697c09c7cf5a4e23ad69de4f2dca4739b96e6f97bbcfaa93de1d761a7 bytes=39705
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 206 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=7 match=yes
+  pw field at 206 452
+  tap pw field at 206 474
+  pw field length after typing: 24 (expected 24)
+  PW_FIELD_FULL
+  phone final: len=7 match=yes
+  pw final: len=24 match=no
+  phone still holds the whole number
+  FIELDS_FILLED=1
+  frame 04-login-filled.20261220-222545.png sha256=31415a965b748cbd36985aab4419239a2233464d42ee5dd32fff08b7fa50762b bytes=40951
+  login button at 206 877
+  frame 05-after-login.20261220-222545.png sha256=413f161e197dba23202bef98c259a515c2c521a5e013f5c21ff1e891bdce84d2 bytes=41614
+  focus 8s after the tap:   mCurrentFocus=Window{33dde8e u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{33dde8e u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_CONFIRMED
+=== the app's own ShMarkers log, straight after sign-in ===
+  logcat lines total: 34758
+  ShMarkers lines after sign-in: 51
+    12-20 22:27:56.036 I/ShMarkers( 5076): features=0 firstIcon= imagePresent=false layerPresent=true
+    12-20 22:27:56.036 I/ShMarkers( 5076): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+    12-20 22:27:56.036 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    12-20 22:27:56.037 I/ShMarkers( 5076): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+    12-20 22:27:56.037 I/ShMarkers( 5076): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+    12-20 22:27:57.136 W/ShMarkers( 5076): band lift deferred: zoom=0.8376279331714048 retry=1
+    12-20 22:27:58.737 W/ShMarkers( 5076): band lift deferred: zoom=0.8376279331714048 retry=2
+    12-20 22:28:00.084 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+    12-20 22:28:00.085 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+    12-20 22:28:00.085 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+    12-20 22:28:00.085 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+    12-20 22:28:00.085 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    RAW: ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+    RAW: ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    RAW: ShMarkers( 5076): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+    RAW: ShMarkers( 5076): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+=== 1) tap the card BODY: selection, not the teacher page ===
+  frame 05b-before-card.20261220-222545.png sha256=413f161e197dba23202bef98c259a515c2c521a5e013f5c21ff1e891bdce84d2 bytes=41614
+  card body at 296 621
+  CARD_TEXTS=⁨TEST - مدرس ⁦(walk ١٤-١٢)⁩⁩ | رياضيات | ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩ | احجز
+  frame 05c-after-card.20261220-222545.png sha256=9d5d8a2e7e0e78032ad0033d565fe87dbef72eea9a6a28978613703b8cbf7e8e bytes=39617
+  focus before:   mCurrentFocus=Window{33dde8e u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after card tap:   mCurrentFocus=Window{33dde8e u0 com.shater.parent/com.shater.parent.HomeActivity}
+  CARD_TAP_STAYED_ON_MAP
+    12-20 22:27:57.136 W/ShMarkers( 5076): band lift deferred: zoom=0.8376279331714048 retry=1
+    12-20 22:27:58.737 W/ShMarkers( 5076): band lift deferred: zoom=0.8376279331714048 retry=2
+    12-20 22:28:00.363 I/ShMarkers( 5076): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 applied=yes dy=-195 appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 22:28:00.363 I/ShMarkers( 5076): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23610919591279,-123.15003166666668 zoom=17.5 mpp=0.654117918 applied=no dy=-195 appliedDy=none dLat=0.001145823 anchor=39.237255 want=39.236109177 alreadyMoved=true targetAfter=39.23610919591279,-123.15003166666668
+    12-20 22:28:25.977 I/ShNearest( 5076): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+    12-20 22:28:27.528 I/ShMarkers( 5076): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999469432275 mpp=0.722084108 applied=yes dy=-195 appliedDy=-195.0 dLat=0.001264880 anchor=31.237505 want=31.236240120 alreadyMoved=false targetAfter=31.236240120363597,30.010088999999994
+  select lines: 1
+  band lift deferred lines: 2
+    DEFERRED: band lift deferred: zoom=0.8376279331714048 retry=1
+    DEFERRED: band lift deferred: zoom=0.8376279331714048 retry=2
+  after card tap: band top=57 sheetTop=467 centre=262
+  pin after card tap (count centroid_y w h ymin): 787 114.5 32 32 367
+  centroid_y=114.5 vs centre=262 -> diff=-147.5
+=== 2) tap احجز on its own: this one should open the teacher page ===
+  احجز at 230 651
+  frame 05e-after-book.20261220-222545.png sha256=526fcda89e3958944f5cc3311f486bb63f83f91e8855d2ab228a6ab36b492057 bytes=102428
+  focus after احجز:   mCurrentFocus=Window{aa72b43 u0 com.shater.parent/com.shater.parent.ShTeacherActivity}
+  PROFILE_TEXTS=TEST - مدرس (walk ١٤-١٢) | بكالوريوس تربية | رياضيات | حساب تجريبي للاختبار — مش مدرس حقيقي | No times available | EGP ١٠٠ | per hour
+  SELECTED_TEACHER_ON_PROFILE=yes
+  frame 05f-back-home.20261220-222545.png sha256=9d5d8a2e7e0e78032ad0033d565fe87dbef72eea9a6a28978613703b8cbf7e8e bytes=39617
+  focus after back:   mCurrentFocus=Window{33dde8e u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== 3) pin diameter in pixels, above the sheet ===
+  pin blob (count centroid_y w h ymin): 787 114.5 32 32 367
+=== map on the frame captured straight after sign-in ===
+  out/05-after-login.20261220-222545.png -> pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=371 h=36 px=1496
+=== map measured before any language walk ===
+=== screen 06 at three sizes: tap the card at each size, then measure the pin ===
+  frame 06a-before-320x640.20261220-222545.png sha256=29ca7b9cc390df402155439b0eef86d63c3393bb5b85a41a76ddd2055532a02c bytes=37179
+  --- 320x640 --- card at 204 474
+  focus after the card tap:   mCurrentFocus=Window{34e1efb u0 com.shater.parent/com.shater.parent.HomeActivity}
+  frame 06-home-320x640.20261220-222545.png sha256=19419ad5f7ab7a38891700c2e715ed0c109f8b3dea2c724b9d2ea41c1111bb66 bytes=33718
+    CARD card_h=143 text_h=24 text_chars=30 text_bands=2 rect=112,462-296,486 text=⁨مدرس_ذكر_·_١٠٠_ج/ساعة_•_بعيد⁩
+    marker lines: 69
+      SELECT: selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+      APPLY: applied=yes dy=-132 appliedDy=-132.0
+    LAST: 12-20 22:29:21.726 I/ShMarkers( 5076): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mpp=0.722084020 applied=yes dy=-132 appliedDy=-132.0 dLat=0.000856226 anchor=31.237505 want=31.236648774 alreadyMoved=false targetAfter=31.23664877388986,30.010089000000022
+    band top=57 sheetTop=320 centre=188
+    pin (count centroid_y w h ymin): 784 87.0 32 31 239
+    centroid_y=87.0 vs centre=188 -> diff=-101.0
+    latitude exception lines: 0
+0
+  frame 06a-before-360x800.20261220-222545.png sha256=8ad462f708ed80734799891b66221b165dcfd93c72a3b666e6cc1e9ffdceac15 bytes=41734
+  --- 360x800 --- card at 244 562
+  focus after the card tap:   mCurrentFocus=Window{883e66f u0 com.shater.parent/com.shater.parent.HomeActivity}
+  frame 06-home-360x800.20261220-222545.png sha256=23c0d3a63d098a2bdd202844b6e1ee8bdf21722d2f0b95506e72e11e13caa172 bytes=37600
+    CARD card_h=143 text_h=24 text_chars=30 text_bands=2 rect=152,550-336,574 text=⁨مدرس_ذكر_·_١٠٠_ج/ساعة_•_بعيد⁩
+    marker lines: 114
+      SELECT: selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+      APPLY: applied=yes dy=-168 appliedDy=-168.0
+    LAST: 12-20 22:29:52.209 I/ShMarkers( 5076): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-168 appliedDy=-168.0 dLat=0.001089742 anchor=31.237505 want=31.236415258 alreadyMoved=false targetAfter=31.23641525775626,30.010088999999965
+    band top=57 sheetTop=408 centre=232
+    pin (count centroid_y w h ymin): 782 104.0 32 31 317
+    centroid_y=104.0 vs centre=232 -> diff=-128.0
+    latitude exception lines: 0
+0
+  frame 06a-before-412x915.20261220-222545.png sha256=e1c0b6ac14b57d6f6a3355b58bab04cb49197503e660c4c219afcbb6575e67ba bytes=39598
+  --- 412x915 --- card at 296 677
+  focus after the card tap:   mCurrentFocus=Window{883e66f u0 com.shater.parent/com.shater.parent.HomeActivity}
+  frame 06-home-412x915.20261220-222545.png sha256=14f758dd0c1e60075effb41a899a26deabfa7a292768de56b786419461ec1b54 bytes=39632
+    CARD card_h=143 text_h=24 text_chars=30 text_bands=2 rect=204,665-388,689 text=⁨مدرس_ذكر_·_١٠٠_ج/ساعة_•_بعيد⁩
+    marker lines: 26
+      SELECT: selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.499999750390323
+      APPLY: applied=yes dy=-167 appliedDy=-167.0
+    LAST: 12-20 22:30:23.078 I/ShMarkers( 5076): band top=57 sheetTop=523 sheetTopRaw=523 sheetTy=0.0 centre=290 screenMid=457 dy=-167 targetBefore=31.237505000000024,30.010088999999965 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-167 appliedDy=-167.0 dLat=0.001083256 anchor=31.237505 want=31.236421744 alreadyMoved=false targetAfter=31.236421744317234,30.010088999999965
+    band top=57 sheetTop=523 centre=290
+    pin (count centroid_y w h ymin): 800 160.5 32 32 432
+    centroid_y=160.5 vs centre=290 -> diff=-129.5
+    latitude exception lines: 0
+0
+=== acceptance ===
+  320x640 ACCEPTANCE=PIN_OFF centroid_y=87.0 centre=188 diff=101.0 clipped=no liftApplied=
+  360x800 ACCEPTANCE=PIN_OFF centroid_y=104.0 centre=232 diff=128.0 clipped=no liftApplied=
+  412x915 ACCEPTANCE=PIN_OFF centroid_y=160.5 centre=290 diff=129.5 clipped=no liftApplied=
+  frames recorded: 16
+=== language: switch to English and capture three main screens ===
+  tap 'الإعدادات' at 34 34
+  frame lang-step-1.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-2.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-3.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-4.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-5.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-6.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-7.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-8.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  language switch attempted: no
+  screen 320 x 640
+  frame en-screen-1.20261220-222545.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  en-screen-1 lines:
+        y=12   x=0    حسابي
+        y=12   x=263  القائمة
+        y=93   x=44   TEST - ولي أمر (walk 11-12)
+        y=107  x=228  حسابي
+        y=124  x=44   [PHONE]
+        y=151  x=107  موبايل متأكد منه
+        y=212  x=251  الطلاب
+        y=269  x=64   أولادي
+        y=276  x=248  أولادي
+        y=285  x=36   أولادي
+        y=299  x=64   سارة ويوسف · تعديل بياناتهم
+        y=352  x=243  الحساب
+  frame en-screen-2.20261220-222545.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-2 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+  frame en-screen-3.20261220-222545.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-3 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+VERDICT: MAP_PIN_MEASURED

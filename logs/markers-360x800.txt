@@ -1,0 +1,114 @@
+12-20 22:29:38.365 I/ShNearest( 5076): sync: V=0 adapter=0
+12-20 22:29:38.366 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.366 I/ShNearest( 5076): fill: 2 row(s)
+12-20 22:29:38.369 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.369 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.369 W/ShMarkers( 5076): could not read the marker state
+12-20 22:29:38.369 W/ShMarkers( 5076): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:730)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:29:38.369 W/ShMarkers( 5076): stored icon probe failed
+12-20 22:29:38.369 W/ShMarkers( 5076): java.lang.IllegalStateException: Calling getImage when a newer style is loading/has loaded.
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.e(Unknown Source:2)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:747)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:29:38.369 W/ShMarkers( 5076): layer order probe failed
+12-20 22:29:38.369 W/ShMarkers( 5076): java.lang.IllegalStateException: Calling getLayers when a newer style is loading/has loaded.
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.h(Unknown Source:19)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at org.maplibre.android.maps.x.f(Unknown Source:2)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.shater.parent.HomeActivity.L(HomeActivity.java:765)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at androidx.activity.i.run(Unknown Source:235)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:29:38.369 W/ShMarkers( 5076): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:29:38.369 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=160 rendered=0
+12-20 22:29:38.369 I/ShMarkers( 5076): probe x=180 y=240 screen=360x800 sheetHalf=160 rendered=0
+12-20 22:29:38.369 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.369 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.370 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.370 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:38.370 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:38.370 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:38.370 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.370 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.370 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.371 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.371 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.371 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:38.371 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:38.371 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:38.378 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.378 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.379 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.379 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.379 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.379 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:38.379 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:38.379 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:38.395 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.395 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.395 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.395 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.396 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.396 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.396 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:38.396 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:38.397 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:38.411 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.411 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.411 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:38.412 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.412 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:38.412 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:38.412 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:38.412 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:38.413 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.428 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:38.796 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:39.196 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:39.596 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:44.611 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:44.611 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:44.612 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:44.612 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:44.612 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:44.612 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:44.612 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:44.612 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:44.612 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:45.011 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:45.811 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:50.659 I/ShNearest( 5076): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+12-20 22:29:52.209 I/ShMarkers( 5076): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999750390323 mpp=0.722083968 applied=yes dy=-168 appliedDy=-168.0 dLat=0.001089742 anchor=31.237505 want=31.236415258 alreadyMoved=false targetAfter=31.23641525775626,30.010088999999965
+12-20 22:29:54.289 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:54.289 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:54.290 I/ShMarkers( 5076): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:54.290 I/ShMarkers( 5076): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:29:54.290 I/ShMarkers( 5076): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:29:54.290 I/ShMarkers( 5076): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:29:54.291 I/ShMarkers( 5076): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:29:54.291 I/ShMarkers( 5076): probe x=180 y=400 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:54.291 I/ShMarkers( 5076): probe x=180 y=204 screen=360x800 sheetHalf=196 rendered=0
+12-20 22:29:54.688 I/ShNearest( 5076): sync: V=2 adapter=2
+12-20 22:29:55.489 I/ShNearest( 5076): sync: V=2 adapter=2
