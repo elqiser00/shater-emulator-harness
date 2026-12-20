@@ -1,0 +1,2 @@
+12-20 22:48:51.174 I/ShCam   ( 4943): lift+1200 target=39.23610919591279,-123.15003166666668 zoom=17.5 mapId=190755267 view=412x915 centred=true taken=false
+12-20 22:48:51.174 I/ShCam   ( 4943): lift held delta=3.552713678800501E-14

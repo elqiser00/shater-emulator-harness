@@ -1,0 +1,611 @@
+--------- beginning of main
+12-20 22:47:16.256 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 22:47:16.256 I/ShNearest( 4943): sync: V=0 adapter=0
+12-20 22:47:16.257 I/SH180_LIST( 4943): rows before=0 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:16.257 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:16.257 I/ShNearest( 4943): fill: 2 row(s)
+12-20 22:47:16.261 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.261 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.262 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:16.262 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:16.262 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:16.262 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.262 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.278 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 22:47:16.280 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:16.280 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:16.280 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.281 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.281 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:16.281 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:16.281 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:16.293 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.309 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.309 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:16.309 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:16.310 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.310 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.310 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:16.310 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:16.310 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:16.326 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.326 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.326 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:16.326 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:16.326 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:16.327 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.327 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:16.327 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:16.327 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:16.328 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:16.342 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.342 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:16.342 I/ShTeachers( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 rows=2
+12-20 22:47:16.344 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 22:47:16.372 I/ShCam   ( 4943): lift+1200 target=39.23647937877172,-123.15003166666668 zoom=17.5 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:16.372 I/ShCam   ( 4943): lift held delta=1.4210854715202004E-14
+12-20 22:47:16.706 D/WifiNl80211Manager(  487): Scan result ready event
+12-20 22:47:16.706 D/WifiNative(  487): Scan result ready event
+12-20 22:47:16.726 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:17.126 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 22:47:17.526 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:17.564 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:17.564 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:17.565 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:17.565 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:17.565 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:17.565 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:17.565 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:17.578 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:17.578 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:17.583 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 22:47:17.860 W/System  ( 4943): A resource failed to call release. 
+12-20 22:47:17.870 I/chatty  ( 4943): uid=10167(com.shater.parent) FinalizerDaemon identical 3 lines
+12-20 22:47:17.880 W/System  ( 4943): A resource failed to call release. 
+12-20 22:47:17.881 W/System  ( 4943): A resource failed to call dispose. 
+12-20 22:47:17.881 W/System  ( 4943): A resource failed to call release. 
+12-20 22:47:18.988 I/Dialer  ( 1763): VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@fe69c9b
+12-20 22:47:18.989 I/Dialer  ( 1763): PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-20 22:47:18.998 I/VoicemailNotifier( 1820): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-20 22:47:18.999 I/Dialer  ( 1763): VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-20 22:47:18.999 I/Dialer  ( 1763): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-20 22:47:19.002 I/VoicemailNotifier( 1820): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-20 22:47:19.007 D/SmsNumberUtils( 1013): enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-20 22:47:19.008 D/SmsNumberUtils( 1013): destAddr is not formatted.
+12-20 22:47:19.008 D/SmsNumberUtils( 1013): leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-20 22:47:19.159 I/PeriodicStatsRunner( 1275): PeriodicStatsRunner.call():180 call()
+12-20 22:47:19.159 I/PeriodicStatsRunner( 1275): PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+--------- beginning of system
+12-20 22:47:20.544 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 22:47:23.577 I/NearbyDiscovery( 1120): DiscoveryService destroyed [CONTEXT service_id=49 ]
+12-20 22:47:23.579 I/NearbyDiscovery( 1120): Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=49 ]
+12-20 22:47:23.579 D/BluetoothHeadset( 1120): Proxy object disconnected
+12-20 22:47:23.582 D/BluetoothA2dp( 1120): Unbinding service...
+12-20 22:47:23.584 I/NearbyDiscovery( 1120): EventStreamLoggingManager: destroy, unbind service [CONTEXT service_id=49 ]
+12-20 22:47:23.586 I/NearbyDiscovery( 1120): DiscoveryService destroy EventLoop [CONTEXT service_id=49 ]
+12-20 22:47:24.776 I/Vision  ( 1589): Requesting optional module download of ocr.
+12-20 22:47:24.776 I/Vision  ( 1589): Checking for download completion for 243413 -- ocr
+12-20 22:47:24.913 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 22:47:24.913 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:24.914 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:24.914 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:24.914 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:24.915 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:24.915 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:24.915 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:24.915 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:24.915 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:24.915 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:24.924 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 22:47:25.313 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:25.713 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 22:47:26.113 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:27.895 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-20 22:47:27.895 I/Gralloc4( 6940): mapper 4.x is not supported
+12-20 22:47:27.898 D/HostConnection( 6940): createUnique: call
+12-20 22:47:27.899 D/HostConnection( 6940): HostConnection::get() New Host Connection established 0xf3e40390, tid 6940
+12-20 22:47:27.914 D/HostConnection( 6940): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 22:47:27.946 I/cmd     ( 6944): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:27.958 I/cmd     ( 6949): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:27.970 I/cmd     ( 6954): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:28.983 I/MediaProvider( 1374): Deleted 1 items on external_primary due to com.android.shell
+12-20 22:47:28.988 E/NetworkScheduler.ATC( 1120): Called cancelTask for already completed task com.google.android.gms/.phenotype.service.sync.PhenotypeConfigurator{u=0 tag="PhenotypeSyncImmediately" trigger=window{start=1s,end=2s,earliest=-204s,latest=-203s} requirements=[NET_CONNECTED] attributes=[PERSISTED] scheduled=-205s last_run=-203s jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-201817000} :2
+12-20 22:47:29.051 D/AndroidRuntime( 6959): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 22:47:29.052 E/libc    ( 6959): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 22:47:29.052 E/libc    ( 6959): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 22:47:29.052 I/AndroidRuntime( 6959): Using default boot image
+12-20 22:47:29.052 E/libc    ( 6959): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 22:47:29.052 I/AndroidRuntime( 6959): Leaving lock profiling enabled
+12-20 22:47:29.052 E/libc    ( 6959): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 22:47:29.053 I/app_process( 6959): Core platform API reporting enabled, enforcing=false
+12-20 22:47:29.048 W/app_process( 6959): type=1400 audit(0.0:234): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:29.091 D/app_process( 6959): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 22:47:29.091 D/app_process( 6959): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 22:47:29.094 W/app_process( 6959): Unexpected CPU variant for X86 using defaults: x86
+12-20 22:47:29.094 I/app_process( 6959): The ClassLoaderContext is a special shared library.
+12-20 22:47:29.095 I/app_process( 6959): The ClassLoaderContext is a special shared library.
+12-20 22:47:29.102 W/app_process( 6959): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 22:47:29.104 D/AndroidRuntime( 6959): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 22:47:29.048 W/app_process( 6959): type=1400 audit(0.0:235): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:29.048 W/app_process( 6959): type=1400 audit(0.0:236): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:29.122 V/UiAutomation( 6959): Init UiAutomation@f6d3cb9[id=16, flags=0]
+12-20 22:47:29.048 W/app_process( 6959): type=1400 audit(0.0:237): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:29.151 W/Conscrypt( 1120): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 22:47:29.152 W/Conscrypt( 1120): 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817022@20.18.17 (040700-311416286):2)
+12-20 22:47:29.152 W/Conscrypt( 1120): 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 22:47:29.655 W/Conscrypt( 1120): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-20 22:47:29.655 W/Conscrypt( 1120): 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@201817022@20.18.17 (040700-311416286):2)
+12-20 22:47:29.655 W/Conscrypt( 1120): 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@201817022@20.18.17 (040700-311416286):0)
+12-20 22:47:29.962 I/PhenotypeModule( 1275): PhenotypeModule.receiveBroadcast():356 onReceive() urgent = false
+12-20 22:47:29.962 I/PhenotypeModule( 1275): PhenotypeModule.maybeFetchAndUpdate():167 maybeFetchAndUpdate: forceRefresh=false
+12-20 22:47:29.964 I/anhw    ( 1120): Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-20 22:47:29.982 I/BgTaskExecutorImpl( 1711): Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-20 22:47:20.564 I/chatty  (  487): uid=1000(system) Binder:487_1E identical 4 lines
+12-20 22:47:20.564 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 22:47:29.987 D/CompatibilityChangeReporter(  487): Compat change id reported: 135634846; UID 10123; state: DISABLED
+12-20 22:47:29.987 D/CompatibilityChangeReporter(  487): Compat change id reported: 143937733; UID 10123; state: ENABLED
+12-20 22:47:29.993 D/Zygote  (  286): Forked child process 6982
+12-20 22:47:29.994 I/ActivityManager(  487): Start proc 6982:com.google.android.gms.ui/u0a123 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-20 22:47:29.996 I/BuglePhenotype( 2799): onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging" ]
+12-20 22:47:29.999 I/PhenotypeModule( 1275): PhenotypeModule.handlePhenotypeConfigurationUpdates():332 Latency of updating configurations from phenotype (experiment v4): 0
+12-20 22:47:29.999 I/PhenotypeModule( 1275): PhenotypeModule.handlePhenotypeConfigurationUpdates():257 Latency of updating configurations from phenotype (ExperimentV4): 0
+12-20 22:47:30.000 I/PhenotypeModule( 1275): PhenotypeModule.lambda$fetchAndUpdate$3():215 fetchAndUpdate() : Success, hasFlags=true, flagCount=447, lastFetchStatus=December 20, 10:47 PM {reason=2, isFullFetch=false, success=true, isEmpty=false, isDelta=false, updatedFlagsCount=0, deletedFlagsCount=0, totalTime=36}
+12-20 22:47:30.003 W/ConfigurationUpdatedRec( 2799): Received update for unknown package com.google.android.apps.messaging
+12-20 22:47:30.004 I/BuglePhenotype( 2799): onReceive for cslib package [CONTEXT package_name="com.google.android.ims.library" ]
+12-20 22:47:30.006 W/ConfigurationUpdatedRec( 2799): Received update for unknown package com.google.android.ims.library
+12-20 22:47:30.008 W/.android.gms.u( 6982): Unexpected CPU variant for X86 using defaults: x86
+12-20 22:47:30.010 I/adbd    (  392): jdwp connection from 6982
+12-20 22:47:30.019 I/.android.gms.u( 6982): The ClassLoaderContext is a special shared library.
+12-20 22:47:30.019 I/chatty  ( 6982): uid=10123 com.google.android.gms.ui identical 1 line
+12-20 22:47:30.021 I/.android.gms.u( 6982): The ClassLoaderContext is a special shared library.
+12-20 22:47:30.022 D/nativeloader( 6982): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86:/product/lib:/system/product/lib
+12-20 22:47:30.029 D/NetworkSecurityConfig( 6982): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 22:47:30.029 D/NetworkSecurityConfig( 6982): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 22:47:30.044 W/DynamiteModule( 6982): Local module descriptor class for providerinstaller not found.
+12-20 22:47:30.046 W/ProviderHelper( 6982): Unknown dynamite feature providerinstaller
+12-20 22:47:30.047 I/DynamiteModule( 6982): Considering local module providerinstaller:0 and remote module providerinstaller:0
+12-20 22:47:30.047 W/ProviderInstaller( 6982): Failed to load providerinstaller module: No acceptable module found. Local version is 0 and remote version is 0.
+12-20 22:47:30.048 V/NativeCrypto( 6982): Registering com/google/android/gms/org/conscrypt/NativeCrypto's 286 native methods...
+12-20 22:47:30.054 I/ProviderInstaller( 6982): Installed default security provider GmsCore_OpenSSL
+12-20 22:47:30.065 I/Safeboot( 6982): Checking safeboot...
+12-20 22:47:30.065 I/Safeboot( 6982): Not entering safeboot; wrong process.
+12-20 22:47:30.085 I/Auth    ( 1120): [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-20 22:47:30.085 I/Auth    ( 1120): [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-20 22:47:30.085 I/Auth    ( 1120): [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-20 22:47:30.085 I/BuglePhenotype( 2799): Notify about updates in current package [CONTEXT current_package_name="com.google.android.ims.library" ]
+12-20 22:47:30.090 I/CarrierServices( 2503): [232] czm.b: Reinitialize CSLib Flags: com.google.android.ims.library
+12-20 22:47:30.094 W/bdhq    ( 6982): Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-20 22:47:30.095 W/CarrierServices( 2503): [232] dvk.a: No config URL. RCS will be disabled!
+12-20 22:47:30.100 I/ChromeSync( 1589): [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-20 22:47:30.101 I/MdiSyncModule( 1589): flag handling is skipping irrelevant intent.
+12-20 22:47:30.102 E/libprocessgroup(  487): AddTidToCgroup failed to write '7037'; fd=118: Invalid argument
+12-20 22:47:30.102 E/libprocessgroup(  487): Failed to add task into cgroup
+12-20 22:47:30.102 W/libprocessgroup(  487): ExecuteForTask failed for aggregate profile: Invalid argument
+12-20 22:47:30.103 I/PTCommittedOperation( 1120): Receive new configuration for com.google.android.gms.clearcut.public
+12-20 22:47:30.104 W/ActivityManager(  487): Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-20 22:47:30.105 W/ModuleInitIntentOp( 1589): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-20 22:47:30.106 W/ActivityManager(  487): Unbind failed: could not find connection for android.os.BinderProxy@dfc5f4c
+12-20 22:47:30.106 E/GmsClient( 1589): unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-20 22:47:30.107 I/CarrierServices( 2503): [232] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+12-20 22:47:30.108 I/CarrierServices( 2503): [283] eav.a: Received Provisioning Event: [Bugle information (100)]
+12-20 22:47:30.108 I/CarrierServices( 2503): [283] eav.a: JibeService is running, passing event to provisioning engine.
+12-20 22:47:30.126 I/BugleRcsEngine( 2799): [267] aeec.connect: Connecting SignupService
+12-20 22:47:30.131 I/BugleRcsEngine( 2799): [267] aeec.connect: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+12-20 22:47:30.132 I/BugleRcsEngine( 2799): [267] aeec.connect: Binding to JibeService in CarrierServices.
+12-20 22:47:30.132 I/AccessibilityNodeInfoDumper( 6959): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ad14; boundsInParent: Rect(0, 0 - 0, 26); boundsInScreen: Rect(207, 21 - 207, 47); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/shSearchPlaceholder; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:30.132 I/RcsClientLib( 2799): Service com.google.android.rcs.client.signup.SignupService connected. Will notify listeners: true
+12-20 22:47:30.133 I/AccessibilityNodeInfoDumper( 6959): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@76bcb; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(261, 422 - 261, 443); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:30.134 I/AccessibilityNodeInfoDumper( 6959): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@79c98; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(51, 422 - 51, 443); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:30.134 I/AccessibilityNodeInfoDumper( 6959): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7b31e; boundsInParent: Rect(0, 0 - 52, 25); boundsInScreen: Rect(0, 492 - -46, 517); packageName: com.shater.parent; className: android.widget.TextView; text: احجز; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/tcBook; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:30.135 W/AccessibilityNodeInfoDumper( 6959): Fetch time: 5ms
+12-20 22:47:30.135 W/WindowManager(  487): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7ac8d19
+12-20 22:47:30.135 V/UiAutomation( 6959): Init UiAutomation@f6d3cb9[id=-1, flags=0]
+12-20 22:47:30.138 I/CarrierServices( 2503): [232] dtf.b: Bugle has minimum required RCS permissions: true
+12-20 22:47:30.143 D/AndroidRuntime( 6959): Shutting down VM
+12-20 22:47:30.153 I/CarrierServices( 2503): [232] dtf.a: Rcs is enabled from user settings: true
+12-20 22:47:30.155 I/CarrierServices( 2503): [232] dtf.c: Bugle is default SMS app: true
+12-20 22:47:30.156 W/CarrierServices( 2503): [232] dvk.a: No config URL. RCS will be disabled!
+12-20 22:47:30.157 I/CarrierServices( 2503): [232] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-20 22:47:30.158 I/CarrierServices( 2503): [232] chn.h: BindingManager: binding and reset P/H Flag stay same
+12-20 22:47:30.158 I/CarrierServices( 2503): [232] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-20 22:47:30.159 I/CarrierServices( 2503): [283] dqc.a: Handling Provisioning Event: [Bugle information (100)]
+12-20 22:47:30.159 I/CarrierServices( 2503): [283] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+12-20 22:47:30.163 I/CarrierServices( 2503): [279] dsd.a: RcsAvailabilityManager: Calculating Rcs Availability
+12-20 22:47:30.164 I/CarrierServices( 2503): [283] dtf.b: Bugle has minimum required RCS permissions: true
+12-20 22:47:30.168 I/CarrierServices( 2503): [279] dtf.b: Bugle has minimum required RCS permissions: true
+12-20 22:47:30.172 I/CarrierServices( 2503): [283] dtf.a: Rcs is enabled from user settings: true
+12-20 22:47:30.173 I/CarrierServices( 2503): [283] dtf.c: Bugle is default SMS app: true
+12-20 22:47:30.174 W/CarrierServices( 2503): [283] dvk.a: No config URL. RCS will be disabled!
+12-20 22:47:30.175 I/CarrierServices( 2503): [283] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-20 22:47:30.175 I/CarrierServices( 2503): [283] chn.h: BindingManager: binding and reset P/H Flag stay same
+12-20 22:47:30.175 I/CarrierServices( 2503): [283] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-20 22:47:30.176 I/CarrierServices( 2503): [279] dtf.a: Rcs is enabled from user settings: true
+12-20 22:47:30.177 I/CarrierServices( 2503): [279] dtf.c: Bugle is default SMS app: true
+12-20 22:47:30.177 W/CarrierServices( 2503): [279] dvk.a: No config URL. RCS will be disabled!
+12-20 22:47:30.177 I/CarrierServices( 2503): [279] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-20 22:47:30.177 I/CarrierServices( 2503): [279] chn.h: BindingManager: binding and reset P/H Flag stay same
+12-20 22:47:30.177 I/CarrierServices( 2503): [279] dsd.a: RcsAvailabilityManager: Rcs Availability still DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-20 22:47:30.177 I/BugleRcs( 2799): RcsAvailabilityUtilForProvisioningEngineV2: Get Updated RcsAvailability, RcsAvailability: DISABLED_VIA_GSERVICES, SimId: Redacted-20
+12-20 22:47:30.178 I/BugleRcsEngine( 2799): [267] aeec.disconnect: Disconnecting SignupService
+12-20 22:47:30.178 I/BugleRcs( 2799): RcsAvailabilityUtilForProvisioningEngineV2: success updating RCS availability async
+12-20 22:47:30.181 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting ChatSessionService
+12-20 22:47:30.181 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.chatsession.IChatSession: Service not registered: aeed@33293a1
+12-20 22:47:30.181 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@33293a1
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at koc.b(PG:36)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.181 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting EventService
+12-20 22:47:30.181 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.events.IEvent: Service not registered: aeed@3cdc4b4
+12-20 22:47:30.181 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@3cdc4b4
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.google.android.rcs.client.events.EventService.disconnect(PG:7)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at koc.b(PG:37)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.181 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting ContactsService
+12-20 22:47:30.181 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.contacts.IContactsManagement: Service not registered: aeed@d7e0c52
+12-20 22:47:30.181 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@d7e0c52
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at koc.b(PG:38)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.181 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting FileTransferService
+12-20 22:47:30.181 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.filetransfer.IFileTransfer: Service not registered: aeed@fdc7820
+12-20 22:47:30.181 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@fdc7820
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at koc.b(PG:39)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.181 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.181 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting LocationSharingService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.locationsharing.ILocationSharing: Service not registered: aeed@9cc9b9e
+12-20 22:47:30.182 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@9cc9b9e
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at koc.b(PG:40)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.182 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting ImsConnectionTrackerService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.ims.IImsConnectionTracker: Service not registered: aeed@460f64c
+12-20 22:47:30.182 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@460f64c
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at koc.b(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.182 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting RcsProfileService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.profile.IRcsProfile: Service not registered: aeed@7e2d3aa
+12-20 22:47:30.182 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@7e2d3aa
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at koc.b(PG:42)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.182 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting BusinessInfoService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.businessinfo.IBusinessInfo: Service not registered: aeed@8cd2b38
+12-20 22:47:30.182 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@8cd2b38
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at koc.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.182 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting RcsMessagingService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.rcs.client.messaging.IMessaging: Service not registered: aeed@5728076
+12-20 22:47:30.182 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@5728076
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at koc.b(PG:44)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.182 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.182 I/BugleRcsEngine( 2799): [2] aeec.disconnect: Disconnecting TransportControlService
+12-20 22:47:30.182 W/RcsClientLib( 2799): Unexpected error when trying to unbind com.google.android.ims.rcsservice.transportcontrol.ITransportControl: Service not registered: aeed@7c5c2e4
+12-20 22:47:30.183 W/RcsClientLib( 2799): java.lang.IllegalArgumentException: Service not registered: aeed@7c5c2e4
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at aeec.b(PG:43)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at aeec.disconnect(PG:41)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at koc.b(PG:45)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at kof.a(PG:38)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at riw.a(PG:43)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at rif.run(Unknown Source:1)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at afou.run(PG:3)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.os.Looper.loop(Looper.java:223)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at java.lang.reflect.Method.invoke(Native Method)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-20 22:47:30.183 W/RcsClientLib( 2799): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-20 22:47:30.183 W/BugleRcs( 2799): disconnecting from all Rcs Services
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-20 22:47:30.195 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag bindle_flags__bloblobber_blob to integer.
+12-20 22:47:30.196 W/PhenotypeToGsaConfigs( 1711): Can't format flag bindle_flags__velour_jar to integer.
+12-20 22:47:30.212 I/ModelDownloadListener( 1711): Schdedule model download
+12-20 22:47:30.215 I/FedAssExpListener( 1711): Fed-ass not supported for signed out users.
+12-20 22:47:30.215 I/FedAssExpListener( 1711): Successfully processed experiments changed.
+12-20 22:47:30.220 I/OpaEligibilityChecker( 1711): send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-20 22:47:30.220 I/BgTaskExecutorImpl( 1711): Starting EXCLUSIVE background task UPDATE_HOTWORD_MODELS.
+12-20 22:47:30.222 I/ModelDownloadController( 1711): requestHotwordModelUpdate modelType-2 modelLocale-en-US
+12-20 22:47:30.222 I/ModelDownloadController( 1711): shouldDownloadModel: modelLocale is en-US
+12-20 22:47:30.223 I/ModelDownloadController( 1711): We already downloaded model from given location.
+12-20 22:47:30.223 I/ModelDownloadController( 1711): Model download not requested.
+12-20 22:47:30.224 W/SearchServiceCore( 1711): Abort, client detached.
+12-20 22:47:30.224 I/chatty  ( 1711): uid=10122(com.google.android.googlequicksearchbox) EventBus0 identical 3 lines
+12-20 22:47:30.224 W/SearchServiceCore( 1711): Abort, client detached.
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): Invalid input from icing corpus JSON flag.
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.android.apps.gsa.searchbox.c.b.b.k.a(SourceFile:25)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(SourceFile:1)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.android.apps.gsa.search.core.i.i.run(Unknown Source:2)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.android.libraries.gsa.l.a.l.call(Unknown Source:2)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+12-20 22:47:30.231 W/CorpusConfigHelper( 1711): 	at java.lang.Thread.run(Thread.java:923)
+12-20 22:47:30.237 I/Icing   ( 1589): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33 [CONTEXT service_id=21 ]
+12-20 22:47:30.237 I/Icing   ( 1589): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32 [CONTEXT service_id=21 ]
+12-20 22:47:30.243 W/SearchServiceCore( 1711): Abort, client detached.
+12-20 22:47:30.249 W/Icing   ( 1589): No valid account for uploading user actions [CONTEXT service_id=21 ]
+12-20 22:47:30.272 I/Icing   ( 1589): Usage reports ok 1, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+12-20 22:47:30.284 I/Icing   ( 1589): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30 [CONTEXT service_id=21 ]
+12-20 22:47:30.287 W/Icing   ( 1589): No valid account for uploading user actions [CONTEXT service_id=21 ]
+12-20 22:47:30.290 I/Icing   ( 1589): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+12-20 22:47:30.291 W/Icing   ( 1589): No valid account for uploading user actions [CONTEXT service_id=21 ]
+12-20 22:47:30.294 I/Icing   ( 1589): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0 [CONTEXT service_id=21 ]
+12-20 22:47:30.863 D/AndroidRuntime( 7062): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 22:47:30.865 E/libc    ( 7062): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 22:47:30.865 E/libc    ( 7062): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 22:47:30.865 I/AndroidRuntime( 7062): Using default boot image
+12-20 22:47:30.865 E/libc    ( 7062): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 22:47:30.865 I/AndroidRuntime( 7062): Leaving lock profiling enabled
+12-20 22:47:30.865 E/libc    ( 7062): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 22:47:30.866 I/app_process( 7062): Core platform API reporting enabled, enforcing=false
+12-20 22:47:30.860 W/app_process( 7062): type=1400 audit(0.0:238): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:30.860 I/chatty  ( 7062): uid=2000(shell) app_process identical 1 line
+12-20 22:47:30.860 W/app_process( 7062): type=1400 audit(0.0:240): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:30.903 D/app_process( 7062): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 22:47:30.903 D/app_process( 7062): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 22:47:30.905 W/app_process( 7062): Unexpected CPU variant for X86 using defaults: x86
+12-20 22:47:30.860 W/app_process( 7062): type=1400 audit(0.0:241): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:30.906 I/app_process( 7062): The ClassLoaderContext is a special shared library.
+12-20 22:47:30.911 W/app_process( 7062): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 22:47:30.914 D/AndroidRuntime( 7062): Calling main entry com.android.commands.input.Input
+12-20 22:47:30.917 D/AndroidRuntime( 7062): Shutting down VM
+12-20 22:47:30.924 I/ShCam   ( 4943): before-tap-centre target=39.23647937877172,-123.15003166666668 zoom=17.5 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:30.924 I/ShCam   ( 4943): after-tap-centre-request target=39.23647937877172,-123.15003166666668 zoom=17.5 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:30.924 I/ShNearest( 4943): selectFromCard: picked t5650791 row=yes at 31.237505,30.010089 zoom=17.5
+12-20 22:47:30.927 I/system_server(  487): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:30.928 D/AudioFlinger(  368): mixer(0xf02b0030) throttle end: throttle time(34)
+12-20 22:47:30.928 I/system_server(  487): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:30.928 I/system_server(  487): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:30.997 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/2/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:30.997 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.017 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.017 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.017 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.017 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/1/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.017 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.019 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.019 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.020 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.092 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/74/52.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.092 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.110 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/149/104.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.110 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.175 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/1194/836.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.175 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/9557/6693.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.175 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.175 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.205 D/Mbgl-HttpRequest( 4943): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/2389/1673.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 22:47:31.205 W/Mbgl-HttpRequest( 4943): Request failed due to a permanent error: Canceled 
+12-20 22:47:31.315 I/system_server(  487): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:31.325 I/ShCam   ( 4943): tap+400 target=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:32.124 I/ShCam   ( 4943): tap+1200 target=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:32.474 I/ShCam   ( 4943): before-lift target=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:32.474 I/ShCam   ( 4943): after-lift target=31.23664877388986,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:32.474 I/ShMarkers( 4943): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=31.237505000000024,30.010089000000022 zoom=17.499999646806412 mpp=0.722084020 applied=yes dy=-132 appliedDy=-132.0 dLat=0.000856226 anchor=31.237505 want=31.236648774 alreadyMoved=false targetAfter=31.23664877388986,30.010089000000022
+12-20 22:47:32.474 I/ShCam   ( 4943): move reason=3 target=31.23664877388986,30.010089000000022 zoom=17.499999646806412
+12-20 22:47:32.875 I/ShCam   ( 4943): lift+400 target=31.23664877388986,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:33.674 I/ShCam   ( 4943): lift+1200 target=31.23664877388986,30.010089000000022 zoom=17.499999646806412 mapId=16908968 view=320x640 centred=true taken=false
+12-20 22:47:33.674 I/ShCam   ( 4943): lift held delta=3.197442310920451E-14
+12-20 22:47:33.971 I/system_server(  487): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:34.561 I/ShHttp  ( 4943): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-20 22:47:34.562 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:34.562 I/SH180_LIST( 4943): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 22:47:34.562 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:34.563 I/ShMarkers( 4943): icon icon-t5650791 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:34.563 I/ShMarkers( 4943): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 22:47:34.563 I/ShMarkers( 4943): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-20 22:47:34.563 I/ShMarkers( 4943): stored icon-t5650791 36x36 mid=#ff14213d
+12-20 22:47:34.563 I/ShMarkers( 4943): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 22:47:34.564 I/ShMarkers( 4943): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:34.564 I/ShMarkers( 4943): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 22:47:34.575 I/ShKeyboard( 4943): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 22:47:34.779 I/Vision  ( 1589): Requesting optional module download of ocr.
+12-20 22:47:34.779 I/Vision  ( 1589): Checking for download completion for 253416 -- ocr
+12-20 22:47:34.962 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:35.362 I/chatty  ( 4943): uid=10167(com.shater.parent) identical 1 line
+12-20 22:47:35.761 I/ShNearest( 4943): sync: V=2 adapter=2
+12-20 22:47:39.435 I/GmscoreIpa( 1589): Starting mediastore instant index
+12-20 22:47:40.093 D/CompatibilityChangeReporter( 6118): Compat change id reported: 150939131; UID 10153; state: DISABLED
+12-20 22:47:40.163 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 22:47:40.392 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-20 22:47:40.393 I/Gralloc4( 7085): mapper 4.x is not supported
+12-20 22:47:40.396 D/HostConnection( 7085): createUnique: call
+12-20 22:47:40.396 D/HostConnection( 7085): HostConnection::get() New Host Connection established 0xf2fc0160, tid 7085
+12-20 22:47:40.412 D/HostConnection( 7085): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 22:47:40.443 I/cmd     ( 7089): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:40.454 I/cmd     ( 7094): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:40.466 I/cmd     ( 7099): oneway function results will be dropped but finished with status OK and parcel size 4
+12-20 22:47:41.479 I/MediaProvider( 1374): Deleted 1 items on external_primary due to com.android.shell
+12-20 22:47:41.522 D/AndroidRuntime( 7104): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 22:47:41.524 E/libc    ( 7104): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-20 22:47:41.524 E/libc    ( 7104): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-20 22:47:41.524 I/AndroidRuntime( 7104): Using default boot image
+12-20 22:47:41.524 E/libc    ( 7104): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-20 22:47:41.524 I/AndroidRuntime( 7104): Leaving lock profiling enabled
+12-20 22:47:41.524 E/libc    ( 7104): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-20 22:47:41.525 I/app_process( 7104): Core platform API reporting enabled, enforcing=false
+12-20 22:47:41.520 W/app_process( 7104): type=1400 audit(0.0:242): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:41.520 I/chatty  ( 7104): uid=2000(shell) app_process identical 1 line
+12-20 22:47:41.520 W/app_process( 7104): type=1400 audit(0.0:244): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:41.564 D/app_process( 7104): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-20 22:47:41.564 D/app_process( 7104): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-20 22:47:41.566 W/app_process( 7104): Unexpected CPU variant for X86 using defaults: x86
+12-20 22:47:41.520 W/app_process( 7104): type=1400 audit(0.0:245): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=490 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-20 22:47:41.567 I/app_process( 7104): The ClassLoaderContext is a special shared library.
+12-20 22:47:41.568 I/app_process( 7104): The ClassLoaderContext is a special shared library.
+12-20 22:47:41.573 W/app_process( 7104): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-20 22:47:41.575 D/AndroidRuntime( 7104): Calling main entry com.android.commands.uiautomator.Launcher
+12-20 22:47:41.580 V/UiAutomation( 7104): Init UiAutomation@89eab6c[id=17, flags=0]
+12-20 22:47:42.588 I/AccessibilityNodeInfoDumper( 7104): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ad19; boundsInParent: Rect(0, 0 - 0, 26); boundsInScreen: Rect(207, 21 - 207, 47); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/shSearchPlaceholder; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:42.589 I/AccessibilityNodeInfoDumper( 7104): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@76bd0; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(261, 422 - 261, 443); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:42.589 I/AccessibilityNodeInfoDumper( 7104): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@79c9d; boundsInParent: Rect(0, 0 - 0, 21); boundsInScreen: Rect(51, 422 - 51, 443); packageName: com.shater.parent; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/badge; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:42.589 I/AccessibilityNodeInfoDumper( 7104): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@7b323; boundsInParent: Rect(0, 0 - 52, 25); boundsInScreen: Rect(0, 492 - -46, 517); packageName: com.shater.parent; className: android.widget.TextView; text: احجز; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.shater.parent:id/tcBook; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-20 22:47:42.590 W/AccessibilityNodeInfoDumper( 7104): Fetch time: 5ms
+12-20 22:47:40.179 I/chatty  (  487): uid=1000(system) Binder:487_1 identical 4 lines
+12-20 22:47:40.179 W/UriGrantsManagerService(  487): No permission grants found for com.google.android.apps.photos
+12-20 22:47:42.590 W/WindowManager(  487): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@19aafe5
+12-20 22:47:42.592 V/UiAutomation( 7104): Init UiAutomation@89eab6c[id=-1, flags=0]
+12-20 22:47:42.595 D/AndroidRuntime( 7104): Shutting down VM
+--------- beginning of kernel
+12-20 22:47:43.612 D/logd    (    0): logdr: UID=2000 GID=2000 PID=7120 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
