@@ -505,6 +505,18 @@ else
   note "  SHPUSH_AFTER_LOGIN_EMPTY: nothing under the tag after the home window"
 fi
 
+note "=== map screen diagnostics: logcat around the Home map, 15s ==="
+home_reset
+adb logcat -c >/dev/null 2>&1 || true
+adb shell am start -n "$PKG/.HomeActivity" >/dev/null 2>&1 || true
+sleep 15
+adb logcat -d 2>/dev/null | tr -d '\r' > "$LOG/map-logcat-full.txt" || true
+grep -iE 'map|tile|maplibre|http|ssl|error|4[0-9][0-9]|5[0-9][0-9]' "$LOG/map-logcat-full.txt" > "$LOG/map-logcat.txt" || true
+note "  full logcat lines: $(wc -l < "$LOG/map-logcat-full.txt" 2>/dev/null || echo 0)"
+note "  map/network/error lines: $(wc -l < "$LOG/map-logcat.txt" 2>/dev/null || echo 0)"
+note "  focus after 15s: $(focus)"
+head -80 "$LOG/map-logcat.txt" 2>/dev/null | sed 's/^/  /' >> "$NOTES"
+cap 70-map-diag
 note "=== walk every reachable screen (screenshot + dump per screen) ==="
 home_reset(){ adb shell am start -n "$PKG/.HomeActivity" >/dev/null 2>&1 || adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true; sleep 4; }
 walk_tap(){ local n="$1" lab="$2" x=""
