@@ -412,4 +412,36 @@ elif hits:
 else:
     print("  VERDICT: QA_RESPONSE_SEEN_BUT_NOTHING_ON_SCREEN")
 PYQA
+note "=== every route the app requested (from ShHttp lines), with counts and codes ==="
+python3 - "$LOG" <<'PYURLS' >> "$NOTES" 2>&1 || true
+import os, re, sys, collections
+log = sys.argv[1]
+p = os.path.join(log, 'qa-logcat-full.txt')
+lines = open(p, encoding='utf-8', errors='replace').read().splitlines() if os.path.exists(p) else []
+routes = collections.OrderedDict()
+for ln in lines:
+    m = re.search(r'ShHttp\s*:?\s*route=([^\s]+).*?code=(\S+)', ln)
+    if not m:
+        continue
+    route, code = m.group(1), m.group(2)
+    rec = routes.setdefault(route, {'n': 0, 'codes': collections.Counter()})
+    rec['n'] += 1
+    rec['codes'][code] += 1
+print("  %-46s %5s  %s" % ("route", "count", "codes"))
+for route, rec in routes.items():
+    codes = ", ".join("%s x%d" % (c, n) for c, n in rec['codes'].most_common())
+    print("  %-46s %5d  %s" % (route[:46], rec['n'], codes))
+if not routes:
+    print("  NO ShHttp route lines at all in this run")
+hosts = collections.Counter()
+for ln in lines:
+    for h in re.findall(r'https?://([^/\s\"\']+)', ln):
+        hosts[h] += 1
+print("  hosts seen in the logcat:")
+for h, n in hosts.most_common():
+    mark = "" if h.endswith('elqiser.alwaysdata.net') else "   <-- NOT the app host"
+    print("    %-46s %4d%s" % (h, n, mark))
+qa_paths = sorted({m for ln in lines for m in re.findall(r'/qa-[0-9a-f]{8,}', ln)})
+print("  qa-style paths in the logcat: %s" % (qa_paths if qa_paths else "none"))
+PYURLS
 note "VERDICT: QA_PROBE_DONE"
