@@ -161,40 +161,35 @@ if len(f) >= 2: print(f[1][0][0], f[1][0][1])
 PYP
 }
 
-# the pin: navy body the app itself logs as mid=#ff14213d, measured inside the map band only
-pin_centroid(){ local png="$1" bandtop="$2"
+# the pin: a solid navy blob (mid=#ff14213d) inside the visible map band only.
+# A blob wider or taller than 60px is NOT the pin: report NOT_MEASURED instead of a number.
+pin_centroid(){ local png="$1" bandtop="${2:-0}" sheetbot="${3:-99999}"
  if ! command -v convert >/dev/null; then echo "no_image_tool"; return 0; fi
- convert "$png" txt:- 2>/dev/null | awk -F'[,:() ]+' -v bt="$bandtop" '
+ convert "$png" txt:- 2>/dev/null | awk -F'[,:() ]+' -v bt="$bandtop" -v sb="$sheetbot" '
    NR>1 { x=$1; y=$2; r=$3; g=$4; b=$5;
-     if (y>=bt+0 && r>=12 && r<=28 && g>=25 && g<=41 && b>=53 && b<=69) { n++; sx+=x; sy+=y; if(miny==""||y<miny)miny=y; if(y>maxy)maxy=y; if(minx==""||x<minx)minx=x; if(x>maxx)maxx=x } }
-   END { if(n>0) printf "%d %.1f %d %d %d %d\n", n, sy/n, minx, maxx, miny, maxy; else print "0 0 0 0 0 0" }'
-}
-
-
-# the teacher card line: how many text rows it renders and how far the text reaches, in pixels
-card_measure(){ local png="$1" xml="$2"
-  local rect; rect=$(python3 - "$xml" <<'PYC'
-import sys, re
-import xml.etree.ElementTree as ET
-try: r = ET.parse(sys.argv[1]).getroot()
-except Exception: sys.exit(0)
-for n in r.iter('node'):
-    t = (n.get('text') or '')
-    if 'ج/ساعة' in t or 'ج / ساعة' in t:
-        m = re.findall(r'-?\d+', n.get('bounds') or '')
-        if len(m) == 4:
-            print("%d %d %d %d %d %s" % (int(m[0]), int(m[1]), int(m[2]), int(m[3]), len(t), t.replace(' ', '_')[:70])); sys.exit(0)
-PYC
-)
-  if [ -z "$rect" ]; then echo "CARD_LINE_NOT_IN_TREE"; return 0; fi
-  local x1 y1 x2 y2 tl txt; set -- $rect; x1=$1; y1=$2; x2=$3; y2=$4; tl=$5; txt=$6
-  local bands="n/a"
-  if command -v convert >/dev/null; then
-    bands=$(convert "$png" -crop $((x2-x1))x$((y2-y1))+$x1+$y1 txt:- 2>/dev/null | awk -F'[,:() ]+' '
-      NR>1 { y=$2; r=$3; g=$4; b=$5; if (r<110 && g<110 && b<110) dark[y]++ }
-      END { n=0; in=0; for (y=0; y<10000; y++) { if (dark[y]>2) { if (!in) { n++; in=1 } } else in=0 } printf "%d", n }')
-  fi
-  echo "CARD rect=$x1,$y1-$x2,$y2 node_h=$((y2-y1)) text_chars=$tl text_bands=$bands text=$txt"
+     if (y>=bt+0 && y<=sb+0 && r>=12 && r<=30 && g>=24 && g<=42 && b>=52 && b<=72) {
+       n[y]++; sx[y]+=x; if (mnx[y]==""||x<mnx[y])mnx[y]=x; if (x>mxx[y])mxx[y]=x } }
+   END {
+     # group consecutive rows that carry navy pixels into runs
+     best=0; bx=0; by=0; bw=0; bh=0; cy=0; cur=0
+     for (y=0; y<=sb+1; y++) {
+       if (n[y] >= 3) {
+         if (!cur) { cur=1; y0=y; x1=mnx[y]; x2=mxx[y]; c=0; s=0 }
+         if (mnx[y]<x1) x1=mnx[y]; if (mxx[y]>x2) x2=mxx[y]
+         c += n[y]; s += sx[y]
+       } else if (cur) {
+         cur=0; h=y-y0; w=x2-x1+1
+         if (w<=60 && h<=60 && w>=12 && h>=8) {
+           if (c>best) { best=c; bx=s/c; by=y0; bw=w; bh=h; cy=y0+(h-1)/2 }
+         } else {
+           if (c>best) { best=c; bx=-1; bw=w; bh=h; cy=0 }
+         }
+       }
+     }
+     if (best>0 && bx>=0) printf "%d %.1f %d %d %d\n", best, cy, bw, bh, y0
+     else if (best>0) printf "NOT_MEASURED blob_too_big w=%d h=%d px=%d\n", bw, bh, best
+     else print "NOT_MEASURED no_navy_blob"
+   }'
 }
 
 note "=== install and sign in ==="
@@ -428,9 +423,10 @@ for sz in 320x640 360x800 412x915; do
   note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
   grep -E 'band top=|liftApplied|appliedDy|band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  ST=$(grep -oE 'sheetTop=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   note "    band top=${BT:-?} centre=${CT:-?}"
-  PIN=$(pin_centroid "out/06-home-$sz.$RUNTS.png" "${BT:-57}")
+  PIN=$(pin_centroid "out/06-home-$sz.$RUNTS.png" "${BT:-57}" "${ST:-99999}")
   note "    pin measure (count centroid_y minx maxx miny maxy): $PIN"
   CY=$(echo "$PIN" | awk '{print $2}')
   if [ -n "${CT:-}" ] && [ "${CY:-0}" != "0" ]; then
@@ -451,8 +447,9 @@ note "=== acceptance ==="
 for sz in 320x640 360x800 412x915; do
   F="out/06-home-$sz.$RUNTS.png"
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  ST=$(grep -oE 'sheetTop=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
-  PIN=$(pin_centroid "$F" "${BT:-57}")
+  PIN=$(pin_centroid "$F" "${BT:-57}" "${ST:-99999}")
   CY=$(echo "$PIN" | awk '{print $2}'); MINY=$(echo "$PIN" | awk '{print $5}')
   LIFTS=$(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || true)
   if [ -z "${CT:-}" ] || [ "${CY:-0}" = "0" ]; then
@@ -500,9 +497,10 @@ for sz in 320x640 360x800 412x915; do
   note "    ShMarkers lines: $(wc -l < "$LOG/markers-$sz.txt" 2>/dev/null || echo 0)"
   grep -E 'band top=|liftApplied|appliedDy|band lift skipped' "$LOG/markers-$sz.txt" 2>/dev/null | tail -6 | sed 's/^/    /' >> "$NOTES" || true
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  ST=$(grep -oE 'sheetTop=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   note "    band top=${BT:-?} centre=${CT:-?}"
-  PIN=$(pin_centroid "out/06-home-$sz.$RUNTS.png" "${BT:-57}")
+  PIN=$(pin_centroid "out/06-home-$sz.$RUNTS.png" "${BT:-57}" "${ST:-99999}")
   note "    pin measure (count centroid_y minx maxx miny maxy): $PIN"
   CY=$(echo "$PIN" | awk '{print $2}')
   if [ -n "${CT:-}" ] && [ "${CY:-0}" != "0" ]; then
@@ -523,8 +521,9 @@ note "=== acceptance ==="
 for sz in 320x640 360x800 412x915; do
   F="out/06-home-$sz.$RUNTS.png"
   BT=$(grep -oE 'band top=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
+  ST=$(grep -oE 'sheetTop=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
   CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-$sz.txt" 2>/dev/null | tail -1 | cut -d= -f2)
-  PIN=$(pin_centroid "$F" "${BT:-57}")
+  PIN=$(pin_centroid "$F" "${BT:-57}" "${ST:-99999}")
   CY=$(echo "$PIN" | awk '{print $2}'); MINY=$(echo "$PIN" | awk '{print $5}')
   LIFTS=$(grep -oE 'liftApplied=[a-z]+' "$LOG/markers-$sz.txt" 2>/dev/null | paste -sd, - || true)
   if [ -z "${CT:-}" ] || [ "${CY:-0}" = "0" ]; then
