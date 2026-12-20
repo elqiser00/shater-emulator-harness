@@ -1,0 +1,9 @@
+ocr-clean out/01-activation-empty.20261220-165323.png
+OCR_FOUND_CODE out/02-code-attempt-1.20261220-165323.png
+OCR_FOUND_CODE out/03-after-activate.20261220-165323.png
+OCR_FOUND_CODE out/03-after-activate-drawer.20261220-165323.png
+ocr-clean out/06-after-restart.20261220-165323.png
+ocr-clean out/06-after-restart-drawer.20261220-165323.png
+ocr-clean out/08-home.20261220-165323.png
+ocr-clean out/08-home-drawer.20261220-165323.png
+ocr-clean out/13-home-after-off.20261220-165323.png

@@ -1,0 +1,96 @@
+package: com.sikka.driver
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-0.6.66.apk
+run timestamp: 20261220-165323
+activation code: present (len=30) - value never logged
+=== install and open ===
+  ok: app installed
+  on device:     versionCode=73 minSdk=26 targetSdk=34     versionName=0.6.66
+  apk sha256: 0523ddb44befe4df7e36ae30873c9b4eb84a65e91908e04f7606f7dc8212ae32
+=== pm clear: no stale stored code may survive from an earlier run ===
+  pm clear output: Success
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== is any activation code stored inside the app before we type? ===
+  shared_prefs listing:
+    ls: /data/data/com.sikka.driver/shared_prefs: No such file or directory
+  PULL_FAILED shared_prefs (expected right after pm clear)
+  stored code-like values: 0 (none - nothing stored before typing)
+  focus:   mCurrentFocus=Window{638d360 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+=== 01: activation screen, captured BEFORE the code is typed (no frame ever shows it) ===
+  frame 01-activation-empty.20261220-165323.png deleted by the redaction check
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=250  x=58   TextView                              click=false checked=false XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+      y=320  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+      y=368  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=421  x=148  TextView                              click=false checked=false فعّل
+      y=492  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=520  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=576  x=99   TextView                              click=false checked=false بصمة الجهاز: 11b7d40c4f...
+=== 02: type the code, verify it landed, and only then activate ===
+  logcat cleared so the activation exchange is the only thing in the window
+  code field at 160 274 314
+  activate button at 160 432
+  --- code entry attempt 1 ---
+  frame 02-code-attempt-1.20261220-165323.png deleted by the redaction check
+  verify: ok 30 yes field_sha=79d30c47ebd0 code_sha=79d30c47ebd0  (field_chars matches_code ; the code is 30 chars)
+  activate button now at 160 408
+  FIELD_MATCHES_CODE
+  tap 'فعّل (authorised for this run)' at 160 408
+  focus after activate:   mCurrentFocus=Window{638d360 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity}
+  frame 03-after-activate.20261220-165323.png deleted by the redaction check
+      y=88   x=76   TextView                              click=false checked=false عفريت التطبيقات
+      y=132  x=95   TextView                              click=false checked=false فعّل النسخة على الجهاز ده
+      y=202  x=226  TextView                              click=false checked=false كود التفعيل
+      y=234  x=42   EditText                              click=true  checked=false [CODE]
+      y=296  x=42   TextView                              click=false checked=false الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+      y=344  x=62   TextView                              click=false checked=false الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+      y=397  x=148  TextView                              click=false checked=false فعّل
+      y=458  x=77   TextView                              click=false checked=false الكود ده اتستخدم قبل كده. لازم كود جديد.
+      y=528  x=164  TextView                              click=false checked=false غيّرت التليفون أو الجهاز باظ؟
+      y=556  x=24   TextView                              click=false checked=false كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة بتقف لوحدها
+      y=604  x=99   TextView                              click=false checked=false بصمة الجهاز: 11b7d40c4f...
+  ACTIVATION_REJECTED: the code screen is still up
+--- what the app said to the server about the activation (masked) ---
+  activation-window logcat: 2258 lines total, 2 from the app or its HTTP tag
+    12-20 16:53:52.927  1501  1501 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone
+    12-20 16:54:00.120   483   574 D InputDispatcher: Waiting to send key to Window{638d360 u0 com.sikka.driver/com.sikka.driver.ui.MainActivity} because there are unprocessed events that may cause focus to change
+=== 03: settings ===
+  trying a left-edge drawer swipe on 03-after-activate
+  frame 03-after-activate-drawer.20261220-165323.png deleted by the redaction check
+  SETTINGS_NOT_REACHED
+=== 04: toggle the switch on ===
+  SWITCH_NOT_FOUND
+=== 05: force-stop, reopen, settings again ===
+  frame 06-after-restart.20261220-165323.png deleted by the redaction check
+  trying a left-edge drawer swipe on 06-after-restart
+  frame 06-after-restart-drawer.20261220-165323.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_AFTER_RESTART
+=== 06: a trip card with the switch ON ===
+  frame 08-home.20261220-165323.png deleted by the redaction check
+  trip row at NOT FOUND
+  TRIP_NOT_FOUND
+=== 07: switch OFF, same card again ===
+  trying a left-edge drawer swipe on 08-home
+  frame 08-home-drawer.20261220-165323.png deleted by the redaction check
+  SETTINGS_NOT_REACHED_FOR_OFF
+  frame 13-home-after-off.20261220-165323.png deleted by the redaction check
+  TRIP_NOT_FOUND_AFTER_OFF
+=== price and caption lines, side by side ===
+  --- 10-trip-card-on ---
+    no price/distance line
+  --- 14-trip-card-off ---
+    no price/distance line
+  --- 04-settings captions ---
+    no state for 04-settings
+  --- 05-settings-toggled captions ---
+    no state for 05-settings-toggled
+  --- 07-settings-again captions ---
+    no state for 07-settings-again
+  --- 12-settings-off captions ---
+    no state for 12-settings-off
+  frames recorded: 0
+  redaction lines: 9
+VERDICT: SIKKA_ACTIVATION_DIAGNOSED_V6
