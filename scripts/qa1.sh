@@ -303,7 +303,10 @@ for w in 5 10 15 20 25; do
   cap "60-splash-$w"
 done
 note "=== logcat: lines mentioning the QA key ==="
-adb shell logcat -d 2>/dev/null | tr -d '\r' | grep -i "$QA_KEY" > "$LOG/qa-probe.txt" || true
+adb shell logcat -d 2>/dev/null | tr -d '\r' > "$LOG/qa-logcat-full.txt" || true
+note "full logcat saved to qa-logcat-full.txt: $(wc -l < "$LOG/qa-logcat-full.txt" 2>/dev/null || echo 0) lines"
+grep -iE 'qa-4d7c1b9ae2f60c58|alwaysdata|elqiser' "$LOG/qa-logcat-full.txt" > "$LOG/qa-probe.txt" || true
+note "base64 form of the qa url in the logcat: $(grep -c -i 'aHR0cHM6Ly9lbHFpc2Vy' "$LOG/qa-logcat-full.txt" 2>/dev/null || echo 0) line(s)"
 QA_LINES=$(wc -l < "$LOG/qa-probe.txt" 2>/dev/null || echo 0)
 note "qa lines: $QA_LINES"
 sed 's/^/    /' "$LOG/qa-probe.txt" >> "$NOTES"
