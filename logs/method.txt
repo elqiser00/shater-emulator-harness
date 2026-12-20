@@ -1,0 +1,9 @@
+01-start uiautomator
+02-step-1-العربية uiautomator
+02-step-2 uiautomator
+10-login-320x640 uiautomator
+11-login-320x640-kbd uiautomator
+10-login-360x800 uiautomator
+11-login-360x800-kbd uiautomator
+10-login-412x915 uiautomator
+11-login-412x915-kbd uiautomator

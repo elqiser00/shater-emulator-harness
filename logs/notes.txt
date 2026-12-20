@@ -1,0 +1,117 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-281-ks09-signed.apk
+run timestamp: 20261220-154225
+qa phone present: yes - no sign-in is attempted in this script
+=== static dex check: is shTouched still in the build? ===
+  dex files: 1 (classes.dex)
+  shTouched      classes.dex x1
+  shLoginScroll  classes.dex x1
+  NOTE: presence in the dex is a static fact, not proof the guard runs at runtime
+=== install ===
+  ok: app installed
+  on device:     versionCode=281 minSdk=26 targetSdk=33     versionName=1.0.3
+  apk sha256 (the file this run installed): 744106889e3213aa5757352bb59023f74381515207a64f2fb03d31aa6105c9cc
+  granted ACCESS_FINE_LOCATION
+  granted ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+  frame 01-start.20261220-154225.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  frame 02-step-1-العربية.20261220-154225.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  tap متابعة at 159 501
+  frame 02-step-2.20261220-154225.png sha256=d94a2aa044411a5cf420a35c2e3daf221bdfaf27b86a207bc50b12c9a28d6bce bytes=25336
+  login reached at step 3
+  focus:   mCurrentFocus=Window{b2803d9 u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== geometry per size, untouched then with the keyboard ===
+  original wm size: 320x640
+  --- 320x640 : untouched ---
+  frame 10-login-320x640.20261220-154225.png sha256=d94a2aa044411a5cf420a35c2e3daf221bdfaf27b86a207bc50b12c9a28d6bce bytes=25336
+    screen bounds: (0, 0, 320, 640)
+    shLoginScroll bounds=(0, 215, 320, 547) scrollable=true
+    phone     bounds=(20, 319, 300, 373) h=54 w=280 bottom=373
+    password  bounds=(20, 417, 300, 471) h=54 w=280 bottom=471
+    forgot    bounds=(173, 538, 300, 547) h=9 w=127 bottom=547
+    login     bounds=(20, 568, 300, 620) h=52 w=280 bottom=620
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=620 vs screen height=640)
+    login h=52 H52
+  password field at 160 444
+  ime shown: mInputShown=true
+  --- 320x640 : keyboard up ---
+  frame 11-login-320x640-kbd.20261220-154225.png sha256=dea5570f68af3b27f0dd70de06dba88db5c412113a195e8b15b58da044344eb3 bytes=31602
+    screen bounds: (0, 0, 320, 640)
+    shLoginScroll bounds=(0, 215, 320, 314) scrollable=true
+    phone     NOT_IN_TREE
+    password  bounds=(20, 244, 300, 298) h=54 w=280 bottom=298
+    forgot    NOT_IN_TREE
+    login     bounds=(20, 335, 300, 387) h=52 w=280 bottom=387
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=387 vs screen height=640)
+    login h=52 H52
+  login in tree with keyboard: YES
+  --- 360x800 : untouched ---
+  frame 10-login-360x800.20261220-154225.png sha256=e64a2d11fc82595d47c2577d2032ab2139581270b51924d6838c3ab50069e0cc bytes=33398
+    screen bounds: (0, 0, 360, 800)
+    shLoginScroll bounds=(0, 215, 360, 707) scrollable=true
+    phone     bounds=(20, 250, 340, 304) h=54 w=320 bottom=304
+    password  bounds=(20, 348, 340, 402) h=54 w=320 bottom=402
+    forgot    bounds=(213, 469, 340, 516) h=47 w=127 bottom=516
+    login     bounds=(20, 728, 340, 780) h=52 w=320 bottom=780
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=780 vs screen height=800)
+    login h=52 H52
+  password field at 180 375
+  ime shown: mInputShown=true
+  --- 360x800 : keyboard up ---
+  frame 11-login-360x800-kbd.20261220-154225.png sha256=bcdaf37c26ea45f8b076eb90c5d8bb54945c99d56f718387d116e24e4f9e48ee bytes=34824
+    screen bounds: (0, 0, 360, 800)
+    shLoginScroll bounds=(0, 215, 360, 458) scrollable=true
+    phone     bounds=(20, 221, 340, 275) h=54 w=320 bottom=275
+    password  bounds=(20, 319, 340, 373) h=54 w=320 bottom=373
+    forgot    bounds=(213, 440, 340, 458) h=18 w=127 bottom=458
+    login     bounds=(20, 479, 340, 531) h=52 w=320 bottom=531
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=531 vs screen height=800)
+    login h=52 H52
+  login in tree with keyboard: YES
+  --- 412x915 : untouched ---
+  frame 10-login-412x915.20261220-154225.png sha256=f28f4c50b3f7f68b1c176e178001fa154ef115ed587a308e3fba254d4b66524f bytes=38117
+    screen bounds: (0, 0, 412, 915)
+    shLoginScroll bounds=(0, 215, 412, 822) scrollable=false
+    phone     bounds=(20, 319, 392, 373) h=54 w=372 bottom=373
+    password  bounds=(20, 417, 392, 471) h=54 w=372 bottom=471
+    forgot    bounds=(265, 538, 392, 585) h=47 w=127 bottom=585
+    login     bounds=(20, 843, 392, 895) h=52 w=372 bottom=895
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=895 vs screen height=915)
+    login h=52 H52
+  password field at 206 444
+  ime shown: mInputShown=true
+  --- 412x915 : keyboard up ---
+  frame 11-login-412x915-kbd.20261220-154225.png sha256=4380980c802e77bb6927bb5513c6692bd6d55a2251907c1b3e3ceb2009f7daf0 bytes=45133
+    screen bounds: (0, 0, 412, 915)
+    shLoginScroll bounds=(0, 215, 412, 540) scrollable=true
+    phone     bounds=(20, 319, 392, 373) h=54 w=372 bottom=373
+    password  bounds=(20, 417, 392, 471) h=54 w=372 bottom=471
+    forgot    bounds=(265, 538, 392, 540) h=2 w=127 bottom=540
+    login     bounds=(20, 561, 392, 613) h=52 w=372 bottom=613
+    login inside shLoginScroll: NO
+    login container chain: FrameLayout < 
+    login CLIPPED: NO (bottom=613 vs screen height=915)
+    login h=52 H52
+  login in tree with keyboard: YES
+  wm size restored: Physical size: 320x640
+=== verdict lines per size ===
+  10-login-320x640 :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=620 vs screen height=640)
+  11-login-320x640-kbd :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=387 vs screen height=640)
+  10-login-360x800 :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=780 vs screen height=800)
+  11-login-360x800-kbd :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=531 vs screen height=800)
+  10-login-412x915 :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=895 vs screen height=915)
+  11-login-412x915-kbd :: login NOT_IN_TREE :: login h=52 H52 :: login CLIPPED: NO (bottom=613 vs screen height=915)
+  frames recorded: 9 (all with run timestamp 20261220-154225)
+VERDICT: LOGIN_GEOMETRY_MEASURED

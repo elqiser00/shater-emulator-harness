@@ -1,0 +1,10 @@
+  screen bounds: (0, 0, 412, 915)
+  shLoginScroll bounds=(0, 215, 412, 822) scrollable=false
+  phone     bounds=(20, 319, 392, 373) h=54 w=372 bottom=373
+  password  bounds=(20, 417, 392, 471) h=54 w=372 bottom=471
+  forgot    bounds=(265, 538, 392, 585) h=47 w=127 bottom=585
+  login     bounds=(20, 843, 392, 895) h=52 w=372 bottom=895
+  login inside shLoginScroll: NO
+  login container chain: FrameLayout < 
+  login CLIPPED: NO (bottom=895 vs screen height=915)
+  login h=52 H52

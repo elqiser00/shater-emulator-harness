@@ -1,0 +1,9 @@
+ocr-clean out/01-start.20261220-154225.png
+ocr-clean out/02-step-1-العربية.20261220-154225.png
+ocr-clean out/02-step-2.20261220-154225.png
+ocr-clean out/10-login-320x640.20261220-154225.png
+ocr-clean out/11-login-320x640-kbd.20261220-154225.png
+ocr-clean out/10-login-360x800.20261220-154225.png
+ocr-clean out/11-login-360x800-kbd.20261220-154225.png
+ocr-clean out/10-login-412x915.20261220-154225.png
+ocr-clean out/11-login-412x915-kbd.20261220-154225.png

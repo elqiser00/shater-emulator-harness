@@ -1,0 +1,10 @@
+  screen bounds: (0, 0, 320, 640)
+  shLoginScroll bounds=(0, 215, 320, 314) scrollable=true
+  phone     NOT_IN_TREE
+  password  bounds=(20, 244, 300, 298) h=54 w=280 bottom=298
+  forgot    NOT_IN_TREE
+  login     bounds=(20, 335, 300, 387) h=52 w=280 bottom=387
+  login inside shLoginScroll: NO
+  login container chain: FrameLayout < 
+  login CLIPPED: NO (bottom=387 vs screen height=640)
+  login h=52 H52
