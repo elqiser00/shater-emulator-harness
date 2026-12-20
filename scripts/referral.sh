@@ -512,6 +512,7 @@ else
 fi
 
 note "=== referral screen read: drawer -> invite -> copy -> share ==="
+labels_of(){ grep -oE 'text="[^"]+"' "$1" 2>/dev/null | sed 's/^text="//; s/"$//' | grep -v '^$'; }
 home_reset(){ adb shell am start -n "$PKG/.HomeActivity" >/dev/null 2>&1 || true; sleep 4; }
 ref_dump(){ adb shell rm -f /sdcard/ui.xml >/dev/null 2>&1 || true
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
@@ -535,7 +536,7 @@ note "--- drawer labels ---"
 labels_of "$LOG/ui-ref-drawer.xml" | head -30 | sed 's/^/    drawer: /' >> "$NOTES"
 note "--- open the invite/referral entry ---"
 OPENED=""
-for lab in "ادعو صاحبك" "ادعُ صاحبك" "اعرف المزايا" "دعوة صاحبك" "كود الدعوة"; do
+for lab in "اعرف المزايا" "ادعو صاحبك" "ادعُ صاحبك" "دعوة صاحبك" "كود الدعوة"; do
   XY=$(ref_tap_label "$lab")
   if [ -n "$XY" ]; then OPENED="$lab at $XY"; break; fi
 done
