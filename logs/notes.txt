@@ -1,0 +1,149 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/dl/shater-parent-277-signed.apk
+phone: 01000000901 (test account)
+password: present (len=24) - value never logged
+=== GMS check (a token needs Google Play services) ===
+  gms packages: 1
+  package:com.google.android.gms
+old build before install: 
+none
+=== install ===
+pre-install uninstall of com.shater.parent and com.shater.teacher done
+ok: app installed
+granted ACCESS_FINE_LOCATION
+granted ACCESS_COARSE_LOCATION
+not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+=== startup check: does it paint, or hang (Remote Config moved to real Maven classes) ===
+  +5s focus:   mCurrentFocus=Window{a6e35a2 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +10s focus:   mCurrentFocus=Window{a6e35a2 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  +15s focus:   mCurrentFocus=Window{a6e35a2 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  ANR/FATAL lines: 0
+  STARTUP_FOCUS=OK
+--- ShPush tag (early: dumped before login so it survives an early exit) ---
+  ShPush lines: 7
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 12:10:42.550  4445  4445 I ShPush  : guard: session absent
+  12-20 12:10:42.571  4445  4445 I ShPush  : no session yet, token not requested
+  12-20 12:10:44.025  4445  4691 I ShPush  : guard: session absent
+  12-20 12:10:44.025  4445  4691 I ShPush  : no session yet, token not requested
+=== app files dir: last crash dump ===
+  total 88
+  -rw------- 1 u0_a167 u0_a167   576 2026-12-20 12:10 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167     0 2026-12-20 12:10 generatefid.lock
+  -rw------- 1 u0_a167 u0_a167 65536 2026-12-20 12:10 mbgl-offline.db
+  -rw------- 1 u0_a167 u0_a167     8 2026-12-20 12:10 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  no last_crash.txt under /data/data/com.shater.parent/files
+focus:   mCurrentFocus=Window{a6e35a2 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+tap 'العربية' at 231 423
+tap متابعة (permissions explainer, id/go) at 159 501
+login screen reached at step 3
+=== login ===
+pid before typing: 4445
+phone field at 160 340; login button (pre-fill) at 160 617
+tap the password field via its label at 271 393
+password nodes in tree: 1 | focused nodes: 1
+  focused: android.widget.EditText com.shater.parent:id/phone false
+password row anchor: eye at 47 438 -> tapping 120 438
+filled screen captured before submit (values masked in the dump)
+tap login at 160 547
+focus after login:   mCurrentFocus=Window{41b09c3 u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== rotate the QA password: one-shot -> ours (the API is app-only, so this happens in the app) ===
+ QA_NEW_PASSWORD_EMPTY: rotation skipped
+=== home: wait for the token request ===
+ focus:   mCurrentFocus=Window{41b09c3 u0 com.shater.parent/com.shater.parent.HomeActivity}
+ app pid: 4445
+ focus:   mCurrentFocus=Window{41b09c3 u0 com.shater.parent/com.shater.parent.HomeActivity}
+--- our pid only: firebase installations / instance id / messaging ---
+  app logcat lines: 250
+  firebase/token lines from our pid: 4
+  12-20 12:10:42.425 I/FirebaseApp( 4445): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+  12-20 12:10:42.432 I/FirebaseInitProvider( 4445): FirebaseApp initialization successful
+  12-20 12:12:04.110 I/ShPush  ( 4445): register start, asking FirebaseMessaging for a token
+  12-20 12:12:04.111 I/ShPush  ( 4445): getToken ok, length=142
+--- TLS / pinning errors from our pid ---
+  ssl/network-error lines: 0
+  SSL_ERRORS=ABSENT (no pinning/handshake/cert line from our pid)
+--- our pid only: ShHttp / ShWait routes (no bodies) ---
+  12-20 12:12:02.818 I/ShWait  ( 4445): attempt gen=1 screen=LoginActivity
+  12-20 12:12:04.113 I/ShWait  ( 4445): result gen=1 status=200 retryAfter=0 ok
+  12-20 12:12:12.257 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 12:12:24.963 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+  12-20 12:12:34.660 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+--- did OUR app call a device/register route? ---
+  matching routes: 0
+--- firebase install id / persisted installation for our package ---
+  -rw------- 1 u0_a167 u0_a167    576 2026-12-20 12:10 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json
+  -rw------- 1 u0_a167 u0_a167      0 2026-12-20 12:10 generatefid.lock
+--- ShPush tag (after login: the full chain) ---
+  ShPush payload lines: 13
+  --------- beginning of kernel
+  --------- beginning of main
+  --------- beginning of system
+  12-20 12:10:42.550  4445  4445 I ShPush  : guard: session absent
+  12-20 12:10:42.571  4445  4445 I ShPush  : no session yet, token not requested
+  12-20 12:10:44.025  4445  4691 I ShPush  : guard: session absent
+  12-20 12:10:44.025  4445  4691 I ShPush  : no session yet, token not requested
+  12-20 12:12:04.110  4445  6224 I ShPush  : guard: session present, length=64
+  12-20 12:12:04.110  4445  6224 I ShPush  : register start, asking FirebaseMessaging for a token
+  12-20 12:12:04.111  4445  4445 I ShPush  : getToken ok, length=142
+  12-20 12:12:04.111  4445  4445 I ShPush  : listener: past the length check, creating the worker
+  12-20 12:12:04.111  4445  4445 I ShPush  : worker started
+  12-20 12:12:04.111  4445  6230 I ShPush  : worker running
+  12-20 12:12:04.111  4445  6230 I ShPush  : worker: looking up the base url
+  12-20 12:12:04.111  4445  6230 I ShPush  : device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+  12-20 12:12:09.162  4445  6230 I ShPush  : device/register result: status=200
+=== referral screen read: drawer -> invite -> copy -> share ===
+--- open the drawer ---
+  drawer control: 285 34
+--- drawer labels ---
+    drawer: QA ولي أمر (اختبار)
+    drawer: 01000000901
+    drawer: موبايل متأكد منه
+    drawer: ادعو صاحبك
+    drawer: ابعت كود الدعوة لأصحابك، ولكل صاحب يسجل بالكود مكافأة.
+    drawer: اعرف المزايا
+    drawer: ٠
+    drawer: عدد الحجوزات
+    drawer: ١٠
+    drawer: عدد الطلبات
+    drawer: الرئيسية
+    drawer: الحجوزات
+    drawer: أولادي
+    drawer: طلباتي
+--- open the invite/referral entry ---
+  invite entry: اعرف المزايا at 86 306
+  focus:   mCurrentFocus=Window{bd475d8 u0 com.shater.parent/com.shater.parent.ErrorActivity}
+  drawer side: LEFT panel_x=0..232
+  menu button side: bounds="[263,12][308,57]"
+--- referral screen labels, character for character ---
+--- clipboard before copy ---
+--- press copy ---
+  copy control: not found
+--- clipboard AFTER copy (exact) ---
+  clipboard has http: 0
+0
+  clipboard has elqiser: 0
+0
+--- press share ---
+  share control: not found
+  share focus:   mCurrentFocus=Window{bd475d8 u0 com.shater.parent/com.shater.parent.ErrorActivity}
+--- share sheet labels (the text that will be sent) ---
+    share: التطبيق وقف - ابعت سكرين شوت من الشاشة دي
+    share: 1.0.1 (277)&#10;Google sdk_gphone_x86 - Android 11 (SDK 30)&#10;thread: main&#10;&#10;java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.TextView.setText(java.lang.CharSequence)' on a null object reference&#10;&#9;at com.shater.parent.ReferralActivity.apply(ReferralActivity.java:103)&#10;&#9;at com.shater.parent.ReferralActivity.access$400(ReferralActivity.java:24)&#10;&#9;at com.shater.parent.ReferralActivity$4$1.run(ReferralActivity.java:85)&#10;&#9;at android.os.Handler.handleCallback(Handler.java:938)&#10;&#9;at android.os.Handler.dispatchMessage(Handler.java:99)&#10;&#9;at android.os.Looper.loop(Looper.java:223)&#10;&#9;at android.app.ActivityThread.main(ActivityThread.java:7656)&#10;&#9;at java.lang.reflect.Method.invoke(Native Method)&#10;&#9;at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)&#10;&#9;at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)&#10;
+    share: نسخ الخطأ
+    share: إعادة التشغيل
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.parent/.SplashActivity}
+    intent:           Intent { flg=0x10808000 cmp=com.shater.parent/.ErrorActivity (has extras) }
+    intent:       intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10010000 pkg=com.google.android.apps.nexuslauncher cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+    intent:           Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10010000 pkg=com.google.android.apps.nexuslauncher cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras) }
+  share text has http: 0
+0
+REFERRAL_READ done entry=اعرف المزايا at 86 306 copy=none share=none
+state: screens=15
+FIREBASE_INSTALL_FILE=PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6ODg5MGRhNTI4NTUyMDkzYTgzMjkzYw.json (an FID is not a messaging token)
+FCM_PID_EVIDENCE=PRESENT (firebase lines above are from pid 4445 only)
+DEVICE_REGISTER_HTTP=NOT_SEEN (no device/register route from our pid)
+VERDICT: FCM_DONE pkg=com.shater.parent

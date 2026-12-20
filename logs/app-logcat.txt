@@ -1,0 +1,250 @@
+--------- beginning of main
+12-20 12:10:42.264 W/m.shater.paren( 4445): Unexpected CPU variant for X86 using defaults: x86
+12-20 12:10:42.347 D/NetworkSecurityConfig( 4445): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 12:10:42.348 D/NetworkSecurityConfig( 4445): Using Network Security Config from resource network_security_config debugBuild: false
+12-20 12:10:42.425 I/FirebaseApp( 4445): Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-20 12:10:42.432 I/FirebaseInitProvider( 4445): FirebaseApp initialization successful
+12-20 12:10:42.434 W/m.shater.paren( 4445): Class j.b failed lock verification and will run slower.
+12-20 12:10:42.434 W/m.shater.paren( 4445): Common causes for lock verification issues are non-optimized dex code
+12-20 12:10:42.434 W/m.shater.paren( 4445): and incorrect proguard optimizations.
+12-20 12:10:42.435 W/m.shater.paren( 4445): Class n.d failed lock verification and will run slower.
+12-20 12:10:42.451 W/m.shater.paren( 4445): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-20 12:10:42.451 W/m.shater.paren( 4445): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-20 12:10:42.452 W/m.shater.paren( 4445): Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-20 12:10:42.452 W/m.shater.paren( 4445): Class a6.a failed lock verification and will run slower.
+12-20 12:10:42.480 I/TetheringManager( 4445): registerTetheringEventCallback:com.shater.parent
+12-20 12:10:42.550 I/ShPush  ( 4445): guard: session absent
+12-20 12:10:42.571 I/ShPush  ( 4445): no session yet, token not requested
+12-20 12:10:42.605 W/m.shater.paren( 4445): Class n.h failed lock verification and will run slower.
+12-20 12:10:42.607 W/m.shater.paren( 4445): Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-20 12:10:42.607 W/m.shater.paren( 4445): Class androidx.appcompat.widget.u0 failed lock verification and will run slower.
+12-20 12:10:42.608 D/AppCompatDelegate( 4445): Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-20 12:10:42.615 D/libEGL  ( 4445): loaded /vendor/lib/egl/libEGL_emulation.so
+12-20 12:10:42.617 D/libEGL  ( 4445): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-20 12:10:42.619 D/libEGL  ( 4445): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-20 12:10:42.656 I/ShKeyboard( 4445): attach: activity=SplashActivity root=DecorView
+12-20 12:10:42.690 I/ShKeyboard( 4445): attach: activity=LanguageActivity root=DecorView
+12-20 12:10:42.779 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:10:42.796 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:10:42.800 D/HostConnection( 4445): HostConnection::get() New Host Connection established 0xf0d262d0, tid 4536
+12-20 12:10:42.804 D/HostConnection( 4445): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 12:10:42.808 D/EGL_emulation( 4445): eglCreateContext: 0xf0d25310: maj 3 min 0 rcv 3
+12-20 12:10:42.810 D/EGL_emulation( 4445): eglMakeCurrent: 0xf0d25310: ver 3 0 (tinfo 0xf10791d0) (first time)
+12-20 12:10:42.827 I/Gralloc4( 4445): mapper 4.x is not supported
+12-20 12:10:42.828 D/HostConnection( 4445): createUnique: call
+12-20 12:10:42.828 D/HostConnection( 4445): HostConnection::get() New Host Connection established 0xf0d25000, tid 4536
+12-20 12:10:42.840 D/HostConnection( 4445): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 12:10:43.218 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:10:43.234 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:10:43.247 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:10:43.669 I/ShKeyboard( 4445): attach: activity=LanguageActivity root=DecorView
+12-20 12:10:43.677 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:10:43.679 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:10:44.025 I/ShPush  ( 4445): guard: session absent
+12-20 12:10:44.025 I/ShPush  ( 4445): no session yet, token not requested
+12-20 12:10:44.351 W/System  ( 4445): A resource failed to call dispose. 
+12-20 12:10:44.351 W/System  ( 4445): A resource failed to call release. 
+12-20 12:10:44.351 W/System  ( 4445): A resource failed to call release. 
+12-20 12:10:47.877 D/ProfileInstaller( 4445): Installing profile for com.shater.parent
+12-20 12:11:19.644 E/m.shater.paren( 4445): failed to connect to jdwp control socket: Connection refused
+12-20 12:11:28.418 I/ShKeyboard( 4445): attach: activity=PermissionsActivity root=DecorView
+12-20 12:11:28.419 W/m.shater.paren( 4445): Checksum mismatch for dex base.apk
+12-20 12:11:28.419 W/m.shater.paren( 4445): Could not add methods to the existing profiler. Clearing the profile data.
+12-20 12:11:28.472 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:28.483 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:28.689 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:11:28.695 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:28.698 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:28.698 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:11:28.705 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:28.705 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:28.707 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:35.530 I/ShKeyboard( 4445): attach: activity=SplashActivity root=DecorView
+12-20 12:11:35.622 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:35.627 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:35.854 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:11:35.855 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:35.857 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:35.857 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:35.871 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:35.871 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:35.875 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:36.737 V/MediaPlayer( 4445): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-20 12:11:36.737 V/MediaPlayer( 4445): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-20 12:11:37.613 I/ShKeyboard( 4445): attach: activity=LoginActivity root=DecorView
+12-20 12:11:37.654 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:37.658 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:43.590 I/ShKeyboard( 4445): chain: androidx.appcompat.widget.l > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > android.widget.LinearLayout#2131362224 > android.widget.ScrollView#-1 > androidx.appcompat.widget.ContentFrameLayout#16908290 > androidx.appcompat.widget.FitWindowsLinearLayout#2131361843 > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > com.android.internal.policy.DecorView#-1
+12-20 12:11:43.605 I/ShKeyboard( 4445): scroll: field=l bottom=367 margin=16 visible=640 delta=-257 before=0
+12-20 12:11:43.608 I/AssistStructure( 4445): Flattened final assist data: 3724 bytes, containing 1 windows, 21 views
+12-20 12:11:43.835 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:43.838 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:11:43.838 I/ShKeyboard( 4445): scroll: field=l bottom=367 margin=16 visible=640 delta=-257 before=0
+12-20 12:11:43.850 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:43.866 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:44.122 I/ShEdge  ( 4445): insets ime=233 bars=0 padBottom=233
+12-20 12:11:44.122 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 12:11:44.125 I/ShKeyboard( 4445): scroll: field=l bottom=367 margin=16 visible=407 delta=-24 before=0
+12-20 12:11:47.921 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:47.922 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 12:11:47.924 I/ShKeyboard( 4445): scroll: field=l bottom=367 margin=16 visible=640 delta=-257 before=0
+12-20 12:11:47.933 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:47.936 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:11:54.891 I/ShKeyboard( 4445): chain: androidx.appcompat.widget.l > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > android.widget.LinearLayout#2131362224 > android.widget.ScrollView#-1 > androidx.appcompat.widget.ContentFrameLayout#16908290 > androidx.appcompat.widget.FitWindowsLinearLayout#2131361843 > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > com.android.internal.policy.DecorView#-1
+12-20 12:11:54.900 I/ShKeyboard( 4445): scroll: field=l bottom=465 margin=16 visible=640 delta=-159 before=0
+12-20 12:11:54.934 I/ShEdge  ( 4445): insets ime=233 bars=0 padBottom=233
+12-20 12:11:54.938 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=407 ime=233 last=0
+12-20 12:11:54.941 I/ShKeyboard( 4445): scroll: field=l bottom=465 margin=16 visible=407 delta=74 before=0
+12-20 12:11:54.950 I/ShEdge  ( 4445): insets ime=233 bars=0 padBottom=233
+12-20 12:11:54.951 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=407 ime=233 last=233
+12-20 12:11:58.334 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:58.334 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=233
+12-20 12:11:58.335 I/ShKeyboard( 4445): scroll: field=l bottom=465 margin=16 visible=640 delta=-159 before=74
+12-20 12:11:58.350 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:11:58.375 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:02.818 I/ShWait  ( 4445): attempt gen=1 screen=LoginActivity
+12-20 12:12:02.836 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:04.110 I/ShPush  ( 4445): guard: session present, length=64
+12-20 12:12:04.110 I/ShPush  ( 4445): register start, asking FirebaseMessaging for a token
+12-20 12:12:04.111 I/ShPush  ( 4445): getToken ok, length=142
+12-20 12:12:04.111 I/ShPush  ( 4445): listener: past the length check, creating the worker
+12-20 12:12:04.111 I/ShPush  ( 4445): worker started
+12-20 12:12:04.111 I/ShPush  ( 4445): worker running
+12-20 12:12:04.111 I/ShPush  ( 4445): worker: looking up the base url
+12-20 12:12:04.111 I/ShPush  ( 4445): device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-20 12:12:04.113 I/ShWait  ( 4445): result gen=1 status=200 retryAfter=0 ok
+12-20 12:12:04.124 I/ShKeyboard( 4445): attach: activity=HomeActivity root=DecorView
+12-20 12:12:04.131 W/m.shater.paren( 4445): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-20 12:12:04.182 I/ShZoom  ( 4445): zoom poll attached
+12-20 12:12:04.182 I/ShGuides( 4445): guide cards cycling
+12-20 12:12:04.182 I/ShNearest( 4445): attach called, activity=ok
+12-20 12:12:04.183 I/ShNearest( 4445): attach: watching the carousel list
+12-20 12:12:04.183 I/ShNearest( 4445): sync: V=0 adapter=-1
+12-20 12:12:04.195 D/ShSheet ( 4445): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-20 12:12:04.233 I/ShZoom  ( 4445): zoom not ready yet (first tick before the camera exists); marker keeps its static size
+12-20 12:12:04.233 V/Mbgl-ConnectivityReceiver( 4445): connected - true
+12-20 12:12:04.240 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:12:04.244 I/ShEdge  ( 4445): insets ime=0 bars=0 padBottom=0
+12-20 12:12:04.246 I/Mbgl-EGLConfigChooser( 4445): In emulator: false
+12-20 12:12:04.246 D/HostConnection( 4445): HostConnection::get() New Host Connection established 0xf0d11ff0, tid 6243
+12-20 12:12:04.249 D/HostConnection( 4445): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-20 12:12:04.250 D/EGL_emulation( 4445): eglCreateContext: 0xf0d2ec30: maj 3 min 0 rcv 3
+12-20 12:12:04.254 D/EGL_emulation( 4445): eglMakeCurrent: 0xf0d2ec30: ver 3 0 (tinfo 0xbf1aeb70) (first time)
+12-20 12:12:04.704 I/Mbgl    ( 4445): {RenderThread 44}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-20 12:12:04.708 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=-1
+12-20 12:12:04.709 D/ShSheet ( 4445): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-20 12:12:04.736 I/ShMarkers( 4445): features=0 firstIcon= imagePresent=false layerPresent=true
+12-20 12:12:04.737 I/ShMarkers( 4445): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-20 12:12:04.737 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:04.737 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:04.737 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:04.737 I/ShZoom  ( 4445): zoom=17.5 icon-size=1.0 (first read after the camera existed)
+12-20 12:12:04.737 I/ShNearest( 4445): sync: V=0 adapter=0
+12-20 12:12:04.739 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:04.781 D/AutofillManager( 4445): onActivityFinishing(): calling cancelLocked()
+12-20 12:12:04.787 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:04.983 I/ShNearest( 4445): sync: V=0 adapter=0
+12-20 12:12:05.026 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.033 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.036 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.037 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.038 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.039 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.125 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.127 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.128 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.129 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.161 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.166 V/Mbgl-HttpRequest( 4445): [HTTP] Request was successful (code = 200).
+12-20 12:12:05.168 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.178 D/Mbgl-HttpRequest( 4445): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-20 12:12:05.384 I/ShNearest( 4445): sync: V=0 adapter=0
+12-20 12:12:05.837 I/ShMarkers( 4445): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+12-20 12:12:09.162 I/ShPush  ( 4445): device/register result: status=200
+12-20 12:12:12.257 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 12:12:12.257 I/ShNearest( 4445): sync: V=0 adapter=0
+12-20 12:12:12.258 I/SH180_LIST( 4445): rows before=0 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:12.258 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.260 I/ShNearest( 4445): fill: 2 row(s)
+12-20 12:12:12.263 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:12.263 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:12.263 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:12.264 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:12.264 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.264 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.277 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:12.299 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:12.299 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.300 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:12.300 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:12.300 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:12.300 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:12.424 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.509 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.509 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:12.510 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.510 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:12.510 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:12.510 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:12.511 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:12.576 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.576 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.579 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:12.579 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.579 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:12.580 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:12.580 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:12.580 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:12.580 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.580 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.580 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:12.580 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.580 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:12.580 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:12.580 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:12.581 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:12.581 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:12.581 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.581 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:12.581 I/ShTeachers( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 rows=2
+12-20 12:12:12.584 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:12.980 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:13.380 I/chatty  ( 4445): uid=10167(com.shater.parent) identical 1 line
+12-20 12:12:13.780 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:14.238 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:14.239 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:14.239 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:14.239 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:14.239 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:14.240 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:14.240 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:14.240 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:14.252 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:24.963 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 12:12:24.963 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:24.963 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:24.963 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:24.964 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:24.964 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:24.964 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:24.964 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:24.964 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:24.964 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:24.971 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:25.363 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:25.764 I/chatty  ( 4445): uid=10167(com.shater.parent) identical 1 line
+12-20 12:12:26.163 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:34.660 I/ShHttp  ( 4445): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1184 rows=2
+12-20 12:12:34.661 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:34.662 I/SH180_LIST( 4445): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-20 12:12:34.662 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:34.663 I/ShMarkers( 4445): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+12-20 12:12:34.663 I/ShMarkers( 4445): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-20 12:12:34.663 I/ShMarkers( 4445): stored icon-t5800792 36x36 mid=#ff14213d
+12-20 12:12:34.663 I/ShMarkers( 4445): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-20 12:12:34.663 I/ShMarkers( 4445): probe x=160 y=320 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:34.664 I/ShMarkers( 4445): probe x=160 y=160 screen=320x640 sheetHalf=160 rendered=0
+12-20 12:12:34.669 I/ShKeyboard( 4445): frame: screenH=640 visibleBottom=640 ime=0 last=0
+12-20 12:12:35.062 I/ShNearest( 4445): sync: V=2 adapter=2
+12-20 12:12:35.463 I/chatty  ( 4445): uid=10167(com.shater.parent) identical 1 line
+12-20 12:12:35.862 I/ShNearest( 4445): sync: V=2 adapter=2

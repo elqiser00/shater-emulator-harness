@@ -1,0 +1,16 @@
+--------- beginning of kernel
+--------- beginning of main
+--------- beginning of system
+12-20 12:10:42.550  4445  4445 I ShPush  : guard: session absent
+12-20 12:10:42.571  4445  4445 I ShPush  : no session yet, token not requested
+12-20 12:10:44.025  4445  4691 I ShPush  : guard: session absent
+12-20 12:10:44.025  4445  4691 I ShPush  : no session yet, token not requested
+12-20 12:12:04.110  4445  6224 I ShPush  : guard: session present, length=64
+12-20 12:12:04.110  4445  6224 I ShPush  : register start, asking FirebaseMessaging for a token
+12-20 12:12:04.111  4445  4445 I ShPush  : getToken ok, length=142
+12-20 12:12:04.111  4445  4445 I ShPush  : listener: past the length check, creating the worker
+12-20 12:12:04.111  4445  4445 I ShPush  : worker started
+12-20 12:12:04.111  4445  6230 I ShPush  : worker running
+12-20 12:12:04.111  4445  6230 I ShPush  : worker: looking up the base url
+12-20 12:12:04.111  4445  6230 I ShPush  : device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-20 12:12:09.162  4445  6230 I ShPush  : device/register result: status=200
