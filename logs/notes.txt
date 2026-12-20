@@ -1,0 +1,30 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-289-ks09-signed.apk
+run timestamp: 20261220-200118
+=== keyboard vs login button ===
+  ok: app installed
+  on device:     versionCode=289 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 70376b697a3def94ae9409766df729d457bed933714ee660717703a71940d1e1
+  granted ACCESS_FINE_LOCATION
+  granted ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  frame 01-start.20261220-200118.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  LOGIN_NOT_REACHED
+  focus:   mCurrentFocus=Window{5d81f0a u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  original wm size: 320x640
+  frame 10-login-320x640.20261220-200118.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  --- 320x640 : untouched : login NOT_IN_TREE
+  password field NOT FOUND at 320x640
+  frame 10-login-360x800.20261220-200118.png sha256=57cf9285c7b06d38a76d03a6733c0ae78d0a39529e9a50841684b25b6c7c9112 bytes=13172
+  --- 360x800 : untouched : login NOT_IN_TREE
+  password field NOT FOUND at 360x800
+  frame 10-login-412x915.20261220-200118.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  --- 412x915 : untouched : login NOT_IN_TREE
+  password field NOT FOUND at 412x915
+  wm size restored: Physical size: 320x640
+=== summary (size verdict btn_bottom ime_top overlap source) ===
+  320x640 NO_PASSWORD_FIELD
+  360x800 NO_PASSWORD_FIELD
+  412x915 NO_PASSWORD_FIELD
+  frames recorded: 4
+VERDICT: KB_LOGIN_MEASURED

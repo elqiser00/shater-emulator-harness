@@ -1,0 +1,11 @@
+  screen bounds: (0, 0, 412, 915)
+  SCROLL CONTAINERS:
+    none
+  login found by: NOT FOUND
+  SIGNUP / SECONDARY LINES (the sentence under the button):
+    NOT_IN_TREE
+  ALL TEXT NODES (y, height, bounds) - so nothing above or below the button is left unmeasured:
+    y=444  h=31   'Choose your language'                         (24, 444, 388, 475)
+    y=479  h=31   'اختار لغتك'                                   (24, 479, 388, 510)
+    y=536  h=48   'English'                                      (24, 536, 200, 584)
+    y=536  h=48   'العربية'                                      (212, 536, 388, 584)
