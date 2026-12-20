@@ -1,0 +1,247 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-292-ks09-signed.apk
+run timestamp: 20261220-214458
+=== install and sign in ===
+  ok: app installed
+  on device:     versionCode=292 minSdk=26 targetSdk=33     versionName=1.0.1
+  apk sha256: 266bb27d3fac4770b1de6d820b5f484e408636b033246d7fc263f711516b47a2
+  not granted here: POST_NOTIFICATIONS
+  sign-in screen size: Physical size: 320x640
+Override size: 412x915
+  ime auto settings: 0/0
+  THIN_DUMP 01-start nodes=6
+  frame 01-start.20261220-214458.png sha256=3ff71e0bb3682a27cbbf45dc0cb8e41956766a9df4b697af108f75fd35ac8616 bytes=13945
+  tap 'العربية' at 300 560
+  THIN_DUMP 02-step-1 nodes=7
+  frame 02-step-1.20261220-214458.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+  tap متابعة at 205 626
+  frame 02-step-2.20261220-214458.png sha256=0533dc619910ff1200726cc23a1cccf858b549316589dc87380b0e4eef7884b4 bytes=39542
+  login reached at step 3
+  focus:   mCurrentFocus=Window{cc04bde u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame 03-login.20261220-214458.png sha256=0533dc619910ff1200726cc23a1cccf858b549316589dc87380b0e4eef7884b4 bytes=39542
+  credentials present: phone 11 chars, password 24 chars
+  phone field at 206 354
+  ime after the phone tap: mInputShown=true
+  phone after typing: len=7 match=yes
+  pw field at 206 452
+  tap pw field at 206 474
+  pw field length after typing: 24 (expected 24)
+  PW_FIELD_FULL
+  phone final: len=7 match=yes
+  pw final: len=24 match=no
+  phone still holds the whole number
+  FIELDS_FILLED=1
+  frame 04-login-filled.20261220-214458.png sha256=cf981f0e5c824d590c8151d9d70c911692be0dc9f59986b5d2c8eb5e2bd518fe bytes=40788
+  login button at 206 877
+  frame 05-after-login.20261220-214458.png sha256=247c415878f377ad785aaf6a127c67b82f1b34c67bb9fc0a9fc96a1c05e7749c bytes=42228
+  focus 8s after the tap:   mCurrentFocus=Window{c9bbf54 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{c9bbf54 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_CONFIRMED
+=== the app's own ShMarkers log, straight after sign-in ===
+  logcat lines total: 37216
+  ShMarkers lines after sign-in: 44
+    12-20 21:47:07.939 I/ShMarkers( 4814): features=0 firstIcon= imagePresent=false layerPresent=true
+    12-20 21:47:07.939 I/ShMarkers( 4814): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+    12-20 21:47:07.939 I/ShMarkers( 4814): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    12-20 21:47:07.939 I/ShMarkers( 4814): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+    12-20 21:47:07.939 I/ShMarkers( 4814): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+    12-20 21:47:09.039 W/ShMarkers( 4814): band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.356 I/ShMarkers( 4814): icon icon-t5800792 36x36 mid=#ff14213d corner=#0 solid=215
+    12-20 21:47:12.356 I/ShMarkers( 4814): features=1 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+    12-20 21:47:12.356 I/ShMarkers( 4814): stored icon-t5800792 36x36 mid=#ff14213d
+    12-20 21:47:12.356 I/ShMarkers( 4814): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    12-20 21:47:12.363 I/ShMarkers( 4814): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+    RAW: ShMarkers( 4814): stored icon-t5800792 36x36 mid=#ff14213d
+    RAW: ShMarkers( 4814): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+    RAW: ShMarkers( 4814): probe x=206 y=458 screen=412x915 sheetHalf=224 rendered=0
+    RAW: ShMarkers( 4814): probe x=206 y=234 screen=412x915 sheetHalf=224 rendered=0
+=== select a teacher from the card (the tab that logs ShNearest.select) ===
+  frame 05b-before-select.20261220-214458.png sha256=2a9a48c51ef239ce3defb4a8940c70b22cebdabaae32cd7ad88ee5f4c0d1f06a bytes=41561
+  card line at 296 621
+  frame 05c-after-select.20261220-214458.png sha256=526fcda89e3958944f5cc3311f486bb63f83f91e8855d2ab228a6ab36b492057 bytes=102428
+  focus after the tap:   mCurrentFocus=Window{73a66de u0 com.shater.parent/com.shater.parent.ShTeacherActivity}
+  ShNearest lines: 35
+    12-20 21:47:29.484 I/ShNearest( 4814): sync: V=2 adapter=2
+    12-20 21:47:37.971 I/ShNearest( 4814): sync: V=2 adapter=2
+    12-20 21:47:37.971 I/ShNearest( 4814): sync: V=2 adapter=2
+    12-20 21:47:38.371 I/ShNearest( 4814): sync: V=2 adapter=2
+    12-20 21:47:38.771 I/ShNearest( 4814): sync: V=2 adapter=2
+    12-20 21:47:39.171 I/ShNearest( 4814): sync: V=2 adapter=2
+=== map on the frame captured straight after sign-in ===
+  out/05-after-login.20261220-214458.png -> pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=369 h=36 px=1526
+=== map measured before any language walk ===
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-214458.png sha256=c0133ede8f2eb0a249ed503bdcc241fa7a18f36d9eec069a01a06763fba38707 bytes=36213
+    
+  --- 320x640 ---
+    ShMarkers lines: 104
+    12-20 21:47:09.039 W/ShMarkers( 4814): band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    band top=57 centre=188
+    pin measure (count centroid_y minx maxx miny maxy): 324 63.5 30 14 239
+    centroid_y=63.5 vs centre=188 -> diff=-124.5
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+  frame 06-home-360x800.20261220-214458.png sha256=52c57f6cf83ae53af16a8afcb72e30dafc4fa188fe169cec51a9c2c00abedee3 bytes=40234
+    
+  --- 360x800 ---
+    ShMarkers lines: 152
+    12-20 21:47:09.039 W/ShMarkers( 4814): band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:48:24.043 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    band top=57 centre=232
+    pin measure (count centroid_y minx maxx miny maxy): 557 67.5 30 22 317
+    centroid_y=67.5 vs centre=232 -> diff=-164.5
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+  frame 06-home-412x915.20261220-214458.png sha256=ae0fc9e87b95c12f5dd6a17d78692a4855c3b4c41907feaec5013fd7cb74a7bb bytes=43508
+    
+  --- 412x915 ---
+    ShMarkers lines: 164
+    12-20 21:47:09.039 W/ShMarkers( 4814): band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:48:24.043 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    band top=57 centre=232
+    pin measure (count centroid_y minx maxx miny maxy): 699 121.0 30 29 107
+    centroid_y=121.0 vs centre=232 -> diff=-111.0
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+=== acceptance ===
+  320x640 ACCEPTANCE=PIN_OFF centroid_y=63.5 centre=188 diff=124.5 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes
+  360x800 ACCEPTANCE=PIN_OFF centroid_y=67.5 centre=232 diff=164.5 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+  412x915 ACCEPTANCE=PIN_OFF centroid_y=121.0 centre=232 diff=111.0 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+  frames recorded: 11
+=== language: moved to its own run (a run that does everything loses everything) ===
+  LANGUAGE_PASS_SKIPPED_BY_DESIGN
+=== map on the frame captured straight after sign-in ===
+  out/05-after-login.20261220-214458.png -> pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=369 h=36 px=1526
+=== map measured before any language walk ===
+=== screen 06 at three sizes: pin centroid against the band centre ===
+  frame 06-home-320x640.20261220-214458.png sha256=c0133ede8f2eb0a249ed503bdcc241fa7a18f36d9eec069a01a06763fba38707 bytes=36213
+  --- 320x640 ---
+    ShMarkers lines: 218
+    12-20 21:47:09.039 W/ShMarkers( 4814): band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:48:24.043 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    12-20 21:49:08.961 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    band top=57 centre=188
+    pin measure (count centroid_y minx maxx miny maxy): 324 63.5 30 14 239
+    centroid_y=63.5 vs centre=188 -> diff=-124.5
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+  frame 06-home-360x800.20261220-214458.png sha256=52c57f6cf83ae53af16a8afcb72e30dafc4fa188fe169cec51a9c2c00abedee3 bytes=40234
+  --- 360x800 ---
+    ShMarkers lines: 266
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:48:24.043 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    12-20 21:49:08.961 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:49:41.268 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    band top=57 centre=232
+    pin measure (count centroid_y minx maxx miny maxy): 557 67.5 30 22 317
+    centroid_y=67.5 vs centre=232 -> diff=-164.5
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+  frame 06-home-412x915.20261220-214458.png sha256=ae0fc9e87b95c12f5dd6a17d78692a4855c3b4c41907feaec5013fd7cb74a7bb bytes=43508
+  --- 412x915 ---
+    ShMarkers lines: 278
+    12-20 21:47:09.039 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=0.0,0.0 zoom=0.8376279331714048 mpp=87595.664882011 liftApplied=yes appliedDy=none dLat=skipped anchor=0.0 want=none alreadyMoved=false targetAfter=0.0,0.0
+    12-20 21:47:12.653 I/ShMarkers( 4814): band top=57 sheetTop=467 sheetTopRaw=467 sheetTy=0.0 centre=262 screenMid=457 dy=-195 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-195.0 dLat=0.001145804 anchor=39.237255 want=39.236109196 alreadyMoved=false targetAfter=39.23610919591279,-123.15003166666668
+    12-20 21:48:01.632 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:48:24.043 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    12-20 21:49:08.961 I/ShMarkers( 4814): band top=57 sheetTop=320 sheetTopRaw=320 sheetTy=0.0 centre=188 screenMid=320 dy=-132 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-132.0 dLat=0.000775621 anchor=39.237255 want=39.236479379 alreadyMoved=false targetAfter=39.23647937877172,-123.15003166666668
+    12-20 21:49:41.268 I/ShMarkers( 4814): band top=57 sheetTop=408 sheetTopRaw=408 sheetTy=0.0 centre=232 screenMid=400 dy=-168 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 liftApplied=yes appliedDy=-168.0 dLat=0.000987154 anchor=39.237255 want=39.236267846 alreadyMoved=false targetAfter=39.23626784570952,-123.15003166666668
+    band top=57 centre=232
+    pin measure (count centroid_y minx maxx miny maxy): 699 121.0 30 29 107
+    centroid_y=121.0 vs centre=232 -> diff=-111.0
+    liftApplied sequence: liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+    band lift skipped lines: 1
+      band lift skipped: zoom=0.8376279331714048 mpp=87595.66488201093 dy=-195
+    latitude exception lines: 0
+=== acceptance ===
+  320x640 ACCEPTANCE=PIN_OFF centroid_y=63.5 centre=188 diff=124.5 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+  360x800 ACCEPTANCE=PIN_OFF centroid_y=67.5 centre=232 diff=164.5 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+  412x915 ACCEPTANCE=PIN_OFF centroid_y=121.0 centre=232 diff=111.0 clipped=no liftApplied=liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes,liftApplied=yes
+  frames recorded: 14
+=== language: switch to English and capture three main screens ===
+  tap 'الإعدادات' at 34 34
+  frame lang-step-1.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-2.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-3.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-4.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-5.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-6.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-7.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  tap 'حسابي' at 257 136
+  frame lang-step-8.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  language switch attempted: no
+  screen 320 x 640
+  frame en-screen-1.20261220-214458.png sha256=c91acf5ba2eef45dcca43aae19be5df611eb24d0852122421b12ff3c4a2a4ea9 bytes=38008
+  en-screen-1 lines:
+        y=12   x=0    حسابي
+        y=12   x=263  القائمة
+        y=93   x=44   TEST - ولي أمر (walk 11-12)
+        y=107  x=228  حسابي
+        y=124  x=44   [PHONE]
+        y=151  x=107  موبايل متأكد منه
+        y=212  x=251  الطلاب
+        y=269  x=64   أولادي
+        y=276  x=248  أولادي
+        y=285  x=36   أولادي
+        y=299  x=64   سارة ويوسف · تعديل بياناتهم
+        y=352  x=243  الحساب
+  frame en-screen-2.20261220-214458.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-2 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+  frame en-screen-3.20261220-214458.png sha256=ec7b436dfe8055464a9454720c4263576ce53f07e84107773f95c842e00c6b05 bytes=47600
+  en-screen-3 lines:
+        y=12   x=0    كود الدعوة
+        y=12   x=12   الإعدادات
+        y=12   x=263  القائمة
+        y=84   x=24   ٢PMVTFPL
+        y=84   x=199  نسخ الكود
+        y=165  x=91   ٠
+        y=165  x=223  ٠
+        y=193  x=46   أول حصة خلصت
+        y=193  x=190  سجّلوا بالكود
+        y=235  x=282  ١
+        y=237  x=16   ابعت الكود لصاحبك
+        y=270  x=282  ٢
+VERDICT: MAP_PIN_MEASURED

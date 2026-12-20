@@ -1,0 +1,11 @@
+    y=0    x=0    Teacher photo
+    y=32   x=12   Shater
+    y=32   x=58   Home
+    y=32   x=363  Back
+    y=633  x=18   TEST - مدرس (walk ١٤-١٢)
+    y=681  x=18   بكالوريوس تربية
+    y=735  x=18   رياضيات
+    y=781  x=18   حساب تجريبي للاختبار — مش مدرس حقيقي
+    y=853  x=18   No times available
+    y=854  x=336  EGP ١٠٠
+    y=884  x=336  per hour
