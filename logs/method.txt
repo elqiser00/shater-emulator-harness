@@ -1,0 +1,15 @@
+02-step-2 uiautomator nodes=15
+03-login uiautomator nodes=15
+fill-phone-1 uiautomator nodes=15
+fill-phone-1-after uiautomator nodes=14
+fill-pw-1 uiautomator nodes=14
+fill-pw-1-after uiautomator nodes=13
+fill-pw-2 uiautomator nodes=13
+fill-pw-2-after uiautomator nodes=15
+fill-pw-3 uiautomator nodes=15
+fill-pw-3-after uiautomator nodes=15
+04-login-filled uiautomator nodes=15
+05-login-result uiautomator nodes=16
+06-home-320x640 uiautomator nodes=16
+06-home-360x800 uiautomator nodes=18
+06-home-412x915 uiautomator nodes=18
