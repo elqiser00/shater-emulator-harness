@@ -257,7 +257,7 @@ try: root = ET.parse(sys.argv[1]).getroot()
 except Exception: sys.exit(0)
 texts = [ (n.get('text') or '').strip() for n in root.iter('node') ]
 for t in texts:
-    m = re.findall(r'[A-Z0-9]{6,}(?:-[A-Z0-9]{6,})*', t)
+    m = re.findall(r'[A-F0-9]{30}(?![0-9A-Fa-f])', t)
     for c in m:
         flat = c.replace('-', '')
         if 20 <= len(flat) <= 40 and any(ch.isdigit() for ch in flat) and any(ch.isalpha() for ch in flat):
@@ -280,7 +280,13 @@ code = sys.argv[2].replace('-', '').upper()
 def centre(b):
     m = re.findall(r'-?\d+', b or '')
     return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m) == 4 else None
-# 1) the Compose TextField often reports the code itself as its text
+# 1) the Compose TextField shows the XXXXX placeholder
+for n in root.iter('node'):
+    t = (n.get('text') or '').strip()
+    if t and set(t.upper()) <= set('X ') and len(t) >= 8:
+        p = centre(n.get('bounds'))
+        if p: print(p[0], p[1]); sys.exit(0)
+# 1b) the Compose TextField often reports the code itself as its text
 for n in root.iter('node'):
     t = (n.get('text') or '').replace('-', '').upper()
     if code and code in t:
