@@ -1,0 +1,159 @@
+name: upgrade
+
+# Install-over-old harness: installs an OLD build, then a NEW build on top of it
+# (no uninstall), and records the literal installer output. Test harness only.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_old_url:
+        description: "Direct HTTPS URL of the OLD signed APK"
+        required: true
+      apk_old_sha256:
+        description: "Expected sha256 of the OLD APK"
+        required: true
+      apk_new_url:
+        description: "Direct HTTPS URL of the NEW signed APK"
+        required: true
+      apk_new_sha256:
+        description: "Expected sha256 of the NEW APK"
+        required: true
+      script:
+        description: "Script to run"
+        required: false
+        default: "scripts/upgrade.sh"
+      app_package:
+        description: "Package id (inferred from the APK name when empty)"
+        required: false
+        default: ""
+      arch:
+        description: "Emulator arch"
+        required: false
+        default: "x86"
+      api_level:
+        description: "Android API level"
+        required: false
+        default: "30"
+      gpu:
+        description: "Emulator GPU mode"
+        required: false
+        default: "swiftshader_indirect"
+      label:
+        description: "Suffix for the evidence branch (upgrade-<label>)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  upgrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Download the old and new APKs and verify both sha256
+        env:
+          OLD_SRC: ${{ github.event.inputs.apk_old_url }}
+          OLD_SHA: ${{ github.event.inputs.apk_old_sha256 }}
+          NEW_SRC: ${{ github.event.inputs.apk_new_url }}
+          NEW_SHA: ${{ github.event.inputs.apk_new_sha256 }}
+        run: |
+          set -e
+          mkdir -p out/logs
+          curl -fsSL -o out/old.apk "$OLD_SRC"
+          curl -fsSL -o out/new.apk "$NEW_SRC"
+          for pair in "old:$OLD_SHA" "new:$NEW_SHA"; do
+            f=out/${pair%%:*}.apk
+            want=${pair##*:}
+            got=$(sha256sum "$f" | cut -d' ' -f1)
+            echo "$f expected=$want got=$got bytes=$(wc -c < "$f")" | tee -a out/logs/apk.txt
+            if [ "$got" != "$want" ]; then
+              echo "SHA256_MISMATCH on $f - refusing to install"
+              exit 1
+            fi
+          done
+          echo "both sha256 OK"
+
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick tesseract-ocr
+          convert -version | head -1
+          tesseract --version | head -1
+
+      - name: Boot emulator and walk the screens
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          APP_PACKAGE: ${{ github.event.inputs.app_package }}
+          QA_PHONE: ${{ github.event.inputs.qa_phone }}
+          QA_PHONE_PARENT: ${{ secrets.QA_PHONE_PARENT }}
+          QA_PHONE_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
+          QA_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
+          QA_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
+          QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+        with:
+          api-level: ${{ github.event.inputs.api_level }}
+          target: google_apis
+          arch: ${{ github.event.inputs.arch }}
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash ${{ github.event.inputs.script }} out/old.apk out/new.apk
+
+      - name: Verify redaction proofs
+        if: always()
+        run: |
+          set -e
+          n=$(ls out/*.png 2>/dev/null | wc -l)
+          echo "images=$n"
+          ok=0; bad=0
+          if [ -f out/logs/redact.txt ]; then
+            ok=$(grep -c '^ocr-clean ' out/logs/redact.txt || true)
+            bad=$(grep -cE 'OCR_FOUND_CODE|REDACT_FAILED' out/logs/redact.txt || true)
+          fi
+          echo "ocr_clean=$ok flags=$bad"
+          if [ "$n" -gt 0 ] && { [ "$bad" -ne 0 ] || [ "$ok" -lt "$n" ]; }; then
+            echo "REFUSE: $n images, $ok proofs, $bad flags - deleting images, nothing will be uploaded"
+            rm -f out/*.png
+            exit 1
+          fi
+          echo "proofs OK for $n images"
+
+      - name: Publish frames to the evidence branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LABEL: ${{ github.event.inputs.label }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "screens-harness"
+          git add -A
+          git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          BR="upgrade${LABEL:+-$LABEL}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BR"
+
+      - name: Upload evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: upgrade-evidence
+          path: |
+            out/*.png
+            out/logs/*
+          if-no-files-found: warn
