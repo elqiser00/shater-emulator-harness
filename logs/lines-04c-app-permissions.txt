@@ -1,0 +1,39 @@
+    y=24   x=0    Back
+    y=28   x=324  Search
+    y=28   x=372  More options
+    y=38   x=72   App info
+    y=80   x=0    Android Auto
+    y=96   x=72   Android Auto
+    y=118  x=72   131 kB
+    y=153  x=0    Calendar
+    y=169  x=72   Calendar
+    y=191  x=72   324 kB
+    y=226  x=0    Camera
+    y=242  x=72   Camera
+    y=264  x=72   40.96 kB
+    y=299  x=0    Chrome
+    y=315  x=72   Chrome
+    y=337  x=72   81.92 kB
+    y=372  x=0    Clock
+    y=388  x=72   Clock
+    y=410  x=72   147 kB
+    y=445  x=0    Contacts
+    y=461  x=72   Contacts
+    y=483  x=72   32.77 kB
+    y=518  x=0    Digital Wellbeing
+    y=534  x=72   Digital Wellbeing
+    y=556  x=72   1.40 MB
+    y=591  x=0    Drive
+    y=607  x=72   Drive
+    y=629  x=72   893 kB
+    y=664  x=0    Files
+    y=680  x=72   Files
+    y=702  x=72   65.54 kB
+    y=737  x=0    Gboard
+    y=753  x=72   Gboard
+    y=775  x=72   17.77 MB
+    y=810  x=0    Gmail
+    y=826  x=72   Gmail
+    y=848  x=72   770 kB
+    y=883  x=0    Google
+    y=899  x=72   Google
