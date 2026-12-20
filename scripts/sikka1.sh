@@ -243,6 +243,20 @@ D=$(ls -t "$LOG"/ui-0*.xml 2>/dev/null | head -1 || true)
 note "  tree: ${D:-none}"
 sed 's/^/    /' "$LOG/lines-$(basename "${D:-ui-none.xml}" .xml | sed 's/^ui-//').txt" 2>/dev/null >> "$NOTES" || true
 
+
+note "=== the app's own reading log: distance view / raw screen text ==="
+LOGD=0
+for round in 1 2; do
+  adb shell logcat -d -v time 2>/dev/null | tr -d '\r' > "$LOG/logcat-$round.txt" || true
+  LOGD=$(wc -l < "$LOG/logcat-$round.txt" 2>/dev/null || echo 0)
+  note "  round $round: logcat lines=$LOGD"
+  grep -iE 'distance view|نص الشاشة|raw screen|شاشة خام' "$LOG/logcat-$round.txt" > "$LOG/distance-$round.txt" 2>/dev/null || true
+  note "  distance-view lines: $(wc -l < "$LOG/distance-$round.txt" 2>/dev/null || echo 0)"
+  sed 's/^/    VERBATIM: /' "$LOG/distance-$round.txt" 2>/dev/null | head -10 >> "$NOTES" || true
+  note "  latitude exception lines: $(grep -c 'latitude must be between' "$LOG/logcat-$round.txt" 2>/dev/null || echo 0)"
+  sleep 10
+done
+
 note "=== A) the row price text, straight from the accessibility tree ==="
 rowtext(){ python3 - "$1" <<'PYR'
 import sys
