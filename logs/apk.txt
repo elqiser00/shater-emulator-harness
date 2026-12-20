@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-281-ks09-signed.apk
+expected=744106889e3213aa5757352bb59023f74381515207a64f2fb03d31aa6105c9cc
+got=744106889e3213aa5757352bb59023f74381515207a64f2fb03d31aa6105c9cc
+bytes=32803574

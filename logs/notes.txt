@@ -1,0 +1,64 @@
+package: com.shater.parent
+source apk url: https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-parent-281-ks09-signed.apk
+run timestamp: 20261220-152921
+qa phone present: yes - no sign-in is attempted in this script
+=== static dex check: is shTouched still in the build? ===
+  dex files: 1 (classes.dex)
+  shTouched      classes.dex x1
+  shLoginScroll  classes.dex x1
+  NOTE: presence in the dex is a static fact, not proof the guard runs at runtime
+=== install ===
+  ok: app installed
+  on device:     versionCode=281 minSdk=26 targetSdk=33     versionName=1.0.3
+  apk sha256 (the file this run installed): 744106889e3213aa5757352bb59023f74381515207a64f2fb03d31aa6105c9cc
+  granted ACCESS_FINE_LOCATION
+  granted ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+=== reach the login screen ===
+  frame 01-start.20261220-152921.png sha256=8e03cf4abeecc9b07c24a724e9eb6cdbb43998bdfa257cb850c8028010f05bf9 bytes=12230
+  tap 'العربية' at 231 423
+  frame 02-step-1-العربية.20261220-152921.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+  NO_PATH_BUTTON at step 2
+  focus:   mCurrentFocus=Window{952633 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+=== geometry per size, untouched then with the keyboard ===
+  original wm size: 320x640
+  --- 320x640 : untouched ---
+  frame 10-login-320x640.20261220-152921.png sha256=80518a37000a269981d3f39e40976f05c6b07b9d065d5508e5d8f8477ae31732 bytes=33815
+    screen bounds: (0, 0, 320, 640)
+    shLoginScroll bounds=None scrollable=?
+    phone     NOT_IN_TREE
+    password  NOT_IN_TREE
+    forgot    NOT_IN_TREE
+    login     NOT_IN_TREE
+  password field at NOT FOUND
+  password field missing at 320x640 - the keyboard state cannot be measured
+  --- 360x800 : untouched ---
+  frame 10-login-360x800.20261220-152921.png sha256=00909fbf1d1e2278c955455d40c086dfec7fbdcbfadf4b68e7c6bc9afe527de9 bytes=34970
+    screen bounds: (0, 0, 360, 800)
+    shLoginScroll bounds=None scrollable=?
+    phone     NOT_IN_TREE
+    password  NOT_IN_TREE
+    forgot    NOT_IN_TREE
+    login     NOT_IN_TREE
+  password field at NOT FOUND
+  password field missing at 360x800 - the keyboard state cannot be measured
+  --- 412x915 : untouched ---
+  frame 10-login-412x915.20261220-152921.png sha256=cab4e1994756f6a5b1bbff602d1c9e967c342a944038b4a238c3fc82faadb1a8 bytes=35474
+    screen bounds: (0, 0, 412, 915)
+    shLoginScroll bounds=None scrollable=?
+    phone     NOT_IN_TREE
+    password  NOT_IN_TREE
+    forgot    NOT_IN_TREE
+    login     NOT_IN_TREE
+  password field at NOT FOUND
+  password field missing at 412x915 - the keyboard state cannot be measured
+  wm size restored: Physical size: 320x640
+=== verdict lines per size ===
+  10-login-320x640 :: login NOT_IN_TREE :: no height :: no clip line
+  11-login-320x640-kbd :: login NOT_IN_TREE :: no height :: no clip line
+  10-login-360x800 :: login NOT_IN_TREE :: no height :: no clip line
+  11-login-360x800-kbd :: login NOT_IN_TREE :: no height :: no clip line
+  10-login-412x915 :: login NOT_IN_TREE :: no height :: no clip line
+  11-login-412x915-kbd :: login NOT_IN_TREE :: no height :: no clip line
+  frames recorded: 5 (all with run timestamp 20261220-152921)
+VERDICT: LOGIN_GEOMETRY_MEASURED

@@ -1,0 +1,5 @@
+01-start uiautomator
+02-step-1-العربية uiautomator
+10-login-320x640 uiautomator
+10-login-360x800 uiautomator
+10-login-412x915 uiautomator
