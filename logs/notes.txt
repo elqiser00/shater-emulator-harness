@@ -1,0 +1,121 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.87.apk
+run timestamp: 20261220-234057
+=== install and open ===
+  ok: installed
+  on device:     versionCode=94 minSdk=26 targetSdk=34     versionName=0.6.87-qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+  frame 01-launch.20261220-234057.png sha256=d72ae43f8e1e017193e7a1c5d632bc61393215517adf547761c7bc66a3a9c473 bytes=37677
+  focus:   mCurrentFocus=Window{1f863a1 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261220-234057.png sha256=d72ae43f8e1e017193e7a1c5d632bc61393215517adf547761c7bc66a3a9c473 bytes=37677
+  android_id: 327ffe21485f2b62
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=fb973ac5
+  code field at 206 262
+  frame 01c-code-typed.20261220-234057.png sha256=d72ae43f8e1e017193e7a1c5d632bc61393215517adf547761c7bc66a3a9c473 bytes=37677
+  activate button at 206 514
+  frame 01d-after-activate.20261220-234057.png sha256=7796acd2afa2f28c72bc479c0a9f746cf9eaa30df84890284dfb2c82e380a8fd bytes=37842
+  focus after activate:   mCurrentFocus=Window{4dc7bc8 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=88   x=122  عفريت التطبيقات
+        y=132  x=141  فعّل النسخة على الجهاز ده
+        y=202  x=42   QA — تفعيل محلي
+    البصمة: fb15dec537e5a3e378bad4cf50ca7c8fc5d2
+        y=332  x=318  كود التفعيل
+        y=380  x=68   <CODE>
+        y=426  x=94   الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+        y=450  x=154  الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+        y=503  x=194  فعّل
+        y=574  x=256  غيّرت التليفون أو الجهاز باظ؟
+        y=602  x=58   كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة ب
+        y=851  x=146  بصمة الجهاز: fb15dec537...
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== walk whatever onboarding shows, capturing every step ===
+  onboarding stopped at step 1, focus:   mCurrentFocus=Window{4dc7bc8 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-01d-after-activate.xml
+        y=88   x=122  عفريت التطبيقات
+        y=132  x=141  فعّل النسخة على الجهاز ده
+        y=202  x=42   QA — تفعيل محلي
+    البصمة: fb15dec537e5a3e378bad4cf50ca7c8fc5d2
+        y=332  x=318  كود التفعيل
+        y=380  x=68   <CODE>
+        y=426  x=94   الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+        y=450  x=154  الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+        y=503  x=194  فعّل
+        y=574  x=256  غيّرت التليفون أو الجهاز باظ؟
+        y=602  x=58   كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة ب
+        y=851  x=146  بصمة الجهاز: fb15dec537...
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=933
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+  round 2: logcat lines=1529
+  distance-view lines: 0
+  latitude exception lines: 0
+0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_CANDIDATE بصمة الجهاز: fb15dec537...  bounds=[146,851][267,875]
+  ALL TEXTS ON THIS SCREEN (verbatim):
+        y=88   x=122  عفريت التطبيقات
+        y=132  x=141  فعّل النسخة على الجهاز ده
+        y=202  x=42   QA — تفعيل محلي
+        y=332  x=318  كود التفعيل
+        y=380  x=68   <CODE>
+        y=426  x=94   الكود 30 حرف. الشرطة اللي في النص مش مهمة — الصق الكود كله.
+        y=450  x=154  الكود بيتستخدم مرة واحدة وبيربط النسخة بالجهاز ده.
+        y=503  x=194  فعّل
+        y=574  x=256  غيّرت التليفون أو الجهاز باظ؟
+        y=602  x=58   كلّمنا ونفك الجهاز القديم ونبعتلك كود جديد. النسخة القديمة ب
+        y=851  x=146  بصمة الجهاز: fb15dec537...
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== the Android settings permissions screen, as an eye-witness shot ===
+  frame 04b-app-info.20261220-234057.png sha256=7837b1d8e3886e3b36153cf07d07d35fa295729f57313043bed9274320f15a5c bytes=36784
+  Permissions row at 115 391
+  frame 04c-app-permissions.20261220-234057.png sha256=7837b1d8e3886e3b36153cf07d07d35fa295729f57313043bed9274320f15a5c bytes=36784
+  settings screen focus:   mCurrentFocus=Window{8e1010d u0 com.android.settings/com.android.settings.applications.InstalledAppDetails}
+  app info texts: App info عفريت التطبيقات|Open Uninstall Force stop|Notifications ~0 notifications per week Permissions|No permissions requested Storage & cache 27.19 MB used in internal storage|Mobile data & Wi‑Fi No data used Advanced|Screen time, Battery, Open by default
+  frame 04d-back-in-app.20261220-234057.png sha256=a54d7fed3aaaae0ea5da6b359b4276fa306bffe0a73e04d4a084743bb6ad8c0c bytes=37862
+  focus back in app:   mCurrentFocus=Window{4dc7bc8 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== C) there is no floating bubble or circle any more: prove it from the window list ===
+  frame 04-overlay-check.20261220-234057.png sha256=a54d7fed3aaaae0ea5da6b359b4276fa306bffe0a73e04d4a084743bb6ad8c0c bytes=37862
+  overlay windows for the package: 0
+0
+  services declared on the device: 
+  OVERLAY_WINDOW_PRESENT
+=== D) stop / start the service ===
+  frame 06-before-stop.20261220-234057.png sha256=a54d7fed3aaaae0ea5da6b359b4276fa306bffe0a73e04d4a084743bb6ad8c0c bytes=37862
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== E) the map and the pin, at 412x915 ===
+  frame 10-map-412x915.20261220-234057.png sha256=8fa0943ba71d6d2d10d3e5f6f9301aa7d4b600c810e91a36fb5caaeff17791df bytes=37694
+  ShMarkers lines: 0
+  pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=332 h=1 px=332
+  app centre=? · target on 915 = 232
+  frames recorded: 10
+VERDICT: SIKKA_UI_CAPTURED
