@@ -1,0 +1,7 @@
+--------- beginning of kernel
+--------- beginning of main
+--------- beginning of system
+12-20 13:20:20.243  4268  4268 I ShPush  : guard: session absent
+12-20 13:20:20.259  4268  4268 I ShPush  : no session yet, token not requested
+12-20 13:20:21.843  4268  4540 I ShPush  : guard: session absent
+12-20 13:20:21.843  4268  4540 I ShPush  : no session yet, token not requested
