@@ -1,0 +1,100 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-103606
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=296 minSdk=26 targetSdk=33     versionName=1.0.2
+  display: 320x640 at 160 dpi  -> 1dp = 1.0px
+  focus after launch:   mCurrentFocus=Window{dc142ae u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=241  x=160  الشاطر لولي الأمر
+    y=322  x=160  Choose your language
+    y=357  x=160  اختار لغتك
+    y=423  x=231  العربية
+    y=423  x=89   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 231 423
+  permissions screen next
+  tapping 'متابعة' at 159 501
+  focus after onboarding:   mCurrentFocus=Window{4daa5ef u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=309  x=180  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=407  x=271  كلمة السر
+    y=440  x=47   كلمة السر
+    y=486  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=544  x=236  نسيت كلمة السر؟
+    y=544  x=96   الإصدار ١.٠.٢ (٢٩٦)
+    y=602  x=160  دخول
+  editable fields: 160 354|160 437
+  fill try 1: tap phone field at 160 354, type, then TAB to the password field
+  after try 1: field1=EMPTY field2=EMPTY
+  fill try 2: tap phone field at 160 302, type, then TAB to the password field
+  after try 2: field1=EMPTY field2=MISSING
+  tapping login at 160 602
+  focus after login tap:   mCurrentFocus=Window{4daa5ef u0 com.shater.parent/com.shater.parent.LoginActivity}
+  focus after login:   mCurrentFocus=Window{4daa5ef u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  tapping the register link at 160 377
+  register fields: 160 292|160 346
+    submit_button(y1 y2 ymid)=none  ime_top=0  mInputShown=true
+    REGISTER_CHECK_INCOMPLETE: no submit button found on the register screen
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{4daa5ef u0 com.shater.parent/com.shater.parent.LoginActivity}
+    screen 320x640  density 160.0 dpi  (1dp = 1.00px)
+    node y=28..195  h=167px (167.0dp)  w=272px  x=24..296  padL=24px padR=24px  class=LinearLayout  text=
+    node y=156..195  h=39px (39.0dp)  w=203px  x=58..261  padL=58px padR=59px  class=TextView  text=أهلًا بيك في الشاطر
+    BANNER_CANDIDATE[s1-home] h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+    CARD_CANDIDATE[s1-home] 1: y=576..628 h=52px (52.0dp) w=280px padL=20px padR=20px
+  screen 1 text, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=277  x=47   كلمة السر
+    y=316  x=160  اكتب كلمة السر
+    y=377  x=160  لسه معندكش حساب؟ سجّل دلوقتي
+    y=435  x=156  استخدم البصمة
+    y=486  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=544  x=236  نسيت كلمة السر؟
+    y=544  x=96   الإصدار ١.٠.٢ (٢٩٦)
+    y=602  x=160  دخول
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  tapping bottom-bar item 1 at 160 602
+  focus:   mCurrentFocus=Window{4daa5ef u0 com.shater.parent/com.shater.parent.LoginActivity}
+    screen 320x640  density 160.0 dpi  (1dp = 1.00px)
+    node y=28..195  h=167px (167.0dp)  w=272px  x=24..296  padL=24px padR=24px  class=LinearLayout  text=
+    node y=156..195  h=39px (39.0dp)  w=203px  x=58..261  padL=58px padR=59px  class=TextView  text=أهلًا بيك في الشاطر
+    BANNER_CANDIDATE[s3-nav1] h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+    CARD_CANDIDATE[s3-nav1] 1: y=576..628 h=52px (52.0dp) w=280px padL=20px padR=20px
+  screen 3 text, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=277  x=47   كلمة السر
+    y=316  x=160  اكتب كلمة السر
+    y=377  x=160  لسه معندكش حساب؟ سجّل دلوقتي
+    y=435  x=156  استخدم البصمة
+    y=486  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=544  x=236  نسيت كلمة السر؟
+    y=544  x=96   الإصدار ١.٠.٢ (٢٩٦)
+    y=602  x=160  دخول
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+  s2-drawer  الدرج            NOT_MEASURED
+  s3-nav1    الشريط السفلي 1  h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+  s4-nav2    الشريط السفلي 2  NOT_MEASURED
+  s5-nav3    الشريط السفلي 3  NOT_MEASURED
+  frames recorded: 8
+  every number above was measured on the LOGIN screen - this is NOT the home banner
+VERDICT: LOGIN_NOT_REACHED_HOME
