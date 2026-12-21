@@ -1,0 +1,30 @@
+== FlowRide gate: launch / PairIP check ==
+package: com.flowride
+apk: out/app.apk bytes=16697358 sha=03df441db15a77cb401e6ed0987ec8fa19187c878f19039fae48a185cf0f73bb
+emulator api: 30 abi: x86
+play store present: 1
+gms present: 1
+-- install --
+install: Performing Streamed Install Success 
+install: package present
+-- launch com.flowride/com.flowride.gate.GateActivity --
+am start: Starting: Intent { cmp=com.flowride/.gate.GateActivity } Status: ok Activity: com.flowride/.gate.GateActivity TotalTime: 1042 
+pid after 8s: 4785
+  frame gate-08s sha=4ee4e90550f2c8b116e81e2a683d908a0d11ec76112ef8d308b1e901d0887738
+  dump gate-08s: ok lines=3
+pid after 22s: 4785
+  frame gate-22s sha=4ee4e90550f2c8b116e81e2a683d908a0d11ec76112ef8d308b1e901d0887738
+  dump gate-22s: ok lines=3
+resumed:     mResumedActivity: ActivityRecord{afee07c u0 com.flowride/.gate.GateActivity t9}
+crash dialog: 0
+logcat lines: 6484
+logcat license-ish lines: 4
+logcat fatal lines: 0
+  LOG W/PlayMovies( 4319): cpm.c:24 Failed to acquire lock to refresh licenses. Currently waiting threads: 0
+  LOG D/AvrcpMediaPlayerList(  676): Name of package changed: com.android.vending
+  LOG I/Fitness ( 1151): OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.vending flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+  LOG I/Fitness ( 1151): OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.vending flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+gate text seen: 1
+license text seen: 0
+VERDICT: GATE_SCREEN_SHOWN
+== end ==

@@ -1,0 +1,3 @@
+(63, 982, 1017, 1059)	TextView	click=false	scroll=false		'كود التفعيل'	''
+(63, 1059, 1017, 1177)	EditText	click=true	scroll=false		'ادخل الكود'	''
+(63, 1177, 1017, 1303)	Button	click=true	scroll=false		'دخول'	''

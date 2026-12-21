@@ -1,0 +1,2 @@
+ocr-clean out/gate-08s.20261221-224907.png
+ocr-clean out/gate-22s.20261221-224907.png
