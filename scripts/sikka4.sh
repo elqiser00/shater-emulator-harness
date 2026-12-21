@@ -205,6 +205,14 @@ adb shell appops set "$PKG" SYSTEM_ALERT_WINDOW allow >/dev/null 2>&1 || true
 adb shell dumpsys deviceidle whitelist "+$PKG" >/dev/null 2>&1 || true
 adb shell wm size 412x915 >/dev/null 2>&1 || true
 sleep 3
+note "=== enable the app's own accessibility service BEFORE opening it (run 69) ==="
+SVC="$PKG/com.sikka.driver.service.SikkaAccessibilityService"
+adb shell settings put secure enabled_accessibility_services "$SVC" >/dev/null 2>&1 || true
+adb shell settings put secure accessibility_enabled 1 >/dev/null 2>&1 || true
+sleep 5
+note "  enabled_accessibility_services = $(adb shell settings get secure enabled_accessibility_services 2>/dev/null | tr -d '\r')"
+note "  accessibility_enabled = $(adb shell settings get secure accessibility_enabled 2>/dev/null | tr -d '\r')"
+adb shell dumpsys accessibility 2>/dev/null | tr -d '\r' | grep -iE 'sikka' | head -6 | sed 's/^/    ACCESS: /' >> "$NOTES" || true
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 14
 cap 01-launch
@@ -332,6 +340,19 @@ PYF
 else note "  QA_CODE_NOT_FOUND_ON_SCREEN_OR_QA_TXT"; fi
 
 
+unlock_if_locked(){ local tag="$1" XY d
+  dump "unlock-$tag"
+  if ! grep -q 'افتح بصمتك' "$LOG/lines-unlock-$tag.txt" 2>/dev/null; then note "  not locked ($tag)"; return 0; fi
+  note "  LOCKED before $tag - typing the six PIN digits again"
+  for d in 1 2 3 4 5 6; do
+    XY=$(btn_xy "$LOG/ui-unlock-$tag.xml" "$d" || true)
+    if [ -n "$XY" ]; then adb shell input tap $XY >/dev/null 2>&1 || true; sleep 1; else note "  digit $d missing on the lock screen"; fi
+  done
+  sleep 5
+  dump "unlock-$tag-after"
+  if grep -q 'افتح بصمتك' "$LOG/lines-unlock-$tag-after.txt" 2>/dev/null; then note "  STILL_LOCKED after the six digits"; else note "  UNLOCKED after the six digits"; fi
+}
+
 note "=== the 6-digit PIN screen, if the build asks for one ==="
 PINS=$(ls -t "$LOG"/ui-01d-after-activate.xml 2>/dev/null | head -1 || true)
 HASPIN=no
@@ -389,6 +410,21 @@ note "  tree: ${D:-none}"
 sed 's/^/    /' "$LOG/lines-$(basename "${D:-ui-none.xml}" .xml | sed 's/^ui-//').txt" 2>/dev/null >> "$NOTES" || true
 
 
+note "=== tab tour: capture every bottom tab, so the map and reading screens are not guessed ==="
+TABN=0
+for TAB in "الرئيسية" "المناطق" "السلوك" "السجل" "الفلاتر" "الأمان"; do
+  TABN=$((TABN+1))
+  unlock_if_locked "tab-$TABN" 2>/dev/null || true
+  DT=$(ls -t "$LOG"/ui-unlock-tab-$TABN-after.xml "$LOG"/ui-unlock-tab-$TABN.xml 2>/dev/null | head -1 || true)
+  XY=$(btn_xy "${DT:-/dev/null}" "$TAB" || true)
+  if [ -z "$XY" ]; then note "  tab $TABN '$TAB': NOT_FOUND on this screen"; continue; fi
+  note "  tab $TABN '$TAB' at $XY"
+  adb shell input tap $XY >/dev/null 2>&1 || true; sleep 6
+  cap "03-tab-$TABN"
+  note "    screen after '$TAB':"
+  sed 's/^/      /' "$LOG/lines-03-tab-$TABN.txt" 2>/dev/null | head -22 >> "$NOTES" || true
+done
+
 note "=== the app's own reading log: distance view / raw screen text ==="
 LOGD=0
 for round in 1 2; do
@@ -398,7 +434,8 @@ for round in 1 2; do
   grep -iE 'distance view|نص الشاشة|raw screen|شاشة خام' "$LOG/logcat-$round.txt" > "$LOG/distance-$round.txt" 2>/dev/null || true
   note "  distance-view lines: $(wc -l < "$LOG/distance-$round.txt" 2>/dev/null || echo 0)"
   sed 's/^/    VERBATIM: /' "$LOG/distance-$round.txt" 2>/dev/null | head -10 >> "$NOTES" || true
-  note "  latitude exception lines: $(grep -c 'latitude must be between' "$LOG/logcat-$round.txt" 2>/dev/null || echo 0)"
+  LAT=$(grep -c 'latitude must be between' "$LOG/logcat-$round.txt" 2>/dev/null); LAT=${LAT:-0}; LAT=${LAT%%$'\n'*}
+  note "  latitude exception lines: $LAT"
   sleep 10
 done
 
@@ -515,15 +552,40 @@ if [ -n "$OFF" ]; then
 else note "  STOP_CONTROL_NOT_FOUND"; fi
 
 note "=== E) the map and the pin, at 412x915 ==="
+unlock_if_locked e-map 2>/dev/null || true
 ensure_home 2>/dev/null || true
 adb shell wm size 412x915 >/dev/null 2>&1 || true
 sleep 8
+unlock_if_locked e-map2 2>/dev/null || true
 cap 10-map-412x915
+KIND=not_a_map
+grep -q 'افتح بصمتك' "$LOG/lines-10-map-412x915.txt" 2>/dev/null && KIND=locked
+if [ "$KIND" = "not_a_map" ]; then
+  grep -qE 'مقدرتش أبدأ' "$LOG/lines-10-map-412x915.txt" 2>/dev/null && KIND=setup_blocked
+fi
+if [ "$KIND" = "not_a_map" ]; then
+  grep -qiE 'maplibre|mapview|surfaceview|textureview' "$LOG/ui-10-map-412x915.xml" 2>/dev/null && KIND=map_view_in_tree
+fi
+COLS=0
+if command -v convert >/dev/null; then
+  COLS=$(convert "out/10-map-412x915.$RUNTS.png" -depth 8 -format %k info:- 2>/dev/null | tr -dc '0-9'); COLS=${COLS:-0}
+fi
+note "  distinct colours on the frame: $COLS (a real map is thousands; a flat UI screen is tens)"
+if [ "$KIND" = "not_a_map" ] && [ "$COLS" -ge 800 ] 2>/dev/null; then KIND=map_by_colours; fi
+note "  THIS FRAME IS: $KIND"
+note "  top colours on the frame (evidence for the pin colour, not a guess):"
+if command -v convert >/dev/null; then
+  convert "out/10-map-412x915.$RUNTS.png" -depth 8 -format %c histogram:info:- 2>/dev/null | sort -rn | head -10 | sed 's/^/    /' >> "$NOTES" || true
+else note "    no convert"; fi
 adb shell logcat -d -v time 2>/dev/null | tr -d '\r' | grep -iE 'ShMarkers|band top=|sheetTop=|centre=' > "$LOG/markers-map.txt" || true
 note "  ShMarkers lines: $(wc -l < "$LOG/markers-map.txt" 2>/dev/null || echo 0)"
 grep -oE 'band top=.*' "$LOG/markers-map.txt" 2>/dev/null | tail -2 | sed 's/^/    /' >> "$NOTES" || true
 CT=$(grep -oE 'centre=[0-9]+' "$LOG/markers-map.txt" 2>/dev/null | tail -1 | cut -d= -f2)
-PIN=$(pin_centroid "out/10-map-412x915.$RUNTS.png" 57 900)
+if [ "$KIND" = "map_view_in_tree" ] || [ "$KIND" = "map_by_colours" ]; then
+  PIN=$(pin_centroid "out/10-map-412x915.$RUNTS.png" 57 900)
+else
+  PIN="NOT_MEASURED screen_was_$KIND"
+fi
 note "  pin (count centroid_y minx maxx miny maxy): $PIN"
 note "  app centre=${CT:-?} · target on 915 = 232"
 note "  frames recorded: $(wc -l < "$MAN")"
