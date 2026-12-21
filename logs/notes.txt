@@ -1,0 +1,12 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-190550
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  INSTALL_FAILED - full adb output, verbatim:
+    out/app.apk: 1 file pushed, 0 skipped. 113.6 MB/s (32815862 bytes in 0.275s)
+    Performing Push Install
+    	pkg: /data/local/tmp/app.apk
+    Failure [INSTALL_FAILED_OLDER_SDK]
+VERDICT: BLOCKED_INSTALL_FAILED
