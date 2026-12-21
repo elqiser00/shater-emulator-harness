@@ -1,0 +1,20 @@
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: Process: com.flowride, PID: 5040
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.internal.Preconditions.checkState(Unknown Source:9)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.createComponent(Unknown Source:18)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.generatedComponent(Unknown Source:4)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.generatedComponent(Unknown Source:4)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:7)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	... 8 more
+12-21 06:06:27.321   481  2190 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity

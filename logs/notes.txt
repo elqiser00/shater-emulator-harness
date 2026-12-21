@@ -1,0 +1,114 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-060601
+code present in the CI secret: yes · length 14 · sha256(first 8) 684cf190
+  installed
+  on device:     versionCode=101 minSdk=26 targetSdk=35     versionName=0.1.1
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{4eeef07 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  crash lines right after the launch: 20
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: Process: com.flowride, PID: 5040
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.internal.Preconditions.checkState(Unknown Source:9)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.createComponent(Unknown Source:18)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.generatedComponent(Unknown Source:4)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.generatedComponent(Unknown Source:4)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:7)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	... 8 more
+    12-21 06:06:27.321   481  2190 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity
+  boot.txt at after-launch: NOT_WRITTEN - the process did not reach our Application code
+  LAUNCHER_AFTER_LAUNCH - the app did not stay up: this is a FAIL on main's rule
+  reopening the gate activity to read its own error text (after-launch)
+  focus after reopen:   mCurrentFocus=Window{c02011a u0 com.flowride/com.flowride.gate.GateActivity}
+  every text on the screen after reopen, verbatim:
+        y=64   x=160  تفعيل التطبيق
+        y=143  x=160  الكود
+        y=181  x=160  ٣٠ حرف
+        y=228  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=291  x=160  دخول
+        y=330  x=160  تغيير الكود
+        y=472  x=160  التطبيق وقع آخر مرة:
+    java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    caused by java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+      at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+      at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+      at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+      at android.os.Handler.dispatchMessage(Handler.java:106)
+      at android.os.Looper.loop(Looper.java:223)
+      at android.app.ActivityThread.main(ActivityThread.java:7656)
+      at java.lang.reflect.Method.invoke(Native Method)
+      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+  boot.txt at after-reopen: NOT_WRITTEN - the process did not reach our Application code
+  crash lines after the launcher was seen: 37 · verbatim:
+    12-21 06:06:25.002  4998  4998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 06:06:25.022  4998  4998 I AndroidRuntime: Using default boot image
+    12-21 06:06:25.022  4998  4998 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:06:25.243  4998  4998 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+    12-21 06:06:25.410  4998  4998 I AndroidRuntime: VM exiting with result code 0.
+    12-21 06:06:25.598  5040  5040 I SikkaGate: no token in any store
+    12-21 06:06:25.598  5040  5040 I SikkaGate: gate opened, token=NULL
+    12-21 06:06:27.318  5040  5040 D AndroidRuntime: Shutting down VM
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: FATAL EXCEPTION: main
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: Process: com.flowride, PID: 5040
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.internal.Preconditions.checkState(Unknown Source:9)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.createComponent(Unknown Source:18)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at dagger.hilt.android.internal.managers.ServiceComponentManager.generatedComponent(Unknown Source:4)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.generatedComponent(Unknown Source:4)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:7)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+    12-21 06:06:27.319  5040  5040 E AndroidRuntime: 	... 8 more
+    12-21 06:06:27.319  5040  5040 E SikkaGate: crash: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App   at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)   at android.app.ActivityThread.access$1500(ActivityThread.java:237)   at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)   at android.os.Handler.dispatchMessage(Handler.java:106)   at android.os.Looper.loop(Looper.java:223)   at android.app.ActivityThread.main(ActivityThread.java:7656)   at java.lang.reflect.Method.invoke(Native Method)   at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592) 
+    12-21 06:06:27.321   481  2190 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity
+    12-21 06:06:39.828  5609  5609 I SikkaGate: no token in any store
+    12-21 06:06:39.828  5609  5609 I SikkaGate: gate opened, token=NULL
+    12-21 06:06:45.863  5659  5659 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 06:06:45.868  5659  5659 I AndroidRuntime: Using default boot image
+    12-21 06:06:45.868  5659  5659 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:06:46.036  5659  5659 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:06:47.087  5659  5659 D AndroidRuntime: Shutting down VM
+  first screen, verbatim:
+        y=64   x=160  تفعيل التطبيق
+        y=143  x=160  الكود
+        y=181  x=160  ٣٠ حرف
+        y=228  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=291  x=160  دخول
+        y=330  x=160  تغيير الكود
+        y=472  x=160  التطبيق وقع آخر مرة:
+    java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+    caused by java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+      at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+      at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+      at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+      at android.os.Handler.dispatchMessage(Handler.java:106)
+      at android.os.Looper.loop(Looper.java:223)
+      at android.app.ActivityThread.main(ActivityThread.java:7656)
+      at java.lang.reflect.Method.invoke(Native Method)
+      at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+      at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+  ASKS_FOR_PHONE_OR_DEVICE - stopping here on main's instruction, the code is not spent
+  frames recorded: 2
+VERDICT: STOPPED_BEFORE_CODE

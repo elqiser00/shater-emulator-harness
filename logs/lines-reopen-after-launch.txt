@@ -1,0 +1,18 @@
+    y=64   x=160  تفعيل التطبيق
+    y=143  x=160  الكود
+    y=181  x=160  ٣٠ حرف
+    y=228  x=160  رقم التليفون (لو الكود مسجّل برقم)
+    y=291  x=160  دخول
+    y=330  x=160  تغيير الكود
+    y=472  x=160  التطبيق وقع آخر مرة:
+java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+caused by java.lang.IllegalStateException: Hilt service must be attached to an @HiltAndroidApp Application. Found: class com.sikka.boot.App
+  at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+  at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+  at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+  at android.os.Looper.loop(Looper.java:223)
+  at android.app.ActivityThread.main(ActivityThread.java:7656)
+  at java.lang.reflect.Method.invoke(Native Method)
+  at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)

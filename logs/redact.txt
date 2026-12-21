@@ -1,0 +1,2 @@
+ocr-clean out/reopen-after-launch.20261221-060601.png
+ocr-clean out/01-first-screen.20261221-060601.png
