@@ -1,0 +1,20 @@
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: Caused by: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1663)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1669)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1259)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:25)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	... 8 more
+12-21 06:00:54.528   484  1987 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity

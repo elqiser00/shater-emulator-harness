@@ -1,0 +1,34 @@
+12-21 06:00:52.082  4462  4462 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 06:00:52.097  4462  4462 I AndroidRuntime: Using default boot image
+12-21 06:00:52.097  4462  4462 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:00:52.554  4462  4462 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-21 06:00:52.760  4462  4462 I AndroidRuntime: VM exiting with result code 0.
+12-21 06:00:54.494  4630  4630 D AndroidRuntime: Shutting down VM
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: FATAL EXCEPTION: main
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: Process: com.flowride, PID: 4630
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: Caused by: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1663)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1669)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1259)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:25)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	... 8 more
+12-21 06:00:54.528   484  1987 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity
+12-21 06:01:07.011  5319  5319 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 06:01:07.016  5319  5319 I AndroidRuntime: Using default boot image
+12-21 06:01:07.016  5319  5319 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:01:07.151  5319  5319 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:01:08.198  5319  5319 D AndroidRuntime: Shutting down VM

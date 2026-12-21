@@ -1,0 +1,11 @@
+    y=496  x=160  Apps list
+    y=77   x=119  Monday, Dec 21
+    y=77   x=119  Monday, Dec 21
+    y=77   x=234  36°F
+    y=77   x=234  Cloudy, 36°F
+    y=538  x=102  Messages
+    y=538  x=102  Messages
+    y=538  x=218  Chrome
+    y=538  x=218  Chrome
+    y=602  x=160  Search
+    y=602  x=277  Voice search

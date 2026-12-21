@@ -1,0 +1,155 @@
+12-21 06:00:48.369   484  2201 I ActivityManager: Killing 3177:com.google.android.gms.ui/u0a122 (adj 925): empty #17
+12-21 06:00:48.437   484   524 I ActivityManager: Start proc 3848:com.google.android.apps.youtube.music/u0a127 for broadcast {com.google.android.apps.youtube.music/com.google.android.libraries.youtube.mdx.background.MdxBackgroundScanBootReceiver}
+12-21 06:00:48.679   484  2211 I ActivityManager: Killing 3373:com.google.android.documentsui/u0a83 (adj 985): empty #17
+12-21 06:00:48.679   484   524 I ActivityManager: Start proc 3944:com.google.android.configupdater/u0a120 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+12-21 06:00:48.806   484  1650 I ActivityManager: Killing 3531:com.android.camera2/u0a135 (adj 985): empty #17
+12-21 06:00:48.814   484   524 I ActivityManager: Start proc 3997:com.google.android.deskclock/u0a128 for broadcast {com.google.android.deskclock/com.android.deskclock.AlarmInitReceiver}
+12-21 06:00:49.094   484  1983 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:49.099   484  1983 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@49dad57
+12-21 06:00:49.153   484   524 I ActivityManager: Start proc 4049:com.android.chrome/u0a132 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-21 06:00:49.225   484   524 I ActivityManager: Start proc 4061:com.google.android.onetimeinitializer/u0a151 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+12-21 06:00:49.324   484   524 I ActivityManager: Start proc 4125:com.google.android.packageinstaller/u0a79 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.TemporaryFileManager}
+12-21 06:00:49.363   484  2201 I ActivityManager: Killing 2018:com.google.android.cellbroadcastreceiver/u0a166 (adj 975): empty #17
+12-21 06:00:49.415   484  2201 I ActivityManager: Killing 3558:com.android.contacts/u0a117 (adj 985): empty #17
+12-21 06:00:49.479   484  1984 I ActivityManager: Killing 3582:com.android.dynsystem/1000 (adj 975): empty #17
+12-21 06:00:49.593   484   524 I ActivityManager: Start proc 4161:com.google.android.projection.gearhead:shared/u0a121 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}
+12-21 06:00:49.615   484  2218 I ActivityManager: Killing 2957:com.android.managedprovisioning/u0a86 (adj 975): empty #17
+12-21 06:00:49.716   484  2218 I ActivityManager: Killing 3603:com.android.nfc/1027 (adj 975): empty #17
+12-21 06:00:49.791   484   524 I ActivityManager: Start proc 4213:com.google.android.gms.ui/u0a122 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-21 06:00:49.829   484  2211 I ActivityManager: Killing 1129:com.android.settings/1000 (adj 975): empty #17
+12-21 06:00:49.864   425   425 V installd: DexInv: --- END '/data/app/~~aoHGcHWBaqN3MTFqQ1vb_w==/com.flowride-awyFZvhJM7LkcKo2mJtcvQ==/base.apk' (success) ---
+12-21 06:00:49.905   484  2218 I ActivityManager: Killing 3624:com.android.shell/2000 (adj 985): empty #17
+12-21 06:00:49.927   484   540 I ActivityManager: Killing 2224:com.google.android.gm/u0a130 (adj 700): change com.google.android.gm
+12-21 06:00:49.930   484   524 I ActivityManager: Start proc 4250:com.google.android.projection.gearhead:car/u0a121 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.frx.FrxReceiver}
+12-21 06:00:50.041   484   524 W ActivityManager: Slow operation: 83ms so far, now at startProcess: returned from zygote!
+12-21 06:00:50.051   484   524 W ActivityManager: Slow operation: 93ms so far, now at startProcess: done updating battery stats
+12-21 06:00:50.051   484   524 W ActivityManager: Slow operation: 93ms so far, now at startProcess: building log message
+12-21 06:00:50.051   484   524 I ActivityManager: Start proc 4275:com.google.android.gm/u0a130 for content provider {com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}
+12-21 06:00:50.051   484   524 W ActivityManager: Slow operation: 93ms so far, now at startProcess: starting to update pids map
+12-21 06:00:50.051   484   524 W ActivityManager: Slow operation: 93ms so far, now at startProcess: done updating pids map
+12-21 06:00:50.313   484   524 I ActivityManager: Start proc 4330:com.google.android.setupwizard/u0a112 for broadcast {com.google.android.setupwizard/com.google.android.setupwizard.deferred.ComponentStateMitigationReceiver}
+12-21 06:00:50.367   484   540 I ActivityManager:   Force stopping service ServiceRecord{44314a3 u0 com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService}
+12-21 06:00:50.796   484   524 I ActivityManager: Start proc 4385:com.google.android.videos/u0a147 for broadcast {com.google.android.videos/com.google.android.apps.play.movies.common.service.pinning.TransferService$Receiver}
+12-21 06:00:50.996  1719  1719 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.flowride. Reason: package android.intent.action.PACKAGE_ADDED
+12-21 06:00:50.997  1409  1409 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) }
+12-21 06:00:51.005   674   674 D AvrcpMediaPlayerList: Name of package changed: com.flowride
+12-21 06:00:51.565   484   953 W ActivityManager: Unable to start service Intent { cmp=com.google.android.gm/com.android.email.service.AttachmentService } U=0: not found
+12-21 06:00:51.650   484   811 W ActivityManager: Unable to start service Intent { act=com.android.vending.contentfilters.IContentFiltersService.BIND pkg=com.android.vending } U=0: not found
+12-21 06:00:51.907  1501  4270 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-21 06:00:51.910   484  2211 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:51.911   484  2211 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@941e1f5
+12-21 06:00:51.923  1146  4257 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 06:00:51.924  1146  4044 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 06:00:51.931  1501  4270 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://OGn_m3mOnB908pHB7XFnzDvEkx0GFsnXpvQH1Sa-RA-5TEyRyPtsy9quACzpm23YiJiEhpj4A4RtBT2RoFsgNA==@com.flowride/ was not found. Marking affiliation data as stale...
+12-21 06:00:52.082  4462  4462 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 06:00:52.097  4462  4462 I AndroidRuntime: Using default boot image
+12-21 06:00:52.097  4462  4462 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:00:52.116   484   512 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.videos/com.google.android.apps.play.movies.common.service.pinning.TransferService
+12-21 06:00:52.140   484   524 I ActivityManager: Start proc 4554:com.google.android.youtube/u0a140 for broadcast {com.google.android.youtube/com.google.android.libraries.youtube.mdx.background.MdxBackgroundScanBootReceiver}
+12-21 06:00:52.262   484  1895 I ActivityManager: Killing 3647:com.android.traceur/u0a110 (adj 975): empty #17
+12-21 06:00:52.554  4462  4462 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-21 06:00:52.555  4462  4462 W Monkey  : args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+12-21 06:00:52.555  4462  4462 W Monkey  :  arg: "com.flowride"
+12-21 06:00:52.555  4462  4462 W Monkey  : data="com.flowride"
+12-21 06:00:52.639   484  1009 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.gate.GateActivity} from uid 2000
+12-21 06:00:52.737   484   524 I ActivityManager: Start proc 4630:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.gate.GateActivity}
+12-21 06:00:52.746  4630  4630 W com.flowride: Unexpected CPU variant for X86 using defaults: x86
+12-21 06:00:52.760  4462  4462 I AndroidRuntime: VM exiting with result code 0.
+12-21 06:00:52.780  4630  4630 I com.flowride: The ClassLoaderContext is a special shared library.
+12-21 06:00:52.994  4630  4693 I TetheringManager: registerTetheringEventCallback:com.flowride
+12-21 06:00:53.551   484  1982 I ActivityManager: Finished processing BOOT_COMPLETED for u0
+12-21 06:00:53.555   484  1982 I ActivityManager: Killing 3425:com.google.android.apps.docs/u0a143 (adj 985): empty #17
+12-21 06:00:53.698   484  1726 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:53.700   484  2204 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@a0ee7aa
+12-21 06:00:54.082   484   524 I ActivityManager: Start proc 4777:com.google.android.apps.docs/u0a143 for broadcast {com.google.android.apps.docs/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+12-21 06:00:54.412   484  1987 I ActivityManager: Killing 3728:com.google.android.apps.maps/u0a137 (adj 985): empty #17
+12-21 06:00:54.494  4630  4630 D AndroidRuntime: Shutting down VM
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: FATAL EXCEPTION: main
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: Process: com.flowride, PID: 4630
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:223)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: Caused by: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1663)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1669)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at p5.g.get(Unknown Source:1259)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at m6.g.onCreate(Unknown Source:25)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+12-21 06:00:54.494  4630  4630 E AndroidRuntime: 	... 8 more
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: === CRASH @ 2026-12-21 06:00:54 ===
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: Thread: main
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: java.lang.RuntimeException: Unable to create service com.flowride.fcm.FlowRideFcmService: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4204)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.app.ActivityThread.access$1500(ActivityThread.java:237)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1932)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.os.Looper.loop(Looper.java:223)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at java.lang.reflect.Method.invoke(Native Method)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: Caused by: java.lang.IllegalArgumentException: baseUrl must end in /: https://elqiser.alwaysdata.net/sikka
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at p5.g.get(Unknown Source:1663)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at p5.g.get(Unknown Source:1669)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at p5.g.get(Unknown Source:1259)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at ra.a.get(Unknown Source:13)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at m6.g.onCreate(Unknown Source:25)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:4192)
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 	... 8 more
+12-21 06:00:54.494  4630  4630 E FlowRideCrash: 
+12-21 06:00:54.528   484  1987 W ActivityTaskManager:   Force finishing activity com.flowride/.gate.GateActivity
+12-21 06:00:54.689   484   811 I WindowManager: WIN DEATH: Window{7de90e6 u0 com.flowride/com.flowride.gate.GateActivity}
+12-21 06:00:54.689   484   811 W InputDispatcher: Attempted to unregister already unregistered input channel '7de90e6 com.flowride/com.flowride.gate.GateActivity (server)'
+12-21 06:00:54.691   484   985 I ActivityManager: Process com.flowride (pid 4630) has died: fg  TOP 
+12-21 06:00:54.694   484   517 W ActivityManager: setHasOverlayUi called on unknown pid: 4630
+12-21 06:00:54.981   484  2204 I ActivityManager: Killing 1428:com.google.android.apps.messaging:rcs/u0a133 (adj 945): empty #17
+12-21 06:00:55.030   484   517 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{37f1b55 u0 com.flowride/.gate.GateActivity t-1 f}}
+12-21 06:00:55.197   484   522 D ArtManagerInternalImpl: /data/misc/iorapd/com.flowride/84/com.flowride.gate.GateActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 06:00:55.202   484   522 I ActivityTaskManager: Displayed com.flowride/.gate.GateActivity: +724ms
+12-21 06:00:55.266   484   524 I ActivityManager: Start proc 4858:com.google.android.apps.maps/u0a137 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.ugc.ataplace.AtAPlaceService}
+12-21 06:00:55.494   484  1989 I ActivityManager: Killing 3787:com.google.android.apps.wallpaper/u0a153 (adj 985): empty #17
+12-21 06:00:55.702   484  1725 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:55.708   484  1990 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@e03236b
+12-21 06:00:56.543   484   524 I ActivityManager: Start proc 4934:com.google.android.apps.pixelmigrate/u0a115 for broadcast {com.google.android.apps.pixelmigrate/com.google.android.apps.pixelmigrate.component.PhenotypeUpdateReceiver}
+12-21 06:00:56.802   484   524 I ActivityManager: Start proc 4978:com.google.android.apps.restore/u0a111 for broadcast {com.google.android.apps.restore/com.google.android.apps.pixelmigrate.component.PhenotypeUpdateReceiver}
+12-21 06:00:56.996   484  2207 I ActivityManager: Killing 3848:com.google.android.apps.youtube.music/u0a127 (adj 985): empty #17
+12-21 06:00:57.017   484  1725 E ActivityManager: ProcessRecord{2423f6f 3848:com.google.android.apps.youtube.music/u0a127} is attached to a previous process
+12-21 06:00:57.020   484  1725 E ActivityManager: Already have existing proc ProcessRecord{2423f6f 3848:com.google.android.apps.youtube.music/u0a127} when adding ProcessRecord{fa8da9f 0:com.google.android.apps.youtube.music/u0a127}
+12-21 06:00:57.020   484   524 E ActivityManager: ProcessRecord{2423f6f 3848:com.google.android.apps.youtube.music/u0a127} refused to die, but we need to launch ProcessRecord{fa8da9f 0:com.google.android.apps.youtube.music/u0a127}
+12-21 06:00:57.022   484   523 I chatty  : uid=1000(system) ActivityManager identical 1 line
+12-21 06:00:57.049   484   524 I ActivityManager: Start proc 5022:com.google.android.apps.youtube.music/u0a127 for broadcast {com.google.android.apps.youtube.music/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+12-21 06:00:57.298   484  2207 I ActivityManager: Killing 3997:com.google.android.deskclock/u0a128 (adj 985): empty #17
+12-21 06:00:57.893   484  1984 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-21 06:00:57.898   484   523 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-21 06:00:57.898   484   523 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-21 06:00:57.898   484   523 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-21 06:00:57.898   484   523 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-21 06:00:57.898   484   523 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-21 06:00:57.970   484   524 I ActivityManager: Start proc 5195:com.google.android.cellbroadcastreceiver/u0a166 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+12-21 06:00:58.068   484  1983 I ActivityManager: Killing 4049:com.android.chrome/u0a132 (adj 985): empty #17
+12-21 06:00:58.209   484   799 W ActivityManager: Unable to start service Intent { act=com.google.android.c2dm.intent.REGISTRATION pkg=com.google.android.apps.maps } U=0: not found
+12-21 06:00:58.222   484  1650 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:58.224   484   799 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@94f3a52
+12-21 06:00:58.488   484   512 I ActivityManager: Killing 4061:com.google.android.onetimeinitializer/u0a151 (adj 975): empty #17
+12-21 06:00:58.602   484   799 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:00:58.604   484  1982 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@6e58e8f
+12-21 06:00:58.660   426  4626 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/84/com.flowride.gate.GateActivity/raw_traces/1797832858590435713.perfetto_trace.pb
+12-21 06:01:03.321   484  1650 I ActivityManager: Killing 4213:com.google.android.gms.ui/u0a122 (adj 985): empty #17
+12-21 06:01:07.011  5319  5319 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 06:01:07.016  5319  5319 I AndroidRuntime: Using default boot image
+12-21 06:01:07.016  5319  5319 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:01:07.151  5319  5319 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:01:07.797   484  2207 I ActivityManager: Killing 4330:com.google.android.setupwizard/u0a112 (adj 975): empty #17
+12-21 06:01:08.198  5319  5319 D AndroidRuntime: Shutting down VM
