@@ -1,0 +1,254 @@
+12-21 06:24:49.657   484   526 I ActivityManager: Start proc 4638:com.google.android.cellbroadcastreceiver/u0a162 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+12-21 06:24:49.733   484  1109 I ActivityManager: Killing 3845:com.google.android.apps.youtube.music/u0a127 (adj 985): empty #17
+12-21 06:24:49.756   484   526 I ActivityManager: Start proc 4660:com.google.android.apps.maps/u0a134 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.ugc.ataplace.AtAPlaceService}
+12-21 06:24:49.909   484   963 I ActivityManager: Killing 3942:com.google.android.configupdater/u0a120 (adj 975): empty #17
+12-21 06:24:50.067   484  1650 I ActivityManager: Killing 3988:com.google.android.deskclock/u0a128 (adj 985): empty #17
+12-21 06:24:50.701   417   417 V installd: DexInv: --- END '/data/app/~~NtnUbAerW6_2GE00Wnn2vQ==/com.flowride-GqQB96VPjBHs1w9TwC48lw==/base.apk' (success) ---
+12-21 06:24:50.751   484   541 I ActivityManager: Killing 2131:com.google.android.gm/u0a131 (adj 935): change com.google.android.gm
+12-21 06:24:50.804   484   526 I ActivityManager: Start proc 4723:com.google.android.gm/u0a131 for content provider {com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}
+12-21 06:24:51.074  1615  1615 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.flowride. Reason: package android.intent.action.PACKAGE_ADDED
+12-21 06:24:51.075  1654  1654 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) }
+12-21 06:24:51.078   677   677 D AvrcpMediaPlayerList: Name of package changed: com.flowride
+12-21 06:24:51.976   484  1650 W ActivityManager: Unable to start service Intent { cmp=com.google.android.gm/com.android.email.service.AttachmentService } U=0: not found
+12-21 06:24:52.057  1111  4041 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 06:24:52.066  1111  2337 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 06:24:52.069   484  2970 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:24:52.071   484  2970 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@3225adb
+12-21 06:24:52.071  1347  2644 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-21 06:24:52.081  1347  2644 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://OGn_m3mOnB908pHB7XFnzDvEkx0GFsnXpvQH1Sa-RA-5TEyRyPtsy9quACzpm23YiJiEhpj4A4RtBT2RoFsgNA==@com.flowride/ was not found. Marking affiliation data as stale...
+12-21 06:24:52.439  4822  4822 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 06:24:52.463  4822  4822 I AndroidRuntime: Using default boot image
+12-21 06:24:52.463  4822  4822 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:24:52.657  4822  4822 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-21 06:24:52.658  4822  4822 W Monkey  : args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+12-21 06:24:52.658  4822  4822 W Monkey  :  arg: "com.flowride"
+12-21 06:24:52.658  4822  4822 W Monkey  : data="com.flowride"
+12-21 06:24:52.694   484   763 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.gate.GateActivity} from uid 2000
+12-21 06:24:52.792  4822  4822 I AndroidRuntime: VM exiting with result code 0.
+12-21 06:24:52.819   484   526 W ActivityManager: Slow operation: 56ms so far, now at startProcess: returned from zygote!
+12-21 06:24:52.820   484   526 W ActivityManager: Slow operation: 57ms so far, now at startProcess: done updating battery stats
+12-21 06:24:52.820   484   526 W ActivityManager: Slow operation: 57ms so far, now at startProcess: building log message
+12-21 06:24:52.820   484   526 I ActivityManager: Start proc 4861:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.gate.GateActivity}
+12-21 06:24:52.820   484   526 W ActivityManager: Slow operation: 58ms so far, now at startProcess: starting to update pids map
+12-21 06:24:52.822   484   526 W ActivityManager: Slow operation: 59ms so far, now at startProcess: done updating pids map
+12-21 06:24:52.837  4861  4861 W com.flowride: Unexpected CPU variant for X86 using defaults: x86
+12-21 06:24:52.858  4861  4861 I com.flowride: The ClassLoaderContext is a special shared library.
+12-21 06:24:52.965  4861  4892 I TetheringManager: registerTetheringEventCallback:com.flowride
+12-21 06:24:53.762   484   526 I ActivityManager: Start proc 4907:com.google.android.apps.youtube.music/u0a127 for broadcast {com.google.android.apps.youtube.music/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+12-21 06:24:53.933   484   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.flowride/102/com.flowride.gate.GateActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 06:24:53.948   484   524 I ActivityTaskManager: Displayed com.flowride/.gate.GateActivity: +862ms
+12-21 06:24:54.066   484  1740 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:24:54.073   484  2120 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@8fc664d
+12-21 06:24:54.686   484   514 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-21 06:24:54.710   484  2120 W ActivityManager: Unable to start service Intent { act=com.google.android.c2dm.intent.REGISTRATION pkg=com.google.android.apps.maps } U=0: not found
+12-21 06:24:55.698   484   526 I ActivityManager: Start proc 5089:com.google.android.configupdater/u0a120 for service {com.google.android.configupdater/com.google.android.configupdater.MainJobService}
+12-21 06:24:56.124   484  1109 I ActivityManager: Killing 2792:com.google.android.apps.photos/u0a135 (adj 985): empty #17
+12-21 06:24:56.748   484  1109 I ActivityManager: Killing 4035:com.android.chrome/u0a129 (adj 985): empty #17
+12-21 06:24:57.913   419  4856 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/102/com.flowride.gate.GateActivity/raw_traces/1797834297878544273.perfetto_trace.pb
+12-21 06:24:58.151  4861  5178 D ProfileInstaller: Installing profile for com.flowride
+12-21 06:25:06.992  4861  4871 E com.flowride: failed to connect to jdwp control socket: Connection refused
+12-21 06:25:09.168   484  1740 I ActivityManager: Killing 4063:com.google.android.onetimeinitializer/u0a151 (adj 985): empty #17
+12-21 06:25:11.784   484   526 I ActivityManager: Start proc 5270:com.google.android.apps.photos/u0a135 for service {com.google.android.apps.photos/com.google.android.libraries.social.mediamonitor.MediaMonitorJobSchedulerService}
+12-21 06:25:11.915   484  1650 I ActivityManager: Killing 4252:com.google.android.projection.gearhead:car/u0a121 (adj 975): empty #17
+12-21 06:25:12.690  5327  5327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:12.700  5327  5327 I AndroidRuntime: Using default boot image
+12-21 06:25:12.700  5327  5327 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:12.807  5327  5327 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:25:13.755   484  2122 I ActivityManager: Killing 4212:com.google.android.projection.gearhead:shared/u0a121 (adj 985): empty #17
+12-21 06:25:13.835  5327  5327 D AndroidRuntime: Shutting down VM
+12-21 06:25:14.939  5352  5352 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:14.940  5352  5352 I AndroidRuntime: Using default boot image
+12-21 06:25:14.940  5352  5352 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:14.992  5352  5352 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:14.998  5352  5352 D AndroidRuntime: Shutting down VM
+12-21 06:25:16.489   484  1649 I ActivityManager: Killing 4278:com.google.android.setupwizard/u0a112 (adj 985): empty #17
+12-21 06:25:17.549  5373  5373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:17.552  5373  5373 I AndroidRuntime: Using default boot image
+12-21 06:25:17.552  5373  5373 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:17.652  5373  5373 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:17.728  5373  5373 D AndroidRuntime: Shutting down VM
+12-21 06:25:18.010   484   953 I ActivityManager: Killing 4445:com.google.android.gms.ui/u0a122 (adj 975): empty #17
+12-21 06:25:18.217  5387  5387 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:18.218  5387  5387 I AndroidRuntime: Using default boot image
+12-21 06:25:18.218  5387  5387 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:18.265  5387  5387 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:18.269  5387  5387 D AndroidRuntime: Shutting down VM
+12-21 06:25:18.737   484   526 I ActivityManager: Start proc 5402:com.google.android.setupwizard/u0a112 for service {com.google.android.setupwizard/com.google.android.setupwizard.logging.ClearcutLogsUploaderService}
+12-21 06:25:18.750  5400  5400 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:18.752  5400  5400 I AndroidRuntime: Using default boot image
+12-21 06:25:18.752  5400  5400 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:18.797   484  1672 I ActivityManager: Killing 1497:android.process.acore/u0a78 (adj 975): empty #17
+12-21 06:25:18.809  5400  5400 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:18.811  5400  5400 D AndroidRuntime: Shutting down VM
+12-21 06:25:19.263  5440  5440 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:19.264  5440  5440 I AndroidRuntime: Using default boot image
+12-21 06:25:19.264  5440  5440 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:19.311  5440  5440 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:19.313  5440  5440 D AndroidRuntime: Shutting down VM
+12-21 06:25:19.540   484  1121 I ActivityManager: Killing 3327:com.google.android.calendar/u0a142 (adj 975): empty #17
+12-21 06:25:19.767  5453  5453 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:19.768  5453  5453 I AndroidRuntime: Using default boot image
+12-21 06:25:19.768  5453  5453 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:19.816  5453  5453 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:19.818  5453  5453 D AndroidRuntime: Shutting down VM
+12-21 06:25:20.274  5466  5466 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:20.275  5466  5466 I AndroidRuntime: Using default boot image
+12-21 06:25:20.276  5466  5466 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:20.324  5466  5466 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:20.327  5466  5466 D AndroidRuntime: Shutting down VM
+12-21 06:25:20.781  5479  5479 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:20.782  5479  5479 I AndroidRuntime: Using default boot image
+12-21 06:25:20.782  5479  5479 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:20.829  5479  5479 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:20.831  5479  5479 D AndroidRuntime: Shutting down VM
+12-21 06:25:21.287  5492  5492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:21.288  5492  5492 I AndroidRuntime: Using default boot image
+12-21 06:25:21.288  5492  5492 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:21.338  5492  5492 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:21.341  5492  5492 D AndroidRuntime: Shutting down VM
+12-21 06:25:21.798  5505  5505 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:21.799  5505  5505 I AndroidRuntime: Using default boot image
+12-21 06:25:21.799  5505  5505 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:21.848  5505  5505 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:21.851  5505  5505 D AndroidRuntime: Shutting down VM
+12-21 06:25:22.307  5518  5518 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:22.308  5518  5518 I AndroidRuntime: Using default boot image
+12-21 06:25:22.308  5518  5518 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:22.356  5518  5518 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:22.359  5518  5518 D AndroidRuntime: Shutting down VM
+12-21 06:25:22.816  5531  5531 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:22.818  5531  5531 I AndroidRuntime: Using default boot image
+12-21 06:25:22.818  5531  5531 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:22.867  5531  5531 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:22.870  5531  5531 D AndroidRuntime: Shutting down VM
+12-21 06:25:23.327  5544  5544 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:23.328  5544  5544 I AndroidRuntime: Using default boot image
+12-21 06:25:23.328  5544  5544 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:23.376  5544  5544 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:23.379  5544  5544 D AndroidRuntime: Shutting down VM
+12-21 06:25:23.842  5557  5557 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:23.843  5557  5557 I AndroidRuntime: Using default boot image
+12-21 06:25:23.843  5557  5557 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:23.891  5557  5557 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:23.893  5557  5557 D AndroidRuntime: Shutting down VM
+12-21 06:25:24.348  5570  5570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:24.349  5570  5570 I AndroidRuntime: Using default boot image
+12-21 06:25:24.349  5570  5570 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:24.397  5570  5570 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:24.400  5570  5570 D AndroidRuntime: Shutting down VM
+12-21 06:25:24.779   484  1649 I ActivityManager: Killing 1266:com.google.android.apps.wellbeing/u0a113 (adj 985): empty #17
+12-21 06:25:24.779   484  1649 I ActivityManager: Killing 4638:com.google.android.cellbroadcastreceiver/u0a162 (adj 985): empty #18
+12-21 06:25:24.854  5583  5583 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:24.856  5583  5583 I AndroidRuntime: Using default boot image
+12-21 06:25:24.856  5583  5583 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:24.904  5583  5583 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:24.906  5583  5583 D AndroidRuntime: Shutting down VM
+12-21 06:25:25.361  5596  5596 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:25.362  5596  5596 I AndroidRuntime: Using default boot image
+12-21 06:25:25.362  5596  5596 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:25.410  5596  5596 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:25.413  5596  5596 D AndroidRuntime: Shutting down VM
+12-21 06:25:25.806   484   763 I ActivityManager: Killing 4907:com.google.android.apps.youtube.music/u0a127 (adj 985): empty #17
+12-21 06:25:25.872  5609  5609 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:25.873  5609  5609 I AndroidRuntime: Using default boot image
+12-21 06:25:25.873  5609  5609 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:25.921  5609  5609 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:25.923  5609  5609 D AndroidRuntime: Shutting down VM
+12-21 06:25:26.379  5624  5624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:26.380  5624  5624 I AndroidRuntime: Using default boot image
+12-21 06:25:26.380  5624  5624 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:26.427  5624  5624 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:26.430  5624  5624 D AndroidRuntime: Shutting down VM
+12-21 06:25:26.885  5637  5637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:26.886  5637  5637 I AndroidRuntime: Using default boot image
+12-21 06:25:26.886  5637  5637 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:26.934  5637  5637 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:26.936  5637  5637 D AndroidRuntime: Shutting down VM
+12-21 06:25:27.395  5650  5650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:27.396  5650  5650 I AndroidRuntime: Using default boot image
+12-21 06:25:27.396  5650  5650 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:27.447  5650  5650 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:27.449  5650  5650 D AndroidRuntime: Shutting down VM
+12-21 06:25:27.904  5663  5663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:27.905  5663  5663 I AndroidRuntime: Using default boot image
+12-21 06:25:27.905  5663  5663 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:27.953  5663  5663 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:27.956  5663  5663 D AndroidRuntime: Shutting down VM
+12-21 06:25:28.413  5676  5676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:28.414  5676  5676 I AndroidRuntime: Using default boot image
+12-21 06:25:28.414  5676  5676 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:28.461  5676  5676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:28.463  5676  5676 D AndroidRuntime: Shutting down VM
+12-21 06:25:28.920  5689  5689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:28.921  5689  5689 I AndroidRuntime: Using default boot image
+12-21 06:25:28.921  5689  5689 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:28.969  5689  5689 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:28.971  5689  5689 D AndroidRuntime: Shutting down VM
+12-21 06:25:29.430  5702  5702 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:29.431  5702  5702 I AndroidRuntime: Using default boot image
+12-21 06:25:29.431  5702  5702 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:29.479  5702  5702 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:29.482  5702  5702 D AndroidRuntime: Shutting down VM
+12-21 06:25:29.940  5715  5715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:29.941  5715  5715 I AndroidRuntime: Using default boot image
+12-21 06:25:29.941  5715  5715 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:29.991  5715  5715 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:29.993  5715  5715 D AndroidRuntime: Shutting down VM
+12-21 06:25:31.463  5730  5730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:31.464  5730  5730 I AndroidRuntime: Using default boot image
+12-21 06:25:31.464  5730  5730 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:31.512  5730  5730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:31.530  1404  1404 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.flowride : Type = Text : Learning = Disable : Suggestion = Hide : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+12-21 06:25:32.724   484   526 I ActivityManager: Start proc 5759:com.google.android.apps.youtube.music/u0a127 for service {com.google.android.apps.youtube.music/androidx.work.impl.background.systemjob.SystemJobService}
+12-21 06:25:33.316   484   576 D InputDispatcher: Waiting to send key to Window{988885e u0 com.flowride/com.flowride.gate.GateActivity} because there are unprocessed events that may cause focus to change
+12-21 06:25:33.353  5730  5730 D AndroidRuntime: Shutting down VM
+12-21 06:25:33.405   484  2709 I ActivityManager: Killing 2937:com.android.providers.calendar/u0a89 (adj 975): empty #17
+12-21 06:25:36.838  5912  5912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:36.839  5912  5912 I AndroidRuntime: Using default boot image
+12-21 06:25:36.839  5912  5912 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:36.886  5912  5912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:25:37.912  5912  5912 D AndroidRuntime: Shutting down VM
+12-21 06:25:38.436  5929  5929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:38.437  5929  5929 I AndroidRuntime: Using default boot image
+12-21 06:25:38.438  5929  5929 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:38.483  5929  5929 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:38.486  5929  5929 D AndroidRuntime: Shutting down VM
+12-21 06:25:39.285  4861  4879 W com.flowride: Checksum mismatch for dex base.apk
+12-21 06:25:39.285  4861  4879 W com.flowride: Could not add methods to the existing profiler. Clearing the profile data.
+12-21 06:25:39.292  4861  4861 I SikkaGate: plain store flowride_secure_prefs: saved=true
+12-21 06:25:39.293  4861  4861 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+12-21 06:25:39.388   484  1649 I ActivityTaskManager: START u0 {flg=0x10008000 cmp=com.flowride/.MainActivity} from uid 10167
+12-21 06:25:39.481  4861  4861 I PlayCore: UID: [10167]  PID: [4861] AppUpdateService : requestUpdateInfo(com.flowride)
+12-21 06:25:39.495   484   963 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.install.BIND_UPDATE_SERVICE pkg=com.android.vending } U=0: not found
+12-21 06:25:39.753   484   526 I ActivityManager: Start proc 5954:android.process.acore/u0a78 for content provider {com.android.providers.contacts/com.android.providers.contacts.VoicemailContentProvider}
+12-21 06:25:39.988   484   524 I ActivityTaskManager: Displayed com.flowride/.MainActivity: +599ms
+12-21 06:25:46.515   484   526 I ActivityManager: Start proc 6004:com.google.android.apps.wallpaper/u0a154 for broadcast {com.google.android.apps.wallpaper/com.android.wallpaper.module.DailyLoggingAlarmReceiver}
+12-21 06:25:46.611   484   963 I ActivityManager: Killing 4328:com.google.android.videos/u0a147 (adj 985): empty #17
+12-21 06:25:47.114   484   526 I ActivityManager: Start proc 6076:com.google.android.videos/u0a147 for service {com.google.android.videos/androidx.work.impl.background.systemjob.SystemJobService}
+12-21 06:25:47.173   484  1672 W ActivityManager: Unable to start service Intent { act=com.android.vending.contentfilters.IContentFiltersService.BIND pkg=com.android.vending } U=0: not found
+12-21 06:25:47.800   484   526 W ActivityManager: Slow operation: 63ms so far, now at startProcess: returned from zygote!
+12-21 06:25:47.801   484   762 W ActivityManager: Slow operation: 64ms so far, now at startProcess: done updating battery stats
+12-21 06:25:47.801   484   762 W ActivityManager: Slow operation: 64ms so far, now at startProcess: building log message
+12-21 06:25:47.801   484   762 I ActivityManager: Start proc 6142:com.android.providers.calendar/u0a89 for content provider {com.android.providers.calendar/com.android.providers.calendar.CalendarProvider2}
+12-21 06:25:47.801   484   762 W ActivityManager: Slow operation: 64ms so far, now at startProcess: starting to update pids map
+12-21 06:25:47.801   484   762 W ActivityManager: Slow operation: 64ms so far, now at startProcess: done updating pids map
+12-21 06:25:48.076  6168  6168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:48.078  6168  6168 I AndroidRuntime: Using default boot image
+12-21 06:25:48.078  6168  6168 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:48.156  6168  6168 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:25:49.212  6168  6168 D AndroidRuntime: Shutting down VM
+12-21 06:25:56.616   484   574 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-21 06:26:10.339   484  4405 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.flowride/.MainActivity} from uid 0
+12-21 06:26:10.361   484   519 I ActivityManager: Killing 4155:com.google.android.packageinstaller/u0a80 (adj 985): empty #17
+12-21 06:26:10.362   484   519 I ActivityManager: Killing 4399:com.google.android.youtube/u0a140 (adj 985): empty #18
+12-21 06:26:19.412  6240  6240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:26:19.413  6240  6240 I AndroidRuntime: Using default boot image
+12-21 06:26:19.413  6240  6240 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:26:19.459  6240  6240 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:26:20.480  6240  6240 D AndroidRuntime: Shutting down VM
+12-21 06:26:21.622   484   525 I ActivityManager: Waited long enough for: ServiceRecord{3015724 u0 com.google.android.gms/.chimera.GmsIntentOperationService}

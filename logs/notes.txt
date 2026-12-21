@@ -1,0 +1,298 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-062429
+code present in the CI secret: yes · length 14 · sha256(first 8) 684cf190
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{988885e u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797834292938
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:24 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:24 ..
+       -rw------- 1 u0_a167 u0_a167  569 2026-12-21 06:24 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 06:24 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 06:24 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 06:24 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131542 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked):
+        y=436  x=250  Step ١ of ٤
+        y=462  x=184  Activate your subscription
+        y=512  x=160  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+        y=576  x=251  Skip
+        y=576  x=81   Next
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{37e8f20 u0 com.flowride/com.flowride.MainActivity}
+  OPENED: not a login screen by focus or text - see the screen dump
+=== native library / integrity lines (the parent's hypothesis) ===
+  native/integrity lines: 40 · verbatim:
+    12-21 06:25:46.767  1922  2931 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.770  1922  2200 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.770  1922  2200 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.770  1922  6038 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.770  1922  6038 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.770  1922  6038 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.770  1922  6038 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.772  1922  2931 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.772  1922  2931 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.773  1922  2200 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.773  1922  2200 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.774  1922  2931 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.774  1922  2931 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.774  1922  6038 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.774  1922  6038 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.775  1922  2200 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.775  1922  2200 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:46.775  1922  6038 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:46.775  1922  6038 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.065  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+    12-21 06:25:47.067  1922  2944 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.138  5759  5910 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.692  1922  2174 W CPDataMediator: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.752  1922  2167 D StrictMode: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:47.945  1922  2178 W CPDataMediator: 	at java.lang.Thread.run(Thread.java:923)
+    12-21 06:25:48.128  1922  2168 W CPDataMediator: 	at java.lang.Thread.run(Thread.java:923)
+  the FATAL EXCEPTION block in full, verbatim:
+    NO_FATAL_EXCEPTION_IN_LOG so far
+=== crash check after the code ===
+  crash lines after the code: 30 · verbatim:
+    12-21 06:25:29.940  5715  5715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:29.941  5715  5715 I AndroidRuntime: Using default boot image
+    12-21 06:25:29.941  5715  5715 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:29.991  5715  5715 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:29.993  5715  5715 D AndroidRuntime: Shutting down VM
+    12-21 06:25:31.463  5730  5730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:31.464  5730  5730 I AndroidRuntime: Using default boot image
+    12-21 06:25:31.464  5730  5730 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:31.512  5730  5730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:33.353  5730  5730 D AndroidRuntime: Shutting down VM
+    12-21 06:25:36.838  5912  5912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Using default boot image
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:36.886  5912  5912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:37.912  5912  5912 D AndroidRuntime: Shutting down VM
+    12-21 06:25:38.436  5929  5929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:38.437  5929  5929 I AndroidRuntime: Using default boot image
+    12-21 06:25:38.438  5929  5929 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:38.483  5929  5929 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:38.486  5929  5929 D AndroidRuntime: Shutting down VM
+    12-21 06:25:38.495  4861  4861 I SikkaGate: redeem: code len=12 phone=none
+    12-21 06:25:39.269  4861  5943 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTAxODUyMTMzNDA5NXxhY2Nlc3N8MTgwMDQyNjMzOXxkMTkzMTUwYTZhZjA5YWQ0MmUwYTIwMDg5NWQ0MWU5NGI5ZGY2YTBmMDA1OTc3MGEwNWRhM2Q2MDAzYjU3NmU5","refresh_token":"c3ViLTAxODUyMTMzNDA5NXxyZWZyZXNofDE4MDA0MjYzMzl8YzFhOTdmZjg1MWUxMDAwZjBmNDY4ZWU4NjZiNTU3NWIyYmM5NmViYjFhYjNhYzdiY2RjOWE5YTBlMzQwYzc3ZA==","user":{"id":"sub-018521334095","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:25:39Z"}},"error":null}
+    12-21 06:25:39.292  4861  4861 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 06:25:39.293  4861  4861 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+    12-21 06:25:39.293  4861  4861 I SikkaGate: saved token: encrypted=true plain=true
+    12-21 06:25:48.076  6168  6168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Using default boot image
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:48.156  6168  6168 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:49.212  6168  6168 D AndroidRuntime: Shutting down VM
+=== does it STAY open? (main's pass rule) ===
+  focus 15s after the code:   mCurrentFocus=Window{37e8f20 u0 com.flowride/com.flowride.MainActivity}
+  STILL_OPEN_AFTER_CODE (  mCurrentFocus=Window{37e8f20 u0 com.flowride/com.flowride.MainActivity})
+  --- boot.txt probe at after-code2 (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797834292938
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:24 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:24 ..
+       -rw------- 1 u0_a167 u0_a167  569 2026-12-21 06:24 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 06:24 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 06:24 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 06:24 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131542 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-code2: PRESENT (route 2)
+=== standalone: start the original MainActivity on its own ===
+  focus after am start:   mCurrentFocus=Window{37e8f20 u0 com.flowride/com.flowride.MainActivity}
+  lines around the standalone start: 25 · verbatim:
+    12-21 06:25:31.464  5730  5730 I AndroidRuntime: Using default boot image
+    12-21 06:25:31.464  5730  5730 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:31.512  5730  5730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:33.353  5730  5730 D AndroidRuntime: Shutting down VM
+    12-21 06:25:36.838  5912  5912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Using default boot image
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:36.886  5912  5912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:37.912  5912  5912 D AndroidRuntime: Shutting down VM
+    12-21 06:25:38.436  5929  5929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:38.437  5929  5929 I AndroidRuntime: Using default boot image
+    12-21 06:25:38.438  5929  5929 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:38.483  5929  5929 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:38.486  5929  5929 D AndroidRuntime: Shutting down VM
+    12-21 06:25:39.988   484   524 I ActivityTaskManager: Displayed com.flowride/.MainActivity: +599ms
+    12-21 06:25:48.076  6168  6168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Using default boot image
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:48.156  6168  6168 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:49.212  6168  6168 D AndroidRuntime: Shutting down VM
+    12-21 06:26:19.412  6240  6240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:26:19.413  6240  6240 I AndroidRuntime: Using default boot image
+    12-21 06:26:19.413  6240  6240 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:26:19.459  6240  6240 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:26:20.480  6240  6240 D AndroidRuntime: Shutting down VM
+  activities: 12 line(s)
+        mResumedActivity: ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}
+        * Task{5d23525 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+          affinity=10167:com.flowride
+          intent={flg=0x10008000 cmp=com.flowride/.MainActivity}
+          mActivityComponent=com.flowride/.MainActivity
+          Activities=[ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}]
+          mRootProcess=ProcessRecord{136bfc5 4861:com.flowride/u0a167}
+          * Hist #0: ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}
+              packageName=com.flowride processName=com.flowride
+              launchedFromUid=10167 launchedFromPackage=com.flowride launchedFromFeature=null userId=0
+              app=ProcessRecord{136bfc5 4861:com.flowride/u0a167}
+              Intent { flg=0x10008000 cmp=com.flowride/.MainActivity }
+=== the two lines that decide it ===
+  'token stored' lines: 0
+  'read token' lines: 0
+  'gate read' lines: 0
+  'redeem' lines: 2
+    12-21 06:25:38.495  4861  4861 I SikkaGate: redeem: code len=12 phone=none
+    12-21 06:25:39.269  4861  5943 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTAxODUyMTMzNDA5NXxhY2Nlc3N8MTgwMDQyNjMzOXxkMTkzMTUwYTZhZjA5YWQ0MmUwYTIwMDg5NWQ0MWU5NGI5ZGY2YTBmMDA1OTc3MGEwNWRhM2Q2MDAzYjU3NmU5","refresh_token":"c3ViLTAxODUyMTMzNDA5NXxyZWZyZXNofDE4MDA0MjYzMzl8YzFhOTdmZjg1MWUxMDAwZjBmNDY4ZWU4NjZiNTU3NWIyYmM5NmViYjFhYjNhYzdiY2RjOWE5YTBlMzQwYzc3ZA==","user":{"id":"sub-018521334095","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:25:39Z"}},"error":null}
+  'refresh' lines: 12
+    12-21 06:25:04.362   484   484 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AI4
+    12-21 06:25:39.269  4861  5943 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTAxODUyMTMzNDA5NXxhY2Nlc3N8MTgwMDQyNjMzOXxkMTkzMTUwYTZhZjA5YWQ0MmUwYTIwMDg5NWQ0MWU5NGI5ZGY2YTBmMDA1OTc3MGEwNWRhM2Q2MDAzYjU3NmU5","refresh_token":"c3ViLTAxODUyMTMzNDA5NXxyZWZyZXNofDE4MDA0MjYzMzl8YzFhOTdmZjg1MWUxMDAwZjBmNDY4ZWU4NjZiNTU3NWIyYmM5NmViYjFhYjNhYzdiY2RjOWE5YTBlMzQwYzc3ZA==","user":{"id":"sub-018521334095","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:25:39Z"}},"error":null}
+    12-21 06:25:46.589  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task CONTACT_AFFINITY_MODEL_CONTACTS_CHANGE_REFRESH.
+    12-21 06:25:46.598  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task CONTACT_AFFINITY_MODEL_PERIODIC_REFRESH.
+    12-21 06:25:46.795  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+    12-21 06:25:46.816  1922  2160 I PolicyConfigSyncManager: Refresh account policy.
+    12-21 06:25:46.833  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_NOW_CONFIGURATION.
+    12-21 06:25:46.845  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
+    12-21 06:25:46.847  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_SEARCH_HISTORY.
+    12-21 06:25:47.073  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+    12-21 06:25:47.076  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+    12-21 06:25:47.691   484   484 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJo
+  '401' lines: 11
+    12-21 06:24:52.166   994  1024 I m.android.phon: Background concurrent copying GC freed 54019(3677KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2641KB/5283KB, paused 62us total 127.226ms
+    12-21 06:25:00.401  1615  3378 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+    12-21 06:25:04.401  3111  3746 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797834281946
+    12-21 06:25:10.401  3111  3439 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797834282131
+    12-21 06:25:10.401  3111  3616 D abkp    : Starting download: https://c.tenor.com/40JrkApuxQcAAAAk/sad-moneky-monkey.gif
+    12-21 06:25:10.401  3111  3616 V abkp    : Is http uri, downloading (uri: https://c.tenor.com/40JrkApuxQcAAAAk/sad-moneky-monkey.gif)
+    12-21 06:25:25.401  5596  5596 W app_process: Unexpected CPU variant for X86 using defaults: x86
+    12-21 06:25:25.401  5596  5596 I app_process: The ClassLoaderContext is a special shared library.
+    12-21 06:25:31.593  1404  5745 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():401 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+    12-21 06:25:39.401   484   519 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+    12-21 06:26:06.624  1347  6215 I Vision  : Checking for download completion for 140177 -- ocr
+  'auth' lines: 12
+    12-21 06:24:53.736  1347  4905 I Authzen : [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+    12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+    12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+    12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+    12-21 06:24:54.066   484  1740 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+    12-21 06:24:54.081  1347  2019 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+    12-21 06:24:54.509  1615  2972 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=5000, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=pdx, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1721854945, writer=null, composer=null, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=80000, cd_track_number=2d214aR2, xmp=[], year=null, _data=/product/media/audio/ringtones/hydra.ogg, _size=22962, album=ringtones, genre=null, is_alarm=0, title=Hydra, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+    12-21 06:25:08.237  5255  5255 I adbd    : authentication not required
+    12-21 06:25:08.986  5255  5257 I adbd    : adbd_auth: received a new framework connection
+    12-21 06:25:09.001  5255  5257 I adbd    : adbd_auth: received new framework fd 62 (current = -1)
+    12-21 06:25:40.791  1111  2216 I Auth    : [ReflectiveChannelBinder] Successfully bound channel!
+    12-21 06:25:46.845  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
+=== the app's own package log, verbatim (last 60) ===
+    12-21 06:24:50.701   417   417 V installd: DexInv: --- END '/data/app/~~NtnUbAerW6_2GE00Wnn2vQ==/com.flowride-GqQB96VPjBHs1w9TwC48lw==/base.apk' (success) ---
+    12-21 06:24:51.074  1615  1615 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.flowride. Reason: package android.intent.action.PACKAGE_ADDED
+    12-21 06:24:51.075  1654  1654 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) }
+    12-21 06:24:51.078   677   677 D AvrcpMediaPlayerList: Name of package changed: com.flowride
+    12-21 06:24:52.057  1111  4041 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+    12-21 06:24:52.066  1111  2337 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+    12-21 06:24:52.071  1347  2644 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+    12-21 06:24:52.081  1347  2644 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://OGn_m3mOnB908pHB7XFnzDvEkx0GFsnXpvQH1Sa-RA-5TEyRyPtsy9quACzpm23YiJiEhpj4A4RtBT2RoFsgNA==@com.flowride/ was not found. Marking affiliation data as stale...
+    12-21 06:24:52.658  4822  4822 W Monkey  : args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+    12-21 06:24:52.658  4822  4822 W Monkey  :  arg: "com.flowride"
+    12-21 06:24:52.658  4822  4822 W Monkey  : data="com.flowride"
+    12-21 06:24:52.694   484   763 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.gate.GateActivity} from uid 2000
+    12-21 06:24:52.820   484   526 I ActivityManager: Start proc 4861:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.gate.GateActivity}
+    12-21 06:24:52.837  4861  4861 W com.flowride: Unexpected CPU variant for X86 using defaults: x86
+    12-21 06:24:52.858  4861  4861 I com.flowride: The ClassLoaderContext is a special shared library.
+    12-21 06:24:52.965  4861  4892 I TetheringManager: registerTetheringEventCallback:com.flowride
+    12-21 06:24:53.933   484   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.flowride/102/com.flowride.gate.GateActivity/compiled_traces/compiled_trace.pb doesn't exist
+    12-21 06:24:53.948   484   524 I ActivityTaskManager: Displayed com.flowride/.gate.GateActivity: +862ms
+    12-21 06:24:54.686   484   514 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+    12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+    12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+    12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+    12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+    12-21 06:24:54.688   484   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+    12-21 06:24:57.913   419  4856 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/102/com.flowride.gate.GateActivity/raw_traces/1797834297878544273.perfetto_trace.pb
+    12-21 06:24:58.151  4861  5178 D ProfileInstaller: Installing profile for com.flowride
+    12-21 06:25:06.992  4861  4871 E com.flowride: failed to connect to jdwp control socket: Connection refused
+    12-21 06:25:31.530  1404  1404 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.flowride : Type = Text : Learning = Disable : Suggestion = Hide : AutoCorrection = Disable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+    12-21 06:25:33.316   484   576 D InputDispatcher: Waiting to send key to Window{988885e u0 com.flowride/com.flowride.gate.GateActivity} because there are unprocessed events that may cause focus to change
+    12-21 06:25:39.285  4861  4879 W com.flowride: Checksum mismatch for dex base.apk
+    12-21 06:25:39.285  4861  4879 W com.flowride: Could not add methods to the existing profiler. Clearing the profile data.
+    12-21 06:25:39.292  4861  4861 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 06:25:39.293  4861  4861 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+    12-21 06:25:39.388   484  1649 I ActivityTaskManager: START u0 {flg=0x10008000 cmp=com.flowride/.MainActivity} from uid 10167
+    12-21 06:25:39.481  4861  4861 I PlayCore: UID: [10167]  PID: [4861] AppUpdateService : requestUpdateInfo(com.flowride)
+    12-21 06:25:39.988   484   524 I ActivityTaskManager: Displayed com.flowride/.MainActivity: +599ms
+    12-21 06:26:10.339   484  4405 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.flowride/.MainActivity} from uid 0
+=== crashes ===
+  crash lines: 20
+    12-21 06:25:36.838  5912  5912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Using default boot image
+    12-21 06:25:36.839  5912  5912 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:36.886  5912  5912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:37.912  5912  5912 D AndroidRuntime: Shutting down VM
+    12-21 06:25:38.436  5929  5929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:38.437  5929  5929 I AndroidRuntime: Using default boot image
+    12-21 06:25:38.438  5929  5929 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:38.483  5929  5929 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+    12-21 06:25:38.486  5929  5929 D AndroidRuntime: Shutting down VM
+    12-21 06:25:48.076  6168  6168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Using default boot image
+    12-21 06:25:48.078  6168  6168 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:25:48.156  6168  6168 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:25:49.212  6168  6168 D AndroidRuntime: Shutting down VM
+    12-21 06:26:19.412  6240  6240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+    12-21 06:26:19.413  6240  6240 I AndroidRuntime: Using default boot image
+    12-21 06:26:19.413  6240  6240 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:26:19.459  6240  6240 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 06:26:20.480  6240  6240 D AndroidRuntime: Shutting down VM
+  full logcat saved: logs/full-logcat.txt (254 lines)
+  frames recorded: 3
+VERDICT: FLOWRIDE_GATE_CAPTURED

@@ -1,0 +1,12 @@
+12-21 06:25:04.362   484   484 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AI4
+12-21 06:25:39.269  4861  5943 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTAxODUyMTMzNDA5NXxhY2Nlc3N8MTgwMDQyNjMzOXxkMTkzMTUwYTZhZjA5YWQ0MmUwYTIwMDg5NWQ0MWU5NGI5ZGY2YTBmMDA1OTc3MGEwNWRhM2Q2MDAzYjU3NmU5","refresh_token":"c3ViLTAxODUyMTMzNDA5NXxyZWZyZXNofDE4MDA0MjYzMzl8YzFhOTdmZjg1MWUxMDAwZjBmNDY4ZWU4NjZiNTU3NWIyYmM5NmViYjFhYjNhYzdiY2RjOWE5YTBlMzQwYzc3ZA==","user":{"id":"sub-018521334095","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:25:39Z"}},"error":null}
+12-21 06:25:46.589  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task CONTACT_AFFINITY_MODEL_CONTACTS_CHANGE_REFRESH.
+12-21 06:25:46.598  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task CONTACT_AFFINITY_MODEL_PERIODIC_REFRESH.
+12-21 06:25:46.795  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+12-21 06:25:46.816  1922  2160 I PolicyConfigSyncManager: Refresh account policy.
+12-21 06:25:46.833  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_NOW_CONFIGURATION.
+12-21 06:25:46.845  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
+12-21 06:25:46.847  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_SEARCH_HISTORY.
+12-21 06:25:47.073  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+12-21 06:25:47.076  1922  2178 I PolicyConfigSyncManager: Refresh account policy.
+12-21 06:25:47.691   484   484 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJo

@@ -1,0 +1,3 @@
+ocr-clean out/01-first-screen.20261221-062429.png
+ocr-clean out/02-after-code.20261221-062429.png
+ocr-clean out/03-main-activity.20261221-062429.png

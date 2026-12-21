@@ -1,0 +1,11 @@
+12-21 06:24:52.166   994  1024 I m.android.phon: Background concurrent copying GC freed 54019(3677KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2641KB/5283KB, paused 62us total 127.226ms
+12-21 06:25:00.401  1615  3378 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-21 06:25:04.401  3111  3746 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797834281946
+12-21 06:25:10.401  3111  3439 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797834282131
+12-21 06:25:10.401  3111  3616 D abkp    : Starting download: https://c.tenor.com/40JrkApuxQcAAAAk/sad-moneky-monkey.gif
+12-21 06:25:10.401  3111  3616 V abkp    : Is http uri, downloading (uri: https://c.tenor.com/40JrkApuxQcAAAAk/sad-moneky-monkey.gif)
+12-21 06:25:25.401  5596  5596 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-21 06:25:25.401  5596  5596 I app_process: The ClassLoaderContext is a special shared library.
+12-21 06:25:31.593  1404  5745 I MainLanguageModelLoader: MainLanguageModelLoader.updateLmAvailableState():401 updateLmAvailableState(): locale? en_US newState? AVAILABLE
+12-21 06:25:39.401   484   519 D EventSequenceValidator: Transition from ACTIVITY_FINISHED to INTENT_STARTED
+12-21 06:26:06.624  1347  6215 I Vision  : Checking for download completion for 140177 -- ocr

@@ -1,0 +1,12 @@
+    mResumedActivity: ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}
+    * Task{5d23525 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+      affinity=10167:com.flowride
+      intent={flg=0x10008000 cmp=com.flowride/.MainActivity}
+      mActivityComponent=com.flowride/.MainActivity
+      Activities=[ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}]
+      mRootProcess=ProcessRecord{136bfc5 4861:com.flowride/u0a167}
+      * Hist #0: ActivityRecord{d228e16 u0 com.flowride/.MainActivity t10}
+          packageName=com.flowride processName=com.flowride
+          launchedFromUid=10167 launchedFromPackage=com.flowride launchedFromFeature=null userId=0
+          app=ProcessRecord{136bfc5 4861:com.flowride/u0a167}
+          Intent { flg=0x10008000 cmp=com.flowride/.MainActivity }

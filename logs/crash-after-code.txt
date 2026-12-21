@@ -1,0 +1,30 @@
+12-21 06:25:29.940  5715  5715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:29.941  5715  5715 I AndroidRuntime: Using default boot image
+12-21 06:25:29.941  5715  5715 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:29.991  5715  5715 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:29.993  5715  5715 D AndroidRuntime: Shutting down VM
+12-21 06:25:31.463  5730  5730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:31.464  5730  5730 I AndroidRuntime: Using default boot image
+12-21 06:25:31.464  5730  5730 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:31.512  5730  5730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:33.353  5730  5730 D AndroidRuntime: Shutting down VM
+12-21 06:25:36.838  5912  5912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:36.839  5912  5912 I AndroidRuntime: Using default boot image
+12-21 06:25:36.839  5912  5912 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:36.886  5912  5912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:25:37.912  5912  5912 D AndroidRuntime: Shutting down VM
+12-21 06:25:38.436  5929  5929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:38.437  5929  5929 I AndroidRuntime: Using default boot image
+12-21 06:25:38.438  5929  5929 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:38.483  5929  5929 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 06:25:38.486  5929  5929 D AndroidRuntime: Shutting down VM
+12-21 06:25:38.495  4861  4861 I SikkaGate: redeem: code len=12 phone=none
+12-21 06:25:39.269  4861  5943 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTAxODUyMTMzNDA5NXxhY2Nlc3N8MTgwMDQyNjMzOXxkMTkzMTUwYTZhZjA5YWQ0MmUwYTIwMDg5NWQ0MWU5NGI5ZGY2YTBmMDA1OTc3MGEwNWRhM2Q2MDAzYjU3NmU5","refresh_token":"c3ViLTAxODUyMTMzNDA5NXxyZWZyZXNofDE4MDA0MjYzMzl8YzFhOTdmZjg1MWUxMDAwZjBmNDY4ZWU4NjZiNTU3NWIyYmM5NmViYjFhYjNhYzdiY2RjOWE5YTBlMzQwYzc3ZA==","user":{"id":"sub-018521334095","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:25:39Z"}},"error":null}
+12-21 06:25:39.292  4861  4861 I SikkaGate: plain store flowride_secure_prefs: saved=true
+12-21 06:25:39.293  4861  4861 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+12-21 06:25:39.293  4861  4861 I SikkaGate: saved token: encrypted=true plain=true
+12-21 06:25:48.076  6168  6168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 06:25:48.078  6168  6168 I AndroidRuntime: Using default boot image
+12-21 06:25:48.078  6168  6168 I AndroidRuntime: Leaving lock profiling enabled
+12-21 06:25:48.156  6168  6168 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 06:25:49.212  6168  6168 D AndroidRuntime: Shutting down VM

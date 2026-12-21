@@ -1,0 +1,12 @@
+12-21 06:24:53.736  1347  4905 I Authzen : [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Updating password complexity components state.
+12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-21 06:24:54.065  1111  4812 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-21 06:24:54.066   484  1740 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-21 06:24:54.081  1347  2019 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-21 06:24:54.509  1615  2972 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=5000, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=pdx, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1721854945, writer=null, composer=null, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=80000, cd_track_number=2d214aR2, xmp=[], year=null, _data=/product/media/audio/ringtones/hydra.ogg, _size=22962, album=ringtones, genre=null, is_alarm=0, title=Hydra, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-21 06:25:08.237  5255  5255 I adbd    : authentication not required
+12-21 06:25:08.986  5255  5257 I adbd    : adbd_auth: received a new framework connection
+12-21 06:25:09.001  5255  5257 I adbd    : adbd_auth: received new framework fd 62 (current = -1)
+12-21 06:25:40.791  1111  2216 I Auth    : [ReflectiveChannelBinder] Successfully bound channel!
+12-21 06:25:46.845  1922  1922 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
