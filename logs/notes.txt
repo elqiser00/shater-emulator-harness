@@ -1,0 +1,36 @@
+=== Shater teacher profile picture upload ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-153723
+credentials present: phone=yes password=yes
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  PUSH_FAILED
+  asked the media scanner to index it
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+=== launch and log in ===
+  focus after launch:   mCurrentFocus=Window{1c15323 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  language screen
+  tapping 'العربية' at 786 1395
+  permissions screen
+  tapping 'متابعة' at 540 1434
+  focus at the login step:   mCurrentFocus=Window{ac68db2 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  [04-login] text, verbatim:
+    y=881  x=651  وصول الطلبات في وقتها
+    y=1165 x=540  عشان توصلك الطلبات الجديدة فورًا حتى والتطبيق مقفول، محتاجين إذنين من النظام: ١- الظهور فوق التطبيقات: يخلي الطلب الجديد يبان فوق أي تطبيق مفتوح. ٢- استثناء توفير البطارية: يمنع النظام من تأخير التطبيق أو قفله في الخلفية. لو موبايلك شاومي أو هونر أو انفينيكس: فعّل كمان «التشغيل التلقائي» (Autostart) للشاطر من إعدادات التطبيق.
+    y=1455 x=812  إذن البطارية
+    y=1455 x=238  لاحقًا
+  field 1: no bounds
+  field 2: no bounds
+  LOGIN_BUTTON_NOT_FOUND
+  focus after login:   mCurrentFocus=Window{ac68db2 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  IN_APP: the teacher app is in front
+  [01-teacher-home] text, verbatim:
+    y=881  x=651  وصول الطلبات في وقتها
+    y=1165 x=540  عشان توصلك الطلبات الجديدة فورًا حتى والتطبيق مقفول، محتاجين إذنين من النظام: ١- الظهور فوق التطبيقات: يخلي الطلب الجديد يبان فوق أي تطبيق مفتوح. ٢- استثناء توفير البطارية: يمنع النظام من تأخير التطبيق أو قفله في الخلفية. لو موبايلك شاومي أو هونر أو انفينيكس: فعّل كمان «التشغيل التلقائي» (Autostart) للشاطر من إعدادات التطبيق.
+    y=1455 x=812  إذن البطارية
+    y=1455 x=238  لاحقًا
+=== open the profile ===
+  profile entry at none
+  PROFILE_ENTRY_NOT_FOUND
+VERDICT: PROFILE_ENTRY_NOT_FOUND
