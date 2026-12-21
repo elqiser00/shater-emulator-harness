@@ -1,0 +1,7 @@
+12-21 07:40:16.109  4784  4784 I SikkaGate: no token in any store
+12-21 07:40:16.109  4784  4784 I SikkaGate: gate opened, token=NULL
+12-21 07:41:03.730  4784  4784 I SikkaGate: redeem: code len=12 phone=none
+12-21 07:41:04.165  4784  6226 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTZhNTg1OTAwYzBiZHxhY2Nlc3N8MTgwMDQzMDg2NHw0ZjM2MzA5YmRiNDBmOGZhOTViY2I4MThlZWEwZTVkZWRlOTYwNDgwNzIzZGMyM2I4ZDM0MzZmMWE2ZWEzNjUw","refresh_token":"c3ViLTZhNTg1OTAwYzBiZHxyZWZyZXNofDE4MDA0MzA4NjR8MzBlYWY1OGEyMjRiZmY5Nzc1YjFlYWNhMjkwMjJjNjQwMTYyMmJlYjRiZWRlYjExOWVlZDA5MzgyN2VkMWVmOQ==","user":{"id":"sub-6a585900c0bd","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T07:41:04Z"}},"error":null}
+12-21 07:41:04.192  4784  4784 I SikkaGate: plain store flowride_secure_prefs: saved=true
+12-21 07:41:04.192  4784  4784 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+12-21 07:41:04.192  4784  4784 I SikkaGate: saved token: encrypted=true plain=true

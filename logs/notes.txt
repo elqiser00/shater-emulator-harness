@@ -1,0 +1,142 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-073950
+code present in the CI secret: yes · length 14 · sha256(first 8) 5b8bf8df
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{22fa981 u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797838816071
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 07:40 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 07:40 ..
+       -rw------- 1 u0_a167 u0_a167  569 2026-12-21 07:40 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 07:40 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 07:40 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 07:40 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131505 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked, no frame of the gate is saved):
+        y=436  x=250  Step ١ of ٤
+        y=462  x=184  Activate your subscription
+        y=512  x=160  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+        y=576  x=251  Skip
+        y=576  x=81   Next
+=== did the redeem go through? (the log decides, not the screen) ===
+  REDEEM_OK: the server answered 200
+    12-21 07:40:16.109  4784  4784 I SikkaGate: no token in any store
+    12-21 07:40:16.109  4784  4784 I SikkaGate: gate opened, token=NULL
+    12-21 07:41:03.730  4784  4784 I SikkaGate: redeem: code len=12 phone=none
+    12-21 07:41:04.165  4784  6226 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTZhNTg1OTAwYzBiZHxhY2Nlc3N8MTgwMDQzMDg2NHw0ZjM2MzA5YmRiNDBmOGZhOTViY2I4MThlZWEwZTVkZWRlOTYwNDgwNzIzZGMyM2I4ZDM0MzZmMWE2ZWEzNjUw","refresh_token":"c3ViLTZhNTg1OTAwYzBiZHxyZWZyZXNofDE4MDA0MzA4NjR8MzBlYWY1OGEyMjRiZmY5Nzc1YjFlYWNhMjkwMjJjNjQwMTYyMmJlYjRiZWRlYjExOWVlZDA5MzgyN2VkMWVmOQ==","user":{"id":"sub-6a585900c0bd","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T07:41:04Z"}},"error":null}
+    12-21 07:41:04.192  4784  4784 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 07:41:04.192  4784  4784 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{61715ea u0 com.flowride/com.flowride.MainActivity}
+  OPENED:   mCurrentFocus=Window{61715ea u0 com.flowride/com.flowride.MainActivity}
+=== step 1: clear the onboarding overlay (Skip first, then Next x4) ===
+  tapping Skip at 251 576
+  screen right after Skip, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+  OVERLAY_DISMISSED_WITH: Skip
+=== step 2: grant accessibility with the real service name, verify twice ===
+  accessibility services before: <empty>
+  read right after put:  com.flowride/com.flowride.automation.accessibility.RideAccessibilityService
+  read 10s after put:    com.flowride/com.flowride.automation.accessibility.RideAccessibilityService
+  verify overlay appop:  SYSTEM_ALERT_WINDOW: allow
+  verify battery:        user,com.flowride,10167
+  A11Y_GRANTED_STABLE - the setting still holds the FlowRide service after 10s
+  A11Y_FINAL: yes
+  bound services:      Bound services:{Service[label=FlowRide, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}      Enabled services:{{com.flowride/com.flowride.automation.accessibility.RideAccessibilityService}}|Window[AccessibilityWindowInfo[title=FlowRide, displayId=0, id=48, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,320,640)), bounds=Rect(0, 0 - 320, 640), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+=== step 3: back to the home screen, is the red banner gone? ===
+  focus:   mCurrentFocus=Window{61715ea u0 com.flowride/com.flowride.MainActivity}
+  BANNER_STILL_THERE - the red Permissions needed banner is still on the home screen
+  tapping the banner at 193 461
+  screen after the banner tap, verbatim:
+        y=56   x=292  Back
+        y=49   x=180  App Permissions
+        y=69   x=136  Required for Smart Control to work correctly
+        y=132  x=170  All permissions granted
+        y=154  x=140  FlowRide is ready to take smart control of your rides.
+        y=222  x=139  Display Over Apps
+        y=250  x=129  Shows the floating helper while you watch for rides.
+        y=318  x=139  Accessibility Service
+        y=353  x=129  Detects ride offers in supported ride-hailing apps without taking screenshots.
+        y=434  x=139  Disable Battery Optimization
+        y=496  x=129  Strongly recommended. Stops the system from killing automation in the background. On Samsung, also set the app to "Unrestricted" and remove it from "Sleeping apps".
+        y=601  x=146  These permissions are required for FlowRide to detect and accept rides for you. Your data is never shared.
+  home screen before Start, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+=== step 4: press Start, and clear any notice that blocks it ===
+  Start node on 06-before-start: 138 371 true
+  a notice is blocking Start, verbatim:
+        y=291  x=160  Important notice
+        y=336  x=160  You must set the Uber / DiDi / inDrive apps to Arabic for the system to work correctly.
+        y=400  x=80   OK, got it
+  tapping OK, got it at 80 400
+  START_NOT_FOUND on 06d-second-start - nothing tapped (no coordinate fallback)
+VERDICT: START_NOT_FOUND_AFTER_NOTICE
+  frames recorded: 5
