@@ -1,0 +1,9 @@
+=== FlowRide 1.0.21 ===
+package: com.flowride
+run timestamp: 20261221-142157
+=== display: read only ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  uninstalled any previous com.flowride before installing (different signing key)
+  INSTALL_FAILED: adb: failed to install out/app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+VERDICT: BLOCKED_INSTALL_FAILED
