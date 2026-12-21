@@ -1,0 +1,8 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-183544
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  INSTALL_FAILED: Performing Streamed Install adb: failed to install out/app.apk: Failure [INSTALL_FAILED_OLDER_SDK: Failed parse during installPackageLI: /data/app/vmdl1099569988.tmp/base.apk (at Binary XML file line #7): Requires newer sdk version #26 (current version is #25)]
+VERDICT: BLOCKED_INSTALL_FAILED
