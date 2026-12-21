@@ -1,0 +1,12 @@
+ocr-clean out/s1-language.20261221-172141.png
+ocr-clean out/s2-permissions.20261221-172141.png
+ocr-clean out/s1b-os-permission.20261221-172141.png
+ocr-clean out/s2-permissions.20261221-172141.png
+ocr-clean out/s2-permissions.20261221-172141.png
+ocr-clean out/s3-login.20261221-172141.png
+ocr-clean out/s4-after-login.20261221-172141.png
+ocr-clean out/s5-tabs-account.20261221-172141.png
+ocr-clean out/s5-tabs-earnings.20261221-172141.png
+ocr-clean out/s5-tabs-orders.20261221-172141.png
+ocr-clean out/s5-tabs-home.20261221-172141.png
+ocr-clean out/s6-final.20261221-172141.png
