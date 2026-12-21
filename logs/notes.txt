@@ -1,0 +1,72 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-174625
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{231ff2e u0 ImmersiveModeConfirmation}
+  tapping 'GOT IT' at 859 527
+  pass 2 focus:   mCurrentFocus=Window{12281ed u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  tapping 'العربية' at 786 1363
+  pass 3 focus:   mCurrentFocus=Window{3cff654 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  'لاحقًا' not on screen
+  tapping 'متابعة' at 540 1402
+  pass 4 focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  'While using the app' not on screen
+  'أثناء استخدام التطبيق' not on screen
+  tapping 'Allow' at 593 1109
+  pass 5 focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  'While using the app' not on screen
+  'أثناء استخدام التطبيق' not on screen
+  tapping 'Allow' at 593 1109
+  pass 6 focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  'While using the app' not on screen
+  'أثناء استخدام التطبيق' not on screen
+  tapping 'Allow' at 593 1109
+  pass 7 focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  'While using the app' not on screen
+  'أثناء استخدام التطبيق' not on screen
+  tapping 'Allow' at 593 1109
+  pass 8 focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  'While using the app' not on screen
+  'أثناء استخدام التطبيق' not on screen
+  tapping 'Allow' at 593 1109
+  focus after onboarding:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  [s3-login] text, verbatim:
+    y=1109 x=593  Allow Shater for Teachers to access this device's location?
+    y=1289 x=607  DENY
+    y=1289 x=783  ALLOW
+=== step 2: login with the QA account ===
+  field 1: no bounds
+  field 2: no bounds
+  LOGIN_BUTTON_NOT_FOUND
+  focus after login:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  NOT_IN_APP after login:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  uiautomator on this screen: DUMP_OK
+=== step 3: the ShHttp table after login ===
+  every distinct ShHttp line after login:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  total ShHttp lines: 1
+  QA_PREFIX_ABSENT: no line contains qa-4d7c1b9ae2f60c58
+=== step 4: walk the four tabs by pixel, one frame each ===
+  tapping tabs-account at 135 2173
+  [tabs-account] focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  [tabs-account] ShHttp so far:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-earnings at 405 2173
+  [tabs-earnings] focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  [tabs-earnings] ShHttp so far:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-orders at 675 2173
+  [tabs-orders] focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  [tabs-orders] ShHttp so far:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-home at 945 2173
+  [tabs-home] focus:   mCurrentFocus=Window{fc65d23 u0 com.google.android.packageinstaller/com.android.packageinstaller.permission.ui.GrantPermissionsActivity}
+  [tabs-home] ShHttp so far:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  frames recorded: 14
+VERDICT: TICKET_RUN_CAPTURED
