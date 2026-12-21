@@ -1,0 +1,10 @@
+  *APP* UID 10167 ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+    dir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk publicDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk data=/data/user/0/com.flowride
+    packageList={com.flowride}
+      - ActivityRecord{89ddacc u0 com.flowride/.MainActivity t10}
+      - Task{12ab764 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+      - ServiceRecord{3a5732f u0 com.flowride/.automation.accessibility.RideAccessibilityService}
+      - ServiceRecord{505206f u0 com.flowride/.fcm.FlowRideFcmService}
+      - ConnectionRecord{c3eb249 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@39e0050}
+        -> ContentProviderRecord{2055929 u0 com.flowride/androidx.startup.InitializationProvider}
+        -> ContentProviderRecord{c27a4ae u0 com.flowride/androidx.core.content.FileProvider}

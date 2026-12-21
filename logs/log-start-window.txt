@@ -1,0 +1,12 @@
+12-21 08:05:05.935  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=16, flags=0]
+12-21 08:05:06.953  6711  6711 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+12-21 08:05:06.954  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=-1, flags=0]
+12-21 08:05:07.906  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=18, flags=0]
+12-21 08:05:08.924  6734  6734 W AccessibilityNodeInfoDumper: Fetch time: 14ms
+12-21 08:05:08.925  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=-1, flags=0]
+12-21 08:05:09.627  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=20, flags=0]
+12-21 08:05:10.641  6753  6753 W AccessibilityNodeInfoDumper: Fetch time: 10ms
+12-21 08:05:10.642  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=-1, flags=0]
+12-21 08:06:06.857  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=22, flags=0]
+12-21 08:06:07.872  6799  6799 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+12-21 08:06:07.875  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=-1, flags=0]

@@ -1,0 +1,252 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-080239
+code present in the CI secret: yes · length 14 · sha256(first 8) e1835394
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{e23c897 u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797840185303
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 08:03 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 08:03 ..
+       -rw------- 1 u0_a167 u0_a167  573 2026-12-21 08:03 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 08:03 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 08:03 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 08:03 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131471 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked, no frame of the gate is saved):
+        y=436  x=250  Step ١ of ٤
+        y=462  x=184  Activate your subscription
+        y=512  x=160  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+        y=576  x=251  Skip
+        y=576  x=81   Next
+=== did the redeem go through? (the log decides, not the screen) ===
+  REDEEM_OK: the server answered 200
+    12-21 08:03:05.411  4968  4968 I SikkaGate: no token in any store
+    12-21 08:03:05.411  4968  4968 I SikkaGate: gate opened, token=NULL
+    12-21 08:03:52.887  4968  4968 I SikkaGate: redeem: code len=12 phone=none
+    12-21 08:03:53.453  4968  6187 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLWMzZDA5MjIyNzZlZXxhY2Nlc3N8MTgwMDQzMjIzNHxkODhmMzYyZWIxOTE0MmEwMTY3ZTZlY2FhMTIwYmIzZWYwNTVlYTlkZDUwN2M5YjA2OWJmNTBiNDFiOGEzNGY3","refresh_token":"c3ViLWMzZDA5MjIyNzZlZXxyZWZyZXNofDE4MDA0MzIyMzR8OTcwY2YyMzBkYjc4ODMyMTk1YTNmNWE5NjIyYThkMDQ3MThkMjc4NThjMjBjYTQ0MGQ2MDMxNGRkMmJlM2I2Ng==","user":{"id":"sub-c3d0922276ee","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T08:03:54Z"}},"error":null}
+    12-21 08:03:53.479  4968  4968 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 08:03:53.480  4968  4968 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{eee78ce u0 com.flowride/com.flowride.MainActivity}
+  OPENED:   mCurrentFocus=Window{eee78ce u0 com.flowride/com.flowride.MainActivity}
+=== step 1: clear the onboarding overlay (Skip first, then Next x4) ===
+  tapping Skip at 251 576
+  screen right after Skip, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+  OVERLAY_DISMISSED_WITH: Skip
+=== step 2: grant accessibility with the real service name, verify twice ===
+  accessibility services before: <empty>
+  POST_NOTIFICATIONS grant result:       android.permission.POST_NOTIFICATIONS       android.permission.RECORD_AUDIO       android.permission.ACCESS_NETWORK_STATE
+  read right after put:  com.flowride/com.flowride.automation.accessibility.RideAccessibilityService
+  read 10s after put:    com.flowride/com.flowride.automation.accessibility.RideAccessibilityService
+  verify overlay appop:  SYSTEM_ALERT_WINDOW: allow
+  verify battery:        user,com.flowride,10167
+  A11Y_GRANTED_STABLE - the setting still holds the FlowRide service after 10s
+  A11Y_FINAL: yes
+  bound services:      Bound services:{Service[label=FlowRide, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}      Enabled services:{{com.flowride/com.flowride.automation.accessibility.RideAccessibilityService}}|Window[AccessibilityWindowInfo[title=FlowRide, displayId=0, id=48, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,320,640)), bounds=Rect(0, 0 - 320, 640), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+=== step 3: back to the home screen, is the red banner gone? ===
+  focus:   mCurrentFocus=Window{eee78ce u0 com.flowride/com.flowride.MainActivity}
+  BANNER_STILL_THERE - the red Permissions needed banner is still on the home screen
+  tapping the banner at 193 461
+  screen after the banner tap, verbatim:
+        y=56   x=292  Back
+        y=49   x=180  App Permissions
+        y=69   x=136  Required for Smart Control to work correctly
+        y=132  x=170  All permissions granted
+        y=154  x=140  FlowRide is ready to take smart control of your rides.
+        y=222  x=139  Display Over Apps
+        y=250  x=129  Shows the floating helper while you watch for rides.
+        y=318  x=139  Accessibility Service
+        y=353  x=129  Detects ride offers in supported ride-hailing apps without taking screenshots.
+        y=434  x=139  Disable Battery Optimization
+        y=496  x=129  Strongly recommended. Stops the system from killing automation in the background. On Samsung, also set the app to "Unrestricted" and remove it from "Sleeping apps".
+        y=601  x=146  These permissions are required for FlowRide to detect and accept rides for you. Your data is never shared.
+  home screen before Start, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+=== step 4: press Start, and clear any notice that blocks it ===
+  Start node on 06-before-start: 138 371 true
+  a notice is blocking Start, verbatim:
+        y=291  x=160  Important notice
+        y=336  x=160  You must set the Uber / DiDi / inDrive apps to Arabic for the system to work correctly.
+        y=400  x=80   OK, got it
+  tapping OK, got it at 80 400
+  START_NOT_FOUND on 06d-second-start - nothing tapped (no coordinate fallback)
+  STARTED_CONFIRMED_BY_UI - Smart Control says Monitoring and the button is Stop
+=== step 4b: evidence right after the start ===
+  state now:     y=303  x=238  Monitoring     y=371  x=138  Stop
+  [now] every ServiceRecord: ServiceRecord{505206f u0 com.flowride/.fcm.FlowRideFcmService ServiceRecord{c2a84a8 u0 com.flowride/.automation.service.AutomationForegroundService|ServiceRecord{e1a7a05 u0 com.flowride/.automation.accessibility.RideAccessibilityService
+  [now] AutomationForegroundService: 2 hit(s)
+        * ServiceRecord{c2a84a8 u0 com.flowride/.automation.service.AutomationForegroundService}
+          intent={act=com.flowride.ACTION_START_AUTOMATION cmp=com.flowride/.automation.service.AutomationForegroundService}
+          packageName=com.flowride
+          processName=com.flowride
+          baseDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk
+          dataDir=/data/user/0/com.flowride
+          app=ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+          allowWhileInUsePermissionInFgs=true
+          recentCallingPackage=com.flowride
+          isForeground=true foregroundId=1001 foregroundNoti=Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE)
+          createTime=-10s155ms startingBgTimeout=--
+          lastActivity=-10s155ms restartTime=-10s155ms createdFromFg=true
+          startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+      
+  [now] notification lines: 12
+          NotificationRecord(0x001f8525: pkg=com.flowride user=UserHandle{0} id=1001 tag=null importance=2 key=0|com.flowride|1001|null|10167: Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE))
+            uid=10167 userId=0
+            opPkg=com.flowride
+            icon=Icon(typ=RESOURCE pkg=com.flowride id=0x0108009b)
+            flags=0x62
+            pri=0
+            key=0|com.flowride|1001|null|10167
+            seen=false
+  [now] process lines: 10
+        *APP* UID 10167 ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+          dir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk publicDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk data=/data/user/0/com.flowride
+          packageList={com.flowride}
+            - ActivityRecord{89ddacc u0 com.flowride/.MainActivity t10}
+            - Task{12ab764 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+=== step 4c: evidence after 60 more seconds ===
+  state after 60s:     y=303  x=238  Monitoring     y=371  x=138  Stop
+  [after60] every ServiceRecord: ServiceRecord{505206f u0 com.flowride/.fcm.FlowRideFcmService ServiceRecord{c2a84a8 u0 com.flowride/.automation.service.AutomationForegroundService|ServiceRecord{7d41575 u0 com.flowride/.automation.accessibility.RideAccessibilityService
+  [after60] AutomationForegroundService: 2 hit(s)
+        * ServiceRecord{c2a84a8 u0 com.flowride/.automation.service.AutomationForegroundService}
+          intent={act=com.flowride.ACTION_START_AUTOMATION cmp=com.flowride/.automation.service.AutomationForegroundService}
+          packageName=com.flowride
+          processName=com.flowride
+          baseDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk
+          dataDir=/data/user/0/com.flowride
+          app=ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+          allowWhileInUsePermissionInFgs=true
+          recentCallingPackage=com.flowride
+          isForeground=true foregroundId=1001 foregroundNoti=Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE)
+          createTime=-1m7s364ms startingBgTimeout=--
+          lastActivity=-1m7s364ms restartTime=-1m7s364ms createdFromFg=true
+          startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+      
+  [after60] notification lines: 12
+          NotificationRecord(0x001f8525: pkg=com.flowride user=UserHandle{0} id=1001 tag=null importance=2 key=0|com.flowride|1001|null|10167: Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE))
+            uid=10167 userId=0
+            opPkg=com.flowride
+            icon=Icon(typ=RESOURCE pkg=com.flowride id=0x0108009b)
+            flags=0x62
+            pri=0
+            key=0|com.flowride|1001|null|10167
+            seen=false
+  [after60] process lines: 10
+        *APP* UID 10167 ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+          dir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk publicDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk data=/data/user/0/com.flowride
+          packageList={com.flowride}
+            - ActivityRecord{89ddacc u0 com.flowride/.MainActivity t10}
+            - Task{12ab764 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+  log lines from the Start window: 12 · verbatim:
+    12-21 08:05:05.935  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=16, flags=0]
+    12-21 08:05:06.953  6711  6711 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+    12-21 08:05:06.954  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=-1, flags=0]
+    12-21 08:05:07.906  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=18, flags=0]
+    12-21 08:05:08.924  6734  6734 W AccessibilityNodeInfoDumper: Fetch time: 14ms
+    12-21 08:05:08.925  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=-1, flags=0]
+    12-21 08:05:09.627  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=20, flags=0]
+    12-21 08:05:10.641  6753  6753 W AccessibilityNodeInfoDumper: Fetch time: 10ms
+    12-21 08:05:10.642  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=-1, flags=0]
+    12-21 08:06:06.857  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=22, flags=0]
+    12-21 08:06:07.872  6799  6799 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+    12-21 08:06:07.875  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=-1, flags=0]
+  NO_FATAL_AFTER_START
+=== step 4d: press Stop - is the stop real? ===
+  tapping Stop at 138 371
+  state after Stop:     y=303  x=259  Idle     y=371  x=138  Start
+  [afterstop] every ServiceRecord: ServiceRecord{505206f u0 com.flowride/.fcm.FlowRideFcmService ServiceRecord{3a5732f u0 com.flowride/.automation.accessibility.RideAccessibilityService
+  [afterstop] AutomationForegroundService: 0
+0 hit(s)
+  [afterstop] notification lines: 3
+          post_frequency{user_id=0,pkg=com.flowride,day=0,count=1,muted=1/1,demoted=1}
+          post_frequency{user_id=0,pkg=com.google.android.inputmethod.latin,day=0,count=2,muted=2/2,demoted=2}
+          post_frequency{user_id=0,pkg=com.google.android.videos,day=0,count=1,muted=1/1,demoted=1}
+  [afterstop] process lines: 10
+        *APP* UID 10167 ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+          dir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk publicDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk data=/data/user/0/com.flowride
+          packageList={com.flowride}
+            - ActivityRecord{89ddacc u0 com.flowride/.MainActivity t10}
+            - Task{12ab764 #10 visible=true type=standard mode=fullscreen translucent=false A=10167:com.flowride U=0 StackId=10 sz=1}
+=== step 5: force-stop and reopen ===
+=== step 5b: the four permission reads right after the restart (5s) ===
+  [1] enabled_accessibility_services -> null
+  [2] appops SYSTEM_ALERT_WINDOW -> SYSTEM_ALERT_WINDOW: allow
+  [3] POST_NOTIFICATIONS:
+            android.permission.POST_NOTIFICATIONS
+            android.permission.RECORD_AUDIO
+            android.permission.ACCESS_NETWORK_STATE
+  [4] deviceidle whitelist -> user,com.flowride,10167
+  [5] accessibility bound -> 
+  focus after restart:   mCurrentFocus=Window{266b043 u0 com.flowride/com.flowride.MainActivity}
+  state text after restart:     y=282  x=232  Smart Control     y=303  x=259  Idle|    y=505  x=193  Permissions needed     y=527  x=159  Tap to set up the permissions required for Smart Control.
+  SUBSCRIPTION_PERSISTED: yes - straight to MainActivity
+=== the answers ===

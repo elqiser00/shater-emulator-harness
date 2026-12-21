@@ -1,0 +1,69 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{505206f u0 com.flowride/.fcm.FlowRideFcmService}
+    intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    createTime=-2m4s724ms startingBgTimeout=--
+    lastActivity=-2m4s724ms restartTime=-2m4s724ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{7bb2ab2 CREATE}:
+      intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+      binder=android.os.BinderProxy@95f9a03
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{ff3ad80 ProcessRecord{a8fabdb 4968:com.flowride/u0a167}}
+        Per-process Connections:
+          ConnectionRecord{c3eb249 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@39e0050}
+    All Connections:
+      ConnectionRecord{c3eb249 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@39e0050}
+
+  * ServiceRecord{c2a84a8 u0 com.flowride/.automation.service.AutomationForegroundService}
+    intent={act=com.flowride.ACTION_START_AUTOMATION cmp=com.flowride/.automation.service.AutomationForegroundService}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    isForeground=true foregroundId=1001 foregroundNoti=Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE)
+    createTime=-10s155ms startingBgTimeout=--
+    lastActivity=-10s155ms restartTime=-10s155ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{e1a7a05 u0 com.flowride/.automation.accessibility.RideAccessibilityService}
+    intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+    packageName=com.flowride
+    processName=com.flowride
+    permission=android.permission.BIND_ACCESSIBILITY_SERVICE
+    baseDir=/data/app/~~IfPlxdrqHM71A9VXIKPDkA==/com.flowride-5NWRWOXew9V036p0sQy9rQ==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{a8fabdb 4968:com.flowride/u0a167}
+    hasBindingWhitelistingBgActivityStarts=true
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    createTime=-899ms startingBgTimeout=--
+    lastActivity=-899ms restartTime=-899ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{a9e0fb9 CREATE}:
+      intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+      binder=android.os.BinderProxy@2d3ffe
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{937d35f ProcessRecord{95d65a0 486:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{e89617c u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@fc3f06f}
+    All Connections:
+      ConnectionRecord{e89617c u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@fc3f06f}
+
+  Connection bindings to services:
+  * ConnectionRecord{c3eb249 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@39e0050}
+    binding=AppBindRecord{ff3ad80 com.flowride/.fcm.FlowRideFcmService:com.flowride}
+    conn=android.os.BinderProxy@39e0050 flags=0x41
+  * ConnectionRecord{e89617c u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@fc3f06f}
+    binding=AppBindRecord{937d35f com.flowride/.automation.accessibility.RideAccessibilityService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@fc3f06f flags=0x2101001

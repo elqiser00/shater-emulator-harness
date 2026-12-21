@@ -1,0 +1,131 @@
+--------- beginning of main
+12-21 08:05:05.832  6709  6709 I HARNESS-STEPS: capture 06c-after-notice
+12-21 08:05:05.878  6711  6711 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 08:05:05.879  6711  6711 I AndroidRuntime: Using default boot image
+12-21 08:05:05.879  6711  6711 I AndroidRuntime: Leaving lock profiling enabled
+12-21 08:05:05.881  6711  6711 I app_process: Core platform API reporting enabled, enforcing=false
+12-21 08:05:05.915  6711  6711 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 08:05:05.915  6711  6711 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 08:05:05.918  6711  6711 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-21 08:05:05.918  6711  6711 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:05.919  6711  6711 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:05.926  6711  6711 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 08:05:05.928  6711  6711 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+--------- beginning of system
+12-21 08:05:05.932   486  1865 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@a488045
+12-21 08:05:05.935  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=16, flags=0]
+12-21 08:05:06.469  1372  1403 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+12-21 08:05:06.469  1372  1403 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-21 08:05:06.953  6711  6711 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+12-21 08:05:06.954   486  1865 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@24bf4ab
+12-21 08:05:06.954  6711  6725 V UiAutomation: Init UiAutomation@b32e8b0[id=-1, flags=0]
+12-21 08:05:06.958  6711  6711 D AndroidRuntime: Shutting down VM
+12-21 08:05:07.507   164   164 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 08:05:07.507  6730  6730 I Gralloc4: mapper 4.x is not supported
+12-21 08:05:07.510  6730  6730 D HostConnection: createUnique: call
+12-21 08:05:07.511  6730  6730 D HostConnection: HostConnection::get() New Host Connection established 0xefe41740, tid 6730
+12-21 08:05:07.521  6730  6730 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 08:05:07.848  6734  6734 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 08:05:07.849  6734  6734 I AndroidRuntime: Using default boot image
+12-21 08:05:07.849  6734  6734 I AndroidRuntime: Leaving lock profiling enabled
+12-21 08:05:07.851  6734  6734 I app_process: Core platform API reporting enabled, enforcing=false
+12-21 08:05:07.886  6734  6734 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 08:05:07.886  6734  6734 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 08:05:07.889  6734  6734 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-21 08:05:07.889  6734  6734 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:07.890  6734  6734 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:07.897  6734  6734 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 08:05:07.899  6734  6734 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 08:05:07.903   486  1865 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@48a1f20
+12-21 08:05:07.906  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=18, flags=0]
+12-21 08:05:08.924  6734  6734 W AccessibilityNodeInfoDumper: Fetch time: 14ms
+12-21 08:05:08.925   486  1865 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@97c1a9e
+12-21 08:05:08.925  6734  6748 V UiAutomation: Init UiAutomation@781d82[id=-1, flags=0]
+12-21 08:05:08.929  6734  6734 D AndroidRuntime: Shutting down VM
+12-21 08:05:09.524  6751  6751 I HARNESS-STEPS: capture 07a-right-after-start
+12-21 08:05:09.569  6753  6753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 08:05:09.570  6753  6753 I AndroidRuntime: Using default boot image
+12-21 08:05:09.570  6753  6753 I AndroidRuntime: Leaving lock profiling enabled
+12-21 08:05:09.571  6753  6753 I app_process: Core platform API reporting enabled, enforcing=false
+12-21 08:05:09.606  6753  6753 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 08:05:09.607  6753  6753 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 08:05:09.609  6753  6753 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-21 08:05:09.610  6753  6753 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:09.611  6753  6753 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:05:09.618  6753  6753 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 08:05:09.621  6753  6753 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 08:05:09.625   486   517 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@834977
+12-21 08:05:09.627  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=20, flags=0]
+12-21 08:05:10.641  6753  6753 W AccessibilityNodeInfoDumper: Fetch time: 10ms
+12-21 08:05:10.642   486   517 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@f34ce4d
+12-21 08:05:10.642  6753  6767 V UiAutomation: Init UiAutomation@5bd5254[id=-1, flags=0]
+12-21 08:05:10.645  6753  6753 D AndroidRuntime: Shutting down VM
+12-21 08:05:11.201   164   164 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 08:05:11.201  6772  6772 I Gralloc4: mapper 4.x is not supported
+12-21 08:05:11.205  6772  6772 D HostConnection: createUnique: call
+12-21 08:05:11.210  6772  6772 D HostConnection: HostConnection::get() New Host Connection established 0xf6b81740, tid 6772
+12-21 08:05:11.222  6772  6772 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 08:05:11.422  1404  6775 I Vision  : Requesting optional module download of ocr.
+12-21 08:05:11.422  1404  6775 I Vision  : Checking for download completion for 193927 -- ocr
+12-21 08:05:11.601   486   497 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.AlarmManagerService$2
+12-21 08:05:11.601   486   497 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+--------- beginning of kernel
+12-21 08:05:21.200     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-21 08:05:21.425  1404  6788 I Vision  : Requesting optional module download of ocr.
+12-21 08:05:21.425  1404  6788 I Vision  : Checking for download completion for 203931 -- ocr
+12-21 08:05:28.467   486   614 I ActivityManager: Killing 5188:com.google.android.apps.docs/u0a144 (adj 975): empty #17
+12-21 08:05:28.473   285   285 I Zygote  : Process 5188 exited due to signal 9 (Killed)
+12-21 08:05:28.502   486   530 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 5188 in 34ms
+12-21 08:05:31.430  1404  6790 I Vision  : Requesting optional module download of ocr.
+12-21 08:05:31.430  1404  6790 I Vision  : Checking for download completion for 213936 -- ocr
+12-21 08:05:31.478   486  1638 D WifiNl80211Manager: Scan result ready event
+12-21 08:05:31.478   486  1638 D WifiNative: Scan result ready event
+12-21 08:05:41.434  1404  6792 I Vision  : Requesting optional module download of ocr.
+12-21 08:05:41.434  1404  6792 I Vision  : Checking for download completion for 223940 -- ocr
+12-21 08:05:51.439  1404  6794 I Vision  : Requesting optional module download of ocr.
+12-21 08:05:51.439  1404  6794 I Vision  : Checking for download completion for 233944 -- ocr
+12-21 08:05:53.231  1454  2760 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-21 08:05:53.232  1454  1454 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-21 08:05:53.232  1454  1454 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-21 08:05:53.232  1454  1454 I Dialer  : VvmTaskReceiver - task received
+12-21 08:05:53.232  1454  1454 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-21 08:05:53.232  1454  1454 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-21 08:05:53.233  1454  1454 I Dialer  : RetryPolicy - retry #3 for com.android.voicemail.impl.ActivationTask@2caa2f2 queued, executing in 5000
+12-21 08:05:53.233  1454  1454 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@2caa2f2 added
+12-21 08:05:53.233  1454  1454 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-21 08:05:53.233  1454  1454 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-21 08:05:58.269  1454  2760 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@2caa2f2
+12-21 08:05:58.269  1454  2760 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-21 08:05:58.278  1494  6786 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-21 08:05:58.279  1454  2760 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-21 08:05:58.279  1454  2760 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-21 08:05:58.282  1494  6786 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-21 08:05:58.287   998  1341 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-21 08:05:58.288   998  1341 D SmsNumberUtils: destAddr is not formatted.
+12-21 08:05:58.288   998  1341 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-21 08:06:00.002   691   691 D KeyguardClockSwitch: Updating clock: 806
+12-21 08:06:01.443  1404  6796 I Vision  : Requesting optional module download of ocr.
+12-21 08:06:01.444  1404  6796 I Vision  : Checking for download completion for 243949 -- ocr
+12-21 08:06:06.752  6797  6797 I HARNESS-STEPS: capture 08-after-60s
+12-21 08:06:06.798  6799  6799 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-21 08:06:06.799  6799  6799 I AndroidRuntime: Using default boot image
+12-21 08:06:06.799  6799  6799 I AndroidRuntime: Leaving lock profiling enabled
+12-21 08:06:06.800  6799  6799 I app_process: Core platform API reporting enabled, enforcing=false
+12-21 08:06:06.837  6799  6799 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 08:06:06.837  6799  6799 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 08:06:06.840  6799  6799 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-21 08:06:06.840  6799  6799 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:06:06.841  6799  6799 I app_process: The ClassLoaderContext is a special shared library.
+12-21 08:06:06.848  6799  6799 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 08:06:06.851  6799  6799 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-21 08:06:06.855   486   517 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@751aa5a
+12-21 08:06:06.857  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=22, flags=0]
+12-21 08:06:07.872  6799  6799 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+12-21 08:06:07.873   486   613 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7ae2bbd
+12-21 08:06:07.875  6799  6813 V UiAutomation: Init UiAutomation@bf1b3b5[id=-1, flags=0]
+12-21 08:06:07.877  6799  6799 D AndroidRuntime: Shutting down VM
+12-21 08:06:08.430   164   164 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 08:06:08.430  6819  6819 I Gralloc4: mapper 4.x is not supported
+12-21 08:06:08.433  6819  6819 D HostConnection: createUnique: call
+12-21 08:06:08.433  6819  6819 D HostConnection: HostConnection::get() New Host Connection established 0xebb417b0, tid 6819
+12-21 08:06:08.444  6819  6819 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
