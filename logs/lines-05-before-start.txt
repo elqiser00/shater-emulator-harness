@@ -1,5 +1,5 @@
     y=174  x=160  enabled=true تفعيل التطبيق
-    y=253  x=160  enabled=true QC86-SSDR-96HY
+    y=253  x=160  enabled=true [CODE]
     y=291  x=160  enabled=true ٣٠ حرف
     y=338  x=160  enabled=true رقم التليفون (لو الكود مسجّل برقم)
     y=401  x=160  enabled=true دخول
