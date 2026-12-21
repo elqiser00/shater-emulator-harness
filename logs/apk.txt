@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/flowride-his-1.0.21-nolibs.apk
+expected=b15b0b5730096a774af0da74a8654915fbdbd3416c5bc357d8de0e0a12c1a210
+got=b15b0b5730096a774af0da74a8654915fbdbd3416c5bc357d8de0e0a12c1a210
+bytes=16714115

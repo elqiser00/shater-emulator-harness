@@ -1,0 +1,113 @@
+=== FlowRide 1.0.21 ===
+package: com.flowride
+run timestamp: 20261221-145012
+=== display: read only ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  uninstalled any previous com.flowride before installing (different signing key)
+  installed
+  on device:     versionCode=23 minSdk=26 targetSdk=35     versionName=1.0.21
+=== 1: launch, then stand still for 5 seconds ===
+  focus after launch:   mCurrentFocus=Window{784b92b u0 com.flowride/com.flowride.MainActivity}
+  [01-launch] focus:   mCurrentFocus=Window{784b92b u0 com.flowride/com.flowride.MainActivity}
+  the app was left alone for 5 seconds before this frame
+  OCR[01-launch]: Active  Subscription |  Monthly  days left Yvé YTV awss YY Expires |  £ of \ Step Activate your subscription  Start here. Tap this card to redeem your subscription code — the app needs an active .subscription before it can work  
+  OCR_RED_BAR_TEXT_ABSENT[01-launch]: the red-bar sentence is not on screen
+  REDBAND[01-launch]: 1080x2400, top 432px scanned, red pixels 0.00% -> RED_BAR_ABSENT
+=== 2: the subscription card ===
+  SUBSCRIPTION_INACTIVE_TEXT_ABSENT: that sentence is not on the launch screen
+  subscription words on screen, verbatim:
+    2:y=1846 x=720  Activate your subscription
+    3:y=1956 x=540  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+=== 2b: dismiss the walkthrough with Skip, never Next ===
+  tapping Skip at 898 2105 (never Next: Next leads to redeeming a subscription code)
+  [02-after-skip] focus:   mCurrentFocus=Window{784b92b u0 com.flowride/com.flowride.MainActivity}
+  nothing was entered and no code was redeemed
+=== 3: Start ===
+  tapping Start at 482 976 (its own bounds)
+  [03-after-start] focus:   mCurrentFocus=Window{784b92b u0 com.flowride/com.flowride.MainActivity}
+  OCR[03-after-start]: App Permissions  Required for Smart Control to work correctly  g@ Display Over Apps Shows the floating helper while you watch for @  .tides  (x) Accessibility Service  Detects ride offers in supported ride-hailing apps without taking screenshots T  Open Settings  x} Disable Battery Optimization  Strongly recommended. Stops the system from killing automation in the background. On  Samsung, also set
+  OCR_RED_BAR_TEXT_ABSENT[03-after-start]: the red-bar sentence is not on screen
+  REDBAND[03-after-start]: 1080x2400, top 432px scanned, red pixels 0.00% -> RED_BAR_ABSENT
+=== 4: crash and network evidence ===
+  SikkaBoot + AndroidRuntime lines captured: 33
+  gate log, last 20 lines:
+    12-21 14:50:59.492 D/AndroidRuntime( 5553): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:50:59.493 I/AndroidRuntime( 5553): Using default boot image
+    12-21 14:50:59.493 I/AndroidRuntime( 5553): Leaving lock profiling enabled
+    12-21 14:50:59.544 D/AndroidRuntime( 5553): Calling main entry com.android.commands.input.Input
+    12-21 14:50:59.559 D/AndroidRuntime( 5553): Shutting down VM
+    12-21 14:51:04.290 D/AndroidRuntime( 5604): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:04.292 I/AndroidRuntime( 5604): Using default boot image
+    12-21 14:51:04.292 I/AndroidRuntime( 5604): Leaving lock profiling enabled
+    12-21 14:51:04.347 D/AndroidRuntime( 5604): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:51:05.392 D/AndroidRuntime( 5604): Shutting down VM
+    12-21 14:51:05.948 D/AndroidRuntime( 5654): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:05.949 I/AndroidRuntime( 5654): Using default boot image
+    12-21 14:51:05.949 I/AndroidRuntime( 5654): Leaving lock profiling enabled
+    12-21 14:51:06.008 D/AndroidRuntime( 5654): Calling main entry com.android.commands.input.Input
+    12-21 14:51:06.019 D/AndroidRuntime( 5654): Shutting down VM
+    12-21 14:51:12.784 D/AndroidRuntime( 5675): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:12.785 I/AndroidRuntime( 5675): Using default boot image
+    12-21 14:51:12.785 I/AndroidRuntime( 5675): Leaving lock profiling enabled
+    12-21 14:51:12.833 D/AndroidRuntime( 5675): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:51:13.856 D/AndroidRuntime( 5675): Shutting down VM
+  GATE_FATAL_ABSENT: no FATAL EXCEPTION in the SikkaBoot/AndroidRuntime lines
+  crash markers in the activity dump: 0
+  logcat lines captured: 5492
+  last 50 lines matching flowride|okhttp|AndroidRuntime:
+    12-21 14:50:42.119 I/AndroidRuntime( 4811): Leaving lock profiling enabled
+    12-21 14:50:42.439 D/AndroidRuntime( 4811): Calling main entry com.android.commands.monkey.Monkey
+    12-21 14:50:42.440 W/Monkey  ( 4811): args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+    12-21 14:50:42.440 W/Monkey  ( 4811):  arg: "com.flowride"
+    12-21 14:50:42.441 W/Monkey  ( 4811): data="com.flowride"
+    12-21 14:50:42.581 I/ActivityTaskManager(  481): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.MainActivity} from uid 2000
+    12-21 14:50:42.821 I/ActivityManager(  481): Start proc 4930:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.MainActivity}
+    12-21 14:50:42.862 I/AndroidRuntime( 4811): VM exiting with result code 0.
+    12-21 14:50:42.910 W/com.flowride( 4930): Unexpected CPU variant for X86 using defaults: x86
+    12-21 14:50:42.936 I/com.flowride( 4930): The ClassLoaderContext is a special shared library.
+    12-21 14:50:43.281 I/PlayCore( 4930): UID: [10167]  PID: [4930] AppUpdateService : requestUpdateInfo(com.flowride)
+    12-21 14:50:43.390 I/TetheringManager( 4930): registerTetheringEventCallback:com.flowride
+    12-21 14:50:44.227 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.package
+    12-21 14:50:44.228 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ga
+    12-21 14:50:44.228 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ga
+    12-21 14:50:44.228 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ch
+    12-21 14:50:44.228 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googleq
+    12-21 14:50:44.228 W/BroadcastQueue(  481): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.re
+    12-21 14:50:45.223 I/com.flowride( 4930): Background young concurrent copying GC freed 108389(4942KB) AllocSpace objects, 31(1800KB) LOS objects, 83% free, 4927KB/28MB, paused 4.829ms total 304.459ms
+    12-21 14:50:46.956 D/ArtManagerInternalImpl(  481): /data/misc/iorapd/com.flowride/23/com.flowride.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+    12-21 14:50:46.963 I/ActivityTaskManager(  481): Displayed com.flowride/.MainActivity: +1s431ms
+    12-21 14:50:47.684 I/iorapd  (  419): Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/23/com.flowride.MainActivity/raw_traces/1797864647683385585.perfetto_trace.pb
+    12-21 14:50:48.858 D/ProfileInstaller( 4930): Installing profile for com.flowride
+    12-21 14:50:56.630 D/AndroidRuntime( 5521): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:50:56.637 I/AndroidRuntime( 5521): Using default boot image
+    12-21 14:50:56.637 I/AndroidRuntime( 5521): Leaving lock profiling enabled
+    12-21 14:50:56.851 D/AndroidRuntime( 5521): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:50:57.997 D/AndroidRuntime( 5521): Shutting down VM
+    12-21 14:50:58.212 W/dex2oat32( 5541): /apex/com.android.art/bin/dex2oat32 --zip-fd=7 --zip-location=service-statsd.jar --input-vdex-fd=-1 --output-vdex-fd=9 --oat-fd=8 --oat-location=/data/dalvik-cache/x86/apex@com.andr
+    12-21 14:50:58.214 I/dex2oat32( 5541): setting boot class path to /apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art
+    12-21 14:50:59.492 D/AndroidRuntime( 5553): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:50:59.493 I/AndroidRuntime( 5553): Using default boot image
+    12-21 14:50:59.493 I/AndroidRuntime( 5553): Leaving lock profiling enabled
+    12-21 14:50:59.544 D/AndroidRuntime( 5553): Calling main entry com.android.commands.input.Input
+    12-21 14:50:59.559 D/AndroidRuntime( 5553): Shutting down VM
+    12-21 14:51:04.290 D/AndroidRuntime( 5604): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:04.292 I/AndroidRuntime( 5604): Using default boot image
+    12-21 14:51:04.292 I/AndroidRuntime( 5604): Leaving lock profiling enabled
+    12-21 14:51:04.347 D/AndroidRuntime( 5604): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:51:05.392 D/AndroidRuntime( 5604): Shutting down VM
+    12-21 14:51:05.948 D/AndroidRuntime( 5654): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:05.949 I/AndroidRuntime( 5654): Using default boot image
+    12-21 14:51:05.949 I/AndroidRuntime( 5654): Leaving lock profiling enabled
+    12-21 14:51:06.008 D/AndroidRuntime( 5654): Calling main entry com.android.commands.input.Input
+    12-21 14:51:06.019 D/AndroidRuntime( 5654): Shutting down VM
+    12-21 14:51:12.784 D/AndroidRuntime( 5675): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:51:12.785 I/AndroidRuntime( 5675): Using default boot image
+    12-21 14:51:12.785 I/AndroidRuntime( 5675): Leaving lock profiling enabled
+    12-21 14:51:12.833 D/AndroidRuntime( 5675): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:51:13.856 D/AndroidRuntime( 5675): Shutting down VM
+  FATAL_EXCEPTION_ABSENT: no FATAL EXCEPTION in 5492 logcat lines
+  distinct elqiser paths the app asked for:
+  SERVER_PATH_ABSENT: no elqiser.alwaysdata.net line in 5492 logcat lines
+  frames recorded: 3
+VERDICT: FLOWRIDE_CAPTURED

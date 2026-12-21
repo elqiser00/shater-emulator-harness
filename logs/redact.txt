@@ -1,0 +1,3 @@
+ocr-clean out/01-launch.20261221-145012.png
+ocr-clean out/02-after-skip.20261221-145012.png
+ocr-clean out/03-after-start.20261221-145012.png

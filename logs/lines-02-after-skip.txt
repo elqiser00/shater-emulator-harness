@@ -1,0 +1,25 @@
+y=170  x=976  My Profile
+y=150  x=773  FlowRide
+y=202  x=749  Smart Ride Control
+y=169  x=377  EN
+y=170  x=245  Appearance
+y=170  x=107  Logout
+y=384  x=777  Subscription
+y=422  x=797  Monthly
+y=406  x=154  Active
+y=554  x=624  Expires: ٣١ ديسمبر ٢٠٢٧
+y=554  x=189  ٣٧٤ days left
+y=742  x=850  Smart Control
+y=796  x=920  Idle
+y=976  x=482  Start
+y=1214 x=755  Permissions needed
+y=1273 x=537  Tap to set up the permissions required for Smart Control.
+y=1411 x=914  Quick Access
+y=1656 x=923  Ride filters
+y=1656 x=669  My areas
+y=1656 x=413  Pricing
+y=1656 x=157  Driving mode
+y=1927 x=924  Profiles
+y=1927 x=668  Notifications
+y=1927 x=413  Support
+y=1927 x=157  Privacy

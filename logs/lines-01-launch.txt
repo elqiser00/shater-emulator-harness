@@ -1,0 +1,5 @@
+y=1780 x=897  Step ١ of ٤
+y=1846 x=720  Activate your subscription
+y=1956 x=540  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+y=2105 x=898  Skip
+y=2105 x=211  Next
