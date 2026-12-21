@@ -1,0 +1,66 @@
+=== bootstrap state ===
+  BOOTSTRAP_STATE_UNKNOWN: the workflow did not export QA_BOOTSTRAP; cannot prove this run used a fresh password
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-130914
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=297 minSdk=26 targetSdk=33     versionName=1.0.2
+=== display: setting a real phone geometry ===
+  before: size=Physical size: 320x640 density=Physical density: 160
+  after:  size=Physical size: 320x640 density=Physical density: 160
+Override density: 142
+  target: a 360x720 dp logical screen on the 320x640 px panel (density 142)
+  display: 320x640 at 142 dpi  -> 1dp = 0.89px
+  focus after launch:   mCurrentFocus=Window{683ca6d u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=248  x=159  الشاطر لولي الأمر
+    y=321  x=160  Choose your language
+    y=353  x=160  اختار لغتك
+    y=411  x=232  العربية
+    y=411  x=88   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 232 411
+  permissions screen next
+  tapping 'متابعة' at 160 478
+  focus after onboarding:   mCurrentFocus=Window{bab2236 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=58   x=160  الشاطر لولي الأمر
+    y=116  x=159  تطبيق ولي الأمر
+    y=158  x=159  أهلًا بيك في الشاطر
+    y=231  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=278  x=199  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=363  x=277  كلمة السر
+    y=401  x=41   كلمة السر
+    y=505  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=556  x=246  نسيت كلمة السر؟
+    y=555  x=104  الإصدار ١.٠.٢ (٢٩٧)
+    y=606  x=160  دخول
+  editable fields: 160 317|160 402
+  phone field at 160 317 (keyboard closed)
+  STEP after tap: f1=MISSING f2=MISSING kb=true
+  identifier typed into the phone field: 010***55 (length 11)
+  STEP after typing the phone: f1=FILLED f2=MISSING kb=true
+  STEP after TAB: f1=EMPTY f2=MISSING kb=true
+  STEP after typing the password: f1=EMPTY f2=MISSING kb=true
+  STEP after hiding the keyboard: f1=EMPTY f2=MISSING kb=false
+  login button, verbatim from the dump: text=دخول bounds=[18,583][302,629] centre=160,606
+  tapping login at 160 606 (the centre of its own bounds)
+  focus 3s after the tap:   mCurrentFocus=Window{bab2236 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  logcat lines after the tap: 146
+  LOGIN_REQUEST_ABSENT: no network/login line in 146 logcat lines captured after the tap
+  focus after login tap:   mCurrentFocus=Window{bab2236 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  focus after login:   mCurrentFocus=Window{bab2236 u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  tapping the register link at 160 400
+  register fields: 160 260|160 308
+    submit_button(y1 y2 ymid)=none  ime_top=0  mInputShown=true
+    scrollable containers on the register screen: 1
+    REGISTER_BUTTON_AFTER_SCROLL: found y=496..539 إنشاء الحساب - the form does scroll, the button was below the fold
+    REGISTER_CHECK_INCOMPLETE: no submit button found on the register screen
+  focus after the register probe:   mCurrentFocus=Window{405c7a7 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{405c7a7 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+  WRONG_SCREEN: the app is in front but not on Home (  mCurrentFocus=Window{405c7a7 u0 com.shater.parent/com.shater.parent.RegisterActivity}) - every number on this screen is void
+VERDICT: WRONG_SCREEN_NOT_HOME
