@@ -1,0 +1,386 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.87.apk
+run timestamp: 20261221-002758
+=== install and open ===
+  ok: installed
+  on device:     versionCode=94 minSdk=26 targetSdk=34     versionName=0.6.87-qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== enable the app's own accessibility service BEFORE opening it (run 69) ===
+  enabled_accessibility_services = com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService
+  accessibility_enabled = 1
+    ACCESS:      Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+  frame 01-launch.20261221-002758.png sha256=98fd79e5281f71c1fbe35683db534da6cb1e05122725c2dffa1e35b3ae5f19ee bytes=38890
+  focus:   mCurrentFocus=Window{6f478c0 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261221-002758.png sha256=98fd79e5281f71c1fbe35683db534da6cb1e05122725c2dffa1e35b3ae5f19ee bytes=38890
+  android_id: 6f03f328e8c8ffbd
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=f1fdc25a
+  code field at 211 392
+  frame 01c-code-typed.20261221-002758.png sha256=c01592aa009be6e05bcbcda83f57015db70ba0a145993985704c26f7e354a20a bytes=42612
+  activate button at 206 514
+  frame 01d-after-activate.20261221-002758.png sha256=f21dc5f82ce2c98a2a89986ad0fea2dd3612088a4f1da9bf9937b0680de879cf bytes=25769
+  focus after activate:   mCurrentFocus=Window{eef10c6 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=96   x=107  عفريت التطبيقات
+        y=148  x=140  اختار رقم سري من 6 أرقام
+        y=291  x=79   1
+        y=291  x=199  2
+        y=291  x=318  3
+        y=363  x=79   4
+        y=363  x=199  5
+        y=363  x=318  6
+        y=435  x=79   7
+        y=435  x=199  8
+        y=435  x=318  9
+        y=507  x=136  ⌫
+        y=507  x=256  0
+        y=572  x=109  الرقم بيتخزن مشفّر على الجهاز، ومش بيطلع منه.
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== the 6-digit PIN screen, if the build asks for one ===
+  PIN screen detected: yes
+  frame 01e-after-pin.20261221-002758.png sha256=8d968188edc8916cd3f9fb40457070783db8a00fb768e8787f94574ddb926347 bytes=24993
+  the app asks to confirm the PIN - typing the same six digits again
+  frame 01e2-after-pin-confirm.20261221-002758.png sha256=a65b04006a270f92448de7394fa999f432057607c38b48a42e64cc68d8a883a3 bytes=64604
+  focus after the confirm digits:   mCurrentFocus=Window{eef10c6 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)
+  frame 01f-after-pin-confirm.20261221-002758.png sha256=c703d95f873175c381b3657af8f9f1d47ab3895561280b15ffca4c51c939cdec bytes=64808
+  focus after the PIN:   mCurrentFocus=Window{eef10c6 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  screen after the PIN:
+        y=38   x=18   الشغل
+        y=38   x=40   · البروفايل:
+        y=38   x=82   الخدمة: مقفولة
+        y=38   x=197  مساعد مشاويرك
+        y=38   x=278  عفريت التطبيقات
+        y=98   x=352  الوضع
+        y=128  x=323  عرض بس
+        y=156  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=224  x=141  خدمة إمكانية الوصول مقفولة
+        y=253  x=56   ابدأ
+        y=254  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=314  x=38   0
+        y=314  x=202  0
+        y=314  x=363  0
+        y=338  x=32   عدّيت
+        y=338  x=196  زايدت
+=== walk whatever onboarding shows, capturing every step ===
+  tap 'ابدأ' at 66 263
+  frame 02-step-1.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-2.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-3.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-4.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-5.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-6.20261221-002758.png sha256=962c89633a82491ba2a6274fe072d2837c326f9707d242deac5b0afcb94f94c3 bytes=66142
+  tap 'ابدأ' at 66 339
+  frame 02-step-7.20261221-002758.png sha256=8f888d7d8b395322f48355a93834ef0f0a10337a67328d97b77a27a774a2b4b5 bytes=65954
+  tap 'ابدأ' at 66 339
+  frame 02-step-8.20261221-002758.png sha256=413dde37c0709824e630b964b39d092d758479ad913c87a0ec661e8740b51f35 bytes=66021
+  tap 'ابدأ' at 66 339
+  frame 02-step-9.20261221-002758.png sha256=413dde37c0709824e630b964b39d092d758479ad913c87a0ec661e8740b51f35 bytes=66021
+  tap 'ابدأ' at 66 339
+  frame 02-step-10.20261221-002758.png sha256=413dde37c0709824e630b964b39d092d758479ad913c87a0ec661e8740b51f35 bytes=66021
+  onboarding stopped at step 10, focus:   mCurrentFocus=Window{eef10c6 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-02-step-10.xml
+        y=38   x=18   الشغل
+        y=38   x=40   · البروفايل:
+        y=38   x=82   الخدمة: مقفولة
+        y=38   x=197  مساعد مشاويرك
+        y=38   x=278  عفريت التطبيقات
+        y=90   x=28   مقدرتش أبدأ: خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افت
+        y=174  x=352  الوضع
+        y=204  x=323  عرض بس
+        y=232  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=300  x=141  خدمة إمكانية الوصول مقفولة
+        y=329  x=56   ابدأ
+        y=330  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=400  x=44   خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افتح إعدادات إمك
+        y=472  x=38   0
+        y=472  x=202  0
+        y=472  x=363  0
+        y=496  x=32   عدّيت
+        y=496  x=196  زايدت
+        y=496  x=359  قبلت
+        y=564  x=258  صحة الخدمة على جهازك
+        y=596  x=32   مقفولة
+        y=596  x=283  خدمة إمكانية الوصول
+        y=620  x=315  آخر فحص: 00:31
+        y=670  x=44   خدمة عفريت التطبيقات مقفولة. الموبايل بيفصلها لوحده بعد شوية
+        y=762  x=65   1. الإعدادات ← التطبيقات ← عفريت التطبيقات ← البطارية ← «غير
+        y=790  x=87   2. الإعدادات ← البطارية ← توفير الطاقة ← استثناء عفريت التطب
+        y=828  x=134  الإعفاء مفعّل: النظام مسموح له ما يقفلش التطبيق وهو شغال.
+        y=852  x=315  آخر فحص: 00:31
+        y=865  x=20   الأمان
+        y=865  x=82   السلوك
+        y=865  x=147  المناطق
+        y=865  x=212  السجل
+        y=865  x=273  الفلاتر
+        y=865  x=339  الرئيسية
+=== tab tour: capture every bottom tab, so the map and reading screens are not guessed ===
+  not locked (tab-1)
+  tab 1 'الرئيسية' at 363 889
+  frame 03-tab-1.20261221-002758.png sha256=413dde37c0709824e630b964b39d092d758479ad913c87a0ec661e8740b51f35 bytes=66021
+    screen after 'الرئيسية':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=90   x=28   مقدرتش أبدأ: خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افت
+          y=174  x=352  الوضع
+          y=204  x=323  عرض بس
+          y=232  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+          y=300  x=141  خدمة إمكانية الوصول مقفولة
+          y=329  x=56   ابدأ
+          y=330  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+          y=400  x=44   خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افتح إعدادات إمك
+          y=472  x=38   0
+          y=472  x=202  0
+          y=472  x=363  0
+          y=496  x=32   عدّيت
+          y=496  x=196  زايدت
+          y=496  x=359  قبلت
+          y=564  x=258  صحة الخدمة على جهازك
+          y=596  x=32   مقفولة
+          y=596  x=283  خدمة إمكانية الوصول
+  not locked (tab-2)
+  tab 2 'المناطق' at 171 889
+  frame 03-tab-2.20261221-002758.png sha256=011dcc018f59028d9a4e03a47bd32b845bf8209fde7a03994e71e41b9ce31bc2 bytes=38714
+    screen after 'المناطق':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=98   x=342  المناطق
+          y=122  x=32   كل منطقة ليها اسم ومفتاح. لو مقفولة، مفيش حاجة منها بتتحسب. 
+          y=176  x=206  استقبال مرفوض
+          y=176  x=301  استقبال مسموح
+          y=202  x=219  وجهة مرفوضة
+          y=202  x=306  وجهة مسموحة
+          y=244  x=84   تبديل تلقائي حسب المحافظة
+          y=280  x=32   لسه ما اتقرتش محافظة من الشاشة. أول عرض بيقول المحافظة، والم
+          y=352  x=296  ضيف منطقة
+          y=430  x=35   مفيش مناطق لسه. ضيف منطقة واكتب فيها أسماء الأماكن اللي تقبل
+          y=865  x=20   الأمان
+          y=865  x=82   السلوك
+          y=865  x=147  المناطق
+          y=865  x=214  السجل
+          y=865  x=275  الفلاتر
+          y=865  x=340  الرئيسية
+  not locked (tab-3)
+  tab 3 'السلوك' at 106 889
+  frame 03-tab-3.20261221-002758.png sha256=74d54913e74c9c303dcf47b6eba80a71977fc46dae5735bf7814d8686b7634d4 bytes=62246
+    screen after 'السلوك':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=98   x=350  الوضع
+          y=136  x=180  مفاوضة إن درايف
+          y=136  x=293  وضع العرض بس
+          y=168  x=32   التطبيق بيقرا العرض وبيوريك السعر والمسافة وسعر الكيلو. إنت 
+          y=216  x=143  إن درايف: عرض بس · دي دي: عرض بس · أوبر: عرض بس
+          y=284  x=356  تنبيه
+          y=326  x=84   صوت
+          y=380  x=84   إخفاء الدايرة العايمة
+          y=416  x=68   الدايرة بتختفي من الشاشة، والقراية شغالة زي ما هي والكارت بي
+          y=458  x=84   إظهار آخر السطور المقروءة
+          y=494  x=32   بيوري آخر ١٥ سطر قراهم التطبيق من الشاشة، وبيعلّم اللي فيه «
+          y=542  x=75   بيقول السعر وسعر الكيلو أول ما العرض ييجي، من غير ما تبص على
+          y=584  x=84   اهتزاز
+          y=638  x=84   رفض أوتوماتيك
+          y=674  x=32   مقفول (الافتراضي): إنت اللي بتدوس «رفض» بنفسك. لو شغّلته، ال
+          y=722  x=32   الرفض الأوتوماتيك بيشتغل جوّه إن درايف وفي وضع المفاوضة بس. 
+          y=865  x=20   الأمان
+  not locked (tab-4)
+  tab 4 'السجل' at 238 889
+  frame 03-tab-4.20261221-002758.png sha256=06330d22185021855798e738a6d8bca4ced59b1b51b16fbeaf78bf99e9cdfb1f bytes=33109
+    screen after 'السجل':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=77   x=267  امبارح
+          y=77   x=333  النهاردة
+          y=148  x=310  عروض النهاردة
+          y=180  x=49   —
+          y=180  x=144  0
+          y=180  x=226  0
+          y=180  x=296  0
+          y=180  x=366  0
+          y=204  x=32   متوسط ج/كم
+          y=204  x=132  قدّم عرض
+          y=204  x=221  رفضها
+          y=204  x=294  قبلها
+          y=204  x=362  شافها
+          y=236  x=47   مجموع أسعار العروض اللي قبلتها: 0.00 ج.م. ده سعر العرض وقت م
+          y=286  x=224  السعر = اللي العميل بيدفعه · ج/كم = صافي ليك
+          y=336  x=244  مفيش عروض متسجلة النهاردة.
+          y=364  x=179  التطبيق بيسجّل العرض لما يظهر على الشاشة وهو شغال.
+  not locked (tab-5)
+  tab 5 'الفلاتر' at 299 889
+  frame 03-tab-5.20261221-002758.png sha256=269cca3ac1327bed7064cfc8df8625116631437688d3e2d0446e471cc82f7882 bytes=58058
+    screen after 'الفلاتر':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=98   x=324  البروفايلات
+          y=126  x=32   الوقوف على بروفايل معناها إن فلاتره هي اللي شغالة، والفلاتر 
+          y=192  x=341  الشغل
+          y=242  x=32   الشغل
+          y=298  x=93   الاسم فوق بيتغيّر هنا. الفلاتر اللي جوه الشغل هي اللي بتشتغل
+          y=340  x=216  امسح فلاتره
+          y=340  x=306  بروفايل جديد
+          y=380  x=32   مش جوه البروفايل: التطبيقات المفعّلة، الصوت والقراءة، والسما
+          y=472  x=313  الحجز والسفر
+          y=496  x=176  قارئ الحجوزات لسه ما اتجربش على شاشة حقيقية
+          y=538  x=84   قارئ الحجوزات
+          y=584  x=303  السفر بين المدن
+          y=608  x=32   المدن وأعلى سعر لكل واحدة، بالشكل ده: الإسكندرية:1500, مطروح
+          y=736  x=84   في السفر أعرض سعري أنا
+          y=772  x=176  هيعرض المبلغ اللي كتبته للمدينة، مش سعر الراكب.
+          y=800  x=32   1
+          y=800  x=41   أبعد يوم سفر
+  not locked (tab-6)
+  tab 6 'الأمان' at 44 889
+  frame 03-tab-6.20261221-002758.png sha256=549a364989aeaeda79e29ae3ed8a973db8a61691b741200cb300dbb513defc4d bytes=60925
+    screen after 'الأمان':
+          y=38   x=18   الشغل
+          y=38   x=40   · البروفايل:
+          y=38   x=82   الخدمة: مقفولة
+          y=38   x=197  مساعد مشاويرك
+          y=38   x=278  عفريت التطبيقات
+          y=98   x=334  الترخيص
+          y=122  x=276  الترخيص سليم بلا نهاية
+          y=152  x=239  بصمة الجهاز: 92685c6403d4…
+          y=200  x=328  حدّث
+          y=278  x=354  القفل
+          y=302  x=32   لو سبت التطبيق أكتر من ٥ دقايق، شاشاته بتتقفل وتطلب البصمة أ
+          y=374  x=190  غيّر الرقم
+          y=374  x=292  اقفل دلوقتي
+          y=452  x=258  صحة الخدمة على جهازك
+          y=484  x=32   مقفولة
+          y=484  x=283  خدمة إمكانية الوصول
+          y=508  x=315  آخر فحص: 00:32
+          y=558  x=44   خدمة عفريت التطبيقات مقفولة. الموبايل بيفصلها لوحده بعد شوية
+          y=650  x=65   1. الإعدادات ← التطبيقات ← عفريت التطبيقات ← البطارية ← «غير
+          y=678  x=87   2. الإعدادات ← البطارية ← توفير الطاقة ← استثناء عفريت التطب
+          y=716  x=134  الإعفاء مفعّل: النظام مسموح له ما يقفلش التطبيق وهو شغال.
+          y=740  x=315  آخر فحص: 00:32
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=3434
+  distance-view lines: 0
+  latitude exception lines: 0
+  round 2: logcat lines=3439
+  distance-view lines: 0
+  latitude exception lines: 0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_PRICE_NOT_IN_TREE
+  ALL TEXTS ON THIS SCREEN (verbatim):
+        y=38   x=18   الشغل
+        y=38   x=40   · البروفايل:
+        y=38   x=82   الخدمة: مقفولة
+        y=38   x=197  مساعد مشاويرك
+        y=38   x=278  عفريت التطبيقات
+        y=90   x=28   مقدرتش أبدأ: خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افت
+        y=174  x=352  الوضع
+        y=204  x=323  عرض بس
+        y=232  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=300  x=141  خدمة إمكانية الوصول مقفولة
+        y=329  x=56   ابدأ
+        y=330  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=400  x=44   خدمة إمكانية الوصول مقفولة. من شاشة الأمان: افتح إعدادات إمك
+        y=472  x=38   0
+        y=472  x=202  0
+        y=472  x=363  0
+        y=496  x=32   عدّيت
+        y=496  x=196  زايدت
+        y=496  x=359  قبلت
+        y=564  x=258  صحة الخدمة على جهازك
+        y=596  x=32   مقفولة
+        y=596  x=283  خدمة إمكانية الوصول
+        y=620  x=315  آخر فحص: 00:31
+        y=670  x=44   خدمة عفريت التطبيقات مقفولة. الموبايل بيفصلها لوحده بعد شوية
+        y=762  x=65   1. الإعدادات ← التطبيقات ← عفريت التطبيقات ← البطارية ← «غير
+        y=790  x=87   2. الإعدادات ← البطارية ← توفير الطاقة ← استثناء عفريت التطب
+        y=828  x=134  الإعفاء مفعّل: النظام مسموح له ما يقفلش التطبيق وهو شغال.
+        y=852  x=315  آخر فحص: 00:31
+        y=865  x=20   الأمان
+        y=865  x=82   السلوك
+        y=865  x=147  المناطق
+        y=865  x=212  السجل
+        y=865  x=273  الفلاتر
+        y=865  x=339  الرئيسية
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== the Android settings permissions screen, as an eye-witness shot ===
+  frame 04b-app-info.20261221-002758.png sha256=c31fd1bf9fd8e696472c26dc13a007d9c20c9cf89c994a5e868b3607b50af3f5 bytes=36953
+  Permissions row at 115 391
+  frame 04c-app-permissions.20261221-002758.png sha256=c31fd1bf9fd8e696472c26dc13a007d9c20c9cf89c994a5e868b3607b50af3f5 bytes=36953
+  settings screen focus:   mCurrentFocus=Window{de5badb u0 com.android.settings/com.android.settings.applications.InstalledAppDetails}
+  app info texts: App info عفريت التطبيقات|Open Uninstall Force stop|Notifications ~0 notifications per week Permissions|No permissions requested Storage & cache 27.26 MB used in internal storage|Mobile data & Wi‑Fi No data used Advanced|Screen time, Battery, Open by default
+  frame 04d-back-in-app.20261221-002758.png sha256=719c12044d97f9ff52c149de984b0a4bb25f87843dc7ce8178cb167c398c4790 bytes=60704
+  focus back in app:   mCurrentFocus=Window{eef10c6 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== C) there is no floating bubble or circle any more: prove it from the window list ===
+  frame 04-overlay-check.20261221-002758.png sha256=719c12044d97f9ff52c149de984b0a4bb25f87843dc7ce8178cb167c398c4790 bytes=60704
+  overlay windows for the package: 0
+  services declared on the device: ServiceDispatcher com.sikka.driver.service.SikkaAccessibilityService 
+  NO_OVERLAY_WINDOW
+=== D) stop / start the service ===
+  frame 06-before-stop.20261221-002758.png sha256=719c12044d97f9ff52c149de984b0a4bb25f87843dc7ce8178cb167c398c4790 bytes=60704
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== E) the map and the pin, at 412x915 ===
+  not locked (e-map)
+  not locked (e-map2)
+  frame 10-map-412x915.20261221-002758.png sha256=f8fca6b96be43827bb19e01ec5a7c01d8c930a8943ee994502737345cfcf85c5 bytes=29622
+  distinct colours on the frame: 965 (a real map is thousands; a flat UI screen is tens)
+  THIS FRAME IS: map_by_colours
+  top colours on the frame (evidence for the pin colour, not a guess):
+            280578: (11,15,20,255) #0B0F14FF srgba(11,15,20,1)
+             66222: (18,24,33,255) #121821FF srgba(18,24,33,1)
+             17565: (12,42,37,255) #0C2A25FF srgba(12,42,37,1)
+              2524: (30,40,54,255) #1E2836FF srgba(30,40,54,1)
+              1182: (232,238,245,255) #E8EEF5FF srgba(232,238,245,1)
+               694: (22,208,139,255) #16D08BFF srgba(22,208,139,1)
+               528: (24,33,48,255) #182130FF srgba(24,33,48,1)
+               264: (23,31,42,255) #171F2AFF srgba(23,31,42,1)
+               264: (19,25,35,255) #131923FF srgba(19,25,35,1)
+               242: (255,255,255,255) #FFFFFFFF white
+  ShMarkers lines: 0
+  pin (count centroid_y minx maxx miny maxy): NOT_MEASURED blob_too_big w=332 h=3 px=256
+  app centre=? · target on 915 = 232
+  frames recorded: 29
+VERDICT: SIKKA_UI_CAPTURED
