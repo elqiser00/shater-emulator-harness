@@ -1,0 +1,10 @@
+ocr-clean out/01-launch.20261221-141624.png
+ocr-clean out/03-after-onboarding.20261221-141624.png
+ocr-clean out/04a-right-after-tap.20261221-141624.png
+ocr-clean out/04-typed-phone.20261221-141624.png
+ocr-clean out/04c-both-fields-filled.20261221-141624.png
+ocr-clean out/04b-keyboard-hidden.20261221-141624.png
+ocr-clean out/05-after-login.20261221-141624.png
+ocr-clean out/s1-home.20261221-141624.png
+ocr-clean out/s2-settings-en.20261221-141624.png
+ocr-clean out/s3-drawer-en.20261221-141624.png

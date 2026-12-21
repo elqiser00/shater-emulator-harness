@@ -1,0 +1,166 @@
+=== bootstrap state ===
+  BOOTSTRAP_STATE_UNKNOWN: the workflow did not export QA_BOOTSTRAP; cannot prove this run used a fresh password
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-141624
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=297 minSdk=26 targetSdk=33     versionName=1.0.2
+=== display: read only, no overrides ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  the panel comes from the AVD profile; this script never changes it
+  panel guard: size=1080x2400 density=420
+  PANEL_OK: 1080x2400 - the login form has room for both fields
+  display: 1080x2400 at 420 dpi  -> 1dp = 2.62px
+  focus after launch:   mCurrentFocus=Window{c5413e6 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=992  x=540  الشاطر لولي الأمر
+    y=1206 x=540  Choose your language
+    y=1299 x=540  اختار لغتك
+    y=1471 x=786  العربية
+    y=1471 x=293  English
+=== onboarding: language -> permissions -> login ===
+  language screen first - choosing English for the translation pass
+  tapping 'English' at 293 1471
+  permissions screen next
+  'متابعة' not on screen
+  tapping 'Continue' at 539 1624
+  focus after onboarding:   mCurrentFocus=Window{fd24a73 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=174  x=539  Shater for Teachers
+    y=342  x=539  Teacher app
+    y=461  x=539  Welcome to Shater
+    y=673  x=540  Sign in, stay available, and get tutoring requests near you
+    y=810  x=183  Mobile or email
+    y=1063 x=132  Password
+    y=1179 x=956  Password
+    y=1491 x=540  No account yet? Sign up now
+    y=1643 x=550  Use fingerprint
+    y=2019 x=540  Shater — a verified tutor who comes to your home
+    y=2150 x=242  Forgot password?
+    y=2149 x=729  Version ١.٠.٢ (٢٩٧)
+    y=2252 x=540  Sign in
+  editable fields: 540 926|540 1179
+  identifier typed into the phone field: 010***55 (length 11)
+  field 1 try 1: tap 540 926 then type
+  field 1 after try 1: FILLED
+  PHONE_FIELD_FILLED
+  field 2 try 1: tap 540 1179 then type
+  field 2 after try 1: FILLED
+  PASSWORD_FIELD_FILLED
+  both fields: f1=FILLED f2=FILLED kb=false
+  login button, verbatim from the dump: none
+  tapping login at 540 2252 (the centre of its own bounds)
+  focus 3s after the tap:   mCurrentFocus=Window{9edd959 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LEFT_LOGINACTIVITY=yes - the app moved off LoginActivity
+  logcat lines after the tap: 275
+  LOGIN_REQUEST_ABSENT: no r=login or /login line in 275 logcat lines after the tap (device/register and other POSTs are not counted)
+  focus after login tap:   mCurrentFocus=Window{9edd959 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{9edd959 u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  no register link on the login screen - not measured
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{9edd959 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  the app's Home is in front - this is a real home screen
+    screen 1080x2400  density 420.0 dpi  (1dp = 2.62px)
+    node y=32..150  h=118px (45.0dp)  w=1006px  x=37..1043  padL=37px padR=37px  class=LinearLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=192..906  padL=192px padR=174px  class=FrameLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=192..906  padL=192px padR=174px  class=EditText  text=Search for a teacher or subject
+    node y=32..150  h=118px (45.0dp)  w=835px  x=192..1027  padL=192px padR=53px  class=LinearLayout  text=
+    node y=252..533  h=281px (107.0dp)  w=989px  x=45..1034  padL=45px padR=46px  class=LinearLayout  text=
+    node y=350..412  h=62px (23.6dp)  w=905px  x=87..992  padL=87px padR=88px  class=TextView  text=You can still see the teachers and book 
+    BANNER_CANDIDATE[s1-home] h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+    CARD_CANDIDATE[s1-home] 1: y=0..2274 h=2274px (866.3dp) w=1080px padL=0px padR=0px
+  screen 1 text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=549  Search for a teacher or subject
+    y=91   x=238  Search by name or subject
+    y=91   x=968  Available now
+    y=313  x=539  The map isn't working
+    y=381  x=539  You can still see the teachers and book from below.
+    y=467  x=539  Try again
+    y=1003 x=1021 My location
+    y=1313 x=440  Teachers near you
+    y=1313 x=933  Show all
+    y=1449 x=350  ⁨TEST - مدرس ⁦(walk ١٤-١٢)⁩⁩
+    y=1568 x=304  رياضيات
+    y=1644 x=304  ⁨Male · ١٠٠ EGP per lesson • Too far away⁩
+    y=1746 x=471  Book
+    y=1449 x=893  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=847  رياضيات
+    y=1644 x=847  ⁨Male · ١٠٠ EGP per lesson • Too far away⁩
+    y=1746 x=1014 Book
+    y=2188 x=91   Available now
+    y=2188 x=594  Start booking
+    y=91   x=59   Menu
+    y=91   x=1021 Settings
+=== English pass: home -> settings -> menu ===
+  tapping the settings gear at 1021 91 (its own bounds)
+  focus:   mCurrentFocus=Window{77198ab u0 com.shater.parent/com.shater.parent.SettingsActivity}
+  settings screen, verbatim:
+    y=355  x=166  My account
+    y=283  x=619  TEST - ولي أمر (walk ١١-١٢)
+    y=351  x=619  [PH]
+    y=429  x=418  Mobile verified
+    y=584  x=152  Students
+    y=759  x=142  My children
+    y=732  x=567  My children
+    y=797  x=567  Sara and Youssef · edit their details
+    y=759  x=961  My children
+    y=941  x=128  Billing
+    y=1116 x=142  Notifications
+    y=1089 x=567  Notifications
+    y=1154 x=567  On — messages and lessons
+    y=1116 x=961  Notifications
+    y=1337 x=142  Favourite teachers
+    y=1310 x=567  Favourite teachers
+    y=1375 x=567  The teachers you like
+    y=1337 x=961  Favourite teachers
+    y=1559 x=540  Invite another parent
+    y=1558 x=142  Invite another parent
+    y=1531 x=567  Invite another parent
+    y=1596 x=567  Your invite code
+    y=1558 x=961  Invite another parent
+    y=1779 x=142  Change password
+    y=1752 x=567  Change password
+    y=1817 x=567  Last changed ٣ months ago
+    y=1779 x=961  Change password
+    y=1981 x=540  Add your email
+    y=2157 x=540  Verify your email
+    y=0    x=0    Log out
+  tapping the menu at 59 91 (its own bounds)
+  focus:   mCurrentFocus=Window{c275d6a u0 com.shater.parent/com.shater.parent.DrawerActivity}
+  drawer, verbatim:
+    y=278  x=123  My account
+    y=206  x=378  TEST - ولي أمر (walk ١١-١٢)
+    y=274  x=378  [PH]
+    y=352  x=375  Mobile verified
+    y=502  x=299  Invite a friend
+    y=678  x=299  Send your invite code to friends — you get a reward for every friend who signs up with it.
+    y=887  x=281  See the benefits
+    y=1134 x=161  ٠
+    y=1207 x=161  Bookings
+    y=1134 x=436  ٠
+    y=1207 x=436  Requests
+    y=1343 x=299  Home
+    y=1480 x=299  Bookings
+    y=1617 x=299  My children
+    y=1754 x=299  My requests
+    y=1891 x=299  Favourites
+    y=2028 x=299  Invite a friend
+    y=2165 x=299  Help centre
+    y=2254 x=299  Notifications
+    y=0    x=0    Settings
+  ENGLISH_TEXT_SEEN[s1-home]: latin UI strings are present
+  ENGLISH_TEXT_SEEN[s2-settings-en]: latin UI strings are present
+  ENGLISH_TEXT_SEEN[s3-drawer-en]: latin UI strings are present
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home EN          h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+  s2-settings-en settings EN      NOT_MEASURED
+  s3-drawer-en menu EN          NOT_MEASURED
+=== logcat: looking for the card/geo line ===
+  logcat lines captured: 644
+  SELECT_FROM_CARD_ABSENT: no line containing selectFromCard in 644 logcat lines
+  NO_LATLON_LINE: the phrase 'no lat/lon' does not appear in the captured logcat
+  frames recorded: 10
+VERDICT: BANNER_MEASURED
