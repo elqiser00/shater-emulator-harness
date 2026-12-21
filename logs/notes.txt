@@ -1,0 +1,120 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-182624
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{279870b u0 ImmersiveModeConfirmation}
+  frame s0-immersive sha=13d4d783f4609f45971a5f9e05af25f8901b0ef3bfbcbbf73b82d5919822669a
+  tapping 'GOT IT' at 859 527
+  pass 2 focus:   mCurrentFocus=Window{a73c03f u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  frame s1-language sha=af1fc406afe925e03951ea9aa0d4022a472f1917f718ddfa8e241fd43b5ad32d
+  tapping 'العربية' at 786 1363
+  pass 3 focus:   mCurrentFocus=Window{789c45f u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=4252bca8b9e7dcc20793c378d1101975f6d0835e46086073f415c4bf5367a1d9
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1402
+  pass 4 focus:   mCurrentFocus=Window{32f77e5 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=e96f412fbb994fb0babd9677f1af5f0cff64947296dc0bcd9b8741a255db2f37
+  tapping 'لاحقًا' at 238 1455
+  pass 5 focus:   mCurrentFocus=Window{b79c5a0 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  frame s3-login sha=b382a4e01aa612b7845468126518d14c9d4ed35a7ad5e84e08e65fa842acc3b5
+  reached the login screen
+  focus after onboarding:   mCurrentFocus=Window{b79c5a0 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  [s3-login] text, verbatim:
+    y=239  x=539  الشاطر للمدرسين
+    y=407  x=539  تطبيق المدرس
+    y=526  x=539  أهلًا بيك في الشاطر
+    y=778  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=872  x=908  الموبايل أو الإيميل
+    y=1125 x=965  كلمة السر
+    y=1241 x=124  كلمة السر
+    y=1412 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1536 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2035 x=898  نسيت كلمة السر؟
+    y=2034 x=411  النسخة ⁦1.0.2⁩
+    y=2175 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 988 then type
+  field 2: tap 540 1241 then type
+  login button: tapping 540 2175
+  focus after login:   mCurrentFocus=Window{228c4f6 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  TOP_SCREEN: HomeActivity - inside the app
+  frame s4-after-login sha=d6121e2c6a367cadd03bda9cb238a519f753e69ad681fbd1f43a36ab6cfff642
+  DUMP_FAILED[s4-after-login]: ERROR: could not get idle state.
+  uiautomator on this screen:   DUMP_FAILED[s4-after-login]: ERROR: could not get idle state.
+DUMP_FAILED_EXPECTED_ON_LIVE_SCREEN
+=== step 3: the ShHttp table after login ===
+  every distinct ShHttp line after login:
+          6 route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+          3 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+          2 route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":"بكالوريوس تربية","bio":"حساب تجريبي للاختبار — مش مدرس حقيقي","governorate":"الإسكندرية","city":"المنتزه أول","is_available":0,"age":30,"years_experience":5,"photo_path":null,"lesson_price":100,"approved":1,"review_status":"active","review_note":"test account — walk 2026-12-14","reviewed_at":"2026-12-14 13:19:41","gender":"male","documents":[{"id":480012,"kin
+          2 route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+          2 route=teacher/earnings code=200 body={"ok":true,"count":0,"total":0,"recent":[],"today_total":0,"in_progress_total":0,"cash_received":0,"commission":0,"ref_credit_deduct":0,"net":0,"currency":"EGP","credit_balance":0,"credit_expires_at":null}
+          1 route=me code=200 body={"ok":true,"me":{"id":5650791,"name":"TEST - مدرس (walk 14-12)","phone":"***","role":"teacher","email":null,"email_verified":false,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"comple
+          1 route=login code=200 body={"ok":true,"user":{"id":5650791,"role":"teacher","name":"TEST - مدرس (walk 14-12)","phone":"***","email":null,"email_verified":0,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+          1 route=device/register code=200 body={"ok":true}
+          1 route=app-version&app=teacher code=200 body={"ok":true,"version_code":108,"version_name":"1.0.1","min_version_code":0,"apk_url":"https:\/\/elqiser.alwaysdata.net\/dl\/shater-teacher-latest.apk","message":""}
+  total ShHttp lines: 19
+  QA_PREFIX_ABSENT: no line contains qa-4d7c1b9ae2f60c58
+=== step 4: walk the four tabs by pixel, one frame each ===
+  tapping tabs-account at 135 2172 (125/1000 x 905/1000 of 1080x2400)
+  frame s5-tabs-account sha=acac3e3c7f8c02ac1958f5ae3391d149129e10981fc761c81a3e494c7f182237
+  [tabs-account] focus:   mCurrentFocus=Window{228c4f6 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  [tabs-account] ShHttp so far:
+          7 route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+          3 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+          2 route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":"بكالوريوس تربية","bio":"حساب تجريبي للاختبار — مش مدرس حقيقي","governorate":"الإسكندرية","city":"المنتزه أول","is_available":0,"age":30,"years_experience":5,"photo_path":null,"lesson_price":100,"approved":1,"review_status":"active","review_note":"test account — walk 2026-12-14","reviewed_at":"2026-12-14 13:19:41","gender":"male","documents":[{"id":480012,"kin
+          2 route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+          2 route=teacher/earnings code=200 body={"ok":true,"count":0,"total":0,"recent":[],"today_total":0,"in_progress_total":0,"cash_received":0,"commission":0,"ref_credit_deduct":0,"net":0,"currency":"EGP","credit_balance":0,"credit_expires_at":null}
+          1 route=me code=200 body={"ok":true,"me":{"id":5650791,"name":"TEST - مدرس (walk 14-12)","phone":"***","role":"teacher","email":null,"email_verified":false,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"comple
+          1 route=login code=200 body={"ok":true,"user":{"id":5650791,"role":"teacher","name":"TEST - مدرس (walk 14-12)","phone":"***","email":null,"email_verified":0,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+          1 route=device/register code=200 body={"ok":true}
+  tapping tabs-earnings at 405 2172 (375/1000 x 905/1000 of 1080x2400)
+  frame s5-tabs-earnings sha=acac3e3c7f8c02ac1958f5ae3391d149129e10981fc761c81a3e494c7f182237
+  [tabs-earnings] focus:   mCurrentFocus=Window{228c4f6 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  [tabs-earnings] ShHttp so far:
+          7 route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+          3 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+          2 route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":"بكالوريوس تربية","bio":"حساب تجريبي للاختبار — مش مدرس حقيقي","governorate":"الإسكندرية","city":"المنتزه أول","is_available":0,"age":30,"years_experience":5,"photo_path":null,"lesson_price":100,"approved":1,"review_status":"active","review_note":"test account — walk 2026-12-14","reviewed_at":"2026-12-14 13:19:41","gender":"male","documents":[{"id":480012,"kin
+          2 route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+          2 route=teacher/earnings code=200 body={"ok":true,"count":0,"total":0,"recent":[],"today_total":0,"in_progress_total":0,"cash_received":0,"commission":0,"ref_credit_deduct":0,"net":0,"currency":"EGP","credit_balance":0,"credit_expires_at":null}
+          1 route=me code=200 body={"ok":true,"me":{"id":5650791,"name":"TEST - مدرس (walk 14-12)","phone":"***","role":"teacher","email":null,"email_verified":false,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"comple
+          1 route=login code=200 body={"ok":true,"user":{"id":5650791,"role":"teacher","name":"TEST - مدرس (walk 14-12)","phone":"***","email":null,"email_verified":0,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+          1 route=device/register code=200 body={"ok":true}
+  tapping tabs-orders at 675 2172 (625/1000 x 905/1000 of 1080x2400)
+  frame s5-tabs-orders sha=acac3e3c7f8c02ac1958f5ae3391d149129e10981fc761c81a3e494c7f182237
+  [tabs-orders] focus:   mCurrentFocus=Window{228c4f6 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  [tabs-orders] ShHttp so far:
+          8 route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+          3 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+          2 route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":"بكالوريوس تربية","bio":"حساب تجريبي للاختبار — مش مدرس حقيقي","governorate":"الإسكندرية","city":"المنتزه أول","is_available":0,"age":30,"years_experience":5,"photo_path":null,"lesson_price":100,"approved":1,"review_status":"active","review_note":"test account — walk 2026-12-14","reviewed_at":"2026-12-14 13:19:41","gender":"male","documents":[{"id":480012,"kin
+          2 route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+          2 route=teacher/earnings code=200 body={"ok":true,"count":0,"total":0,"recent":[],"today_total":0,"in_progress_total":0,"cash_received":0,"commission":0,"ref_credit_deduct":0,"net":0,"currency":"EGP","credit_balance":0,"credit_expires_at":null}
+          1 route=me code=200 body={"ok":true,"me":{"id":5650791,"name":"TEST - مدرس (walk 14-12)","phone":"***","role":"teacher","email":null,"email_verified":false,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"comple
+          1 route=login code=200 body={"ok":true,"user":{"id":5650791,"role":"teacher","name":"TEST - مدرس (walk 14-12)","phone":"***","email":null,"email_verified":0,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+          1 route=device/register code=200 body={"ok":true}
+  tapping tabs-home at 945 2172 (875/1000 x 905/1000 of 1080x2400)
+  frame s5-tabs-home sha=acac3e3c7f8c02ac1958f5ae3391d149129e10981fc761c81a3e494c7f182237
+  [tabs-home] focus:   mCurrentFocus=Window{228c4f6 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  [tabs-home] ShHttp so far:
+          8 route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+          3 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+          2 route=teacher/profile code=200 body={"ok":true,"profile":{"qualification":"بكالوريوس تربية","bio":"حساب تجريبي للاختبار — مش مدرس حقيقي","governorate":"الإسكندرية","city":"المنتزه أول","is_available":0,"age":30,"years_experience":5,"photo_path":null,"lesson_price":100,"approved":1,"review_status":"active","review_note":"test account — walk 2026-12-14","reviewed_at":"2026-12-14 13:19:41","gender":"male","documents":[{"id":480012,"kin
+          2 route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+          2 route=teacher/earnings code=200 body={"ok":true,"count":0,"total":0,"recent":[],"today_total":0,"in_progress_total":0,"cash_received":0,"commission":0,"ref_credit_deduct":0,"net":0,"currency":"EGP","credit_balance":0,"credit_expires_at":null}
+          1 route=me code=200 body={"ok":true,"me":{"id":5650791,"name":"TEST - مدرس (walk 14-12)","phone":"***","role":"teacher","email":null,"email_verified":false,"contact_chat":1,"contact_call_app":1,"contact_call_phone":0,"contact":{"chat":1,"call_app":1,"call_phone":0},"photo_path":null,"photoUrl":""},"account":null,"stats":{"acceptance_accepted":0,"acceptance_decided":0,"acceptance_rate":null,"completion_completed":0,"comple
+          1 route=login code=200 body={"ok":true,"user":{"id":5650791,"role":"teacher","name":"TEST - مدرس (walk 14-12)","phone":"***","email":null,"email_verified":0,"photo_path":null,"photoUrl":""},"account":null,"token":"***","refresh_token":"***","expires_in":1209600,"token_type":"Bearer"}
+          1 route=device/register code=200 body={"ok":true}
+  frame s6-final sha=acac3e3c7f8c02ac1958f5ae3391d149129e10981fc761c81a3e494c7f182237
+  frames recorded: 11
+  SUMMARY top_screen=HomeActivity
+  SUMMARY shhttp_routes=app-config,app-version,device/register,login,me,offers,teacher/earnings,teacher/earnings/monthly,teacher/profile
+  SUMMARY login_posted=1 availability_posted=0
+VERDICT: TICKET_RUN_CAPTURED
