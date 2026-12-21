@@ -1,0 +1,132 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-122039
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=295 minSdk=26 targetSdk=33     versionName=1.0.1
+=== display: setting a real phone geometry ===
+  before: size=Physical size: 320x640 density=Physical density: 160
+  after:  size=Physical size: 320x640 density=Physical density: 160
+Override density: 142
+  target: a 360x720 dp logical screen on the 320x640 px panel (density 142)
+  display: 320x640 at 142 dpi  -> 1dp = 0.89px
+  focus after launch:   mCurrentFocus=Window{9896de9 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=248  x=159  الشاطر لولي الأمر
+    y=321  x=160  Choose your language
+    y=353  x=160  اختار لغتك
+    y=411  x=232  العربية
+    y=411  x=88   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 232 411
+  permissions screen next
+  tapping 'متابعة' at 160 478
+  focus after onboarding:   mCurrentFocus=Window{de4d169 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=58   x=160  الشاطر لولي الأمر
+    y=116  x=159  تطبيق ولي الأمر
+    y=158  x=159  أهلًا بيك في الشاطر
+    y=231  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=278  x=199  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=363  x=277  كلمة السر
+    y=401  x=41   كلمة السر
+    y=505  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=556  x=246  نسيت كلمة السر؟
+    y=555  x=104  الإصدار ١.٠.١ (٢٩٥)
+    y=606  x=160  دخول
+  editable fields: 160 317|160 402
+  phone field at 160 317 (keyboard closed)
+  STEP after tap: f1=MISSING f2=MISSING kb=true
+  STEP after typing the phone: f1=FILLED f2=MISSING kb=true
+  STEP after TAB: f1=EMPTY f2=MISSING kb=true
+  STEP after typing the password: f1=EMPTY f2=MISSING kb=true
+  STEP after hiding the keyboard: f1=EMPTY f2=MISSING kb=false
+  tapping login at 160 606
+  focus after login tap:   mCurrentFocus=Window{de4d169 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  focus after login:   mCurrentFocus=Window{de4d169 u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  tapping the register link at 160 400
+  register fields: 160 260|160 308
+    submit_button(y1 y2 ymid)=none  ime_top=0  mInputShown=true
+    scrollable containers on the register screen: 1
+    REGISTER_BUTTON_AFTER_SCROLL: found y=496..539 إنشاء الحساب - the form does scroll, the button was below the fold
+    REGISTER_CHECK_INCOMPLETE: no submit button found on the register screen
+  focus after the register probe:   mCurrentFocus=Window{34b9646 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{34b9646 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+  the app window is in front
+    screen 320x640  density 142.0 dpi  (1dp = 0.89px)
+    node y=0..13  h=13px (14.6dp)  w=200px  x=60..260  padL=60px padR=60px  class=TextView  text=حساب جديد لولي الأمر
+    node y=17..39  h=22px (24.8dp)  w=194px  x=63..257  padL=63px padR=63px  class=TextView  text=دقيقة واحدة وتبدأ تدور على مدرس
+    node y=57..105  h=48px (54.1dp)  w=244px  x=38..282  padL=38px padR=38px  class=EditText  text=[PH]
+    node y=105..153  h=48px (54.1dp)  w=244px  x=38..282  padL=38px padR=38px  class=EditText  text=[PH]
+    node y=157..179  h=22px (24.8dp)  w=244px  x=38..282  padL=38px padR=38px  class=TextView  text=مثال: ٠١xxxxxxxxx
+    BANNER_CANDIDATE[s1-home] none - no full-width node of at least 40dp in the top band
+    CARD_CANDIDATE[s1-home] 1: y=57..105 h=48px (54.1dp) w=244px padL=38px padR=38px
+    CARD_CANDIDATE[s1-home] 2: y=105..153 h=48px (54.1dp) w=244px padL=38px padR=38px
+    CARD_CANDIDATE[s1-home] 3: y=179..227 h=48px (54.1dp) w=244px padL=38px padR=38px
+    CARD_CANDIDATE[s1-home] 4: y=227..275 h=48px (54.1dp) w=244px padL=38px padR=38px
+    CARD_CANDIDATE[s1-home] 5: y=301..349 h=48px (54.1dp) w=244px padL=38px padR=38px
+  screen 1 text, verbatim:
+    y=6    x=160  حساب جديد لولي الأمر
+    y=28   x=160  دقيقة واحدة وتبدأ تدور على مدرس
+    y=81   x=160  [PH]
+    y=129  x=160  [PH]
+    y=168  x=160  مثال: ٠١xxxxxxxxx
+    y=203  x=160  الإيميل
+    y=251  x=160  اسم المستخدم
+    y=290  x=160  إنجليزي، بدون مسافات
+    y=325  x=160  كلمة السر
+    y=364  x=160  ٨ حروف على الأقل
+    y=395  x=160  كود الإحالة (اختياري)
+    y=430  x=160  اكتب كود الإحالة هنا
+    y=517  x=159  إنشاء الحساب
+    y=567  x=160  عندك حساب؟ سجّل دخولك
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  tapping bottom-bar item 1 at 160 567
+  focus:   mCurrentFocus=Window{de4d169 u0 com.shater.parent/com.shater.parent.LoginActivity}
+    screen 320x640  density 142.0 dpi  (1dp = 0.89px)
+    node y=0..194  h=194px (218.6dp)  w=320px  x=0..320  padL=0px padR=0px  class=FrameLayout  text=
+    node y=25..176  h=151px (170.1dp)  w=278px  x=21..299  padL=21px padR=21px  class=LinearLayout  text=
+    node y=140..176  h=36px (40.6dp)  w=181px  x=69..250  padL=69px padR=70px  class=TextView  text=أهلًا بيك في الشاطر
+    BANNER_CANDIDATE[s3-nav1] h=194px (218.6dp) padL=0px padR=0px padTop=0px text=
+    CARD_CANDIDATE[s3-nav1] 1: y=272..320 h=48px (54.1dp) w=284px padL=18px padR=18px
+    CARD_CANDIDATE[s3-nav1] 2: y=583..629 h=46px (51.8dp) w=284px padL=18px padR=18px
+  screen 3 text, verbatim:
+    y=58   x=160  الشاطر لولي الأمر
+    y=116  x=159  تطبيق ولي الأمر
+    y=158  x=159  أهلًا بيك في الشاطر
+    y=231  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=257  x=277  كلمة السر
+    y=295  x=41   كلمة السر
+    y=348  x=160  اكتب كلمة السر
+    y=400  x=160  لسه معندكش حساب؟ سجّل دلوقتي
+    y=452  x=156  استخدم البصمة
+    y=505  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=556  x=246  نسيت كلمة السر؟
+    y=555  x=104  الإصدار ١.٠.١ (٢٩٥)
+    y=606  x=160  دخول
+  tapping bottom-bar item 2 at 246 556
+  focus:   mCurrentFocus=Window{ca2684f u0 com.shater.parent/com.shater.parent.ForgotActivity}
+    screen 320x640  density 142.0 dpi  (1dp = 0.89px)
+    BANNER_CANDIDATE[s4-nav2] none - no full-width node of at least 40dp in the top band
+    CARD_CANDIDATE[s4-nav2] 1: y=336..384 h=48px (54.1dp) w=244px padL=38px padR=38px
+  screen 4 text, verbatim:
+    y=167  x=159  الشاطر لولي الأمر
+    y=271  x=160  إعادة تعيين كلمة السر
+    y=312  x=160  اكتب رقمك المسجل وهنساعدك تعمل كلمة سر جديدة
+    y=360  x=160  رقم الموبايل المسجل
+    y=423  x=159  ابعت الكود
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             none - no full-width node of at least 40dp in the top band
+  s2-drawer  الدرج            NOT_MEASURED
+  s3-nav1    الشريط السفلي 1  h=194px (218.6dp) padL=0px padR=0px padTop=0px text=
+  s4-nav2    الشريط السفلي 2  none - no full-width node of at least 40dp in the top band
+  s5-nav3    الشريط السفلي 3  NOT_MEASURED
+  frames recorded: 13
+VERDICT: BANNER_MEASURED

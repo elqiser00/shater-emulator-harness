@@ -1,0 +1,13 @@
+ocr-clean out/01-launch.20261221-122039.png
+ocr-clean out/03-after-onboarding.20261221-122039.png
+ocr-clean out/04a-right-after-tap.20261221-122039.png
+ocr-clean out/04-tap.20261221-122039.png
+ocr-clean out/04-typed-phone.20261221-122039.png
+ocr-clean out/04b-keyboard-hidden.20261221-122039.png
+ocr-clean out/05-after-login.20261221-122039.png
+ocr-clean out/06b-register.20261221-122039.png
+ocr-clean out/06c-register-keyboard.20261221-122039.png
+ocr-clean out/06d-register-scrolled.20261221-122039.png
+ocr-clean out/s1-home.20261221-122039.png
+ocr-clean out/s3-nav1.20261221-122039.png
+ocr-clean out/s4-nav2.20261221-122039.png
