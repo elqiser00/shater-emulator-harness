@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-teacher-qa-290-debug.apk
+expected=dbe1cec0db126aae3c44e23861a02f32630f473b3276f304bf8306e5c4b38dc4
+got=dbe1cec0db126aae3c44e23861a02f32630f473b3276f304bf8306e5c4b38dc4
+bytes=35174108

@@ -1,0 +1,176 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-201901
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  backup_enabled=0 bmgr=Backup Manager currently disabled
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  package state:     versionCode=290 minSdk=26 targetSdk=33     firstInstallTime=2026-12-21 20:19:15|    lastUpdateTime=2026-12-21 20:19:15
+  shared_prefs dir: ls: shared_prefs: No such file or directory
+  prefs before launch, full: cat: shared_prefs/*.xml: No such file or directory
+  prefs before launch: EMPTY_OR_NONE
+  PREFS_BASE_URL: not set yet (falls back to strings.xml)
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{d4a0848 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  frame s1-language sha=c5d4f712dfcf1976c803a9f17272361469e9e47bdf204a32e0d2ea29bd640b50
+  tapping 'العربية' at 786 1383
+  pass 2 focus:   mCurrentFocus=Window{a466676 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=df811106dcb7e34b0ba3ffa7146b2868cc20fae61f1032e5c71e845e41a240a5
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 539 1398
+  pass 3 focus:   mCurrentFocus=Window{a708b86 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=9c48befdfa2de5df0813cf4f055d2b49d73d2e75f1ebb7599ca55eea8fe811a1
+  tapping 'لاحقًا' at 238 1464
+  pass 4 focus:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  frame s3-login sha=c50b606643f857a89af6f181f9f46373673355d17e438ed6c8f1f6bdbee98a71
+  reached the login screen
+  prefs after onboarding: 
+  focus after onboarding:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  [s3-login] text, verbatim:
+    y=174  x=539  الشاطر للمدرسين
+    y=336  x=540  تطبيق المدرس
+    y=438  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=754  x=915  الموبايل أو الإيميل
+    y=993  x=970  كلمة السر
+    y=1102 x=124  كلمة السر
+    y=1273 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1392 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2166 x=909  نسيت كلمة السر؟
+    y=2165 x=422  النسخة ⁦١.٠.٢⁩
+    y=2252 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 863 then type
+  field 2: tap 540 1102 then type
+  login button (attempt 1, keyboard closed): tapping 540 2252
+  focus after login tap 1:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  LOGIN_SCREEN_CHANGED[1]: 3cc22c241d5742c85916fa91c6d59436cc1dfe8482d96730662df8f4efcd2cca -> ed14949b75ecd1fa9d14a8e25f8e53c44ba40519ecfbb93188853ba368200f83
+  login button (attempt 2, keyboard closed): tapping 540 2252
+  focus after login tap 2:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  LOGIN_TAP_NO_EFFECT[2]: frame hash unchanged (ed14949b75ecd1fa9d14a8e25f8e53c44ba40519ecfbb93188853ba368200f83)
+  login button (attempt 3, keyboard closed): tapping 540 2252
+  focus after login tap 3:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  LOGIN_TAP_NO_EFFECT[3]: frame hash unchanged (ed14949b75ecd1fa9d14a8e25f8e53c44ba40519ecfbb93188853ba368200f83)
+  focus after login:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  prefs after login: 
+  TOP_SCREEN: still in com.shater.teacher but not HomeActivity:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+=== map watchdog probe: does the retry banner appear? ===
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  waiting 7s on the map screen before judging
+  frame s20-map-7s sha=3fd3aa3f07816cf1b9139a7722eb3146a9e38ae50471eff052801c25b101b4e5
+  focus:   mCurrentFocus=Window{90a45ff u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  [s20-map-7s] text, verbatim:
+    y=174  x=539  الشاطر للمدرسين
+    y=336  x=540  تطبيق المدرس
+    y=438  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=754  x=915  الموبايل أو الإيميل
+    y=863  x=540  [PH]
+    y=993  x=970  كلمة السر
+    y=1102 x=540  ••••••••••••••••••••••••
+    y=1102 x=124  كلمة السر
+    y=1222 x=540  الرقم أو كلمة السر مش صح
+    y=1345 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1464 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2166 x=909  نسيت كلمة السر؟
+    y=2165 x=422  النسخة ⁦١.٠.٢⁩
+    y=2252 x=540  دخول
+  banner texts found: NONE
+  NO_BANNER: the map screen shows no retry banner after 7s
+  maplibre log lines: 7
+    12-21 20:19:19.456 D/HostConnection( 3038): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:19.570 I/app_process( 3765): The ClassLoaderContext is a special shared library.
+    12-21 20:19:20.436 I/droid.apps.map( 3835): The ClassLoaderContext is a special shared library.
+    12-21 20:19:20.442 I/droid.apps.map( 3835): The ClassLoaderContext is a special shared library.
+    12-21 20:19:20.442 D/nativeloader( 3835): classloader namespace configured for unbundled product apk. library_path=/product/app/Maps/lib/x86:/product/app/Maps/Maps.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:20.664 D/HostConnection( 3038): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:20.996 D/HostConnection( 3038): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:21.241 W/system_server(  490): Long monitor contention with owner android.bg (529) at android.view.Display android.app.ResourcesManager.getAdjustedDisplay(int, android.view.DisplayAdjustments)(ResourcesManager.java:303) waiters=0 in android.content.res.Resources android.app.ResourcesManager.createResources(android.os.IBinder, android.content.res.ResourcesKey, java.lang.ClassLoader) for 125ms
+    12-21 20:19:21.413 I/.apps.messagin( 3369): WaitForGcToComplete blocked ProfileSaver on ClassLinker for 282.546ms
+    12-21 20:19:22.679 E/system_server(  490): Invalid class loader spec: =UnsupportedClassLoaderContext=
+    12-21 20:19:22.912 I/app_process( 3982): The ClassLoaderContext is a special shared library.
+    12-21 20:19:23.656 W/.shater.teache( 4010): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+    12-21 20:19:23.657 W/.shater.teache( 4010): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+    12-21 20:19:23.658 W/.shater.teache( 4010): Class org.maplibre.android.net.b failed lock verification and will run slower.
+    12-21 20:19:24.179 D/HostConnection( 4010): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:24.218 D/HostConnection( 4010): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:24.246 D/HostConnection( 3835): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:19:24.909 E/system_server(  490): Invalid class loader spec: =UnsupportedClassLoaderContext=
+    12-21 20:19:25.653 I/droid.apps.map( 3835): WaitForGcToComplete blocked ProfileSaver on ClassLinker for 139.327ms
+    12-21 20:19:26.074 I/s.messaging:rc( 4155): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.080 I/s.messaging:rc( 4155): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.081 D/nativeloader( 4155): classloader namespace configured for unbundled product apk. library_path=/product/app/PrebuiltBugle/lib/x86:/product/app/PrebuiltBugle/PrebuiltBugle.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:26.146 I/adjo    ( 4155): SslGuard completed installation.
+    12-21 20:19:26.417 I/.apps.messagin( 3369): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.514 I/.apps.wallpape( 4198): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.530 I/.apps.wallpape( 4198): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.645 I/.apps.messagin( 3369): The ClassLoaderContext is a special shared library.
+    12-21 20:19:26.654 D/nativeloader( 3369): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:26.906 I/ProviderInstaller( 3369): Installed default security provider GmsCore_OpenSSL
+    12-21 20:19:27.704 I/s.youtube.musi( 4260): The ClassLoaderContext is a special shared library.
+    12-21 20:19:27.710 I/s.youtube.musi( 4260): The ClassLoaderContext is a special shared library.
+    12-21 20:19:27.710 D/nativeloader( 4260): classloader namespace configured for unbundled product apk. library_path=/product/app/YouTubeMusicPrebuilt/lib/x86:/product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:27.954 I/s.youtube.musi( 4260): The ClassLoaderContext is a special shared library.
+    12-21 20:19:27.957 I/s.youtube.musi( 4260): The ClassLoaderContext is a special shared library.
+    12-21 20:19:27.990 D/nativeloader( 4260): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:28.097 I/d.configupdate( 4351): The ClassLoaderContext is a special shared library.
+    12-21 20:19:28.097 D/nativeloader( 4351): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/ConfigUpdater/lib/x86:/product/lib:/system/product/lib
+    12-21 20:19:28.247 I/ProviderInstaller( 4260): Installed default security provider GmsCore_OpenSSL
+    12-21 20:19:28.292 I/droid.deskcloc( 4401): The ClassLoaderContext is a special shared library.
+    12-21 20:19:28.296 I/droid.deskcloc( 4401): The ClassLoaderContext is a special shared library.
+  where does a qa- path live on the device (if anywhere):
+  data dir listing:
+    .:
+    total 48
+    drwxrws--x 2 u0_a167 u0_a167_cache 4096 2026-12-21 20:19 cache
+    drwxrwx--x 2 u0_a167 u0_a167       4096 2026-12-21 20:19 databases
+    drwxrwx--x 2 u0_a167 u0_a167       4096 2026-12-21 20:19 files
+    lrwxrwxrwx 1 root    root            88 2026-12-21 20:19 lib -> /data/app/~~5tn4wYSCFAOJga8lVG2Psw==/com.shater.teacher-9r6zC2gmSC6zBKQu6xNBCg==/lib/x86
+    drwxrwx--x 2 u0_a167 u0_a167       4096 2026-12-21 20:19 no_backup
+    drwxrwx--x 2 u0_a167 u0_a167       4096 2026-12-21 20:19 shared_prefs
+    
+    ./cache:
+    total 0
+    
+    ./databases:
+    total 64
+    -rw-rw---- 1 u0_a167 u0_a167 57344 2026-12-21 20:19 com.google.android.datatransport.events
+    -rw-rw---- 1 u0_a167 u0_a167     0 2026-12-21 20:19 com.google.android.datatransport.events-journal
+    
+    ./files:
+    total 88
+    -rw------- 1 u0_a167 u0_a167   570 2026-12-21 20:19 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.json
+    -rw------- 1 u0_a167 u0_a167     0 2026-12-21 20:19 generatefid.lock
+    -rw------- 1 u0_a167 u0_a167 65536 2026-12-21 20:19 mbgl-offline.db
+    -rw------- 1 u0_a167 u0_a167     8 2026-12-21 20:19 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    
+    ./no_backup:
+    total 4
+    -rw------- 1 u0_a167 u0_a167 0 2026-12-21 20:19 com.google.android.gms.appid-no-backup
+    
+    ./shared_prefs:
+    total 48
+    -rw-rw---- 1 u0_a167 u0_a167 569 2026-12-21 20:19 FirebaseHeartBeatW0RFRkFVTFRd+MToxMDI5OTA2NjU0MDY5OmFuZHJvaWQ6YzQ1NWQ3NzczZmY2YjBkZTgzMjkzYw.xml
+    -rw-rw---- 1 u0_a167 u0_a167  65 2026-12-21 20:19 MapboxSharedPreferences.xml
+    -rw-rw---- 1 u0_a167 u0_a167 367 2026-12-21 20:19 com.google.android.gms.appid.xml
+    -rw-rw---- 1 u0_a167 u0_a167 137 2026-12-21 20:19 com.google.firebase.messaging.xml
+    -rw-rw---- 1 u0_a167 u0_a167 278 2026-12-21 20:19 shater.xml
+    -rw-rw---- 1 u0_a167 u0_a167 160 2026-12-21 20:19 shater_session.xml
+  host evidence from logcat:
+         10 http://goo.gl/8Rd3yj
+          4 https://www.gstatic.com/android/keyboard/dictionarypack/Klaw-normal/metadata.json
+          3 https://www.gstatic.com/android/keyboard/modelpack/emoji/20190807165503/superpacks_manifest.zip
+          3 https://www.gstatic.com/android-search/hotword/x_google/7db96c566dbd33b2218d5799ec330d22/hotword.data
+          3 https://android.googleapis.com/checkin
+          2 https://www.gstatic.com/weather/conditions/v4/png/mostly_cloudy_day_light_192dp.png
+          2 https://www.gstatic.com/messages/spam/spam_verdict_enforcement_policy_config/spam_verdict_enforcement_policy_config_2026100600.pb
+          2 https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_template.pb_1651275803119
+          2 https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_model_config.pb_1644528477274
+          2 https://www.gstatic.com/messages/smarts/birthday_grammars/pumpkin_model_config_save_birthday.pb_1644528477274
+  frames recorded: 5
+VERDICT: MAP_PROBE_CAPTURED
