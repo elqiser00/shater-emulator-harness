@@ -1,0 +1,22 @@
+    y=24   x=0    Back
+    y=28   x=364  Search settings
+    y=38   x=72   Accessibility
+    y=104  x=72   DOWNLOADED APPS
+    y=143  x=72   عفريت التطبيقات — قراءة العروض
+    y=165  x=72   Off
+    y=224  x=72   SCREEN READERS
+    y=263  x=72   Text-to-speech output
+    y=325  x=72   DISPLAY
+    y=364  x=72   Font size
+    y=386  x=72   Default
+    y=437  x=72   Display size
+    y=459  x=72   Default
+    y=510  x=72   Dark theme
+    y=564  x=72   Magnification
+    y=586  x=72   Off
+    y=637  x=72   Large mouse pointer
+    y=691  x=72   Remove animations
+    y=753  x=72   INTERACTION CONTROLS
+    y=792  x=72   Autoclick (dwell timing)
+    y=814  x=72   Off
+    y=865  x=72   Power button ends call

@@ -1,0 +1,4 @@
+--------- beginning of kernel
+--------- beginning of main
+--------- beginning of system
+12-21 02:17:46.426  5570  5570 I SIKKA-DEMO: card composed · عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8
