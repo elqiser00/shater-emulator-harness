@@ -344,6 +344,16 @@ if [ "$HASPIN" = "yes" ]; then
   done
   sleep 3
   cap 01e-after-pin
+  if grep -qE 'أكد|تأكيد الرقم|confirm' "$LOG/lines-01e-after-pin.txt" 2>/dev/null; then
+    note "  the app asks to confirm the PIN - typing the same six digits again"
+    for d in 1 2 3 4 5 6; do
+      XY=$(btn_xy "$LOG/ui-01e-after-pin.xml" "$d" || true)
+      if [ -n "$XY" ]; then adb shell input tap $XY >/dev/null 2>&1 || true; sleep 1; else note "  digit $d not found on the confirm screen"; fi
+    done
+    sleep 4
+    cap 01e2-after-pin-confirm
+    note "  focus after the confirm digits: $(focus)"
+  fi
   CXY2=""
   for lbl in "تأكيد" "متابعة" "حفظ" "تم" "التالي" "Confirm" "Next" "Save"; do
     CXY2=$(btn_xy "$LOG/ui-01e-after-pin.xml" "$lbl" || true); [ -n "$CXY2" ] && { CL="$lbl"; break; }
@@ -475,7 +485,7 @@ note "  focus back in app: $(focus)"
 note "=== C) there is no floating bubble or circle any more: prove it from the window list ==="
 cap 04-overlay-check
 adb shell dumpsys window windows 2>/dev/null | tr -d '\r' > "$LOG/windows.txt" || true
-OV=$(grep -ciE 'sikka.*(OVERLAY|SYSTEM_ALERT)|(OVERLAY|SYSTEM_ALERT).*sikka' "$LOG/windows.txt" 2>/dev/null || echo 0)
+OV=$(grep -ciE 'sikka.*(OVERLAY|SYSTEM_ALERT)|(OVERLAY|SYSTEM_ALERT).*sikka' "$LOG/windows.txt" 2>/dev/null); OV=${OV:-0}; OV=${OV##*$'\n'}
 note "  overlay windows for the package: $OV"
 grep -iE 'sikka' "$LOG/windows.txt" 2>/dev/null | grep -iE 'overlay|system_alert|floating' | head -5 | sed 's/^/    WINDOW: /' >> "$NOTES" || true
 adb shell dumpsys activity services "$PKG" 2>/dev/null | tr -d '\r' | grep -oE '[A-Za-z0-9_.]*Service[A-Za-z0-9_.]*' | sort -u > "$LOG/services-list.txt" || true
