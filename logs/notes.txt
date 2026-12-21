@@ -1,0 +1,135 @@
+=== bootstrap state ===
+  BOOTSTRAP_STATE_UNKNOWN: the workflow did not export QA_BOOTSTRAP; cannot prove this run used a fresh password
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-135340
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=297 minSdk=26 targetSdk=33     versionName=1.0.2
+=== display: read only, no overrides ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  the panel comes from the AVD profile; this script never changes it
+  display: 1080x2400 at 420 dpi  -> 1dp = 2.62px
+  focus after launch:   mCurrentFocus=Window{b54718b u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=992  x=540  الشاطر لولي الأمر
+    y=1206 x=540  Choose your language
+    y=1299 x=540  اختار لغتك
+    y=1471 x=786  العربية
+    y=1471 x=293  English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 786 1471
+  permissions screen next
+  tapping 'متابعة' at 540 1624
+  focus after onboarding:   mCurrentFocus=Window{19b39d4 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٧)
+    y=2252 x=540  دخول
+  editable fields: 540 926|540 1179
+  identifier typed into the phone field: 010***55 (length 11)
+  field 1 try 1: tap 540 926 then type
+  field 1 after try 1: FILLED
+  PHONE_FIELD_FILLED
+  field 2 try 1: tap 540 1179 then type
+  field 2 after try 1: FILLED
+  PASSWORD_FIELD_FILLED
+  both fields: f1=FILLED f2=FILLED kb=false
+  login button, verbatim from the dump: text=دخول bounds=[53,2231][1027,2274] centre=540,2252
+  tapping login at 540 2252 (the centre of its own bounds)
+  focus 3s after the tap:   mCurrentFocus=Window{322e630 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LEFT_LOGINACTIVITY=yes - the app moved off LoginActivity
+  logcat lines after the tap: 313
+  LOGIN_REQUEST_SEEN:
+  focus after login tap:   mCurrentFocus=Window{322e630 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{322e630 u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  no register link on the login screen - not measured
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{322e630 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  the app's Home is in front - this is a real home screen
+    screen 1080x2400  density 420.0 dpi  (1dp = 2.62px)
+    node y=32..150  h=118px (45.0dp)  w=1006px  x=37..1043  padL=37px padR=37px  class=LinearLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=835px  x=53..888  padL=53px padR=192px  class=LinearLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=174..888  padL=174px padR=192px  class=FrameLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=174..888  padL=174px padR=192px  class=EditText  text=دوّر على مدرّس أو مادة
+    node y=252..533  h=281px (107.0dp)  w=862px  x=109..971  padL=109px padR=109px  class=LinearLayout  text=
+    node y=350..412  h=62px (23.6dp)  w=778px  x=151..929  padL=151px padR=151px  class=TextView  text=بس لسه تقدر تشوف المدرسين وتحجز من تحت.
+    BANNER_CANDIDATE[s1-home] h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+    CARD_CANDIDATE[s1-home] 1: y=0..2274 h=2274px (866.3dp) w=1080px padL=0px padR=0px
+  screen 1 text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=531  دوّر على مدرّس أو مادة
+    y=91   x=842  ابحث بالمادة أو اسم المدرس
+    y=91   x=112  متاح دلوقتي
+    y=313  x=540  الخريطة مش شغالة
+    y=381  x=540  بس لسه تقدر تشوف المدرسين وتحجز من تحت.
+    y=467  x=540  جرّب تاني
+    y=1003 x=59   مكاني
+    y=1313 x=656  مدرسين قريبين منك
+    y=1313 x=163  اعرض الكل
+    y=1449 x=729  ⁨TEST - مدرس ⁦(walk ١٤-١٢)⁩⁩
+    y=1568 x=775  رياضيات
+    y=1621 x=775  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=602  احجز
+    y=1449 x=187  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=233  رياضيات
+    y=1621 x=233  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=59   احجز
+    y=2188 x=989  متاح دلوقتي
+    y=2188 x=486  ابدأ الحجز
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  tapping bottom-bar item 1 at 486 2188
+  focus:   mCurrentFocus=Window{dfebf0a u0 com.shater.parent/com.shater.parent.HomeActivity}
+    screen 1080x2400  density 420.0 dpi  (1dp = 2.62px)
+    node y=381..507  h=126px (48.0dp)  w=898px  x=91..989  padL=91px padR=91px  class=LinearLayout  text=
+    node y=381..507  h=126px (48.0dp)  w=898px  x=91..989  padL=91px padR=91px  class=LinearLayout  text=
+    node y=569..705  h=136px (51.8dp)  w=794px  x=143..937  padL=143px padR=143px  class=Spinner  text=
+    node y=602..672  h=70px (26.7dp)  w=668px  x=269..937  padL=269px padR=143px  class=TextView  text=من غير طالب
+    BANNER_CANDIDATE[s3-nav1] none - no full-width node of at least 40dp in the top band
+    CARD_CANDIDATE[s3-nav1] 1: y=569..705 h=136px (51.8dp) w=794px padL=143px padR=143px
+    CARD_CANDIDATE[s3-nav1] 2: y=736..872 h=136px (51.8dp) w=794px padL=143px padR=143px
+    CARD_CANDIDATE[s3-nav1] 3: y=893..1033 h=140px (53.3dp) w=794px padL=143px padR=143px
+    CARD_CANDIDATE[s3-nav1] 4: y=1064..1200 h=136px (51.8dp) w=794px padL=143px padR=143px
+    CARD_CANDIDATE[s3-nav1] 5: y=1231..1367 h=136px (51.8dp) w=794px padL=143px padR=143px
+  screen 3 text, verbatim:
+    y=467  x=684  اطلب أقرب مدرس متاح
+    y=637  x=603  من غير طالب
+    y=804  x=603  مطروح
+    y=963  x=540  اختار المنطقة
+    y=1132 x=603  أي مادة
+    y=1299 x=603  أي مدرس
+    y=1466 x=540  رسالة توضيحية (اختياري)
+    y=1613 x=540  حدد المكان على الخريطة (افتراضي: موقعك الحالي)
+    y=1792 x=514  لغي
+    y=1792 x=281  ابعت الطلب
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+  s2-drawer  الدرج            NOT_MEASURED
+  s3-nav1    الشريط السفلي 1  none - no full-width node of at least 40dp in the top band
+  s4-nav2    الشريط السفلي 2  NOT_MEASURED
+  s5-nav3    الشريط السفلي 3  NOT_MEASURED
+=== logcat: looking for the card/geo line ===
+  logcat lines captured: 654
+  SELECT_FROM_CARD_ABSENT: no line containing selectFromCard in 654 logcat lines
+  NO_LATLON_LINE: the phrase 'no lat/lon' does not appear in the captured logcat
+  frames recorded: 9
+VERDICT: BANNER_MEASURED

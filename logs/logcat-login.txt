@@ -1,0 +1,313 @@
+--------- beginning of main
+12-21 13:55:19.638 I/putmethod.lati( 1541): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:55:19.697 D/AndroidRuntime( 6619): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:55:19.699 E/libc    ( 6619): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:55:19.699 E/libc    ( 6619): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:55:19.699 I/AndroidRuntime( 6619): Using default boot image
+12-21 13:55:19.699 E/libc    ( 6619): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:55:19.699 I/AndroidRuntime( 6619): Leaving lock profiling enabled
+12-21 13:55:19.699 E/libc    ( 6619): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:55:19.701 W/app_process( 6619): Could not reserve sentinel fault page
+12-21 13:55:19.701 I/app_process( 6619): Core platform API reporting enabled, enforcing=false
+12-21 13:55:19.696 W/app_process( 6619): type=1400 audit(0.0:146): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:19.696 I/chatty  ( 6619): uid=2000(shell) app_process identical 2 lines
+12-21 13:55:19.696 W/app_process( 6619): type=1400 audit(0.0:149): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:19.750 D/app_process( 6619): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:55:19.750 D/app_process( 6619): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:55:19.754 W/app_process( 6619): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:55:19.754 I/app_process( 6619): The ClassLoaderContext is a special shared library.
+12-21 13:55:19.755 I/app_process( 6619): The ClassLoaderContext is a special shared library.
+12-21 13:55:19.763 W/app_process( 6619): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:55:19.766 D/AndroidRuntime( 6619): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 13:55:19.771 V/UiAutomation( 6619): Init UiAutomation@aa1cfb6[id=14, flags=0]
+12-21 13:55:20.781 W/AccessibilityNodeInfoDumper( 6619): Fetch time: 3ms
+--------- beginning of system
+12-21 13:55:20.784 W/WindowManager(  484): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@87bc393
+12-21 13:55:20.784 V/UiAutomation( 6619): Init UiAutomation@aa1cfb6[id=-1, flags=0]
+12-21 13:55:20.788 D/AndroidRuntime( 6619): Shutting down VM
+12-21 13:55:21.292 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 13:55:21.293 I/Gralloc4( 6638): mapper 4.x is not supported
+12-21 13:55:21.299 D/HostConnection( 6638): createUnique: call
+12-21 13:55:21.300 D/HostConnection( 6638): HostConnection::get() New Host Connection established 0xeef01510, tid 6638
+12-21 13:55:21.312 D/HostConnection( 6638): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 13:55:21.543 D/AndroidRuntime( 6640): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:55:21.546 E/libc    ( 6640): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:55:21.546 E/libc    ( 6640): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:55:21.546 I/AndroidRuntime( 6640): Using default boot image
+12-21 13:55:21.546 E/libc    ( 6640): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:55:21.546 I/AndroidRuntime( 6640): Leaving lock profiling enabled
+12-21 13:55:21.546 E/libc    ( 6640): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:55:21.547 W/app_process( 6640): Could not reserve sentinel fault page
+12-21 13:55:21.548 I/app_process( 6640): Core platform API reporting enabled, enforcing=false
+12-21 13:55:21.544 W/app_process( 6640): type=1400 audit(0.0:150): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:21.544 I/chatty  ( 6640): uid=2000(shell) app_process identical 2 lines
+12-21 13:55:21.544 W/app_process( 6640): type=1400 audit(0.0:153): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:21.597 D/app_process( 6640): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:55:21.598 D/app_process( 6640): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:55:21.601 W/app_process( 6640): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:55:21.602 I/app_process( 6640): The ClassLoaderContext is a special shared library.
+12-21 13:55:21.602 I/app_process( 6640): The ClassLoaderContext is a special shared library.
+12-21 13:55:21.609 W/app_process( 6640): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:55:21.613 D/AndroidRuntime( 6640): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 13:55:21.618 V/UiAutomation( 6640): Init UiAutomation@fe70488[id=15, flags=0]
+12-21 13:55:22.051 I/Vision  ( 1340): Requesting optional module download of ocr.
+12-21 13:55:22.051 I/Vision  ( 1340): Checking for download completion for 157594 -- ocr
+12-21 13:55:22.630 W/AccessibilityNodeInfoDumper( 6640): Fetch time: 4ms
+12-21 13:55:22.631 W/WindowManager(  484): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@c51c3e7
+12-21 13:55:22.631 V/UiAutomation( 6640): Init UiAutomation@fe70488[id=-1, flags=0]
+12-21 13:55:22.636 D/AndroidRuntime( 6640): Shutting down VM
+12-21 13:55:23.259 D/AndroidRuntime( 6661): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:55:23.261 E/libc    ( 6661): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:55:23.261 E/libc    ( 6661): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:55:23.261 I/AndroidRuntime( 6661): Using default boot image
+12-21 13:55:23.261 E/libc    ( 6661): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:55:23.261 I/AndroidRuntime( 6661): Leaving lock profiling enabled
+12-21 13:55:23.261 E/libc    ( 6661): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:55:23.263 I/app_process( 6661): Core platform API reporting enabled, enforcing=false
+12-21 13:55:23.260 W/app_process( 6661): type=1400 audit(0.0:154): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:23.260 I/chatty  ( 6661): uid=2000(shell) app_process identical 2 lines
+12-21 13:55:23.260 W/app_process( 6661): type=1400 audit(0.0:157): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=472 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:55:23.309 D/app_process( 6661): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:55:23.310 D/app_process( 6661): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:55:23.313 W/app_process( 6661): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:55:23.313 I/app_process( 6661): The ClassLoaderContext is a special shared library.
+12-21 13:55:23.321 W/app_process( 6661): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:55:23.324 D/AndroidRuntime( 6661): Calling main entry com.android.commands.input.Input
+12-21 13:55:23.328 D/AndroidRuntime( 6661): Shutting down VM
+12-21 13:55:23.344 I/ShWait  ( 5235): attempt gen=1 screen=LoginActivity
+12-21 13:55:23.347 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:55:23.347 I/chatty  (  484): uid=1000(system) Binder:484_19 identical 1 line
+12-21 13:55:23.347 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:55:23.370 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:23.573 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:55:24.758 I/keystore(  425): del USRPKEY_shater_session_key 10167
+12-21 13:55:24.758 I/keystore(  425): del USRSKEY_shater_session_key 10167
+12-21 13:55:24.759 I/keystore(  425): del USRCERT_shater_session_key 10167
+12-21 13:55:24.759 I/keystore(  425): del CACERT_shater_session_key 10167
+12-21 13:55:24.785 I/ShPush  ( 5235): guard: session present, length=64
+12-21 13:55:24.785 I/ShPush  ( 5235): register start, asking FirebaseMessaging for a token
+12-21 13:55:24.786 I/ShPush  ( 5235): getToken ok, length=142
+12-21 13:55:24.786 I/ShPush  ( 5235): listener: past the length check, creating the worker
+12-21 13:55:24.786 I/ShPush  ( 5235): worker started
+12-21 13:55:24.787 I/ShPush  ( 5235): worker running
+12-21 13:55:24.787 I/ShPush  ( 5235): worker: looking up the base url
+12-21 13:55:24.787 I/ShPush  ( 5235): device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-21 13:55:24.788 I/ShWait  ( 5235): result gen=1 status=200 retryAfter=0 ok
+12-21 13:55:24.789 I/ActivityTaskManager(  484): START u0 {cmp=com.shater.parent/.HomeActivity (has extras)} from uid 10167
+12-21 13:55:24.789 D/EventSequenceValidator(  484): inc AccIntentStartedEvents to 2
+12-21 13:55:24.792 I/perfetto(  417): ing_service_impl.cc:758 Configured tracing session 6, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+12-21 13:55:24.793 I/perfetto(  410): probes_producer.cc:230  Ftrace setup (target_buf=6)
+12-21 13:55:24.802 D/EventSequenceValidator(  484): dec AccIntentStartedEvents to 1
+12-21 13:55:24.804 W/ActivityTaskManager(  484): Tried to set launchTime (0) < mLastActivityLaunchTime (97726)
+12-21 13:55:24.815 I/ShKeyboard( 5235): attach: activity=HomeActivity root=DecorView
+12-21 13:55:24.818 I/perfetto(  410): ftrace_procfs.cc:176    enabled ftrace
+--------- beginning of kernel
+12-21 13:55:25.060 W/perfetto(    0): enabled ftrace
+12-21 13:55:24.836 W/m.shater.paren( 5235): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-21 13:55:24.902 I/ShZoom  ( 5235): zoom poll attached
+12-21 13:55:24.902 I/ShGuides( 5235): guide cards cycling
+12-21 13:55:24.902 I/ShNearest( 5235): attach called, activity=ok
+12-21 13:55:24.903 I/ShNearest( 5235): attach: watching the carousel list
+12-21 13:55:24.903 I/ShNearest( 5235): sync: V=0 adapter=-1
+12-21 13:55:24.910 D/ShSheet ( 5235): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-21 13:55:24.933 I/ShZoom  ( 5235): zoom not ready yet (first tick before the camera exists); marker keeps its static size
+12-21 13:55:24.936 V/Mbgl-ConnectivityReceiver( 5235): connected - true
+12-21 13:55:25.013 I/Mbgl-EGLConfigChooser( 5235): In emulator: false
+12-21 13:55:25.018 D/HostConnection( 5235): HostConnection::get() New Host Connection established 0xf05b0bb0, tid 6692
+12-21 13:55:25.128 D/HostConnection( 5235): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 13:55:25.132 D/EGL_emulation( 5235): eglCreateContext: 0xf05b0050: maj 3 min 0 rcv 3
+12-21 13:55:25.135 D/EGL_emulation( 5235): eglMakeCurrent: 0xf05b0050: ver 3 0 (tinfo 0xbecf0250) (first time)
+12-21 13:55:25.324 I/ShPush  ( 5235): device/register result: status=200
+12-21 13:55:25.517 I/Mbgl    ( 5235): {RenderThread 51}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-21 13:55:25.521 I/Choreographer( 5235): Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-21 13:55:25.522 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=-1
+12-21 13:55:25.523 D/ShSheet ( 5235): inset systemBars=0 navigationBars=0 ignoringVisibility=126 decor=0 frame=0 used=126
+12-21 13:55:25.564 I/ShNearest( 5235): sync: V=0 adapter=0
+12-21 13:55:25.578 I/ActivityTaskManager(  484): Displayed com.shater.parent/.HomeActivity: +779ms
+12-21 13:55:25.605 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:25.775 I/ActivityManager(  484): Killing 5603:com.google.android.projection.gearhead:shared/u0a120 (adj 985): empty #17
+12-21 13:55:25.784 I/ShCam   ( 5235): style-done target=39.23725500000001,-123.15003166666666 zoom=17.5 mapId=107527002 view=1080x2400 centred=true taken=false
+12-21 13:55:25.784 I/ShMarkers( 5235): features=0 firstIcon= imagePresent=false layerPresent=true
+12-21 13:55:25.787 I/ShMarkers( 5235): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-21 13:55:25.787 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:25.791 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:25.796 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:25.796 I/ShCam   ( 5235): move reason=3 target=39.23725500000001,-123.15003166666666 zoom=17.5
+12-21 13:55:25.805 I/Zygote  (  287): Process 5603 exited due to signal 9 (Killed)
+12-21 13:55:25.811 I/GH.CAR  ( 5717): onDestroy
+12-21 13:55:25.811 I/GH.CAR  ( 5717): tearDown()
+12-21 13:55:25.811 I/GH.DelegateMngCarSvc( 5717): tearDown()
+12-21 13:55:25.837 I/libprocessgroup(  484): Successfully killed process cgroup uid 10120 pid 5603 in 62ms
+12-21 13:55:25.850 E/ActivityThread( 5717): Service com.google.android.apps.auto.carservice.service.impl.GearheadCarStartupService has leaked ServiceConnection bdx@6d70698 that was originally bound here
+12-21 13:55:25.850 E/ActivityThread( 5717): android.app.ServiceConnectionLeaked: Service com.google.android.apps.auto.carservice.service.impl.GearheadCarStartupService has leaked ServiceConnection bdx@6d70698 that was originally bound here
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.app.LoadedApk$ServiceDispatcher.<init>(LoadedApk.java:1811)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.app.LoadedApk.getServiceDispatcherCommon(LoadedApk.java:1683)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.app.LoadedApk.getServiceDispatcher(LoadedApk.java:1662)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:1819)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.app.ContextImpl.bindService(ContextImpl.java:1749)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.content.ContextWrapper.bindService(ContextWrapper.java:756)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at bdu.run(Unknown Source:1)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.os.Looper.loop(Looper.java:223)
+12-21 13:55:25.850 E/ActivityThread( 5717): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-21 13:55:25.850 I/GH.DelegateICarSupplier( 5717): Calling release callback on delegate com.google.android.gms.car.DelegatingCarServiceBinder@f8727ba
+12-21 13:55:25.852 I/GH.DelegateICarSupplier( 5717): Releasing delegate ICar.
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): ICar release task failed.
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): java.lang.IllegalArgumentException: Service not registered: bdx@6d70698
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:1757)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1874)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:792)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at bdv.a(Unknown Source:1)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwk.a(SourceFile:3)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwl.run(SourceFile:23)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwz.execute(SourceFile:3)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwh.b(SourceFile:77)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwh.a(SourceFile:29)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kxd.a(SourceFile:3)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kwl.a(SourceFile:7)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at bdt.a(Unknown Source:3)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at beg.a(SourceFile:29)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at bea.a(Unknown Source:4)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at khf.a(SourceFile:3)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at bed.a(SourceFile:8)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at kxh.run(SourceFile:8)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-21 13:55:25.857 W/GH.DelegateICarSupplier( 5717): 	at java.lang.Thread.run(Thread.java:923)
+12-21 13:55:25.857 I/GH.DelegateICarSupplier( 5717): Logging successful delegate lifespan (68709 ms). Acquisition (96 ms). [Generation: 1]
+12-21 13:55:25.904 D/AutofillManager( 5235): onActivityFinishing(): calling cancelLocked()
+12-21 13:55:25.912 I/ShNearest( 5235): sync: V=0 adapter=0
+12-21 13:55:25.913 I/ShZoom  ( 5235): zoom=17.5 icon-size=1.0 (first read after the camera existed)
+12-21 13:55:25.914 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:26.022 W/YouTubeMusic( 6001): Could not register for notifications with InnerTube: 
+12-21 13:55:26.022 W/YouTubeMusic( 6001): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at rex.b(PG:18)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at uqp.f(PG:65)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at uqp.g(PG:134)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at uqp.b(PG:99)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at uqn.run(Unknown Source:1)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at ywx.run(Unknown Source:1)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at pqt.run(PG:13)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at java.lang.Thread.run(Thread.java:923)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at zsp.a(PG:135)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at zsp.get(PG:91)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at rex.b(PG:17)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	... 11 more
+12-21 13:55:26.022 W/YouTubeMusic( 6001): Caused by: qjl: Precondition check failed.
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at rdu.b(PG:106)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at pyo.a(PG:61)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at pxo.run(Unknown Source:17)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	... 4 more
+12-21 13:55:26.022 W/YouTubeMusic( 6001): Caused by: bjj
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	at pxo.run(Unknown Source:13)
+12-21 13:55:26.022 W/YouTubeMusic( 6001): 	... 4 more
+12-21 13:55:26.102 I/ShNearest( 5235): sync: V=0 adapter=0
+12-21 13:55:26.390 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:55:26.884 I/ShCam   ( 5235): before-lift target=39.23725500000001,-123.15003166666666 zoom=17.5 mapId=107527002 view=1080x2400 centred=true taken=false
+12-21 13:55:26.884 I/ShCam   ( 5235): after-lift target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=107527002 view=1080x2400 centred=true taken=false
+12-21 13:55:26.885 I/ShMarkers( 5235): band top=150 sheetTop=1224 sheetTopRaw=1224 sheetTy=0.0 centre=687 screenMid=1137 dy=-450 targetBefore=39.23725500000001,-123.15003166666666 zoom=17.5 mpp=0.654107236 applied=yes dy=-450 appliedDy=-450.0 dLat=0.002644163 anchor=39.237255 want=39.234610837 alreadyMoved=false targetAfter=39.234610836721785,-123.15003166666668
+12-21 13:55:26.885 I/ShCam   ( 5235): move reason=3 target=39.234610836721785,-123.15003166666668 zoom=17.5
+12-21 13:55:27.309 I/ShCam   ( 5235): lift+400 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=107527002 view=1080x2400 centred=true taken=false
+12-21 13:55:27.790 D/WifiNl80211Manager(  484): Scan result ready event
+12-21 13:55:27.790 D/WifiNative(  484): Scan result ready event
+12-21 13:55:28.085 I/ShCam   ( 5235): lift+1200 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=107527002 view=1080x2400 centred=true taken=false
+12-21 13:55:28.085 I/ShCam   ( 5235): lift held delta=3.552713678800501E-14
+12-21 13:55:28.801 I/ActivityManager(  484): Killing 5089:com.google.android.apps.restore/u0a111 (adj 985): empty #17
+12-21 13:55:28.801 I/ActivityManager(  484): Killing 5717:com.google.android.projection.gearhead:car/u0a120 (adj 985): empty #18
+12-21 13:55:28.839 I/Zygote  (  287): Process 5089 exited due to signal 9 (Killed)
+12-21 13:55:28.845 I/libprocessgroup(  484): Successfully killed process cgroup uid 10111 pid 5089 in 43ms
+12-21 13:55:28.849 I/libprocessgroup(  484): Successfully killed process cgroup uid 10120 pid 5717 in 0ms
+12-21 13:55:28.858 I/Zygote  (  287): Process 5717 exited due to signal 9 (Killed)
+12-21 13:55:29.153 I/ActivityManager(  484): Killing 4058:com.google.android.calendar/u0a145 (adj 975): empty #17
+12-21 13:55:29.167 I/Zygote  (  287): Process 4058 exited due to signal 9 (Killed)
+12-21 13:55:29.201 I/libprocessgroup(  484): Successfully killed process cgroup uid 10145 pid 4058 in 46ms
+12-21 13:55:29.793 I/perfetto(  410): probes_producer.cc:329  Producer stop (id=6)
+12-21 13:55:29.794 I/perfetto(  417): ng_service_impl.cc:1948 Tracing session 6 ended, total sessions:0
+12-21 13:55:29.795 I/perfetto(  410): ftrace_procfs.cc:183    disabled ftrace
+12-21 13:55:30.037 W/perfetto(    0): disabled ftrace
+12-21 13:55:30.993 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:31.034 I/PeriodicStatsRunner( 1541): PeriodicStatsRunner.call():180 call()
+12-21 13:55:31.034 I/PeriodicStatsRunner( 1541): PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-21 13:55:31.250 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.254 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm@2x.png). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.270 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.270 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.271 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.272 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm@2x.json). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.534 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.536 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.538 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.540 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.903 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.906 V/Mbgl-HttpRequest( 5235): [HTTP] Request was successful (code = 200).
+12-21 13:55:31.909 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:31.952 D/Mbgl-HttpRequest( 5235): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 13:55:32.030 I/ShHttp  ( 5235): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-21 13:55:32.030 I/ShNearest( 5235): sync: V=0 adapter=0
+12-21 13:55:32.030 I/SH180_LIST( 5235): rows before=0 incoming=2 copied=2 after=2 adapter=2
+12-21 13:55:32.030 I/ShNearest( 5235): sync: V=2 adapter=2
+12-21 13:55:32.031 I/ShNearest( 5235): fill: 2 row(s)
+12-21 13:55:32.036 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.037 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.037 I/ShMarkers( 5235): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 13:55:32.037 I/ShMarkers( 5235): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 13:55:32.038 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:32.080 I/Vision  ( 1340): Requesting optional module download of ocr.
+12-21 13:55:32.080 I/Vision  ( 1340): Checking for download completion for 167623 -- ocr
+12-21 13:55:32.687 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.688 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.689 I/Choreographer( 5235): Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-21 13:55:32.720 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:32.731 I/SH180_LIST( 5235): rows before=2 incoming=4 copied=4 after=4 adapter=4
+12-21 13:55:32.731 I/ShNearest( 5235): sync: V=4 adapter=4
+12-21 13:55:32.764 I/ShNearest( 5235): fill: 3 row(s)
+12-21 13:55:32.769 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.770 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.771 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.792 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.793 I/ShMarkers( 5235): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 13:55:32.793 I/ShMarkers( 5235): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 13:55:32.793 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:32.875 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.875 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.876 I/SH180_LIST( 5235): rows before=4 incoming=4 copied=4 after=4 adapter=4
+12-21 13:55:32.876 I/ShNearest( 5235): sync: V=4 adapter=4
+12-21 13:55:32.877 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.878 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.879 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.880 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.880 I/ShMarkers( 5235): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 13:55:32.881 I/ShMarkers( 5235): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 13:55:32.881 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:32.881 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.881 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.882 I/SH180_LIST( 5235): rows before=4 incoming=2 copied=2 after=2 adapter=2
+12-21 13:55:32.882 I/ShNearest( 5235): sync: V=2 adapter=2
+12-21 13:55:32.882 I/ShNearest( 5235): fill: 2 row(s)
+12-21 13:55:32.885 I/ShNearest( 5235): sync: V=2 adapter=2
+12-21 13:55:32.889 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.890 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.890 I/ShMarkers( 5235): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 13:55:32.890 I/ShMarkers( 5235): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 13:55:32.890 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:32.894 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.894 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.894 I/ShTeachers( 5235): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 rows=2
+12-21 13:55:32.894 I/SH180_LIST( 5235): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-21 13:55:32.895 I/ShNearest( 5235): sync: V=2 adapter=2
+12-21 13:55:32.895 I/ShMarkers( 5235): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.896 I/ShMarkers( 5235): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 13:55:32.897 I/ShMarkers( 5235): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 13:55:32.897 I/ShMarkers( 5235): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 13:55:32.897 I/ShMarkers( 5235): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 13:55:32.898 I/ShMarkers( 5235): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.898 I/ShMarkers( 5235): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 13:55:32.901 I/ShKeyboard( 5235): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 13:55:32.952 I/OpenGLRenderer( 5235): Davey! duration=908ms; Flags=0, IntendedVsync=157584498293, Vsync=158217831601, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=158232851124, AnimationStart=158232854278, PerformTraversalsStart=158232854708, DrawStart=158263918245, SyncQueued=158269232623, SyncStart=158273026688, IssueDrawCommandsStart=158274029665, SwapBuffers=158476188927, FrameCompleted=158496496610, DequeueBufferDuration=44068, QueueBufferDuration=211071, GpuCompleted=0, 
+12-21 13:55:33.285 I/ShNearest( 5235): sync: V=2 adapter=2
