@@ -1,0 +1,79 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-095828
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=296 minSdk=26 targetSdk=33     versionName=1.0.2
+  display: 320x640 at 160 dpi  -> 1dp = 1.0px
+  focus after launch:   mCurrentFocus=Window{c8b6596 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=241  x=160  الشاطر لولي الأمر
+    y=322  x=160  Choose your language
+    y=357  x=160  اختار لغتك
+    y=423  x=231  العربية
+    y=423  x=89   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 231 423
+  permissions screen next
+  tapping 'متابعة' at 159 501
+  focus after onboarding:   mCurrentFocus=Window{fa7a233 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=309  x=180  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=407  x=271  كلمة السر
+    y=440  x=47   كلمة السر
+    y=486  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=544  x=236  نسيت كلمة السر؟
+    y=544  x=96   الإصدار ١.٠.٢ (٢٩٦)
+    y=602  x=160  دخول
+  editable fields: 160 354|160 437
+  field 1 try 1: tap 160 354 then type
+  field 1 after try 1: MISSING
+  field 1 try 2: no bounds in the dump, re-dumping
+  field 1 try 3: no bounds in the dump, re-dumping
+  FIELD_1_FAILED
+  field 2 try 1: no bounds in the dump, re-dumping
+  field 2 try 2: no bounds in the dump, re-dumping
+  field 2 try 3: no bounds in the dump, re-dumping
+  FIELD_2_FAILED
+  field contents after fill: field1=MISSING field2=MISSING
+  login button still hidden - swiping up once
+  LOGIN_BUTTON_NOT_FOUND
+  focus after login tap:   mCurrentFocus=Window{fa7a233 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  LOGIN_FAILED: still on LoginActivity after the tap
+  focus after login:   mCurrentFocus=Window{fa7a233 u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  no register link on the login screen - not measured
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{fa7a233 u0 com.shater.parent/com.shater.parent.LoginActivity}
+    screen 320x640  density 160.0 dpi  (1dp = 1.00px)
+    node y=0..174  h=174px (174.0dp)  w=320px  x=0..320  padL=0px padR=0px  class=FrameLayout  text=
+    node y=0..174  h=174px (174.0dp)  w=320px  x=0..320  padL=0px padR=0px  class=FrameLayout  text=
+    node y=0..174  h=174px (174.0dp)  w=320px  x=0..320  padL=0px padR=0px  class=LinearLayout  text=
+    node y=0..174  h=174px (174.0dp)  w=320px  x=0..320  padL=0px padR=0px  class=LinearLayout  text=
+    node y=28..154  h=126px (126.0dp)  w=272px  x=24..296  padL=24px padR=24px  class=LinearLayout  text=
+    BANNER_CANDIDATE[s1-home] h=174px (174.0dp) padL=0px padR=0px padTop=0px text=
+    CARD_CANDIDATE[s1-home] none - no clickable full-width block of at least 50dp on this screen
+  screen 1 text, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  no bottom-bar item 1
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             h=174px (174.0dp) padL=0px padR=0px padTop=0px text=
+  s2-drawer  الدرج            NOT_MEASURED
+  s3-nav1    الشريط السفلي 1  NOT_MEASURED
+  s4-nav2    الشريط السفلي 2  NOT_MEASURED
+  s5-nav3    الشريط السفلي 3  NOT_MEASURED
+  frames recorded: 5
+  every number above was measured on the LOGIN screen - this is NOT the home banner
+VERDICT: LOGIN_NOT_REACHED_HOME
