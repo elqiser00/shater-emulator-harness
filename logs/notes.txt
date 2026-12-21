@@ -1,0 +1,142 @@
+=== bootstrap state ===
+  BOOTSTRAP_STATE_UNKNOWN: the workflow did not export QA_BOOTSTRAP; cannot prove this run used a fresh password
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-152021
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+=== display: read only, no overrides ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  the panel comes from the AVD profile; this script never changes it
+  panel guard: size=1080x2400 density=420
+  PANEL_OK: 1080x2400 - the login form has room for both fields
+  display: 1080x2400 at 420 dpi  -> 1dp = 2.62px
+  focus after launch:   mCurrentFocus=Window{f68024c u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=992  x=540  الشاطر لولي الأمر
+    y=1206 x=540  Choose your language
+    y=1299 x=540  اختار لغتك
+    y=1471 x=786  العربية
+    y=1471 x=293  English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 786 1471
+  permissions screen next
+  tapping 'متابعة' at 540 1624
+  focus after onboarding:   mCurrentFocus=Window{f5a54e1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+  editable fields: 540 926|540 1179
+  identifier typed into the phone field: 010***55 (length 11)
+  field 1 try 1: tap 540 926 then type
+  field 1 after try 1: FILLED
+  PHONE_FIELD_FILLED
+  field 2 try 1: tap 540 1179 then type
+  field 2 after try 1: FILLED
+  PASSWORD_FIELD_FILLED
+  both fields: f1=FILLED f2=FILLED kb=false
+  login button, verbatim from the dump: text=دخول bounds=[53,2231][1027,2274] centre=540,2252
+  tapping login at 540 2252 (the centre of its own bounds)
+  focus 3s after the tap:   mCurrentFocus=Window{4fc3ed2 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LEFT_LOGINACTIVITY=yes - the app moved off LoginActivity
+  logcat lines after the tap: 307
+  LOGIN_REQUEST_ABSENT: no r=login or /login line in 307 logcat lines after the tap (device/register and other POSTs are not counted)
+  focus after login tap:   mCurrentFocus=Window{4fc3ed2 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  focus after login:   mCurrentFocus=Window{4fc3ed2 u0 com.shater.parent/com.shater.parent.HomeActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  no register link on the login screen - not measured
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{4fc3ed2 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  the app's Home is in front - this is a real home screen
+    screen 1080x2400  density 420.0 dpi  (1dp = 2.62px)
+    node y=32..150  h=118px (45.0dp)  w=1006px  x=37..1043  padL=37px padR=37px  class=LinearLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=835px  x=53..888  padL=53px padR=192px  class=LinearLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=174..888  padL=174px padR=192px  class=FrameLayout  text=
+    node y=32..150  h=118px (45.0dp)  w=714px  x=174..888  padL=174px padR=192px  class=EditText  text=دوّر على مدرّس أو مادة
+    BANNER_CANDIDATE[s1-home] h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+    CARD_CANDIDATE[s1-home] 1: y=0..2274 h=2274px (866.3dp) w=1080px padL=0px padR=0px
+  screen 1 text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=531  دوّر على مدرّس أو مادة
+    y=91   x=842  ابحث بالمادة أو اسم المدرس
+    y=91   x=112  متاح دلوقتي
+    y=1003 x=59   مكاني
+    y=1313 x=656  مدرسين قريبين منك
+    y=1313 x=163  اعرض الكل
+    y=1449 x=729  ⁨TEST - مدرس ⁦(walk ١٤-١٢)⁩⁩
+    y=1568 x=775  رياضيات
+    y=1621 x=775  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=602  احجز
+    y=1449 x=187  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=233  رياضيات
+    y=1621 x=233  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=59   احجز
+    y=2188 x=989  متاح دلوقتي
+    y=2188 x=486  ابدأ الحجز
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+=== image timing: cold visit to the teacher list ===
+  image box under measurement: 60 1390 500 1720 (x0 y0 x1 y1), identical for cold and warm
+  tapping 'show all' at 163 1313
+  cold t=400ms: colors=25 ink=6.87%
+  cold t=800ms: colors=25 ink=6.87%
+  cold t=1600ms: colors=25 ink=6.87%
+  cold t=3000ms: colors=25 ink=6.87%
+  cold t=6000ms: colors=25 ink=6.87%
+  cold final: colors=25 ink=6.87%  box-hash=ce7aadb51d8fd8b9
+  COLD_IMAGE_PRESENT: the box filled within 6s on a cold start
+  cold list text, verbatim:
+    text="احجز"
+    text="اعرض الكل"
+    text="دوّر على مدرّس أو مادة"
+    text="رياضيات"
+    text="مدرسين قريبين منك"
+    text="⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩"
+    text="⁨TEST - مدرس ⁦(walk ١٤-١٢)⁩⁩"
+    text="⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩"
+  image/cache lines in the cold logcat:
+    12-21 15:22:13.580 D/HostConnection( 6783): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:13.796 E/libc    ( 6786): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+    12-21 15:22:13.796 I/AndroidRuntime( 6786): Using default boot image
+    12-21 15:22:15.334 D/HostConnection( 6806): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:15.906 D/HostConnection( 6808): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:16.124 E/libc    ( 6811): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+    12-21 15:22:16.124 I/AndroidRuntime( 6811): Using default boot image
+    12-21 15:22:17.684 D/HostConnection( 6829): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:17.860 D/HostConnection( 6831): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:18.107 D/HostConnection( 6834): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDR
+    12-21 15:22:18.309 E/libc    ( 6837): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+    12-21 15:22:18.309 I/AndroidRuntime( 6837): Using default boot image
+=== warm visit: back, then the same list again ===
+  tapping 'show all' again at 163 1313
+  warm t=400ms: colors=12 ink=70.36%
+  warm t=800ms: colors=12 ink=70.36%
+  warm t=1600ms: colors=12 ink=70.36%
+  warm t=3000ms: colors=12 ink=70.36%
+  warm final: colors=12 ink=70.36%  box-hash=56fa345b436e86f2
+  IMAGE_DIFFERS_COLD_VS_WARM: cold ce7aadb51d8fd8b9 vs warm 56fa345b436e86f2
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             h=118px (45.0dp) padL=37px padR=37px padTop=32px text=
+  cold-t800  cold 800ms       NOT_MEASURED
+  cold-t3000 cold 3000ms      NOT_MEASURED
+  cold-final cold final       NOT_MEASURED
+  warm-final warm final       NOT_MEASURED
+=== logcat: looking for the card/geo line ===
+  logcat lines captured: 456
+  SELECT_FROM_CARD_ABSENT: no line containing selectFromCard in 456 logcat lines
+  NO_LATLON_LINE: the phrase 'no lat/lon' does not appear in the captured logcat
+  frames recorded: 12
+VERDICT: BANNER_MEASURED

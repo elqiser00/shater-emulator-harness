@@ -1,0 +1,307 @@
+--------- beginning of main
+12-21 15:21:46.309 I/m.shater.paren( 5018): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:46.310 I/AndroidIME( 1421): PopupSearchCandidateViewControllerExtension.dump():85 PopupSearchCandidateViewControllerExtension, popupSearchCandidateViewController:fus@9b271be
+12-21 15:21:46.310 I/FallbackOnDeviceRecognizerModule( 1421): FallbackOnDeviceRecognizerModule.dump():34 dump()
+12-21 15:21:46.330 I/putmethod.lati( 1421): Waiting for a blocking GC Explicit
+12-21 15:21:46.352 I/putmethod.lati( 1421): Explicit concurrent copying GC freed 2487(124KB) AllocSpace objects, 4(104KB) LOS objects, 24% free, 9222KB/12MB, paused 8us total 18.907ms
+12-21 15:21:46.367 I/putmethod.lati( 1421): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:46.386 I/m.shater.paren( 5018): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:46.387 I/AndroidIME( 1421): PopupSearchCandidateViewControllerExtension.dump():85 PopupSearchCandidateViewControllerExtension, popupSearchCandidateViewController:fus@9b271be
+12-21 15:21:46.387 I/FallbackOnDeviceRecognizerModule( 1421): FallbackOnDeviceRecognizerModule.dump():34 dump()
+12-21 15:21:46.407 I/putmethod.lati( 1421): Waiting for a blocking GC Explicit
+12-21 15:21:46.424 I/putmethod.lati( 1421): Explicit concurrent copying GC freed 15979(1226KB) AllocSpace objects, 33(1540KB) LOS objects, 24% free, 9228KB/12MB, paused 10us total 16.455ms
+12-21 15:21:46.432 I/putmethod.lati( 1421): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:46.468 D/AndroidRuntime( 6549): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 15:21:46.470 E/libc    ( 6549): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 15:21:46.470 E/libc    ( 6549): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 15:21:46.470 I/AndroidRuntime( 6549): Using default boot image
+12-21 15:21:46.470 E/libc    ( 6549): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 15:21:46.470 I/AndroidRuntime( 6549): Leaving lock profiling enabled
+12-21 15:21:46.470 E/libc    ( 6549): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 15:21:46.471 I/app_process( 6549): Core platform API reporting enabled, enforcing=false
+12-21 15:21:46.464 W/app_process( 6549): type=1400 audit(0.0:140): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:46.464 I/chatty  ( 6549): uid=2000(shell) app_process identical 2 lines
+12-21 15:21:46.464 W/app_process( 6549): type=1400 audit(0.0:143): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:46.501 D/app_process( 6549): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 15:21:46.501 D/app_process( 6549): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 15:21:46.503 W/app_process( 6549): Unexpected CPU variant for X86 using defaults: x86
+12-21 15:21:46.504 I/app_process( 6549): The ClassLoaderContext is a special shared library.
+12-21 15:21:46.504 I/app_process( 6549): The ClassLoaderContext is a special shared library.
+12-21 15:21:46.509 W/app_process( 6549): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 15:21:46.511 D/AndroidRuntime( 6549): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 15:21:46.516 V/UiAutomation( 6549): Init UiAutomation@f406d31[id=14, flags=0]
+12-21 15:21:47.521 W/AccessibilityNodeInfoDumper( 6549): Fetch time: 2ms
+--------- beginning of system
+12-21 15:21:47.522 W/WindowManager(  484): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7479040
+12-21 15:21:47.522 V/UiAutomation( 6549): Init UiAutomation@f406d31[id=-1, flags=0]
+12-21 15:21:47.525 D/AndroidRuntime( 6549): Shutting down VM
+12-21 15:21:47.984 I/hwservicemanager(  164): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 15:21:47.984 I/Gralloc4( 6568): mapper 4.x is not supported
+12-21 15:21:47.988 D/HostConnection( 6568): createUnique: call
+12-21 15:21:47.988 D/HostConnection( 6568): HostConnection::get() New Host Connection established 0xe9b40390, tid 6568
+12-21 15:21:47.998 D/HostConnection( 6568): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 15:21:48.152 D/AndroidRuntime( 6570): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 15:21:48.153 E/libc    ( 6570): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 15:21:48.153 E/libc    ( 6570): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 15:21:48.153 I/AndroidRuntime( 6570): Using default boot image
+12-21 15:21:48.153 E/libc    ( 6570): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 15:21:48.153 I/AndroidRuntime( 6570): Leaving lock profiling enabled
+12-21 15:21:48.153 E/libc    ( 6570): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 15:21:48.155 I/app_process( 6570): Core platform API reporting enabled, enforcing=false
+12-21 15:21:48.148 W/app_process( 6570): type=1400 audit(0.0:144): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:48.148 I/chatty  ( 6570): uid=2000(shell) app_process identical 2 lines
+12-21 15:21:48.148 W/app_process( 6570): type=1400 audit(0.0:147): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:48.189 D/app_process( 6570): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 15:21:48.189 D/app_process( 6570): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 15:21:48.192 W/app_process( 6570): Unexpected CPU variant for X86 using defaults: x86
+12-21 15:21:48.192 I/app_process( 6570): The ClassLoaderContext is a special shared library.
+12-21 15:21:48.192 I/app_process( 6570): The ClassLoaderContext is a special shared library.
+12-21 15:21:48.197 W/app_process( 6570): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 15:21:48.199 D/AndroidRuntime( 6570): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 15:21:48.204 V/UiAutomation( 6570): Init UiAutomation@485a203[id=15, flags=0]
+12-21 15:21:49.209 W/AccessibilityNodeInfoDumper( 6570): Fetch time: 2ms
+12-21 15:21:49.210 W/WindowManager(  484): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@df0c0b1
+12-21 15:21:49.211 V/UiAutomation( 6570): Init UiAutomation@485a203[id=-1, flags=0]
+12-21 15:21:49.212 D/AndroidRuntime( 6570): Shutting down VM
+12-21 15:21:49.728 D/AndroidRuntime( 6589): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 15:21:49.729 E/libc    ( 6589): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 15:21:49.729 E/libc    ( 6589): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 15:21:49.729 I/AndroidRuntime( 6589): Using default boot image
+12-21 15:21:49.729 E/libc    ( 6589): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 15:21:49.729 I/AndroidRuntime( 6589): Leaving lock profiling enabled
+12-21 15:21:49.729 E/libc    ( 6589): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 15:21:49.730 I/app_process( 6589): Core platform API reporting enabled, enforcing=false
+12-21 15:21:49.724 W/app_process( 6589): type=1400 audit(0.0:148): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:49.724 I/chatty  ( 6589): uid=2000(shell) app_process identical 2 lines
+12-21 15:21:49.724 W/app_process( 6589): type=1400 audit(0.0:151): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=177 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 15:21:49.755 D/app_process( 6589): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 15:21:49.755 D/app_process( 6589): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 15:21:49.757 W/app_process( 6589): Unexpected CPU variant for X86 using defaults: x86
+12-21 15:21:49.757 I/app_process( 6589): The ClassLoaderContext is a special shared library.
+12-21 15:21:49.762 W/app_process( 6589): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 15:21:49.764 D/AndroidRuntime( 6589): Calling main entry com.android.commands.input.Input
+12-21 15:21:49.767 D/AndroidRuntime( 6589): Shutting down VM
+12-21 15:21:49.779 I/ShWait  ( 5018): attempt gen=1 screen=LoginActivity
+12-21 15:21:49.781 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:49.781 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:49.781 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:49.795 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:50.006 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:51.250 I/keystore(  428): del USRPKEY_shater_session_key 10167
+12-21 15:21:51.250 I/keystore(  428): del USRSKEY_shater_session_key 10167
+12-21 15:21:51.250 I/keystore(  428): del USRCERT_shater_session_key 10167
+12-21 15:21:51.250 I/keystore(  428): del CACERT_shater_session_key 10167
+12-21 15:21:51.265 I/ShPush  ( 5018): guard: session present, length=64
+12-21 15:21:51.265 I/ShPush  ( 5018): register start, asking FirebaseMessaging for a token
+12-21 15:21:51.265 I/ShPush  ( 5018): getToken ok, length=142
+12-21 15:21:51.265 I/ShPush  ( 5018): listener: past the length check, creating the worker
+12-21 15:21:51.265 I/ShPush  ( 5018): worker started
+12-21 15:21:51.266 I/ShPush  ( 5018): worker running
+12-21 15:21:51.266 I/ShPush  ( 5018): worker: looking up the base url
+12-21 15:21:51.266 I/ShPush  ( 5018): device/register POST -> https://elqiser.alwaysdata.net/api/index.php?r=device/register
+12-21 15:21:51.267 I/ShWait  ( 5018): result gen=1 status=200 retryAfter=0 ok
+12-21 15:21:51.267 I/ActivityTaskManager(  484): START u0 {cmp=com.shater.parent/.HomeActivity (has extras)} from uid 10167
+12-21 15:21:51.267 D/EventSequenceValidator(  484): inc AccIntentStartedEvents to 2
+12-21 15:21:51.269 I/perfetto(  418): ing_service_impl.cc:758 Configured tracing session 7, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+12-21 15:21:51.269 I/perfetto(  411): probes_producer.cc:230  Ftrace setup (target_buf=7)
+12-21 15:21:51.270 D/EventSequenceValidator(  484): dec AccIntentStartedEvents to 1
+12-21 15:21:51.271 W/ActivityTaskManager(  484): Tried to set launchTime (0) < mLastActivityLaunchTime (70254)
+12-21 15:21:51.274 I/ShKeyboard( 5018): attach: activity=HomeActivity root=DecorView
+12-21 15:21:51.285 W/m.shater.paren( 5018): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-21 15:21:51.290 I/perfetto(  411): ftrace_procfs.cc:176    enabled ftrace
+--------- beginning of kernel
+12-21 15:21:51.485 W/perfetto(    0): enabled ftrace
+12-21 15:21:51.328 I/ShZoom  ( 5018): zoom poll attached
+12-21 15:21:51.329 I/ShGuides( 5018): guide cards cycling
+12-21 15:21:51.329 I/ShNearest( 5018): attach called, activity=ok
+12-21 15:21:51.329 I/ShNearest( 5018): attach: watching the carousel list
+12-21 15:21:51.329 I/ShNearest( 5018): sync: V=0 adapter=-1
+12-21 15:21:51.334 D/ShSheet ( 5018): inset systemBars=0 navigationBars=0 ignoringVisibility=0 decor=0 frame=0 used=0
+12-21 15:21:51.356 I/ShZoom  ( 5018): zoom not ready yet (first tick before the camera exists); marker keeps its static size
+12-21 15:21:51.357 V/Mbgl-ConnectivityReceiver( 5018): connected - true
+12-21 15:21:51.389 I/Mbgl-EGLConfigChooser( 5018): In emulator: false
+12-21 15:21:51.390 D/HostConnection( 5018): HostConnection::get() New Host Connection established 0xf57f8a90, tid 6619
+12-21 15:21:51.392 D/HostConnection( 5018): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 15:21:51.393 D/EGL_emulation( 5018): eglCreateContext: 0xf57fc760: maj 3 min 0 rcv 3
+12-21 15:21:51.405 D/EGL_emulation( 5018): eglMakeCurrent: 0xf57fc760: ver 3 0 (tinfo 0xc402f0b0) (first time)
+12-21 15:21:51.722 I/ActivityManager(  484): Killing 4284:com.google.android.projection.gearhead:car/u0a122 (adj 985): empty #17
+12-21 15:21:51.722 I/ActivityManager(  484): Killing 4232:com.google.android.projection.gearhead:shared/u0a122 (adj 985): empty #18
+12-21 15:21:51.742 I/Zygote  (  285): Process 4284 exited due to signal 9 (Killed)
+12-21 15:21:51.744 W/ActivityManager(  484): Scheduling restart of crashed service com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.service.impl.GearheadCarStartupService in 1000ms for connection
+12-21 15:21:51.772 I/Zygote  (  285): Process 4232 exited due to signal 9 (Killed)
+12-21 15:21:51.790 I/libprocessgroup(  484): Successfully killed process cgroup uid 10122 pid 4284 in 55ms
+12-21 15:21:51.790 I/libprocessgroup(  484): Successfully killed process cgroup uid 10122 pid 4232 in 0ms
+12-21 15:21:51.893 I/Choreographer( 5018): Skipped 30 frames!  The application may be doing too much work on its main thread.
+12-21 15:21:51.894 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=-1
+12-21 15:21:51.894 I/Mbgl    ( 5018): {RenderThread 49}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-21 15:21:51.896 D/ShSheet ( 5018): inset systemBars=0 navigationBars=0 ignoringVisibility=126 decor=0 frame=0 used=126
+12-21 15:21:51.917 I/ShZoom  ( 5018): zoom=0.83762795 icon-size=0.35 (first read after the camera existed)
+12-21 15:21:51.917 I/ShNearest( 5018): sync: V=0 adapter=0
+12-21 15:21:51.953 I/ActivityTaskManager(  484): Displayed com.shater.parent/.HomeActivity: +685ms
+12-21 15:21:51.960 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:52.048 I/ShCam   ( 5018): style-done target=0.0,0.0 zoom=0.8376279331714048 mapId=91137223 view=1080x2400 centred=false taken=false
+12-21 15:21:52.049 I/ShMarkers( 5018): features=0 firstIcon= imagePresent=false layerPresent=true
+12-21 15:21:52.049 I/ShMarkers( 5018): layers(60) index=57 tail=…eld_us airport label_other label_village label_town label_state label_city label_city_capital label_country_3 label_country_2 label_country_1 org.maplibre.annotations.points teacher-dot teacher-layer self-dot self-layer 
+12-21 15:21:52.049 I/ShMarkers( 5018): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 15:21:52.050 I/ShMarkers( 5018): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:52.055 I/ShMarkers( 5018): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:52.059 I/ShCam   ( 5018): move reason=3 target=0.0,0.0 zoom=0.8376279331714048
+12-21 15:21:52.109 D/AutofillManager( 5018): onActivityFinishing(): calling cancelLocked()
+12-21 15:21:52.164 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:52.168 I/ShNearest( 5018): sync: V=0 adapter=0
+12-21 15:21:52.504 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:52.505 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:52.505 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm@2x.json). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:52.533 I/ShNearest( 5018): sync: V=0 adapter=0
+12-21 15:21:52.581 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:52.581 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:52.597 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/sprites/ofm_f384/ofm@2x.png). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:52.827 I/system_server(  484): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 15:21:53.146 W/ShMarkers( 5018): band lift deferred: zoom=0.8376279331714048 retry=1
+12-21 15:21:53.864 I/ShHttp  ( 5018): route=teachers&available=1&lat=31.2001&lon=29.9187 status=200 bytes=1175 rows=2
+12-21 15:21:53.865 I/ShNearest( 5018): sync: V=0 adapter=0
+12-21 15:21:53.865 I/SH180_LIST( 5018): rows before=0 incoming=2 copied=2 after=2 adapter=2
+12-21 15:21:53.866 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:53.866 I/ShNearest( 5018): fill: 2 row(s)
+12-21 15:21:53.866 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:53.869 I/ShMarkers( 5018): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.870 I/ShMarkers( 5018): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.870 I/ShMarkers( 5018): features=2 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-21 15:21:53.870 I/ShMarkers( 5018): stored icon-t5800792 95x95 mid=#ff14213d
+12-21 15:21:53.870 I/ShMarkers( 5018): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 15:21:53.870 I/ShMarkers( 5018): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.870 I/ShMarkers( 5018): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.891 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:53.896 I/SH180_LIST( 5018): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-21 15:21:53.896 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:53.897 I/ShMarkers( 5018): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.898 I/ShMarkers( 5018): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.898 I/ShMarkers( 5018): features=2 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-21 15:21:53.898 I/ShMarkers( 5018): stored icon-t5800792 95x95 mid=#ff14213d
+12-21 15:21:53.898 I/ShMarkers( 5018): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 15:21:53.902 I/ShMarkers( 5018): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.902 I/ShMarkers( 5018): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.902 I/SH180_LIST( 5018): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-21 15:21:53.902 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:53.902 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:53.909 I/ShMarkers( 5018): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.919 I/ShMarkers( 5018): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:53.920 I/ShMarkers( 5018): features=2 firstIcon=icon-t5800792 imagePresent=true layerPresent=true
+12-21 15:21:53.920 I/ShMarkers( 5018): stored icon-t5800792 95x95 mid=#ff14213d
+12-21 15:21:53.920 I/ShMarkers( 5018): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 15:21:53.921 I/ShMarkers( 5018): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.921 I/ShMarkers( 5018): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:53.921 I/ShTeachers( 5018): route=teachers&available=1&lat=31.2001&lon=29.9187 rows=2
+12-21 15:21:53.923 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:54.060 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/0/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.088 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:54.191 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.303 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:54.364 D/WifiNl80211Manager(  484): Scan result ready event
+12-21 15:21:54.364 D/WifiNative(  484): Scan result ready event
+12-21 15:21:54.375 W/ActivityManager(  484): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-21 15:21:54.385 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:54.400 I/Vision  ( 1374): Requesting optional module download of ocr.
+12-21 15:21:54.400 I/Vision  ( 1374): Checking for download completion for 132745 -- ocr
+12-21 15:21:54.406 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:54.408 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:54.410 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:54.411 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Bold/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.412 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.415 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Bold/0-255.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.415 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:54.703 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:54.747 W/ShMarkers( 5018): band lift deferred: zoom=0.8376279331714048 retry=2
+12-21 15:21:55.103 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:55.358 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.359 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/1.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.359 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.359 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.426 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.456 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/1/0/0.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.456 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/5/5/12.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.459 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.480 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.504 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/3/1/3.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.507 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: stream was reset: CANCEL 
+12-21 15:21:55.525 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.551 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/4/2/6.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.564 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.569 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.571 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/98.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.577 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.614 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: stream was reset: CANCEL 
+12-21 15:21:55.670 W/System  ( 1374): A resource failed to call close. 
+12-21 15:21:55.670 W/System  ( 1374): A resource failed to call close. 
+12-21 15:21:55.684 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/7/20/48.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.684 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.746 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/8/40/97.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.746 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.746 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1562.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.749 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.749 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.750 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.854 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.863 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.868 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.869 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/65024-65279.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.869 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/1536-1791.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.880 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.886 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/10/161/390.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.886 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.886 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.887 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.916 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:55.918 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/781.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.920 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6248.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.920 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.920 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:55.925 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/11/323/780.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.979 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:55.985 W/Mbgl-HttpRequest( 5018): Request failed due to a permanent error: Canceled 
+12-21 15:21:56.015 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:56.021 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/12/646/1561.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:56.054 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:56.056 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/14/2587/6247.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:56.083 I/ShHttp  ( 5018): route=teachers&available=1&lat=39.237255&lon=-123.15003166666666 status=200 bytes=1201 rows=2
+12-21 15:21:56.090 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:56.090 I/SH180_LIST( 5018): rows before=2 incoming=2 copied=2 after=2 adapter=2
+12-21 15:21:56.090 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:56.091 I/ShNearest( 5018): fill: 2 row(s)
+12-21 15:21:56.094 I/ShMarkers( 5018): icon icon-t5650791 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:56.095 I/ShMarkers( 5018): icon icon-t5800792 95x95 mid=#ff14213d corner=#0 solid=233
+12-21 15:21:56.096 I/ShMarkers( 5018): features=2 firstIcon=icon-t5650791 imagePresent=true layerPresent=true
+12-21 15:21:56.096 I/ShMarkers( 5018): stored icon-t5650791 95x95 mid=#ff14213d
+12-21 15:21:56.096 I/ShMarkers( 5018): teacher-layer visibility=visible minzoom=-Infinity maxzoom=Infinity source=teacher-src
+12-21 15:21:56.111 V/Mbgl-HttpRequest( 5018): [HTTP] Request was successful (code = 200).
+12-21 15:21:56.111 D/Mbgl-HttpRequest( 5018): [HTTP] This request was cancelled (https://tiles.openfreemap.org/planet/20261214_190122_pt/13/1293/3123.pbf). This is expected for tiles that were being prefetched but are no longer needed for the map to render.
+12-21 15:21:56.123 I/ShMarkers( 5018): probe x=540 y=1137 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:56.127 I/ShMarkers( 5018): probe x=540 y=549 screen=1080x2274 sheetHalf=588 rendered=0
+12-21 15:21:56.137 I/ShKeyboard( 5018): frame: screenH=2400 visibleBottom=2400 ime=0 last=0
+12-21 15:21:56.272 I/perfetto(  411): probes_producer.cc:329  Producer stop (id=7)
+12-21 15:21:56.285 I/perfetto(  418): ng_service_impl.cc:1948 Tracing session 7 ended, total sessions:0
+12-21 15:21:56.285 I/perfetto(  411): ftrace_procfs.cc:183    disabled ftrace
+12-21 15:21:56.470 W/perfetto(    0): disabled ftrace
+12-21 15:21:56.305 I/ActivityManager(  484): Killing 5407:com.google.android.apps.restore/u0a111 (adj 985): empty #17
+12-21 15:21:56.342 I/Zygote  (  285): Process 5407 exited due to signal 9 (Killed)
+12-21 15:21:56.349 I/ShCam   ( 5018): before-lift target=39.23725500000001,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.349 I/ShCam   ( 5018): after-lift target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.349 I/ShMarkers( 5018): band top=150 sheetTop=1224 sheetTopRaw=1224 sheetTy=0.0 centre=687 screenMid=1137 dy=-450 targetBefore=39.23725500000001,-123.15003166666668 zoom=17.5 mpp=0.654107236 applied=yes dy=-450 appliedDy=-450.0 dLat=0.002644163 anchor=39.237255 want=39.234610837 alreadyMoved=false targetAfter=39.234610836721785,-123.15003166666668
+12-21 15:21:56.350 I/ShCam   ( 5018): move reason=3 target=39.234610836721785,-123.15003166666668 zoom=17.5
+12-21 15:21:56.350 I/libprocessgroup(  484): Successfully killed process cgroup uid 10111 pid 5407 in 43ms
+12-21 15:21:56.389 I/ShCam   ( 5018): before-lift target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.389 I/ShCam   ( 5018): after-lift target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.389 I/ShMarkers( 5018): band top=150 sheetTop=1224 sheetTopRaw=1224 sheetTy=0.0 centre=687 screenMid=1137 dy=-450 targetBefore=39.234610836721785,-123.15003166666668 zoom=17.5 mpp=0.654131887 applied=no dy=-450 appliedDy=none dLat=0.002644263 anchor=39.237255 want=39.234610737 alreadyMoved=true targetAfter=39.234610836721785,-123.15003166666668
+12-21 15:21:56.493 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:56.604 I/ShPush  ( 5018): device/register result: status=200
+12-21 15:21:56.749 I/ShCam   ( 5018): lift+400 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.789 I/ShCam   ( 5018): lift+400 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:56.890 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:57.177 I/PeriodicStatsRunner( 1421): PeriodicStatsRunner.call():180 call()
+12-21 15:21:57.177 I/PeriodicStatsRunner( 1421): PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-21 15:21:57.290 I/ShNearest( 5018): sync: V=2 adapter=2
+12-21 15:21:57.550 I/ShCam   ( 5018): lift+1200 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:57.550 I/ShCam   ( 5018): lift held delta=3.552713678800501E-14
+12-21 15:21:57.589 I/ShCam   ( 5018): lift+1200 target=39.234610836721785,-123.15003166666668 zoom=17.5 mapId=91137223 view=1080x2400 centred=true taken=false
+12-21 15:21:57.589 I/ShCam   ( 5018): lift held delta=9.965173575210429E-8
+12-21 15:22:00.001 D/KeyguardClockSwitch(  693): Updating clock: 322
