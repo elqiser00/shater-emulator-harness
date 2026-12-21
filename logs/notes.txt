@@ -1,0 +1,20 @@
+=== Shater image-load timing ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-150849
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  image box under measurement: 60 1390 500 1720 (x0 y0 x1 y1)
+  installed (clean)
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+=== cold start: first launch after install ===
+  focus:   mCurrentFocus=Window{ae50568 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  focus at login step:   mCurrentFocus=Window{ae50568 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  LOGIN_BUTTON_NOT_FOUND
+  focus after login:   mCurrentFocus=Window{ae50568 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  HOME_NOT_REACHED:   mCurrentFocus=Window{ae50568 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+=== cold visit to the teacher list ===
+  SHOW_ALL_NOT_FOUND on the home screen
+=== warm visit: back to home, then the same list again ===
+  WARM_NOT_MEASURED: the list was never opened
+  frames recorded: 0
+VERDICT: IMAGE_TIMING_CAPTURED
