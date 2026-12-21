@@ -1,0 +1,2 @@
+ocr-clean out/01-first-screen.20261221-052902.png
+ocr-clean out/02-after-code.20261221-052902.png

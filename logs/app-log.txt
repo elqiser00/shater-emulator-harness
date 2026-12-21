@@ -1,0 +1,31 @@
+12-21 05:29:26.778   419   557 V installd: DexInv: --- END '/data/app/~~w3cPR8xkBH4WzNMGPUw_1Q==/com.flowride-lECb8uc7FAkM6g3o4PkOgw==/base.apk' (success) ---
+12-21 05:29:27.505  1714  1714 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.flowride. Reason: package android.intent.action.PACKAGE_ADDED
+12-21 05:29:27.507  1494  1494 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) }
+12-21 05:29:27.516   681   681 D AvrcpMediaPlayerList: Name of package changed: com.flowride
+12-21 05:29:29.012  1802  4560 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-21 05:29:29.024  1151  4475 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 05:29:29.024  1151  2613 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-21 05:29:29.042  1802  4560 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://OGn_m3mOnB908pHB7XFnzDvEkx0GFsnXpvQH1Sa-RA-5TEyRyPtsy9quACzpm23YiJiEhpj4A4RtBT2RoFsgNA==@com.flowride/ was not found. Marking affiliation data as stale...
+12-21 05:29:30.543   486  2208 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-21 05:29:30.543   486   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-21 05:29:30.543   486   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-21 05:29:30.543   486   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-21 05:29:30.543   486   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-21 05:29:30.543   486   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-21 05:29:30.652  4836  4836 W Monkey  : args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+12-21 05:29:30.652  4836  4836 W Monkey  :  arg: "com.flowride"
+12-21 05:29:30.652  4836  4836 W Monkey  : data="com.flowride"
+12-21 05:29:30.729   486  2541 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.gate.CodeGateActivity} from uid 2000
+12-21 05:29:30.789   486   526 I ActivityManager: Start proc 4886:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.gate.CodeGateActivity}
+12-21 05:29:30.822  4886  4886 W com.flowride: Unexpected CPU variant for X86 using defaults: x86
+12-21 05:29:30.858  4886  4886 I com.flowride: The ClassLoaderContext is a special shared library.
+12-21 05:29:30.891  4886  4886 W FlowRide: sync init prefs=frx_sync
+12-21 05:29:30.964  4886  4924 I TetheringManager: registerTetheringEventCallback:com.flowride
+12-21 05:29:30.980  4886  4886 I FlowRideSecure: prefs: encrypted module OK (flowride_secure_prefs)
+12-21 05:29:30.981  4886  4886 I FlowRideSecure: gate read token: NULL file=flowride_secure_prefs
+12-21 05:29:30.993  4886  4913 W FlowRide: sync GET settings skipped: no token
+12-21 05:29:30.993  4886  4913 W FlowRide: sync pull skipped: no response
+12-21 05:29:31.936   486   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.flowride/82/com.flowride.gate.CodeGateActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 05:29:31.939   486   524 I ActivityTaskManager: Displayed com.flowride/.gate.CodeGateActivity: +1s49ms
+12-21 05:29:36.198   420  4884 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/82/com.flowride.gate.CodeGateActivity/raw_traces/1797830976180083143.perfetto_trace.pb
+12-21 05:29:36.536  4886  5254 D ProfileInstaller: Installing profile for com.flowride

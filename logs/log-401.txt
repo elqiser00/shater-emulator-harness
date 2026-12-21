@@ -1,0 +1,2 @@
+12-21 05:29:27.401   486   486 W Looper  : Slow delivery took 201ms main h=android.app.ActivityThread$H c=android.app.-$$Lambda$LoadedApk$ReceiverDispatcher$Args$_BumDX2UKsnxLVrE6UJsJZkotuA@bba16d8 m=0
+12-21 05:30:04.401     0     0 D logd    : logdr: UID=2000 GID=2000 PID=5427 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

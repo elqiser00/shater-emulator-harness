@@ -1,0 +1,12 @@
+12-21 05:29:27.708   486   486 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJE
+12-21 05:29:27.711   486   486 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJI
+12-21 05:29:27.716   486   486 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJM
+12-21 05:29:27.936   486   486 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJQ
+12-21 05:29:29.019  1371  1371 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():167 maybeFetchAndUpdate: forceRefresh=false
+12-21 05:29:29.457  1371  1371 I SpeechPackManager: SpeechPackManager.refreshManifest():250 refreshManifest()
+12-21 05:29:30.344  1371  1953 I SpeechPackManager: SpeechPackManager$2.onSuccess():256 Successfully refreshed the speech pack manifest
+12-21 05:29:32.022  4886  4924 E FirebaseMessaging: 	at com.google.firebase.messaging.SyncTask.maybeRefreshToken(Unknown Source:5)
+12-21 05:29:33.584  1371  1371 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():167 maybeFetchAndUpdate: forceRefresh=false
+12-21 05:29:35.488  1371  1371 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():167 maybeFetchAndUpdate: forceRefresh=false
+12-21 05:29:37.122  1371  1371 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():167 maybeFetchAndUpdate: forceRefresh=false
+12-21 05:29:40.053   486   486 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJU
