@@ -1,0 +1,31 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-054008
+code present in the CI secret: yes · length 8 · sha256(first 8) 6025761c
+  installed
+  on device:     versionCode=83 minSdk=26 targetSdk=35     versionName=1.0.27-sikka83-ar
+  launcher activities: com.flowride/.gate.CodeGateActivity
+  focus after open:   mCurrentFocus=Window{22f89fa u0 com.flowride/com.flowride.gate.CodeGateActivity}
+  first screen, verbatim:
+        y=111  x=160  FlowRide
+        y=164  x=160  كود الاشتراك
+        y=234  x=160  01xxxxxxxxx
+        y=287  x=160  الكود
+        y=338  x=160  اكتب الكود زي ما وصلك بالحرف — حروف وأرقام بس، من غير شرط على طوله.
+        y=398  x=160  دخول
+        y=441  x=160  الكود بيشتغل مرة واحدة وخلاص.
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  phone field (matched on the 01xx hint) at 160 234 - typing 010xxxxxxx
+  phone typed
+=== type the code into the CODE field only (value never written to notes) ===
+  CODE_FIELD_NOT_FOUND - no node carries the XXXX-XXXX-XXXX hint, so the code was NOT typed
+  every text on the screen, verbatim:
+        y=111  x=160  FlowRide
+        y=164  x=160  كود الاشتراك
+        y=234  x=160  01xxxxxxxxx
+        y=287  x=160  الكود
+        y=338  x=160  اكتب الكود زي ما وصلك بالحرف — حروف وأرقام بس، من غير شرط على طوله.
+        y=398  x=160  دخول
+        y=441  x=160  الكود بيشتغل مرة واحدة وخلاص.
+VERDICT: STOPPED_CODE_FIELD_NOT_FOUND
