@@ -1,0 +1,20 @@
+12-21 02:35:56.656  4492  4492 I Sikka   : 02:35:56.655 history: opened at 0 bytes, rows so far=0
+12-21 02:35:56.656  4492  4492 I Sikka   : send timer armed: every 60s, sends after 180s or 10 rows
+12-21 02:35:56.656   488   517 D ConnectivityService: requestNetwork for uid/pid:10167/4492 NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ]
+12-21 02:35:56.657  4492  4492 I Sikka   : 02:35:56.657 service: connected #2 pid=4492 previousPid=4492 processRestart=false enabled=true
+12-21 02:35:56.657   488   630 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 02:35:56.657  4492  4492 D Sikka   : service connected #2 pid=4492
+12-21 02:35:56.657   488   630 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 02:35:56.657   975   975 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 02:35:57.357  4492  4492 I Sikka   : 02:35:57.357 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 02:35:57.357  4492  4492 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+12-21 02:35:57.748   488   949 I ActivityManager: Force stopping com.sikka.driver.qa appid=10167 user=0: from pid 5442
+12-21 02:35:57.749   488   949 I ActivityManager: Killing 4492:com.sikka.driver.qa/u0a167 (adj 0): stop com.sikka.driver.qa due to from pid 5442
+12-21 02:35:57.753   488   949 W ActivityTaskManager: Force removing ActivityRecord{464331d u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity t9 f}}: app died, no saved state
+12-21 02:35:57.760   488   578 W InputDispatcher: channel '86170e0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-21 02:35:57.760   488   578 E InputDispatcher: channel '86170e0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-21 02:35:57.760   488  4647 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ], android.os.BinderProxy@abf3e18)
+12-21 02:35:57.761   488   634 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+12-21 02:35:57.763   488   949 W InputDispatcher: Attempted to unregister already unregistered input channel '86170e0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)'
+12-21 02:35:59.838   488  1777 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+12-21 02:35:59.865   488   529 I ActivityManager: Start proc 5459:com.sikka.driver.qa/u0a167 for pre-top-activity {com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}

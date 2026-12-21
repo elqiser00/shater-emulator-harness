@@ -1,0 +1,8 @@
+    y=277  x=50   Allow ‎‫عفريت التطبيقات — قراءة العروض‬‎ to have full contro
+    y=346  x=50   Full control is appropriate for apps that help you with acce
+    y=438  x=80   View and control screen
+    y=460  x=80   It can read all content on the screen and display content ov
+    y=519  x=80   View and perform actions
+    y=541  x=80   It can track your interactions with an app or a hardware sen
+    y=617  x=26   Allow
+    y=674  x=26   Deny
