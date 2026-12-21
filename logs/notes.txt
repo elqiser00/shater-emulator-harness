@@ -1,0 +1,6 @@
+=== FlowRide 1.0.17 slim ===
+package: com.flowride
+run timestamp: 20261221-122858
+credentials present: phone=NO password=NO
+  INSTALL_FAILED: adb: failed to install out/app.apk: Failure [INSTALL_FAILED_MISSING_SPLIT: Missing split for com.flowride]
+VERDICT: BLOCKED_INSTALL_FAILED
