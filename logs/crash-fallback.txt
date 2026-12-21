@@ -1,0 +1,20 @@
+12-21 04:53:33.434   486   632 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+12-21 04:53:33.435  5595  5595 I Sikka   : 04:53:33.435 service: destroyed #1 pid=5595 enabledList=ours=true raw=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService stillEnabled=true wasRunning=false engine=stopped aliveMs=5613 lastUnbind=Intent { cmp=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService }
+12-21 04:53:33.435  5595  5595 D Sikka   : service destroyed #1 stillEnabled=true
+12-21 04:53:34.441  5595  5595 I Sikka   : 04:53:34.441 connect: begin pid=5595
+12-21 04:53:34.441  5595  5595 I Sikka   : 04:53:34.441 connect: end connects=2 running=false connected=true
+12-21 04:53:34.442  5595  5595 I Sikka   : 04:53:34.442 history: opened at 0 bytes, rows so far=0
+12-21 04:53:34.442  5595  5595 I Sikka   : send timer armed: every 60s, sends after 180s or 10 rows
+12-21 04:53:34.442   486   792 D ConnectivityService: requestNetwork for uid/pid:10167/5595 NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ]
+12-21 04:53:34.442   983   983 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:53:34.442   486   628 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:53:34.442   486   628 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:53:34.442  5595  5595 I Sikka   : 04:53:34.442 service: connected #2 pid=5595 previousPid=5595 processRestart=false enabled=true
+12-21 04:53:34.442  5595  5595 D Sikka   : service connected #2 pid=5595
+12-21 04:53:35.142  5595  5595 I Sikka   : 04:53:35.142 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:53:35.143  5595  5595 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+12-21 04:53:36.043  5595  5595 I Sikka   : 04:53:36.043 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:53:36.043  5595  5595 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+12-21 04:53:37.642  5595  5595 I Sikka   : 04:53:37.642 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:53:37.643  5595  5595 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+12-21 04:53:40.205   486  1907 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000

@@ -1,0 +1,25 @@
+12-21 04:54:04.970   486   628 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:54:04.970   486   628 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:54:04.970   983   983 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+12-21 04:54:04.971  5595  5595 I Sikka   : 04:54:04.971 service: connected #6 pid=5595 previousPid=5595 processRestart=false enabled=true
+12-21 04:54:04.971  5595  5595 D Sikka   : service connected #6 pid=5595
+12-21 04:54:05.669  5595  5595 I Sikka   : 04:54:05.669 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:54:05.669  5595  5595 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+12-21 04:54:05.710  7039  7039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 04:54:05.712  7039  7039 I AndroidRuntime: Using default boot image
+12-21 04:54:05.712  7039  7039 I AndroidRuntime: Leaving lock profiling enabled
+12-21 04:54:05.755  7039  7039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 04:54:05.758  7039  7039 D AndroidRuntime: Shutting down VM
+12-21 04:54:06.569  5595  5595 I Sikka   : 04:54:06.569 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:54:06.569  5595  5595 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+12-21 04:54:08.169  5595  5595 I Sikka   : 04:54:08.169 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+12-21 04:54:08.170  5595  5595 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+12-21 04:54:08.230  7054  7054 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 04:54:08.231  7054  7054 I AndroidRuntime: Using default boot image
+12-21 04:54:08.231  7054  7054 I AndroidRuntime: Leaving lock profiling enabled
+12-21 04:54:08.272  7054  7054 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-21 04:54:08.274  7054  7054 D AndroidRuntime: Shutting down VM
+12-21 04:54:10.699   486   860 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+12-21 04:54:10.708  5595  5595 I SIKKA-QA: device=74c723878b48de3dd303ceccbd254a50901fca0e6160906c27879151f8a421ca code=502673E1DA2509BF74475DBEC8D8A2 version=0.6.95-qa
+12-21 04:54:10.764   486   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/102/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 04:54:10.765   486   524 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +64ms

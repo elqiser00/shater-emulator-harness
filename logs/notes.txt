@@ -1,0 +1,585 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.95.apk
+run timestamp: 20261221-045104
+=== install and open ===
+  sikka packages on the device BEFORE: 
+  removing the release package so only ONE build is installed (main's hypothesis for the health card):
+    adb uninstall com.sikka.driver -> Failure [DELETE_FAILED_INTERNAL_ERROR]
+  ok: installed
+  on device:     versionCode=102 minSdk=26 targetSdk=34     versionName=0.6.95-qa
+  sikka packages on the device AFTER: package:com.sikka.driver.qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== accessibility is NOT enabled before the first launch (the run-77 fix) ===
+  run 77 enabled it with settings put; the activation force-stop then killed the process hosting it,
+  the service landed in Crashed services, Bound services stayed empty, and the start button was refused.
+  the only enable in this run happens AFTER activation, through the Settings UI, with no kill after it.
+  --- dumpsys accessibility at 0-before-launch ---
+         Bound services:{}
+         Enabled services:{}
+         Binding services:{}
+         Crashed services:{}]
+    A11Y_BOUND: no
+    A11Y_IN_CRASHED_SERVICES: no
+  frame 01-launch.20261221-045104.png sha256=b48517582731f5679193134605d157813df798db4737a6db78bf518db8348bf8 bytes=38886
+  focus:   mCurrentFocus=Window{3ad81aa u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261221-045104.png sha256=b48517582731f5679193134605d157813df798db4737a6db78bf518db8348bf8 bytes=38886
+  android_id: 753339547a8ddb75
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=9401cf20
+  code field at 211 392
+  frame 01c-code-typed.20261221-045104.png sha256=60f7bf3d9fb829700550dbbfe116c7888ae45e4331e36b875b2c9e736eecfe56 bytes=43161
+  activate button at 206 514
+  frame 01d-after-activate.20261221-045104.png sha256=69b3b54c6766b4fab08ca8590ad6f16f78dc0fe2cc96defb77a6634618334af0 bytes=25860
+  focus after activate:   mCurrentFocus=Window{d04ee7a u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=96   x=107  عفريت التطبيقات
+        y=148  x=140  اختار رقم سري من 6 أرقام
+        y=291  x=79   1
+        y=291  x=199  2
+        y=291  x=318  3
+        y=363  x=79   4
+        y=363  x=199  5
+        y=363  x=318  6
+        y=435  x=79   7
+        y=435  x=199  8
+        y=435  x=318  9
+        y=507  x=136  ⌫
+        y=507  x=256  0
+        y=572  x=109  الرقم بيتخزن مشفّر على الجهاز، ومش بيطلع منه.
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== the 6-digit PIN screen, if the build asks for one ===
+  PIN screen detected: yes
+  frame 01e-after-pin.20261221-045104.png sha256=e04774aae1cbbdaee1b0eef3c1a228c375e5b93ce706c312854fe736c71f914e bytes=25079
+  the app asks to confirm the PIN - typing the same six digits again
+  frame 01e2-after-pin-confirm.20261221-045104.png sha256=26effdffaf0ff05d99816852560b2180f4b4118f0f2da5c2e04601d662041794 bytes=62609
+  focus after the confirm digits:   mCurrentFocus=Window{d04ee7a u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)
+  frame 01f-after-pin-confirm.20261221-045104.png sha256=26effdffaf0ff05d99816852560b2180f4b4118f0f2da5c2e04601d662041794 bytes=62609
+  focus after the PIN:   mCurrentFocus=Window{d04ee7a u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  screen after the PIN:
+        y=38   x=82   الخدمة مقفولة
+        y=50   x=18   الشغل
+        y=50   x=40   · البروفايل:
+        y=50   x=197  مساعد مشاويرك
+        y=50   x=278  عفريت التطبيقات
+        y=62   x=82   مفيش قراية من الصبح
+        y=122  x=352  الوضع
+        y=152  x=323  عرض بس
+        y=180  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=248  x=141  خدمة إمكانية الوصول مقفولة
+        y=277  x=56   ابدأ
+        y=278  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=338  x=38   0
+        y=338  x=202  0
+        y=338  x=363  0
+        y=362  x=32   عدّيت
+  HEALTH SOURCE LINE (first frame), verbatim:
+        y=510  x=32   مش مفعّلة — بدوّر على com.sikka.driver.qa/com.sikka.driver.s
+=== accessibility: enable through the Settings UI, then prove it is BOUND (run-77 fix) ===
+  === enabling the service the way a real user does (Settings > Accessibility) ===
+  app row at 172 154 - tapping it
+  frame a11y-t1-2.20261221-045104.png sha256=b518f2bfdbe4a337c64b2bdb766b77b28f8e1c2221eae37188987f4a16922c54 bytes=31106
+  switch state BEFORE any tap (x y checked): 373 106 false
+  the switch reads checked=false - turning it on at 373 106
+  frame a11y-t1-3.20261221-045104.png sha256=c72427d58d7c305db967386a2ad82e4888ea0126d11228d94f508ebe4e2f76aa bytes=57550
+  confirm 'Allow' at 205 645
+  frame a11y-t1-4.20261221-045104.png sha256=f129f69da88b3a925ad826d9e8c412f9d4f53f5d20d8153bf32062108b3bbff5 bytes=31535
+  back in the app:   mCurrentFocus=Window{d04ee7a u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  === the crash, captured right after the toggle (not at the end of the run) ===
+    logcat -s SikkaCrash lines: 3 · 'died on' lines: 0
+    SikkaCrash, verbatim (first 40 lines):
+      --------- beginning of main
+      --------- beginning of system
+      --------- beginning of kernel
+    files/trace.log lines: 0 · last 40, verbatim:
+    NO_SikkaCrash_LINE - falling back to the raw log around the toggle
+    fallback lines: 20 · verbatim:
+      12-21 04:53:33.434   486   632 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+      12-21 04:53:33.435  5595  5595 I Sikka   : 04:53:33.435 service: destroyed #1 pid=5595 enabledList=ours=true raw=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService stillEnabled=true wasRunning=false engine=stopped aliveMs=5613 lastUnbind=Intent { cmp=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService }
+      12-21 04:53:33.435  5595  5595 D Sikka   : service destroyed #1 stillEnabled=true
+      12-21 04:53:34.441  5595  5595 I Sikka   : 04:53:34.441 connect: begin pid=5595
+      12-21 04:53:34.441  5595  5595 I Sikka   : 04:53:34.441 connect: end connects=2 running=false connected=true
+      12-21 04:53:34.442  5595  5595 I Sikka   : 04:53:34.442 history: opened at 0 bytes, rows so far=0
+      12-21 04:53:34.442  5595  5595 I Sikka   : send timer armed: every 60s, sends after 180s or 10 rows
+      12-21 04:53:34.442   486   792 D ConnectivityService: requestNetwork for uid/pid:10167/5595 NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ]
+      12-21 04:53:34.442   983   983 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:53:34.442   486   628 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:53:34.442   486   628 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:53:34.442  5595  5595 I Sikka   : 04:53:34.442 service: connected #2 pid=5595 previousPid=5595 processRestart=false enabled=true
+      12-21 04:53:34.442  5595  5595 D Sikka   : service connected #2 pid=5595
+      12-21 04:53:35.142  5595  5595 I Sikka   : 04:53:35.142 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:53:35.143  5595  5595 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+      12-21 04:53:36.043  5595  5595 I Sikka   : 04:53:36.043 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:53:36.043  5595  5595 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+      12-21 04:53:37.642  5595  5595 I Sikka   : 04:53:37.642 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:53:37.643  5595  5595 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+      12-21 04:53:40.205   486  1907 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+  after the toggle, BOUND services section:
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    Display[0] : 
+    Window[AccessibilityWindowInfo[title=null, displayId=0, id=82, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,412,24)), bounds=Rect(0, 0 - 412, 24), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+    Window[AccessibilityWindowInfo[title=عفريت التطبيقات, displayId=0, id=81, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,412,915)), bounds=Rect(0, 0 - 412, 915), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+  not locked (after-a11y)
+  frame 01g-after-a11y-toggle.20261221-045104.png sha256=f05d47b56f0b87ae44a15de2bd48931d3e719bcc2bfed342a43ce88b5a093b21 bytes=47160
+  HEALTH SOURCE LINE (after-toggle frame): NOT_ON_SCREEN (no source line in the tree)
+  --- dumpsys accessibility at after-toggle ---
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    A11Y_BOUND: yes
+    A11Y_IN_CRASHED_SERVICES: no
+  === proof shot: Settings > Accessibility again, with the switch state read from the tree ===
+  frame a11y-proof-switch.20261221-045104.png sha256=9eb0aec188a424740aa2c86a23955d663cf951467c11d018b92c35ce7aaa8a1a bytes=44932
+  proof shot: Settings switch (x y checked): 373 520 false
+  A11Y_BOUND_BEFORE_START: yes
+  NATIVE crash grep at the enable (Fatal signal|tombstone|libc|DEBUG|SIGSEGV|SIGABRT|libtesseract): 40 line(s)
+    verbatim:
+      12-21 04:53:27.738  6758  6758 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:27.738  6758  6758 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:27.738  6758  6758 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:27.738  6758  6758 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:53:33.375  6798  6798 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:33.375  6798  6798 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:33.375  6798  6798 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:33.375  6798  6798 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:53:35.204  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:35.204  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:35.204  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:35.204  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:53:37.733  6836  6836 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:37.733  6836  6836 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:37.733  6836  6836 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:37.733  6836  6836 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:53:49.424  6896  6896 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:49.424  6896  6896 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:49.424  6896  6896 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:49.424  6896  6896 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:53:52.135  6935  6935 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:53:52.135  6935  6935 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:53:52.135  6935  6935 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:53:52.135  6935  6935 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:54:01.167  6982  6982 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:54:01.167  6982  6982 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:54:01.168  6982  6982 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:54:01.168  6982  6982 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:54:03.899  7021  7021 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:54:03.900  7021  7021 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:54:03.900  7021  7021 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:54:03.900  7021  7021 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:54:05.712  7039  7039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:54:05.712  7039  7039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:54:05.712  7039  7039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:54:05.712  7039  7039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 04:54:08.231  7054  7054 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 04:54:08.231  7054  7054 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 04:54:08.231  7054  7054 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 04:54:08.231  7054  7054 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+  crash evidence around the enable: 25 line(s), verbatim:
+      12-21 04:54:04.970   486   628 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:54:04.970   486   628 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:54:04.970   983   983 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 04:54:04.971  5595  5595 I Sikka   : 04:54:04.971 service: connected #6 pid=5595 previousPid=5595 processRestart=false enabled=true
+      12-21 04:54:04.971  5595  5595 D Sikka   : service connected #6 pid=5595
+      12-21 04:54:05.669  5595  5595 I Sikka   : 04:54:05.669 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:54:05.669  5595  5595 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+      12-21 04:54:05.710  7039  7039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+      12-21 04:54:05.712  7039  7039 I AndroidRuntime: Using default boot image
+      12-21 04:54:05.712  7039  7039 I AndroidRuntime: Leaving lock profiling enabled
+      12-21 04:54:05.755  7039  7039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+      12-21 04:54:05.758  7039  7039 D AndroidRuntime: Shutting down VM
+      12-21 04:54:06.569  5595  5595 I Sikka   : 04:54:06.569 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:54:06.569  5595  5595 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+      12-21 04:54:08.169  5595  5595 I Sikka   : 04:54:08.169 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 04:54:08.170  5595  5595 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+      12-21 04:54:08.230  7054  7054 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+      12-21 04:54:08.231  7054  7054 I AndroidRuntime: Using default boot image
+      12-21 04:54:08.231  7054  7054 I AndroidRuntime: Leaving lock profiling enabled
+      12-21 04:54:08.272  7054  7054 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+      12-21 04:54:08.274  7054  7054 D AndroidRuntime: Shutting down VM
+      12-21 04:54:10.699   486   860 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+      12-21 04:54:10.708  5595  5595 I SIKKA-QA: device=74c723878b48de3dd303ceccbd254a50901fca0e6160906c27879151f8a421ca code=<MASKED> version=0.6.95-qa
+      12-21 04:54:10.764   486   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/102/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+      12-21 04:54:10.765   486   524 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +64ms
+=== A0) the reader does NOT start by itself: press the app's own «ابدأ» button ===
+  frame 3prestart.20261221-045104.png sha256=446295d688fb48774dbeef060de522c1fd920e7caf156507f3c78d471f7aeb2f bytes=46948
+  HEADER at prestart, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+  pressing «ابدأ» at 66 375
+  frame 29-after-start.20261221-045104.png sha256=12b76ef78038d36987da1c965397a1d30f05c387798004b25cee9c0f8553a61e bytes=58025
+  HEADER at after-start, verbatim:
+        y=38   x=82   القارئ شغال
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ شغال
+  RUNNING lines at after-start: 0
+  START_WORKS: the header says القارئ شغال after the press
+=== A) before any lock: the header must say the reader is running ===
+  frame 30-header-pre.20261221-045104.png sha256=b9062300f665a2fcb78b074d1aef157e5b90ed192bd2f6105fb96b84bd949596 bytes=59098
+  HEADER at pre, verbatim:
+        y=38   x=82   القارئ شغال
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ شغال
+  RUNNING lines at pre: 0
+=== B) lock it (5 minutes idle), unlock, and check running is STILL true ===
+  frame 31-before-idle.20261221-045104.png sha256=b9062300f665a2fcb78b074d1aef157e5b90ed192bd2f6105fb96b84bd949596 bytes=59098
+  idling 330s
+  frame 32-after-idle.20261221-045104.png sha256=7ec464830852974b39d050951901fc6b5463dbe15f0228202f3a7f6dbc28f57b bytes=51624
+  lock screen after the idle: 0 (1 = locked)
+  not locked (phaseB)
+  frame 33-header-after-unlock.20261221-045104.png sha256=fe57fb88ca574f5310d557d289b6b67597ac3e887d3cf5eed4b8f76b4df09c52 bytes=59281
+  HEADER at after-unlock, verbatim:
+        y=38   x=82   القارئ شغال
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ شغال
+  RUNNING lines at after-unlock: 0
+  running true lines: 0 · running false lines: 0
+  RUNNING_LOG_MISSING - no running line at all, so the lock check cannot be judged from the log
+  the header decides instead; see HEADER_SAYS above
+=== A2) close the app from recents, reopen it: the reader must still be running (0.6.95 chain) ===
+  THIN_DUMP 34-recents nodes=3
+  frame 34-recents.20261221-045104.png sha256=0b6e14c0bc0d2a60ebbd65848184b02fb02d3fc2dfce8cc887accdba71d6a842 bytes=128098
+  process after the recents swipe: 5595
+  process after the second swipe: 5595
+  RECENTS_CLOSE_FAILED - falling back to a plain kill, and saying so (a kill is not a user close)
+  process after the fallback kill: 5595
+  frame 35-after-recents-reopen.20261221-045104.png sha256=8d85a182e30a6217c4eed88ee98d9839c8350d982d9a95d5f0bbb6be505463eb bytes=59216
+  HEADER at after-recents, verbatim:
+        y=38   x=82   القارئ شغال
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ شغال
+  RUNNING lines at after-recents: 0
+  running true lines: 0 · running false lines: 0
+  RUNNING_SURVIVED_RECENTS
+=== A3) adb reboot, open the app, the reader must be running with no press (0.6.95 chain) ===
+  sys.boot_completed: 1 after the wait
+  not locked (after-reboot)
+  --- dumpsys accessibility at after-reboot ---
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    A11Y_BOUND: yes
+    A11Y_IN_CRASHED_SERVICES: no
+  frame 36-after-reboot-open.20261221-045104.png sha256=9ae9e544d201e50814a04fb71695135d0882098437edf7e3d04fd6219ed23d7b bytes=29581
+  HEADER at after-reboot, verbatim:
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+    HEADER_SAYS: القارئ شغال
+  RUNNING lines at after-reboot: 0
+  running true lines: 0 · running false lines: 0
+  RUNNING_SURVIVED_REBOOT (the header says القارئ شغال with no press)
+=== walk whatever onboarding shows, capturing every step ===
+  tap 'ابدأ' at 66 375
+  frame 02-step-1.20261221-045104.png sha256=b759d1a11e70ecc84a17cbd7e1402a8c10986d6b562ba300a42868c495e011ff bytes=29728
+  onboarding stopped at step 2, focus:   mCurrentFocus=Window{5a24bc0 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-02-step-1.xml
+        y=104  x=88   عفريت التطبيقات مقفول
+        y=148  x=137  افتح ببصمتك أو بالرقم السري
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+        y=309  x=189  بصمة
+        y=383  x=79   1
+        y=383  x=199  2
+        y=383  x=318  3
+        y=455  x=79   4
+        y=455  x=199  5
+        y=455  x=318  6
+        y=527  x=79   7
+        y=527  x=199  8
+        y=527  x=318  9
+        y=599  x=136  ⌫
+        y=599  x=256  0
+        y=646  x=178  نسيت الرقم؟
+=== tab tour: capture every bottom tab, so the map and reading screens are not guessed ===
+  LOCKED before tab-1 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 1 'الرئيسية': NOT_FOUND on this screen
+  LOCKED before tab-2 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 2 'المناطق': NOT_FOUND on this screen
+  LOCKED before tab-3 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 3 'السلوك': NOT_FOUND on this screen
+  LOCKED before tab-4 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 4 'السجل': NOT_FOUND on this screen
+  LOCKED before tab-5 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 5 'الفلاتر': NOT_FOUND on this screen
+  LOCKED before tab-6 - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  tab 6 'الأمان': NOT_FOUND on this screen
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=3836
+  distance-view lines: 0
+  latitude exception lines: 0
+  round 2: logcat lines=3883
+  distance-view lines: 0
+  latitude exception lines: 0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_PRICE_NOT_IN_TREE
+  ALL TEXTS ON THIS SCREEN (verbatim):
+        y=104  x=88   عفريت التطبيقات مقفول
+        y=148  x=137  افتح ببصمتك أو بالرقم السري
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+        y=309  x=189  بصمة
+        y=383  x=79   1
+        y=383  x=199  2
+        y=383  x=318  3
+        y=455  x=79   4
+        y=455  x=199  5
+        y=455  x=318  6
+        y=527  x=79   7
+        y=527  x=199  8
+        y=527  x=318  9
+        y=599  x=136  ⌫
+        y=599  x=256  0
+        y=646  x=178  نسيت الرقم؟
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== the Android settings permissions screen, as an eye-witness shot ===
+  frame 04b-app-info.20261221-045104.png sha256=e65efb9f8c5627f3034e0c0f38cecbc6c57c0b640e59f72ee5e428d8dea54bc5 bytes=37032
+  Permissions row at 115 391
+  frame 04c-app-permissions.20261221-045104.png sha256=e65efb9f8c5627f3034e0c0f38cecbc6c57c0b640e59f72ee5e428d8dea54bc5 bytes=37032
+  settings screen focus:   mCurrentFocus=Window{5fa11bf u0 com.android.settings/com.android.settings.applications.InstalledAppDetails}
+  app info texts: App info عفريت التطبيقات|Open Uninstall Force stop|Notifications ~0 notifications per week Permissions|No permissions requested Storage & cache 27.37 MB used in internal storage|Mobile data & Wi‑Fi No data used Advanced|Screen time, Battery, Open by default
+  frame 04d-back-in-app.20261221-045104.png sha256=1e094cff69526561a46b60dd618836b6527a0a477f1cd713d1f71bf26edf230a bytes=31417
+  focus back in app:   mCurrentFocus=Window{5a24bc0 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== C) there is no floating bubble or circle any more: prove it from the window list ===
+  frame 04-overlay-check.20261221-045104.png sha256=1e094cff69526561a46b60dd618836b6527a0a477f1cd713d1f71bf26edf230a bytes=31417
+  overlay windows for the package: 0
+  services declared on the device: ServiceDispatcher ServiceRecord com.sikka.driver.service.SikkaAccessibilityService 
+  NO_OVERLAY_WINDOW
+=== D) stop / start the service ===
+  frame 06-before-stop.20261221-045104.png sha256=1e094cff69526561a46b60dd618836b6527a0a477f1cd713d1f71bf26edf230a bytes=31417
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== D2) the demo offer card: the build's own fake offer, so the reading can be judged without a company app ===
+  LOCKED before demo - typing the six PIN digits again
+  STILL_LOCKED after the six digits
+  frame 09-security-tab.20261221-045104.png sha256=364ad57a65c5f69d86aca95d9521d96df7891df15c750cf94c6fe8488d1fcbea bytes=30326
+  'DEMO' NOT found after 5 dumps and 4 scrolls to the bottom
+  demo card at   'DEMO' NOT found after 5 dumps and 4 scrolls to the bottom
+  DEMO_BUTTON_NOT_FOUND by label - falling back to the card body at 
+  'DEMO' NOT found after 2 dumps and 1 scrolls to the bottom
+  frame 09-demo-offer.20261221-045104.png sha256=ddbd76b36682ec02e389864b1ca74fa13b9c6bde2623b009c4bf34098e9b5d00 bytes=30531
+  screen after pressing تجربة, verbatim:
+        y=104  x=88   عفريت التطبيقات مقفول
+        y=148  x=137  افتح ببصمتك أو بالرقم السري
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+        y=252  x=184  الرقم غلط
+        y=309  x=189  بصمة
+        y=383  x=79   1
+        y=383  x=199  2
+        y=383  x=318  3
+        y=455  x=79   4
+        y=455  x=199  5
+        y=455  x=318  6
+        y=527  x=79   7
+        y=527  x=199  8
+        y=527  x=318  9
+        y=599  x=136  ⌫
+        y=599  x=256  0
+        y=646  x=178  نسيت الرقم؟
+  SIKKA-DEMO after pressing تجربة, verbatim:
+    --------- beginning of main
+    --------- beginning of system
+    --------- beginning of kernel
+  === where the numbers came from ===
+    source=DEMO_INPUT lines: 0
+    source=SCREEN lines: 0
+    VERDICT_READING: NOT MEASURED - every line is DEMO_INPUT, so nothing was read from a screen
+    every line that carries source=, verbatim:
+  screen after the demo card, verbatim:
+        y=104  x=88   عفريت التطبيقات مقفول
+        y=148  x=137  افتح ببصمتك أو بالرقم السري
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+        y=252  x=184  الرقم غلط
+        y=309  x=189  بصمة
+        y=383  x=79   1
+        y=383  x=199  2
+        y=383  x=318  3
+        y=455  x=79   4
+        y=455  x=199  5
+        y=455  x=318  6
+        y=527  x=79   7
+        y=527  x=199  8
+        y=527  x=318  9
+        y=599  x=136  ⌫
+        y=599  x=256  0
+        y=646  x=178  نسيت الرقم؟
+  SIKKA-DEMO log lines: 3
+  every SIKKA-DEMO line, verbatim:
+    --------- beginning of main
+    --------- beginning of system
+    --------- beginning of kernel
+  'card composed' occurrences: 0
+  connect-step lines (the service crash path), verbatim:
+  reading lines in the log, verbatim:
+    12-21 05:01:57.321 D/PhFileGroupPop( 2264): Added file groups spam_verdict_enforcement_policy_config
+    12-21 05:01:58.832 D/abkp    ( 2264): Starting download: https://www.gstatic.com/messages/spam/spam_verdict_enforcement_policy_config/spam_verdict_enforcement_policy_config_2026100600.pb
+    12-21 05:01:58.832 V/abkp    ( 2264): Is http uri, downloading (uri: https://www.gstatic.com/messages/spam/spam_verdict_enforcement_policy_config/spam_verdict_enforcement_policy_config_2026100600.pb)
+    12-21 05:01:58.874 D/PhFileGroupPop( 2264): Added file groups spam_verdict_enforcement_policy_config
+  count of such lines: 4
+  === the numbers main expects on the demo offer, checked one by one against the screen ===
+    expected: price 42 · minutes 9 · trip 6.4 km · arrival 1.8 km · total 8.2 km · per-km 5.12 EGP before commission
+    NOT_ON_SCREEN 42
+    FOUND 9
+    NOT_ON_SCREEN 6.4
+    NOT_ON_SCREEN 1.8
+    NOT_ON_SCREEN 8.2
+    NOT_ON_SCREEN 5.12
+    arithmetic check: 42 / 8.2 = 5.1220 EGP per km
+=== F) the fixture: four offer states, each one read from a real screen ===
+  downloading the fixture: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-fixture-1.0.apk
+  fixture sha256: fff0e6b7ca5abd41643d334e3860526cfa73c692f772e4d15e77e9bbed4370c2 (expected fff0e6b7ca5abd41643d334e3860526cfa73c692f772e4d15e77e9bbed4370c2) · bytes: 619758
+  installing the fixture: Success
+  fixture version:     versionName=1.0
+  fixture permissions on the device, verbatim:
+        installPermissionsFixed=true
+          runtime permissions:
+  fixture permission line count: 2
+  frame 20-fixture-open.20261221-045104.png sha256=f064e5ad7b18e38287c9fa6e27070bcc8b182cd28919cfd5d9d372a4524aa9f9 bytes=18299
+  fixture screen on open, verbatim:
+        y=38   x=16   فيكستشر — عرض تجريبي
+        y=140  x=40   الحالة 1 من 4: 1 نص عادي
+        y=159  x=40   الحالة اللي بعدها
+        y=207  x=40   42 ج.م
+        y=237  x=40   6.4 كم
+        y=256  x=40   توصيل 1.8 كم
+        y=278  x=40   9 دقيقة
+  every log tag the fixture writes:
+  --- fixture state 1 ---
+  frame 21-fixture-state-1.20261221-045104.png sha256=f064e5ad7b18e38287c9fa6e27070bcc8b182cd28919cfd5d9d372a4524aa9f9 bytes=18299
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 1 من 4: 1 نص عادي
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   42 ج.م
+          y=237  x=40   6.4 كم
+          y=256  x=40   توصيل 1.8 كم
+          y=278  x=40   9 دقيقة
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 05:06:34.157  6308  6308 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 0
+    the fixture's own state now: state=1 (expected state=1)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+  frame 31.20261221-045104.png sha256=19f7fd56b831f612147c1f3aba7dfce6495b95f84e71f204d8c9cb2e3a948fcc bytes=30461
+  HEADER at 1, verbatim:
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+    HEADER_SAYS: القارئ شغال
+    switching to the next state at 206 183
+  --- fixture state 2 ---
+  frame 21-fixture-state-2.20261221-045104.png sha256=d1f9a113f0e2cdbe5f58f416175a601b4df732b8e60ea9bc0e8e561c9033df40 bytes=15737
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 2 من 4: 2 الوصف (contentDescription)
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   —
+          y=237  x=40   —
+          y=256  x=40   —
+          y=278  x=40   —
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 05:06:34.157  6308  6308 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:07:07.127  6308  6308 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 0
+    the fixture's own state now: state=2 (expected state=2)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+  frame 32.20261221-045104.png sha256=19f7fd56b831f612147c1f3aba7dfce6495b95f84e71f204d8c9cb2e3a948fcc bytes=30461
+  HEADER at 2, verbatim:
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+    HEADER_SAYS: القارئ شغال
+    switching to the next state at 206 183
+  --- fixture state 3 ---
+  frame 21-fixture-state-3.20261221-045104.png sha256=3ddbe97e012eaf761dc366a7f8bd5ff4ea226f5c9b5b118622de69857bceb127 bytes=18245
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 3 من 4: 3 سطرين منفصلين
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   42 ج.م
+          y=237  x=40   6.4 كم
+          y=256  x=40   توصيل 1.8 كم
+          y=278  x=40   9 د
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 05:06:34.157  6308  6308 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:07:07.127  6308  6308 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:07:35.577  6308  6308 I SIKKA-FIXTURE: state=3 3 سطرين منفصلين · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 0
+    the fixture's own state now: state=3 (expected state=3)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+  frame 33.20261221-045104.png sha256=19f7fd56b831f612147c1f3aba7dfce6495b95f84e71f204d8c9cb2e3a948fcc bytes=30461
+  HEADER at 3, verbatim:
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+    HEADER_SAYS: القارئ شغال
+    switching to the next state at 206 183
+  --- fixture state 4 ---
+  frame 21-fixture-state-4.20261221-045104.png sha256=aac7e94a4477a310454755331117c1dad9f3eade1535ecfae8e3e5f077047800 bytes=25215
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 4 من 4: 4 ضجيج حوالين العرض
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   سعر لتر البنزين 15.75
+          y=226  x=40   رقم الطلب 938471
+          y=245  x=40   4.8
+          y=264  x=40   خصم 12% على أول رحلة
+          y=283  x=40   42 ج.م
+          y=313  x=40   6.4 كم
+          y=332  x=40   توصيل 1.8 كم
+          y=354  x=40   9 دقيقة
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 05:06:34.157  6308  6308 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:07:07.127  6308  6308 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:07:35.577  6308  6308 I SIKKA-FIXTURE: state=3 3 سطرين منفصلين · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 05:08:03.993  6308  6308 I SIKKA-FIXTURE: state=4 4 ضجيج حوالين العرض · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 0
+    the fixture's own state now: state=4 (expected state=4)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+  frame 34.20261221-045104.png sha256=1dc3326f9bb48dc7a0be0f79f66e8f48aaf9a0d11bed554977babfe886d95cfc bytes=30561
+  HEADER at 4, verbatim:
+        y=178  x=74   القارئ شغال. الشاشات دي والدوس جوّه التطبيقات محتاجين الرقم.
+    HEADER_SAYS: القارئ شغال
+    switching to the next state at 206 183
+=== F2) is the reading engine even running? ===
+  reader log lines in total: 0
+  the newest cycle line, verbatim:
+  cycle lines: 0
+  VERDICT_ENGINE: NO_CYCLE_LINES - the reader never logged a cycle, so nothing could have been read
+=== E) the lock rule was already exercised in phase B (5 minutes idle) - no second 7-minute wait here ===
+  phase B result: lock screen seen = 0 · running after unlock = 0 true line(s)
+  phase A2 (recents) result: see RUNNING_SURVIVED_RECENTS / RUNNING_LOST_AFTER_RECENTS above
+  phase A3 (reboot) result: see RUNNING_SURVIVED_REBOOT / RUNNING_LOST_AFTER_REBOOT above
+  a11y bound before the start press: yes
+  focus at the end:   mCurrentFocus=Window{5a24bc0 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  frames recorded: 38
+VERDICT: SIKKA_UI_CAPTURED

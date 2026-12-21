@@ -1,0 +1,6 @@
+--------- beginning of main
+--------- beginning of system
+--------- beginning of kernel
+12-21 05:06:34.157  6308  6308 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+12-21 05:07:07.127  6308  6308 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+12-21 05:07:35.577  6308  6308 I SIKKA-FIXTURE: state=3 3 سطرين منفصلين · price=42 · distance=6.4 · pickup=1.8 · minutes=9

@@ -1,0 +1,2 @@
+    y=793  x=32   Select text and images to copy, share, and more
+    y=798  x=358  Close
