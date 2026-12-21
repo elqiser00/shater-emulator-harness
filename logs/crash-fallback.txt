@@ -1,0 +1,20 @@
+12-21 04:21:28.036   484  1794 I ActivityManager: Killing 3995:com.sikka.driver.qa/u0a167 (adj 0): stop com.sikka.driver.qa due to from pid 5580
+12-21 04:21:28.043   484  1794 W ActivityTaskManager: Force removing ActivityRecord{fb3dd86 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity t9 f}}: app died, no saved state
+12-21 04:21:28.043   484   577 W InputDispatcher: channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-21 04:21:28.043   484   577 E InputDispatcher: channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-21 04:21:28.044   484  1059 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=40, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ], android.os.BinderProxy@3d1a7bb)
+12-21 04:21:28.045   484   638 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=40, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+12-21 04:21:28.056   484  1794 W InputDispatcher: Attempted to unregister already unregistered input channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)'
+12-21 04:21:30.126   484  1794 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+12-21 04:21:30.161   484   526 I ActivityManager: Start proc 5595:com.sikka.driver.qa/u0a167 for pre-top-activity {com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+12-21 04:21:30.163  5595  5595 W sikka.driver.q: Unexpected CPU variant for X86 using defaults: x86
+12-21 04:21:30.202  5595  5595 I SIKKA-QA: device=c6cf423a3449a4f72f6223db5f059cac0d218204da56deeb22aef5094df59810 code=5BDCD37FDCE054882FF6CF4653E1F4 version=0.6.94-qa
+12-21 04:21:30.631   484   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 04:21:30.632   484   524 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +497ms
+12-21 04:21:35.843  5595  5652 D ProfileInstaller: Skipping profile installation for com.sikka.driver.qa
+12-21 04:21:45.760  1334  1334 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver.qa : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+12-21 04:21:45.770  1334  1334 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver.qa] not in whitelist
+12-21 04:23:04.400  6526  6526 W ImageView: Unable to open content: android.resource://com.sikka.driver.qa/0
+12-21 04:23:04.400  6526  6526 W ImageView: java.io.FileNotFoundException: No resource found for: android.resource://com.sikka.driver.qa/0
+12-21 04:23:04.400  6526  6526 W ImageView: resolveUri failed on bad bitmap uri: android.resource://com.sikka.driver.qa/0
+12-21 04:23:34.157   484   514 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000

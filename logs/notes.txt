@@ -1,0 +1,163 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.94.apk
+run timestamp: 20261221-042039
+=== install and open ===
+  sikka packages on the device BEFORE: 
+  removing the release package so only ONE build is installed (main's hypothesis for the health card):
+    adb uninstall com.sikka.driver -> Failure [DELETE_FAILED_INTERNAL_ERROR]
+  ok: installed
+  on device:     versionCode=101 minSdk=26 targetSdk=34     versionName=0.6.94-qa
+  sikka packages on the device AFTER: package:com.sikka.driver.qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== enable the app's own accessibility service BEFORE opening it (run 69) ===
+  enabled_accessibility_services = com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService
+  accessibility_enabled = 1
+  FULL dumpsys accessibility saved: logs/dumpsys-accessibility-full.txt (15 lines)
+  sections that mention the service:
+    10:     Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+  BOUND services section, verbatim:
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    Display[0] : 
+    Window[AccessibilityWindowInfo[title=null, displayId=0, id=5, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,412,24)), bounds=Rect(0, 0 - 412, 24), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+    Window[AccessibilityWindowInfo[title=Pixel Launcher, displayId=0, id=0, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,412,915)), bounds=Rect(0, 0 - 412, 915), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+  frame 01-launch.20261221-042039.png sha256=a75d8a6ce8c7b6934b40f3a7b1f17be499eade733ab65bb522c68d7b2d5ae4c1 bytes=38494
+  focus:   mCurrentFocus=Window{f56767a u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261221-042039.png sha256=a75d8a6ce8c7b6934b40f3a7b1f17be499eade733ab65bb522c68d7b2d5ae4c1 bytes=38494
+  android_id: f71bc67229c32a8b
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=0a3ef47b
+  code field at 211 392
+  frame 01c-code-typed.20261221-042039.png sha256=b91cb50e5daf58f03e019b7d24c2409250c96676177267d8620e43893dc151ae bytes=41955
+  activate button at 206 514
+  frame 01d-after-activate.20261221-042039.png sha256=59d64a4c03116ee81262dba8ecb6eba580556dfcc2f2bd85a09a4a48bfe2f9ba bytes=25657
+  focus after activate:   mCurrentFocus=Window{c695ed9 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=96   x=107  عفريت التطبيقات
+        y=148  x=140  اختار رقم سري من 6 أرقام
+        y=291  x=79   1
+        y=291  x=199  2
+        y=291  x=318  3
+        y=363  x=79   4
+        y=363  x=199  5
+        y=363  x=318  6
+        y=435  x=79   7
+        y=435  x=199  8
+        y=435  x=318  9
+        y=507  x=136  ⌫
+        y=507  x=256  0
+        y=572  x=109  الرقم بيتخزن مشفّر على الجهاز، ومش بيطلع منه.
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== the 6-digit PIN screen, if the build asks for one ===
+  PIN screen detected: yes
+  frame 01e-after-pin.20261221-042039.png sha256=ef9b0d4eb21d738784d6fd29f489bbf126fc238f59ab96aa3e6b04d95981cec6 bytes=24889
+  the app asks to confirm the PIN - typing the same six digits again
+  frame 01e2-after-pin-confirm.20261221-042039.png sha256=53ee5250abb5c8a9690ecdac3cafacb29c940fdc9ade55b58b7c28ce5fad4785 bytes=62109
+  focus after the confirm digits:   mCurrentFocus=Window{c695ed9 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)
+  frame 01f-after-pin-confirm.20261221-042039.png sha256=53ee5250abb5c8a9690ecdac3cafacb29c940fdc9ade55b58b7c28ce5fad4785 bytes=62109
+  focus after the PIN:   mCurrentFocus=Window{c695ed9 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  screen after the PIN:
+        y=38   x=82   الخدمة مقفولة
+        y=50   x=18   الشغل
+        y=50   x=40   · البروفايل:
+        y=50   x=197  مساعد مشاويرك
+        y=50   x=278  عفريت التطبيقات
+        y=62   x=82   مفيش قراية من الصبح
+        y=122  x=352  الوضع
+        y=152  x=323  عرض بس
+        y=180  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=248  x=141  خدمة إمكانية الوصول مقفولة
+        y=277  x=56   ابدأ
+        y=278  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=338  x=38   0
+        y=338  x=202  0
+        y=338  x=363  0
+        y=362  x=32   عدّيت
+  HEALTH SOURCE LINE (first frame), verbatim:
+        y=510  x=32   مش مفعّلة — بدوّر على com.sikka.driver.qa/com.sikka.driver.s
+  === enabling the service the way a real user does (Settings > Accessibility) ===
+  app row at 172 154 - tapping it
+  frame a11y-t1-2.20261221-042039.png sha256=0e5509d9ae20461df8d373aad7b7aa605a4c1551e0a18c24bfac069fa7592dfb bytes=31107
+  switch state BEFORE any tap (x y checked): 373 106 false
+  the switch reads checked=false - turning it on at 373 106
+  frame a11y-t1-3.20261221-042039.png sha256=6c32b607ad107a7f5f62992acaca7d6b3df714dd0eefdee5dff7d9d47de9a1eb bytes=57518
+  confirm 'Allow' at 205 645
+  frame a11y-t1-4.20261221-042039.png sha256=b7096e77da62fb80a7b93a98acfef4df10a40c43a99fe2c7b36d9726388dce03 bytes=31536
+  back in the app:   mCurrentFocus=Window{c695ed9 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  === the crash, captured right after the toggle (not at the end of the run) ===
+    logcat -s SikkaCrash lines: 3 · 'died on' lines: 0
+    SikkaCrash, verbatim (first 40 lines):
+      --------- beginning of main
+      --------- beginning of kernel
+      --------- beginning of system
+    files/trace.log lines: 0 · last 40, verbatim:
+    NO_SikkaCrash_LINE - falling back to the raw log around the toggle
+    fallback lines: 20 · verbatim:
+      12-21 04:21:28.036   484  1794 I ActivityManager: Killing 3995:com.sikka.driver.qa/u0a167 (adj 0): stop com.sikka.driver.qa due to from pid 5580
+      12-21 04:21:28.043   484  1794 W ActivityTaskManager: Force removing ActivityRecord{fb3dd86 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity t9 f}}: app died, no saved state
+      12-21 04:21:28.043   484   577 W InputDispatcher: channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+      12-21 04:21:28.043   484   577 E InputDispatcher: channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+      12-21 04:21:28.044   484  1059 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=40, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ], android.os.BinderProxy@3d1a7bb)
+      12-21 04:21:28.045   484   638 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=40, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+      12-21 04:21:28.056   484  1794 W InputDispatcher: Attempted to unregister already unregistered input channel 'f56767a com.sikka.driver.qa/com.sikka.driver.ui.MainActivity (server)'
+      12-21 04:21:30.126   484  1794 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+      12-21 04:21:30.161   484   526 I ActivityManager: Start proc 5595:com.sikka.driver.qa/u0a167 for pre-top-activity {com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+      12-21 04:21:30.163  5595  5595 W sikka.driver.q: Unexpected CPU variant for X86 using defaults: x86
+      12-21 04:21:30.202  5595  5595 I SIKKA-QA: device=c6cf423a3449a4f72f6223db5f059cac0d218204da56deeb22aef5094df59810 code=<MASKED> version=0.6.94-qa
+      12-21 04:21:30.631   484   524 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+      12-21 04:21:30.632   484   524 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +497ms
+      12-21 04:21:35.843  5595  5652 D ProfileInstaller: Skipping profile installation for com.sikka.driver.qa
+      12-21 04:21:45.760  1334  1334 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver.qa : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+      12-21 04:21:45.770  1334  1334 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver.qa] not in whitelist
+      12-21 04:23:04.400  6526  6526 W ImageView: Unable to open content: android.resource://com.sikka.driver.qa/0
+      12-21 04:23:04.400  6526  6526 W ImageView: java.io.FileNotFoundException: No resource found for: android.resource://com.sikka.driver.qa/0
+      12-21 04:23:04.400  6526  6526 W ImageView: resolveUri failed on bad bitmap uri: android.resource://com.sikka.driver.qa/0
+      12-21 04:23:34.157   484   514 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+  after the toggle, BOUND services section:
+         Bound services:{}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}]
+  not locked (after-a11y)
+  frame 01g-after-a11y-toggle.20261221-042039.png sha256=9388a14cd6fe58ab40ba537a9e0b7034e6bb72a1be6b37791b82ceda68699e30 bytes=44499
+  HEALTH SOURCE LINE (after-toggle frame): NOT_ON_SCREEN (no source line in the tree)
+=== A0) the reader does NOT start by itself: press the app's own «ابدأ» button ===
+  frame 3prestart.20261221-042039.png sha256=9388a14cd6fe58ab40ba537a9e0b7034e6bb72a1be6b37791b82ceda68699e30 bytes=44499
+  HEADER at prestart, verbatim:
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: الخدمة مقفولة
+  pressing «ابدأ» at 66 275
+  frame 29-after-start.20261221-042039.png sha256=d5fea5c03affae7e52c5b2e4aa9e837095171595181f7e17bfec53ee29e5141d bytes=55014
+  HEADER at after-start, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+  RUNNING lines at after-start: 0
+  VERDICT_START_DOES_NOT_START - the header does not say القارئ شغال after pressing ابدأ
+  frames recorded: 13
