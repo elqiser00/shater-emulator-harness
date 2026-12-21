@@ -1,0 +1,19 @@
+    y=64   x=280  My Profile
+    y=57   x=202  FlowRide
+    y=77   x=195  Smart Ride Control
+    y=64   x=119  EN
+    y=64   x=69   Appearance
+    y=64   x=29   Logout
+    y=146  x=203  Subscription
+    y=161  x=196  All Providers
+    y=154  x=59   Active
+    y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+    y=210  x=71   ٢٩ days left
+    y=282  x=232  Smart Control
+    y=303  x=259  Idle
+    y=371  x=138  Start
+    y=451  x=256  Quick Access
+    y=543  x=272  Ride filters
+    y=543  x=198  My areas
+    y=543  x=124  Pricing
+    y=543  x=48   Driving mode

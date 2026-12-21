@@ -1,0 +1,55 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{89b30cb u0 com.flowride/.fcm.FlowRideFcmService}
+    intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~BAtzBh5Gx_ZGXyfrAUlSfQ==/com.flowride-NEuMHgY5ktwAqnwzZCOQAA==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{1c2b3f6 4869:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    createTime=-2m51s942ms startingBgTimeout=--
+    lastActivity=-2m51s942ms restartTime=-2m51s942ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{ab76a73 CREATE}:
+      intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+      binder=android.os.BinderProxy@a798d30
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{1e5eda9 ProcessRecord{1c2b3f6 4869:com.flowride/u0a167}}
+        Per-process Connections:
+          ConnectionRecord{42f3f9a u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4c81c45}
+    All Connections:
+      ConnectionRecord{42f3f9a u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4c81c45}
+
+  * ServiceRecord{9f37318 u0 com.flowride/.automation.accessibility.RideAccessibilityService}
+    intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+    packageName=com.flowride
+    processName=com.flowride
+    permission=android.permission.BIND_ACCESSIBILITY_SERVICE
+    baseDir=/data/app/~~BAtzBh5Gx_ZGXyfrAUlSfQ==/com.flowride-NEuMHgY5ktwAqnwzZCOQAA==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{1c2b3f6 4869:com.flowride/u0a167}
+    hasBindingWhitelistingBgActivityStarts=true
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    createTime=-872ms startingBgTimeout=--
+    lastActivity=-872ms restartTime=-872ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{705df2e CREATE}:
+      intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+      binder=android.os.BinderProxy@3143acf
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{4a24c5c ProcessRecord{c6bfd1f 486:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{8316fb u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@bab208a}
+    All Connections:
+      ConnectionRecord{8316fb u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@bab208a}
+
+  Connection bindings to services:
+  * ConnectionRecord{42f3f9a u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4c81c45}
+    binding=AppBindRecord{1e5eda9 com.flowride/.fcm.FlowRideFcmService:com.flowride}
+    conn=android.os.BinderProxy@4c81c45 flags=0x41
+  * ConnectionRecord{8316fb u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@bab208a}
+    binding=AppBindRecord{4a24c5c com.flowride/.automation.accessibility.RideAccessibilityService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@bab208a flags=0x2101001
