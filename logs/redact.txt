@@ -1,0 +1,7 @@
+ocr-clean out/s1-language.20261221-191046.png
+ocr-clean out/s2-permissions.20261221-191046.png
+ocr-clean out/s3-login.20261221-191046.png
+ocr-clean out/s5-home.20261221-191046.png
+ocr-clean out/s6-list-online.20261221-191046.png
+ocr-clean out/s7-offline.20261221-191046.png
+ocr-clean out/s8-online-again.20261221-191046.png

@@ -1,0 +1,111 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-191046
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  installed (clean)
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{3722455 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  frame s1-language sha=f2bca7db6ce4e3d430edb0c9c9b4ce87904a9a83e1c17079c05df5ae24f52591
+  tapping 'العربية' at 786 1471
+  pass 2 focus:   mCurrentFocus=Window{a5bbea9 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  frame s2-permissions sha=8de65b985196f4a9067c74f72656f7562b9a70669f5425ebc2ff75b774ebad10
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1624
+  pass 3 focus:   mCurrentFocus=Window{9118593 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame s3-login sha=2b567ac86525ac8a895ccfecf319ad20cdb27917048c16fc2421bcffa85cd70d
+  reached the login screen
+  focus after onboarding:   mCurrentFocus=Window{9118593 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  [s3-login] text, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 926 then type
+  field 2: tap 540 1179 then type
+  login button (attempt 1, keyboard closed): tapping 540 2252
+  focus after login tap 1:   mCurrentFocus=Window{167015a u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_OK: left the login screen
+  focus after login:   mCurrentFocus=Window{167015a u0 com.shater.parent/com.shater.parent.HomeActivity}
+  TOP_SCREEN: HomeActivity - inside the app
+=== QA block: the four parent tests (runbook 4) ===
+  ffmpeg on runner: MISSING
+  screenrecord: /system/bin/screenrecord
+--- test 1(a): cache on disk (needs a debuggable build) ---
+  run-as id -> run-as: package not debuggable: com.shater.parent
+  RUN_AS_FAILED: this build is not debuggable, so cache size is NOT measured
+--- online baseline: the nearest-teachers list ---
+  [s5-home] text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=531  دوّر على مدرّس أو مادة
+    y=91   x=842  ابحث بالمادة أو اسم المدرس
+    y=91   x=112  متاح دلوقتي
+    y=313  x=540  الخريطة مش شغالة
+    y=381  x=540  بس لسه تقدر تشوف المدرسين وتحجز من تحت.
+    y=467  x=540  جرّب تاني
+    y=1003 x=59   مكاني
+    y=1313 x=656  مدرسين قريبين منك
+    y=1313 x=163  اعرض الكل
+    y=1449 x=729  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=775  رياضيات
+    y=1621 x=775  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=602  احجز
+    y=2188 x=989  متاح دلوقتي
+    y=2188 x=486  ابدأ الحجز
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+  frame s5-home sha=3822380087e51f2151e9312bb9192a7a521732f6a03ced515d1b5ccbf429db1e
+  home text:
+  list entry: ابدأ_الحجز 486 2188
+  frame s6-list-online sha=e0ee55307e60ea10813784cc6efe2cfe30148d3d8036d7c40d8dc5dc7e647b8d
+  focus on list:   mCurrentFocus=Window{4de601b u0 com.shater.parent/com.shater.parent.HomeActivity}
+  [s6-list-online] text, verbatim:
+    y=467  x=684  اطلب أقرب مدرس متاح
+    y=637  x=603  من غير طالب
+    y=804  x=603  مطروح
+    y=963  x=540  اختار المنطقة
+    y=1132 x=603  أي مادة
+    y=1299 x=603  أي مدرس
+    y=1466 x=540  رسالة توضيحية (اختياري)
+    y=1613 x=540  حدد المكان على الخريطة (افتراضي: موقعك الحالي)
+    y=1792 x=514  لغي
+    y=1792 x=281  ابعت الطلب
+  ONLINE_SHA=e0ee55307e60ea10813784cc6efe2cfe30148d3d8036d7c40d8dc5dc7e647b8d
+--- screenrecord: opening the list from home (frames pulled for measurement) ---
+  video: 248162 bytes
+  NO_FFMPEG: frames not extracted on the runner
+--- offline: force-stop, network off, relaunch ---
+  frame s7-offline sha=912116d477df7eda1a4086b0bd4ff902f6feeb4535526becaabf01589120d918
+  focus offline:   mCurrentFocus=Window{3239d8b u0 com.shater.parent/com.shater.parent.UpdateActivity}
+  OFFLINE_SHA=912116d477df7eda1a4086b0bd4ff902f6feeb4535526becaabf01589120d918
+  OFFLINE_DIFFERS_FROM_ONLINE: the screen changed when the network went away
+  [s7-offline] text, verbatim:
+    y=981  x=540  No internet connection
+    y=1112 x=540  Check that your connection is working, then try again.
+    y=1268 x=540  Try again
+    y=1394 x=540  Continue
+--- test 3: the ShNearest sync line ---
+    --------- beginning of kernel
+    --------- beginning of main
+    --------- beginning of system
+  sync-offline lines: 0
+--- restoring the network ---
+  frame s8-online-again sha=912116d477df7eda1a4086b0bd4ff902f6feeb4535526becaabf01589120d918
+  focus after restore:   mCurrentFocus=Window{3239d8b u0 com.shater.parent/com.shater.parent.UpdateActivity}
+  frames recorded: 7
+VERDICT: QA_EXPLORE_CAPTURED
