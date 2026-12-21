@@ -1,0 +1,3 @@
+ocr-clean out/01-launch.20261221-090941.png
+ocr-clean out/02-after-login.20261221-090941.png
+ocr-clean out/s1-home.20261221-090941.png

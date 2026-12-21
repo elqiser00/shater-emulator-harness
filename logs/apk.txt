@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/dl/shater-parent-latest.apk
+expected=231892b71b640ad21012ac9ec83b0ac1026c13c9078be58a0cc9378a925bb920
+got=231892b71b640ad21012ac9ec83b0ac1026c13c9078be58a0cc9378a925bb920
+bytes=31358270

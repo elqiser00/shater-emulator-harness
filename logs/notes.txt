@@ -1,0 +1,43 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-090941
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=214 minSdk=26 targetSdk=33     versionName=1.0.2
+  display: 320x640 at 160 dpi  -> 1dp = 1.0px
+  focus after launch:   mCurrentFocus=Window{bbb97d3 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=252  x=160  الشاطر لولي الأمر
+    y=333  x=160  Choose your language
+    y=368  x=160  اختار لغتك
+    y=434  x=233  العربية
+    y=434  x=91   English
+=== login if the login screen is up ===
+  editable fields found: none
+  tapping login at 91 434
+  focus after login:   mCurrentFocus=Window{802dd3c u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{802dd3c u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+    screen 320x640  density 160.0 dpi  (1dp = 1.00px)
+    node y=0..24  h=24px (24.0dp)  w=320px  x=0..320  padL=0px padR=0px  class=View  text=
+    node y=126..189  h=63px (63.0dp)  w=224px  x=48..272  padL=48px padR=48px  class=TextView  text=الأذونات اللي التطبيق محتاجها
+    BANNER_CANDIDATE none - no full-width node of at least 40dp in the top band
+    CARD_CANDIDATE none - no clickable full-width block of at least 50dp on this screen
+  screen 1 text, verbatim:
+    y=157  x=160  الأذونات اللي التطبيق محتاجها
+    y=233  x=160  الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء
+    y=303  x=160  الإشعارات - عشان توصلك حالة الطلب أول بأول
+    y=377  x=160  أرقام الهاتف: عشان نملا رقم موبايلك تلقائي من شرائحك.
+    y=447  x=160  التطبيق هيشتغل حتى لو رفضت، بس بعض المميزات هتقل.
+    y=513  x=159  متابعة
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  no bottom-bar item 1
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table ===
+      BANNER_CANDIDATE none - no full-width node of at least 40dp in the top band
+  frames recorded: 3
+VERDICT: BANNER_MEASURED
