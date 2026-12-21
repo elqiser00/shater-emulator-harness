@@ -1,0 +1,4 @@
+--------- beginning of kernel
+--------- beginning of main
+--------- beginning of system
+12-21 03:19:36.062  9057  9057 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
