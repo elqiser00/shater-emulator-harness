@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/flowride-0.0.92-INTERNAL-TEST.apk
+expected=f38228ef86ae6001ba33c2fc0a1f404e6dce6f5beb9e583039e34e2043478f47
+got=f38228ef86ae6001ba33c2fc0a1f404e6dce6f5beb9e583039e34e2043478f47
+bytes=21072259
