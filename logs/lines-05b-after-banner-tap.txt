@@ -1,0 +1,12 @@
+    y=56   x=292  Back
+    y=49   x=180  App Permissions
+    y=69   x=136  Required for Smart Control to work correctly
+    y=132  x=170  All permissions granted
+    y=154  x=140  FlowRide is ready to take smart control of your rides.
+    y=222  x=139  Display Over Apps
+    y=250  x=129  Shows the floating helper while you watch for rides.
+    y=318  x=139  Accessibility Service
+    y=353  x=129  Detects ride offers in supported ride-hailing apps without taking screenshots.
+    y=434  x=139  Disable Battery Optimization
+    y=496  x=129  Strongly recommended. Stops the system from killing automation in the background. On Samsung, also set the app to "Unrestricted" and remove it from "Sleeping apps".
+    y=601  x=146  These permissions are required for FlowRide to detect and accept rides for you. Your data is never shared.

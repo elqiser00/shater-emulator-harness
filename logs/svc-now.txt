@@ -1,0 +1,69 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{2c2669 u0 com.flowride/.fcm.FlowRideFcmService}
+    intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~DT2Oc79W24XLkZJEXOoaJQ==/com.flowride-VFYNZPsfZ8qk5LmK4_upHg==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{6dbd9b3 4831:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    createTime=-2m1s952ms startingBgTimeout=--
+    lastActivity=-2m1s951ms restartTime=-2m1s951ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{162bfb9 CREATE}:
+      intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+      binder=android.os.BinderProxy@f8c2ffe
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{1c4035f ProcessRecord{6dbd9b3 4831:com.flowride/u0a167}}
+        Per-process Connections:
+          ConnectionRecord{50630f0 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4454533}
+    All Connections:
+      ConnectionRecord{50630f0 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4454533}
+
+  * ServiceRecord{5e48bc1 u0 com.flowride/.automation.service.AutomationForegroundService}
+    intent={act=com.flowride.ACTION_START_AUTOMATION cmp=com.flowride/.automation.service.AutomationForegroundService}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~DT2Oc79W24XLkZJEXOoaJQ==/com.flowride-VFYNZPsfZ8qk5LmK4_upHg==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{6dbd9b3 4831:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    isForeground=true foregroundId=1001 foregroundNoti=Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE)
+    createTime=-9s808ms startingBgTimeout=--
+    lastActivity=-9s808ms restartTime=-9s808ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{a99ae67 u0 com.flowride/.automation.accessibility.RideAccessibilityService}
+    intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+    packageName=com.flowride
+    processName=com.flowride
+    permission=android.permission.BIND_ACCESSIBILITY_SERVICE
+    baseDir=/data/app/~~DT2Oc79W24XLkZJEXOoaJQ==/com.flowride-VFYNZPsfZ8qk5LmK4_upHg==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{6dbd9b3 4831:com.flowride/u0a167}
+    hasBindingWhitelistingBgActivityStarts=true
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    createTime=-777ms startingBgTimeout=--
+    lastActivity=-777ms restartTime=-777ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{3f691ac CREATE}:
+      intent={cmp=com.flowride/.automation.accessibility.RideAccessibilityService}
+      binder=android.os.BinderProxy@7669e75
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{e774e0a ProcessRecord{757d69 484:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{8a10226 u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@26c6181}
+    All Connections:
+      ConnectionRecord{8a10226 u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@26c6181}
+
+  Connection bindings to services:
+  * ConnectionRecord{8a10226 u0 CR FGSA CAPS com.flowride/.automation.accessibility.RideAccessibilityService:@26c6181}
+    binding=AppBindRecord{e774e0a com.flowride/.automation.accessibility.RideAccessibilityService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@26c6181 flags=0x2101001
+  * ConnectionRecord{50630f0 u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@4454533}
+    binding=AppBindRecord{1c4035f com.flowride/.fcm.FlowRideFcmService:com.flowride}
+    conn=android.os.BinderProxy@4454533 flags=0x41

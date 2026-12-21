@@ -1,0 +1,7 @@
+12-21 08:15:39.838  4831  4831 I SikkaGate: no token in any store
+12-21 08:15:39.838  4831  4831 I SikkaGate: gate opened, token=NULL
+12-21 08:16:25.851  4831  4831 I SikkaGate: redeem: code len=12 phone=none
+12-21 08:16:26.330  4831  6254 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTY1OTliOGE1MTAwN3xhY2Nlc3N8MTgwMDQzMjk4NnwyZTNhODVkY2U0MGM0OWJjYjk1MDYzNDI3NTRmZDE3ZmM3Y2FlOTVmYjEzYzViYWZhMTJjZTJkZWJmOTFjMWY3","refresh_token":"c3ViLTY1OTliOGE1MTAwN3xyZWZyZXNofDE4MDA0MzI5ODZ8NzM1MjVmNmQ0ZWNjOGY3ZDFhNzg3NjMwNzE0M2MxZTE4NWEwZmZiMGU3YTg1YjI5NjI0NmY0OTg4ZmM3MzNiYg==","user":{"id":"sub-6599b8a51007","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T08:16:26Z"}},"error":null}
+12-21 08:16:26.351  4831  4831 I SikkaGate: plain store flowride_secure_prefs: saved=true
+12-21 08:16:26.352  4831  4831 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+12-21 08:16:26.352  4831  4831 I SikkaGate: saved token: encrypted=true plain=true
