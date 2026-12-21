@@ -127,6 +127,11 @@ jobs:
           api-level: ${{ github.event.inputs.api_level }}
           target: google_apis
           arch: ${{ github.event.inputs.arch }}
+          # a real phone panel: 1080x2400 at 411 dpi. The default AVD was 320x640 px,
+          # which is not a phone anyone owns, and the login form cannot fit on it with the
+          # keyboard open. Do not replace this with wm size/wm density overrides: those
+          # change the dp maths but not the pixels, which is what actually ran out.
+          profile: pixel_6
           disable-animations: true
           emulator-boot-timeout: 900
           emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
