@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/flowride-gate-v12.apk
+expected=dd22b6e9b58de83bdc2daf8f59df59f5e82b9774e444eb652d4fbd06f561d80e
+got=dd22b6e9b58de83bdc2daf8f59df59f5e82b9774e444eb652d4fbd06f561d80e
+bytes=16697358

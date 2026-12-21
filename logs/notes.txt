@@ -1,0 +1,32 @@
+== FlowRide gate: refresh survival (rotation-aware) ==
+package: com.flowride  device id: QA-REFRESH-20261221-234300  code present: yes
+-- 1) redeem over curl --
+redeem http: 200
+redeem summary: {"success": true, "data_keys": ["access_token", "refresh_token", "subscription", "user"]}
+original access_token: present len=132
+original refresh_token: present len=136
+-- 2) curl auth/refresh with the ORIGINAL refresh_token (full answer recorded) --
+refresh curl http: 200
+  SHAPE top_keys: ['data', 'error', 'success']
+  SHAPE success: True
+  SHAPE data_keys: ['access_token', 'ok', 'refresh_token']
+  SHAPE   access_token: str len=132
+  SHAPE   ok: True
+  SHAPE   refresh_token: str len=136
+curl issued new access_token: yes
+curl issued new refresh_token (ROTATION): yes
+injecting the ROTATED refresh_token (the original is now spent)
+-- 3) install and hand the app a BAD access_token + that refresh_token (hex) --
+install: ok
+hex lengths: access=64 refresh=272
+am start: Status: ok 
+  frame after-14s sha=b40915001b9c9409e022cf54ef3dadb741897c4419051ccb4e15c0f843fa84b8
+  dump after-14s: ok lines=3
+resumed at 14s:     mResumedActivity: ActivityRecord{d03c794 u0 com.flowride/.gate.GateActivity t9}
+  frame after-28s sha=b40915001b9c9409e022cf54ef3dadb741897c4419051ccb4e15c0f843fa84b8
+  dump after-28s: ok lines=3
+resumed at 28s:     mResumedActivity: ActivityRecord{d03c794 u0 com.flowride/.gate.GateActivity t9}
+logcat 401 lines: 0
+gate opened from the 401 path (goGateAny): 0
+VERDICT: APP_REFRESH_FAILED_WITH_A_GOOD_TOKEN
+== end ==
