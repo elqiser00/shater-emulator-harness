@@ -1,0 +1,12 @@
+    NotificationRecord(0x07b1816d: pkg=com.flowride user=UserHandle{0} id=1001 tag=null importance=2 key=0|com.flowride|1001|null|10167: Notification(channel=flowride_automation shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE))
+      uid=10167 userId=0
+      opPkg=com.flowride
+      icon=Icon(typ=RESOURCE pkg=com.flowride id=0x0108009b)
+      flags=0x62
+      pri=0
+      key=0|com.flowride|1001|null|10167
+      seen=false
+--
+    post_frequency{user_id=0,pkg=com.flowride,day=0,count=1,muted=1/1,demoted=1}
+    post_frequency{user_id=0,pkg=com.google.android.inputmethod.latin,day=0,count=2,muted=2/2,demoted=2}
+    post_frequency{user_id=0,pkg=com.google.android.videos,day=0,count=1,muted=1/1,demoted=1}
