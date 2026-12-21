@@ -1,0 +1,3 @@
+12-21 07:05:54.301  6603  6603 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+12-21 07:06:01.487  6640  6640 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-21 07:06:58.600  6679  6679 W AccessibilityNodeInfoDumper: Fetch time: 4ms

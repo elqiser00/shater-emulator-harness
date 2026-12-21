@@ -1,0 +1,154 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-070352
+code present in the CI secret: yes · length 14 · sha256(first 8) 9ac46154
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{f3cbd21 u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797836655469
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 07:04 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 07:04 ..
+       -rw------- 1 u0_a167 u0_a167  573 2026-12-21 07:04 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 07:04 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 07:04 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 07:04 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131438 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked, no frame of the gate is saved):
+        y=436  x=250  Step ١ of ٤
+        y=462  x=184  Activate your subscription
+        y=512  x=160  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+        y=576  x=251  Skip
+        y=576  x=81   Next
+=== did the redeem go through? (the log decides, not the screen) ===
+  REDEEM_OK: the server answered 200
+    12-21 07:04:15.509  4672  4672 I SikkaGate: no token in any store
+    12-21 07:04:15.509  4672  4672 I SikkaGate: gate opened, token=NULL
+    12-21 07:05:00.799  4672  4672 I SikkaGate: redeem: code len=12 phone=none
+    12-21 07:05:01.696  4672  6234 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLWI1ODliYzUxMzEzY3xhY2Nlc3N8MTgwMDQyODcwMnxmMjU2MzUyZWU0OTBhMTE0ZGQ3MzAxNjczOTBkYTU5OWE1MjJiMTk2YTY1ZjdjMjg2ODNlNDZmZDM0YmFmYzg1","refresh_token":"c3ViLWI1ODliYzUxMzEzY3xyZWZyZXNofDE4MDA0Mjg3MDJ8OGE4ZjkxNjZhNDcyMmJkNDM3ZjRhZDhmYjUzMDRkOGVjMWU5NTczN2VmNGE1ZTYwNmYyNGQxYjliZjY1MTBmYg==","user":{"id":"sub-b589bc51313c","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T07:05:02Z"}},"error":null}
+    12-21 07:05:01.719  4672  4672 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 07:05:01.720  4672  4672 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{13ebb00 u0 com.flowride/com.flowride.MainActivity}
+  OPENED:   mCurrentFocus=Window{13ebb00 u0 com.flowride/com.flowride.MainActivity}
+=== step 1: clear the onboarding overlay (Skip first, then Next x4) ===
+  tapping Skip at 251 576
+  screen right after Skip, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+  OVERLAY_DISMISSED_WITH: Skip
+=== step 2: grant the three permissions with the tools, then verify each one ===
+  accessibility service candidate: com.flowride/com.google.firebase.messaging.FirebaseMessagingService
+  verify accessibility: settings get secure enabled_accessibility_services -> com.flowride/com.google.firebase.messaging.FirebaseMessagingService
+  verify accessibility_enabled -> 1
+  verify overlay appop: SYSTEM_ALERT_WINDOW: allow
+  verify battery whitelist: user,com.flowride,10167
+  accessibility bound state:      Enabled services:{{com.flowride/com.google.firebase.messaging.FirebaseMessagingService}}
+=== step 3: back to the home screen, is the red banner gone? ===
+  focus:   mCurrentFocus=Window{13ebb00 u0 com.flowride/com.flowride.MainActivity}
+  BANNER_STILL_THERE - the red Permissions needed banner is still on the home screen
+  tapping the banner at 193 461
+  screen after the banner tap, verbatim:
+        y=56   x=292  Back
+        y=49   x=180  App Permissions
+        y=69   x=136  Required for Smart Control to work correctly
+        y=134  x=139  Display Over Apps
+        y=162  x=129  Shows the floating helper while you watch for rides.
+        y=230  x=139  Accessibility Service
+        y=265  x=129  Detects ride offers in supported ride-hailing apps without taking screenshots.
+        y=316  x=160  Open Settings
+        y=394  x=139  Disable Battery Optimization
+        y=456  x=129  Strongly recommended. Stops the system from killing automation in the background. On Samsung, also set the app to "Unrestricted" and remove it from "Sleeping apps".
+        y=561  x=146  These permissions are required for FlowRide to detect and accept rides for you. Your data is never shared.
+  home screen before Start, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+=== step 4: press Start ===
+  Start node: 138 371 true
+  tapped Start at 2026-12-21T07:05:55Z
+  focus +5s:    mCurrentFocus=Window{13ebb00 u0 com.flowride/com.flowride.MainActivity}
+  state text +5s:     y=69   x=136  Required for Smart Control to work correctly
+  focus +60s:   mCurrentFocus=Window{13ebb00 u0 com.flowride/com.flowride.MainActivity}
+  state text +60s:     y=69   x=136  Required for Smart Control to work correctly
+  every ServiceRecord name: ServiceRecord{4d379b5 u0 com.flowride/.fcm.FlowRideFcmService
+  services other than FlowRideFcmService: NONE
+  notification records for com.flowride: 0 line(s):
+  log lines from the Start window: 3 · verbatim:
+    12-21 07:05:54.301  6603  6603 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+    12-21 07:06:01.487  6640  6640 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+    12-21 07:06:58.600  6679  6679 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+  NO_FATAL_AFTER_START
+=== step 5: force-stop and reopen ===
+  focus after restart:   mCurrentFocus=Window{dcba971 u0 com.flowride/com.flowride.MainActivity}
+  state text after restart:     y=282  x=232  Smart Control     y=303  x=259  Idle|    y=461  x=193  Permissions needed     y=483  x=159  Tap to set up the permissions required for Smart Control.
+  SUBSCRIPTION_PERSISTED: yes - straight to MainActivity
+=== the answers ===
+  SERVICE_RUNNING: NO - every ServiceRecord is FlowRideFcmService (Firebase); no Smart Control service appeared
+  STATE_RUNNING: unmeasured - neither Idle nor Running on the +60s screen
+  STAYED_60S: yes
+  frames recorded: 7
+VERDICT: FLOWRIDE_PERMISSIONS_MEASURED

@@ -1,0 +1,7 @@
+ocr-clean out/01-first-screen.20261221-070352.png
+ocr-clean out/04-after-skip.20261221-070352.png
+ocr-clean out/05-home-after-grant.20261221-070352.png
+ocr-clean out/05b-after-banner-tap.20261221-070352.png
+ocr-clean out/07-after-start-5s.20261221-070352.png
+ocr-clean out/08-after-start-60s.20261221-070352.png
+ocr-clean out/09-after-restart.20261221-070352.png
