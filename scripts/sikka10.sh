@@ -454,6 +454,21 @@ PYW
   adb shell input keyevent 4 >/dev/null 2>&1 || true; sleep 2
   adb shell am start -n "$PKG/com.sikka.driver.ui.MainActivity" >/dev/null 2>&1 || true; sleep 8
   note "  back in the app: $(focus)"
+  note "  === the crash, captured right after the toggle (not at the end of the run) ==="
+  adb shell logcat -d -s SikkaCrash 2>/dev/null | tr -d '\r' > "$LOG/sikka-crash.txt" || true
+  CR=$(grep -c 'died on' "$LOG/sikka-crash.txt" 2>/dev/null); CR=${CR:-0}; CR=${CR%%$'\n'*}
+  note "    logcat -s SikkaCrash lines: $(wc -l < "$LOG/sikka-crash.txt" 2>/dev/null || echo 0) · 'died on' lines: $CR"
+  note "    SikkaCrash, verbatim (first 40 lines):"
+  sed 's/^/      /' "$LOG/sikka-crash.txt" 2>/dev/null | head -40 >> "$NOTES" || true
+  adb shell run-as "$PKG" cat files/trace.log 2>/dev/null | tr -d '\r' > "$LOG/trace-log.txt" || true
+  note "    files/trace.log lines: $(wc -l < "$LOG/trace-log.txt" 2>/dev/null || echo 0) · last 40, verbatim:"
+  tail -40 "$LOG/trace-log.txt" 2>/dev/null | sed 's/^/      /' >> "$NOTES" || true
+  if [ "$CR" = "0" ]; then
+    note "    NO_SikkaCrash_LINE - falling back to the raw log around the toggle"
+    adb shell logcat -d 2>/dev/null | tr -d '\r' | grep -iE 'FATAL|lowmemory|ANR|sikka' | head -20 > "$LOG/crash-fallback.txt" || true
+    note "    fallback lines: $(wc -l < "$LOG/crash-fallback.txt" 2>/dev/null || echo 0) · verbatim:"
+    sed 's/^/      /' "$LOG/crash-fallback.txt" 2>/dev/null | head -20 >> "$NOTES" || true
+  fi
   adb shell dumpsys accessibility 2>/dev/null | tr -d '\r' > "$LOG/dumpsys-accessibility-after-toggle.txt" || true
   note "  after the toggle, BOUND services section:"
   sed -n '/Bound services/,/^$/p' "$LOG/dumpsys-accessibility-after-toggle.txt" 2>/dev/null | head -14 | sed 's/^/    /' >> "$NOTES" || true
