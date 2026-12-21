@@ -1,0 +1,6 @@
+ocr-clean out/01-first-screen.20261221-065013.png
+ocr-clean out/02-after-code.20261221-065013.png
+ocr-clean out/04-after-skip.20261221-065013.png
+ocr-clean out/06-after-start-5s.20261221-065013.png
+ocr-clean out/07-after-start-60s.20261221-065013.png
+ocr-clean out/08-after-restart.20261221-065013.png

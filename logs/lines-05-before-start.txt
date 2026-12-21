@@ -1,0 +1,21 @@
+    y=64   x=280  enabled=true My Profile
+    y=57   x=202  enabled=true FlowRide
+    y=77   x=195  enabled=true Smart Ride Control
+    y=64   x=119  enabled=true EN
+    y=64   x=69   enabled=true Appearance
+    y=64   x=29   enabled=true Logout
+    y=146  x=203  enabled=true Subscription
+    y=161  x=196  enabled=true All Providers
+    y=154  x=59   enabled=true Active
+    y=210  x=191  enabled=true Expires: ٢٠ يناير ٢٠٢٧
+    y=210  x=71   enabled=true ٢٩ days left
+    y=282  x=232  enabled=true Smart Control
+    y=303  x=259  enabled=true Idle
+    y=371  x=138  enabled=true Start
+    y=461  x=193  enabled=true Permissions needed
+    y=483  x=159  enabled=true Tap to set up the permissions required for Smart Control.
+    y=535  x=256  enabled=true Quick Access
+    y=627  x=272  enabled=true Ride filters
+    y=627  x=198  enabled=true My areas
+    y=627  x=124  enabled=true Pricing
+    y=627  x=48   enabled=true Driving mode

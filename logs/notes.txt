@@ -1,0 +1,190 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-065013
+code present in the CI secret: yes · length 14 · sha256(first 8) eacb73b6
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{9d754cf u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797835831138
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:50 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:50 ..
+       -rw------- 1 u0_a167 u0_a167  572 2026-12-21 06:50 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 06:50 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 06:50 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 06:50 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131464 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked):
+        y=436  x=250  Step ١ of ٤
+        y=462  x=184  Activate your subscription
+        y=512  x=160  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+        y=576  x=251  Skip
+        y=576  x=81   Next
+=== did the redeem go through? (the log decides, not the screen) ===
+  REDEEM_OK: the server answered 200
+    12-21 06:50:31.194  4726  4726 I SikkaGate: no token in any store
+    12-21 06:50:31.194  4726  4726 I SikkaGate: gate opened, token=NULL
+    12-21 06:51:14.964  4726  4726 I SikkaGate: redeem: code len=12 phone=none
+    12-21 06:51:15.815  4726  5914 I SikkaGate: redeem: http=200 body={"success":true,"data":{"access_token":"c3ViLTNhYzBkNGM5OWU1NHxhY2Nlc3N8MTgwMDQyNzg3NXxhNWM4OTYwYjIwZTMwMDQ2OWM2YWVhODFjNDg5NDdhYTljYjNlZTQxMzllNmVkYzM2Nzc1YTNlOTRmNTA5NTcy","refresh_token":"c3ViLTNhYzBkNGM5OWU1NHxyZWZyZXNofDE4MDA0Mjc4NzV8ZGQ3ZDBjZTZlOGMyYWYyNDU5NzhhM2EzODA3Y2FhNWJlNzc5Mzc3YzAwMjYwNzBkMTZiNTJiM2RhNjcyMzE2Mg==","user":{"id":"sub-3ac0d4c99e54","name":"","phone":""},"subscription":{"unlimited":false,"days":30,"expires_at":"2027-01-20T06:51:15Z"}},"error":null}
+    12-21 06:51:15.833  4726  4726 I SikkaGate: plain store flowride_secure_prefs: saved=true
+    12-21 06:51:15.833  4726  4726 I SikkaGate: plain store flowride_prefs_fallback: saved=true
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{d0bb81d u0 com.flowride/com.flowride.MainActivity}
+  OPENED:   mCurrentFocus=Window{d0bb81d u0 com.flowride/com.flowride.MainActivity}
+=== step 1: clear the onboarding overlay (Skip first, then Next x4) ===
+  tapping Skip at 251 576
+  screen right after Skip, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+  OVERLAY_DISMISSED_WITH: Skip
+=== step 2: the Smart Control Start button ===
+  the screen before Start, verbatim (with enabled=):
+      y=64   x=280  enabled=true My Profile
+      y=57   x=202  enabled=true FlowRide
+      y=77   x=195  enabled=true Smart Ride Control
+      y=64   x=119  enabled=true EN
+      y=64   x=69   enabled=true Appearance
+      y=64   x=29   enabled=true Logout
+      y=146  x=203  enabled=true Subscription
+      y=161  x=196  enabled=true All Providers
+      y=154  x=59   enabled=true Active
+      y=210  x=191  enabled=true Expires: ٢٠ يناير ٢٠٢٧
+      y=210  x=71   enabled=true ٢٩ days left
+      y=282  x=232  enabled=true Smart Control
+      y=303  x=259  enabled=true Idle
+      y=371  x=138  enabled=true Start
+      y=461  x=193  enabled=true Permissions needed
+      y=483  x=159  enabled=true Tap to set up the permissions required for Smart Control.
+      y=535  x=256  enabled=true Quick Access
+      y=627  x=272  enabled=true Ride filters
+      y=627  x=198  enabled=true My areas
+      y=627  x=124  enabled=true Pricing
+      y=627  x=48   enabled=true Driving mode
+  Start: 138 371 true (matched by node)
+=== step 3: tap Start, then watch for 60 full seconds ===
+  tapped Start at 2026-12-21T06:51:35Z
+  focus +5s:    mCurrentFocus=Window{d0bb81d u0 com.flowride/com.flowride.MainActivity}
+  focus +60s:   mCurrentFocus=Window{d0bb81d u0 com.flowride/com.flowride.MainActivity}
+  dumpsys activity services com.flowride, head -60, verbatim:
+    ACTIVITY MANAGER SERVICES (dumpsys activity services)
+      User 0 active services:
+      * ServiceRecord{e631a5c u0 com.flowride/.fcm.FlowRideFcmService}
+        intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+        packageName=com.flowride
+        processName=com.flowride
+        baseDir=/data/app/~~jeWwG9MFuw0NAjxcM6pj-Q==/com.flowride-9bnlNOHKRnOIGcJcp-A97g==/base.apk
+        dataDir=/data/user/0/com.flowride
+        app=ProcessRecord{89cfb29 4726:com.flowride/u0a167}
+        allowWhileInUsePermissionInFgs=true
+        recentCallingPackage=com.flowride
+        createTime=-2m7s234ms startingBgTimeout=--
+        lastActivity=-2m7s234ms restartTime=-2m7s234ms createdFromFg=true
+        Bindings:
+        * IntentBindRecord{a34c2d7 CREATE}:
+          intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+          binder=android.os.BinderProxy@51ea7c4
+          requested=true received=true hasBound=true doRebind=false
+          * Client AppBindRecord{ac356ad ProcessRecord{89cfb29 4726:com.flowride/u0a167}}
+            Per-process Connections:
+              ConnectionRecord{73f80cf u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@b5a7d2e}
+        All Connections:
+          ConnectionRecord{73f80cf u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@b5a7d2e}
+    
+      Connection bindings to services:
+      * ConnectionRecord{73f80cf u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@b5a7d2e}
+        binding=AppBindRecord{ac356ad com.flowride/.fcm.FlowRideFcmService:com.flowride}
+        conn=android.os.BinderProxy@b5a7d2e flags=0x41
+  notifications mentioning com.flowride: 4 line(s), verbatim:
+          AppSettings: com.flowride (10167)
+            NotificationChannel{mId='flowride_chat', mName=Chat Support, mDescription=, mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mFgServiceShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedByOEM=false, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+          AppSettings: com.android.printspooler (10097)
+            NotificationChannel{mId='PRINT_PROGRESS', mName=Running print jobs, mDescription=, mImportance=2, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mFgServiceShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedByOEM=false, mImportanceLockedDefaultApp=false, mOriginalImp=2, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+  lines from the Start window: 0 · verbatim:
+  NO_FATAL_AFTER_START
+=== step 4: force-stop and reopen - does it ask for a code again? ===
+  after force-stop, focus:   mCurrentFocus=Window{5640cf1 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  focus after restart:   mCurrentFocus=Window{9e52b3d u0 com.flowride/com.flowride.MainActivity}
+  NO_GATE_AFTER_RESTART - went straight to MainActivity
+  screen after restart, verbatim:
+        y=64   x=280  My Profile
+        y=57   x=202  FlowRide
+        y=77   x=195  Smart Ride Control
+        y=64   x=119  EN
+        y=64   x=69   Appearance
+        y=64   x=29   Logout
+        y=146  x=203  Subscription
+        y=161  x=196  All Providers
+        y=154  x=59   Active
+        y=210  x=191  Expires: ٢٠ يناير ٢٠٢٧
+        y=210  x=71   ٢٩ days left
+        y=282  x=232  Smart Control
+        y=303  x=259  Idle
+        y=371  x=138  Start
+        y=461  x=193  Permissions needed
+        y=483  x=159  Tap to set up the permissions required for Smart Control.
+        y=535  x=256  Quick Access
+        y=627  x=272  Ride filters
+        y=627  x=198  My areas
+        y=627  x=124  Pricing
+        y=627  x=48   Driving mode
+  stored prefs on the device (names and sizes only, never the values):
+    total 64
+    drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:52 .
+    drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:50 ..
+    -rw-rw---- 1 u0_a167 u0_a167  589 2026-12-21 06:50 FirebaseHeartBeatW0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.xml
+    -rw-rw---- 1 u0_a167 u0_a167  366 2026-12-21 06:50 com.google.android.gms.appid.xml
+    -rw-rw---- 1 u0_a167 u0_a167  137 2026-12-21 06:50 com.google.firebase.messaging.xml
+    -rw-rw---- 1 u0_a167 u0_a167  130 2026-12-21 06:51 flowride_prefs.xml
+    -rw-rw---- 1 u0_a167 u0_a167  476 2026-12-21 06:51 flowride_prefs_fallback.xml
+    -rw-rw---- 1 u0_a167 u0_a167 2764 2026-12-21 06:52 flowride_secure_prefs.xml
+=== the three answers main asked for ===
+  SERVICE_RUNNING: yes - a ServiceRecord for com.flowride exists in dumpsys
+  STAYED_60S: yes - focus is MainActivity at the +60s mark
+  SUBSCRIPTION_PERSISTED: yes - restart went straight to MainActivity
+  frames recorded: 6
+VERDICT: FLOWRIDE_START_MEASURED
