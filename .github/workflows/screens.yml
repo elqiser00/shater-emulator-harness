@@ -122,7 +122,7 @@ jobs:
           APP_PACKAGE: ${{ github.event.inputs.app_package }}
           QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
           SIKKA_CODE: ${{ secrets.SIKKA_ACTIVATION_CODE }}
-          FLOWRIDE_CODE: ${{ secrets.FLOWRIDE_CODE }}
+          FLOWRIDE_CODE: ${{ secrets.FLOWRIDE_CODE2 }}
         with:
           api-level: ${{ github.event.inputs.api_level }}
           target: google_apis
