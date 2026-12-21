@@ -1,0 +1,256 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.98.apk
+run timestamp: 20261221-051517
+=== install and open ===
+  sikka packages on the device BEFORE: 
+  removing the release package so only ONE build is installed (main's hypothesis for the health card):
+    adb uninstall com.sikka.driver -> Failure [DELETE_FAILED_INTERNAL_ERROR]
+  ok: installed
+  on device:     versionCode=105 minSdk=26 targetSdk=34     versionName=0.6.98-qa
+  sikka packages on the device AFTER: package:com.sikka.driver.qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== accessibility is NOT enabled before the first launch (the run-77 fix) ===
+  run 77 enabled it with settings put; the activation force-stop then killed the process hosting it,
+  the service landed in Crashed services, Bound services stayed empty, and the start button was refused.
+  the only enable in this run happens AFTER activation, through the Settings UI, with no kill after it.
+  --- dumpsys accessibility at 0-before-launch ---
+         Bound services:{}
+         Enabled services:{}
+         Binding services:{}
+         Crashed services:{}]
+    A11Y_BOUND: no
+    A11Y_IN_CRASHED_SERVICES: no
+  frame 01-launch.20261221-051517.png sha256=e01ae784a509cacf7fc954a6ba8b74f7e5afb86071a421bd56c1ade08d22e1cf bytes=38907
+  focus:   mCurrentFocus=Window{c7d9c58 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261221-051517.png sha256=4d170f2d69dbfb0753707b9d78e4245a4b447e6aa2d9f19df694a770fa0153d4 bytes=39134
+  android_id: f2b9dbf48543bc1e
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=cb00ed2a
+  code field at 211 392
+  frame 01c-code-typed.20261221-051517.png sha256=8233ec085e9ad2cc0a85e777958cf30ee3b174259a5013878507833236abbc85 bytes=42923
+  activate button at 206 514
+  frame 01d-after-activate.20261221-051517.png sha256=70ab766e86e2a1ef8398afd7704b25feb7c012ecbd2223bf0c7eac6581bc7f7a bytes=25761
+  focus after activate:   mCurrentFocus=Window{6f337ee u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=96   x=107  عفريت التطبيقات
+        y=148  x=140  اختار رقم سري من 6 أرقام
+        y=291  x=79   1
+        y=291  x=199  2
+        y=291  x=318  3
+        y=363  x=79   4
+        y=363  x=199  5
+        y=363  x=318  6
+        y=435  x=79   7
+        y=435  x=199  8
+        y=435  x=318  9
+        y=507  x=136  ⌫
+        y=507  x=256  0
+        y=572  x=109  الرقم بيتخزن مشفّر على الجهاز، ومش بيطلع منه.
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== the 6-digit PIN screen, if the build asks for one ===
+  PIN screen detected: yes
+  frame 01e-after-pin.20261221-051517.png sha256=3f0265c7f599efcf512f388165a05464f8f3430688759eef0f0d6e0fc7c50a52 bytes=24984
+  the app asks to confirm the PIN - typing the same six digits again
+  frame 01e2-after-pin-confirm.20261221-051517.png sha256=75bb82efb50870f5acc747db74d43f183f3364629c9e6bceee8c28cd07ef8c91 bytes=64637
+  focus after the confirm digits:   mCurrentFocus=Window{6f337ee u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)
+  frame 01f-after-pin-confirm.20261221-051517.png sha256=75bb82efb50870f5acc747db74d43f183f3364629c9e6bceee8c28cd07ef8c91 bytes=64637
+  focus after the PIN:   mCurrentFocus=Window{6f337ee u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  screen after the PIN:
+        y=38   x=82   الخدمة مقفولة
+        y=50   x=18   الشغل
+        y=50   x=40   · البروفايل:
+        y=50   x=197  مساعد مشاويرك
+        y=50   x=278  عفريت التطبيقات
+        y=62   x=82   مفيش قراية من الصبح
+        y=122  x=352  الوضع
+        y=152  x=323  عرض بس
+        y=180  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=248  x=221  خدمة إمكانية الوصول مقفولة
+        y=301  x=56   فعّل خدمة إمكانية الوصول
+        y=302  x=221  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=386  x=38   0
+        y=386  x=202  0
+        y=386  x=363  0
+        y=410  x=32   عدّيت
+  HEALTH SOURCE LINE (first frame), verbatim:
+        y=558  x=32   مش مفعّلة — بدوّر على com.sikka.driver.qa/com.sikka.driver.s
+=== accessibility: enable through the Settings UI, then prove it is BOUND (run-77 fix) ===
+  === enabling the service the way a real user does (Settings > Accessibility) ===
+  app row at 172 154 - tapping it
+  frame a11y-t1-2.20261221-051517.png sha256=5ea2d20a2d8264a47be34f7d39649a5c5745074de642222962ec30199f5b7336 bytes=30910
+  switch state BEFORE any tap (x y checked): 373 106 false
+  the switch reads checked=false - turning it on at 373 106
+  frame a11y-t1-3.20261221-051517.png sha256=04ac849970cc3a86723afe174577bec213136f80e988f868466addd015ef3d9e bytes=57377
+  confirm 'Allow' at 205 645
+  frame a11y-t1-4.20261221-051517.png sha256=a9dfb85e2585bffbd98361833a77dbe9dc95ea33b63f833cbce9fe74065b2374 bytes=31326
+  back in the app:   mCurrentFocus=Window{6f337ee u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  === the crash, captured right after the toggle (not at the end of the run) ===
+    logcat -s SikkaCrash lines: 3 · 'died on' lines: 0
+    SikkaCrash, verbatim (first 40 lines):
+      --------- beginning of main
+      --------- beginning of system
+      --------- beginning of kernel
+    files/trace.log lines: 0 · last 40, verbatim:
+    NO_SikkaCrash_LINE - falling back to the raw log around the toggle
+    fallback lines: 20 · verbatim:
+      12-21 05:17:46.981   482   629 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+      12-21 05:17:46.981  5599  5599 I Sikka   : 05:17:46.981 service: destroyed #1 pid=5599 enabledList=ours=true raw=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService stillEnabled=true wasRunning=false engine=stopped aliveMs=5587 lastUnbind=Intent { cmp=com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService }
+      12-21 05:17:46.981  5599  5599 D Sikka   : service destroyed #1 stillEnabled=true
+      12-21 05:17:47.994  5599  5599 I Sikka   : 05:17:47.994 connect: begin pid=5599
+      12-21 05:17:47.994  5599  5599 I Sikka   : 05:17:47.994 connect: end connects=2 running=false connected=true
+      12-21 05:17:47.995  5599  5599 I Sikka   : 05:17:47.994 history: opened at 0 bytes, rows so far=0
+      12-21 05:17:47.995  5599  5599 I Sikka   : send timer armed: every 60s, sends after 180s or 10 rows
+      12-21 05:17:47.995   482   509 D ConnectivityService: requestNetwork for uid/pid:10167/5599 NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ]
+      12-21 05:17:47.995  5599  5599 I Sikka   : 05:17:47.995 service: connected #2 pid=5599 previousPid=5599 processRestart=false enabled=true
+      12-21 05:17:47.995  5599  5599 D Sikka   : service connected #2 pid=5599
+      12-21 05:17:47.996   482   625 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:17:47.996   482   625 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:17:47.996   985   985 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=43, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:17:48.713  5599  5599 I Sikka   : 05:17:48.710 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:17:48.713  5599  5599 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+      12-21 05:17:49.596  5599  5599 I Sikka   : 05:17:49.596 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:17:49.596  5599  5599 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+      12-21 05:17:51.197  5599  5599 I Sikka   : 05:17:51.197 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:17:51.197  5599  5599 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+      12-21 05:17:53.826   482  3639 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+  after the toggle, BOUND services section:
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    Display[0] : 
+    Window[AccessibilityWindowInfo[title=null, displayId=0, id=80, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,412,24)), bounds=Rect(0, 0 - 412, 24), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+    Window[AccessibilityWindowInfo[title=عفريت التطبيقات, displayId=0, id=81, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,412,915)), bounds=Rect(0, 0 - 412, 915), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+  not locked (after-a11y)
+  frame 01g-after-a11y-toggle.20261221-051517.png sha256=c21c43a76c59d735863a780bc97b2ba9b4619478a762be0db5b37d768afcce10 bytes=46348
+  HEALTH SOURCE LINE (after-toggle frame): NOT_ON_SCREEN (no source line in the tree)
+  --- dumpsys accessibility at after-toggle ---
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    A11Y_BOUND: yes
+    A11Y_IN_CRASHED_SERVICES: no
+  === proof shot: Settings > Accessibility again, with the switch state read from the tree ===
+  frame a11y-proof-switch.20261221-051517.png sha256=ed8abb28dde074fdf8b44051eefbf06509893fed3d6c46e9b7d0ed1cbfecb0e2 bytes=45030
+  proof shot: Settings switch (x y checked): 373 520 false
+  A11Y_BOUND_BEFORE_START: yes
+  NATIVE crash grep at the enable (Fatal signal|tombstone|libc|DEBUG|SIGSEGV|SIGABRT|libtesseract): 40 line(s)
+    verbatim:
+      12-21 05:17:41.299  6737  6737 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:17:41.299  6737  6737 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:17:41.299  6737  6737 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:17:41.299  6737  6737 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:17:46.933  6779  6779 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:17:46.933  6779  6779 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:17:46.933  6779  6779 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:17:46.933  6779  6779 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:17:48.808  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:17:48.808  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:17:48.808  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:17:48.808  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:17:51.330  6815  6815 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:17:51.330  6815  6815 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:17:51.330  6815  6815 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:17:51.330  6815  6815 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:03.090  6879  6879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:03.090  6879  6879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:03.090  6879  6879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:03.090  6879  6879 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:06.357  6918  6918 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:06.357  6918  6918 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:06.357  6918  6918 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:06.357  6918  6918 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:15.496  6965  6965 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:15.496  6965  6965 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:15.496  6965  6965 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:15.496  6965  6965 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:18.248  7004  7004 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:18.248  7004  7004 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:18.248  7004  7004 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:18.248  7004  7004 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:20.091  7022  7022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:20.091  7022  7022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:20.091  7022  7022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:20.091  7022  7022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+      12-21 05:18:22.609  7036  7036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+      12-21 05:18:22.609  7036  7036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+      12-21 05:18:22.609  7036  7036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+      12-21 05:18:22.610  7036  7036 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+  crash evidence around the enable: 25 line(s), verbatim:
+      12-21 05:18:19.325   482   625 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:18:19.325   482   625 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:18:19.325   985   985 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] with score 60 and providerId 3
+      12-21 05:18:19.325  5599  5599 I Sikka   : 05:18:19.325 service: connected #6 pid=5599 previousPid=5599 processRestart=false enabled=true
+      12-21 05:18:19.325  5599  5599 D Sikka   : service connected #6 pid=5599
+      12-21 05:18:20.024  5599  5599 I Sikka   : 05:18:20.024 cycle: where=readNow:engineOff:service connected +700ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:18:20.024  5599  5599 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+      12-21 05:18:20.090  7022  7022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+      12-21 05:18:20.091  7022  7022 I AndroidRuntime: Using default boot image
+      12-21 05:18:20.091  7022  7022 I AndroidRuntime: Leaving lock profiling enabled
+      12-21 05:18:20.132  7022  7022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+      12-21 05:18:20.135  7022  7022 D AndroidRuntime: Shutting down VM
+      12-21 05:18:20.925  5599  5599 I Sikka   : 05:18:20.924 cycle: where=readNow:engineOff:service connected +1600ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:18:20.925  5599  5599 I Sikka   : read now (service connected +1600ms): the engine is not running, nothing read
+      12-21 05:18:22.525  5599  5599 I Sikka   : 05:18:22.525 cycle: where=readNow:engineOff:service connected +3200ms pkg=(none) root=no nodes=0 matched=0 engine=stopped
+      12-21 05:18:22.525  5599  5599 I Sikka   : read now (service connected +3200ms): the engine is not running, nothing read
+      12-21 05:18:22.608  7036  7036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+      12-21 05:18:22.609  7036  7036 I AndroidRuntime: Using default boot image
+      12-21 05:18:22.609  7036  7036 I AndroidRuntime: Leaving lock profiling enabled
+      12-21 05:18:22.658  7036  7036 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+      12-21 05:18:22.661  7036  7036 D AndroidRuntime: Shutting down VM
+      12-21 05:18:25.090   482  2021 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+      12-21 05:18:25.100  5599  5599 I SIKKA-QA: device=c64da5362ef35e3690d2514b6473dfdb029229d004ce8c23117e43a22dc2f601 code=<MASKED> version=0.6.98-qa
+      12-21 05:18:25.162   482   520 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/105/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+      12-21 05:18:25.162   482   520 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +71ms
+=== A0) the reader does NOT start by itself: press the app's own «ابدأ» button ===
+  frame 3prestart.20261221-051517.png sha256=c21c43a76c59d735863a780bc97b2ba9b4619478a762be0db5b37d768afcce10 bytes=46348
+  HEADER at prestart, verbatim:
+    HEADER_SAYS: NONE_OF_THE_THREE (no reader-state text on screen)
+  START_BUTTON_NOT_FOUND - main's instruction: stop here
+  every text on the screen, verbatim:
+        y=170  x=18   الخدمة مفعّلة بس مش مربوطة
+        y=194  x=18   أندرويد شايفها مفعّلة ومفيش حاجة مربوطة بيها. افتح إعدادات إ
+        y=194  x=197  مساعد مشاويرك
+        y=194  x=278  عفريت التطبيقات
+        y=402  x=294  النت رجع والسيرفر رد.
+        y=462  x=352  الوضع
+        y=492  x=323  عرض بس
+        y=520  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=588  x=238  الخدمة مفعّلة بس مش مربوطة
+        y=642  x=238  أندرويد شايفها مفعّلة ومفيش حاجة مربوطة بيها. اضغط «افتح إعد
+        y=653  x=56   افتح إعدادات إمكانية الوصول
+        y=750  x=38   0
+        y=750  x=202  0
+        y=750  x=363  0
+        y=774  x=32   عدّيت
+        y=774  x=196  زايدت
+        y=774  x=359  قبلت
+        y=842  x=302  متصل بالنت
+        y=865  x=20   الأمان
+        y=865  x=82   السلوك
+  frames recorded: 13

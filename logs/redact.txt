@@ -1,0 +1,13 @@
+ocr-clean out/01-launch.20261221-051517.png
+ocr-clean out/01b-activation.20261221-051517.png
+ocr-clean out/01c-code-typed.20261221-051517.png
+ocr-clean out/01d-after-activate.20261221-051517.png
+ocr-clean out/01e-after-pin.20261221-051517.png
+ocr-clean out/01e2-after-pin-confirm.20261221-051517.png
+ocr-clean out/01f-after-pin-confirm.20261221-051517.png
+ocr-clean out/a11y-t1-2.20261221-051517.png
+ocr-clean out/a11y-t1-3.20261221-051517.png
+ocr-clean out/a11y-t1-4.20261221-051517.png
+ocr-clean out/01g-after-a11y-toggle.20261221-051517.png
+ocr-clean out/a11y-proof-switch.20261221-051517.png
+ocr-clean out/3prestart.20261221-051517.png

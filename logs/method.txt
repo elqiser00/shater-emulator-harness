@@ -1,0 +1,16 @@
+01-launch uiautomator nodes=17
+01b-activation uiautomator nodes=17
+01c-code-typed uiautomator nodes=17
+01d-after-activate uiautomator nodes=27
+01e-after-pin uiautomator nodes=27
+01e2-after-pin-confirm uiautomator nodes=40
+01f-after-pin-confirm uiautomator nodes=40
+a11y-t1-1 uiautomator nodes=39
+a11y-t1-2 uiautomator nodes=15
+a11y-t1-3 uiautomator nodes=10
+a11y-t1-4 uiautomator nodes=15
+unlock-after-a11y uiautomator nodes=29
+01g-after-a11y-toggle uiautomator nodes=29
+a11y-proof uiautomator nodes=43
+a11y-proof-switch uiautomator nodes=43
+3prestart uiautomator nodes=29
