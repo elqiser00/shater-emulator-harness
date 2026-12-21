@@ -1,0 +1,60 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-092112
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=295 minSdk=26 targetSdk=33     versionName=1.0.1
+  display: 320x640 at 160 dpi  -> 1dp = 1.0px
+  focus after launch:   mCurrentFocus=Window{4d19eb7 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=241  x=160  الشاطر لولي الأمر
+    y=322  x=160  Choose your language
+    y=357  x=160  اختار لغتك
+    y=423  x=231  العربية
+    y=423  x=89   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 231 423
+  permissions screen next
+  tapping 'متابعة' at 159 501
+  focus after onboarding:   mCurrentFocus=Window{fd439ee u0 com.shater.parent/com.shater.parent.LoginActivity}
+  screen, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=309  x=180  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=407  x=271  كلمة السر
+    y=440  x=47   كلمة السر
+    y=486  x=160  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=544  x=236  نسيت كلمة السر؟
+    y=544  x=96   الإصدار ١.٠.١ (٢٩٥)
+    y=602  x=160  دخول
+  editable fields: 160 354|160 437
+  typing into field 1
+  typing into field 2
+  tapping login at 160 602
+  focus after login:   mCurrentFocus=Window{fd439ee u0 com.shater.parent/com.shater.parent.LoginActivity}
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{fd439ee u0 com.shater.parent/com.shater.parent.LoginActivity}
+    screen 320x640  density 160.0 dpi  (1dp = 1.00px)
+    node y=28..195  h=167px (167.0dp)  w=272px  x=24..296  padL=24px padR=24px  class=LinearLayout  text=
+    node y=156..195  h=39px (39.0dp)  w=203px  x=58..261  padL=58px padR=59px  class=TextView  text=أهلًا بيك في الشاطر
+    BANNER_CANDIDATE h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+    CARD_CANDIDATE none - no clickable full-width block of at least 50dp on this screen
+  screen 1 text, verbatim:
+    y=66   x=160  الشاطر لولي الأمر
+    y=130  x=159  تطبيق ولي الأمر
+    y=175  x=159  أهلًا بيك في الشاطر
+    y=256  x=160  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  no bottom-bar item 1
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table ===
+      BANNER_CANDIDATE h=167px (167.0dp) padL=24px padR=24px padTop=28px text=
+  frames recorded: 4
+VERDICT: BANNER_MEASURED
