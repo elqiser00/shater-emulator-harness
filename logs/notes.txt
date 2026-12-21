@@ -1,0 +1,37 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-061506
+code present in the CI secret: yes · length 14 · sha256(first 8) 684cf190
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{96befa6 u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 5
+    12-21 06:15:19.787  4431  4431 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 06:15:19.794  4431  4431 I AndroidRuntime: Using default boot image
+    12-21 06:15:19.794  4431  4431 I AndroidRuntime: Leaving lock profiling enabled
+    12-21 06:15:20.140  4431  4431 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+    12-21 06:15:20.337  4431  4431 I AndroidRuntime: VM exiting with result code 0.
+  boot.txt at after-launch: NOT_WRITTEN - the process did not reach our Application code
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  code field length after typing: 6 (expected 14) - the value itself is not logged
+  CODE_FIELD_NOT_FILLED - the field holds 6 characters, so the code is not entered and the submit is NOT pressed
+  the whole screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  QC86-SSDR-96HY
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+VERDICT: STOPPED_CODE_FIELD_NOT_FILLED
