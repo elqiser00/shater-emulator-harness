@@ -1,0 +1,20 @@
+12-21 03:51:19.119  4690  4690 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+12-21 03:51:19.792   488   517 I ActivityManager: Force stopping com.sikka.driver.qa appid=10167 user=0: from pid 5682
+12-21 03:51:19.793   488   517 I ActivityManager: Killing 4690:com.sikka.driver.qa/u0a167 (adj 0): stop com.sikka.driver.qa due to from pid 5682
+12-21 03:51:19.796   488   517 W ActivityTaskManager: Force removing ActivityRecord{8baff8 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity t9 f}}: app died, no saved state
+12-21 03:51:19.799   488  2196 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ], android.os.BinderProxy@6acc62d)
+12-21 03:51:19.801   488   636 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+12-21 03:51:21.880   488  2050 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+12-21 03:51:21.915  5702  5702 W sikka.driver.q: Unexpected CPU variant for X86 using defaults: x86
+12-21 03:51:21.918   488   530 I ActivityManager: Start proc 5702:com.sikka.driver.qa/u0a167 for pre-top-activity {com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+12-21 03:51:21.960  5702  5702 I SIKKA-QA: device=eda56e9c80be02f801f37db432593d4ba72fe55aafabfafeeab7ca05bed0615d code=05E72CF913773DB6BEDAE571A40607 version=0.6.94-qa
+12-21 03:51:22.341   488   528 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-21 03:51:22.343   488   528 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +459ms
+12-21 03:51:26.892   422  5698 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/raw_traces/1797825086891685026.perfetto_trace.pb
+12-21 03:51:27.235  5702  5769 D ProfileInstaller: Skipping profile installation for com.sikka.driver.qa
+12-21 03:51:37.566  1419  1419 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver.qa : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+12-21 03:51:37.576  1419  1419 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver.qa] not in whitelist
+12-21 03:52:55.329  6638  6638 W ImageView: Unable to open content: android.resource://com.sikka.driver.qa/0
+12-21 03:52:55.329  6638  6638 W ImageView: java.io.FileNotFoundException: No resource found for: android.resource://com.sikka.driver.qa/0
+12-21 03:52:55.329  6638  6638 W ImageView: resolveUri failed on bad bitmap uri: android.resource://com.sikka.driver.qa/0
+12-21 03:53:25.017   488  1178 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000

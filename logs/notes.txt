@@ -1,0 +1,705 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.94.apk
+run timestamp: 20261221-035034
+=== install and open ===
+  sikka packages on the device BEFORE: 
+  removing the release package so only ONE build is installed (main's hypothesis for the health card):
+    adb uninstall com.sikka.driver -> Failure [DELETE_FAILED_INTERNAL_ERROR]
+  ok: installed
+  on device:     versionCode=101 minSdk=26 targetSdk=34     versionName=0.6.94-qa
+  sikka packages on the device AFTER: package:com.sikka.driver.qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== enable the app's own accessibility service BEFORE opening it (run 69) ===
+  enabled_accessibility_services = com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService
+  accessibility_enabled = 1
+  FULL dumpsys accessibility saved: logs/dumpsys-accessibility-full.txt (15 lines)
+  sections that mention the service:
+    10:     Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+  BOUND services section, verbatim:
+         Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{}]
+    Display[0] : 
+    Window[AccessibilityWindowInfo[title=null, displayId=0, id=5, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,412,24)), bounds=Rect(0, 0 - 412, 24), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+    Window[AccessibilityWindowInfo[title=Pixel Launcher, displayId=0, id=2, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,412,915)), bounds=Rect(0, 0 - 412, 915), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
+  frame 01-launch.20261221-035034.png sha256=48a0b314be789ac7b0aa174d26ded2d6064f45f9848d311c71b8457f033f6b41 bytes=39022
+  focus:   mCurrentFocus=Window{d425a99 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== the SYSTEM_ALERT_WINDOW permission must not exist on this build ===
+  dumpsys package grep SYSTEM_ALERT_WINDOW:
+    PERMISSION_ABSENT_IN_DUMPSYS (0 lines) <- the number main asked for
+  appops get SYSTEM_ALERT_WINDOW: No operations. Default mode: default
+  requested permissions (requested=true only):
+          android.permission.INTERNET
+          android.permission.ACCESS_NETWORK_STATE
+          android.permission.VIBRATE
+          android.permission.POST_NOTIFICATIONS
+          android.permission.USE_BIOMETRIC
+          android.permission.USE_FINGERPRINT
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+          android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+          android.permission.INTERNET: granted=true
+          android.permission.ACCESS_NETWORK_STATE: granted=true
+          android.permission.USE_FINGERPRINT: granted=true
+          android.permission.VIBRATE: granted=true
+          android.permission.USE_BIOMETRIC: granted=true
+  overlay granted state: No operations.
+=== QA activation: the code is on the screen and in qa.txt (logcat is stripped by R8) ===
+  frame 01b-activation.20261221-035034.png sha256=48a0b314be789ac7b0aa174d26ded2d6064f45f9848d311c71b8457f033f6b41 bytes=39022
+  android_id: 4845df4b724613f4
+  ro.serialno: EMULATOR37X3X10X0
+  code from the screen tree: length 30
+  code length: 30 chars, sha256(first 8)=be27d835
+  code field at 211 392
+  frame 01c-code-typed.20261221-035034.png sha256=a9188063339676a5dff9d643de2a258744e5a1372ef0a492f2a3b556b9ca92b5 bytes=42790
+  activate button at 206 514
+  frame 01d-after-activate.20261221-035034.png sha256=77bd853e3c58cc2d23e92ec2abbfdce944074e7abe2ce4101b4717a26cbf55d8 bytes=25952
+  focus after activate:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+        y=96   x=107  عفريت التطبيقات
+        y=148  x=140  اختار رقم سري من 6 أرقام
+        y=291  x=79   1
+        y=291  x=199  2
+        y=291  x=318  3
+        y=363  x=79   4
+        y=363  x=199  5
+        y=363  x=318  6
+        y=435  x=79   7
+        y=435  x=199  8
+        y=435  x=318  9
+        y=507  x=136  ⌫
+        y=507  x=256  0
+        y=572  x=109  الرقم بيتخزن مشفّر على الجهاز، ومش بيطلع منه.
+  ACTIVATION_NO_ERROR_ON_SCREEN
+=== the 6-digit PIN screen, if the build asks for one ===
+  PIN screen detected: yes
+  frame 01e-after-pin.20261221-035034.png sha256=525ee10ae0fa930c5c3f5e966e765af1dc45c26a2bed568ea0f900f30be81a72 bytes=25171
+  the app asks to confirm the PIN - typing the same six digits again
+  frame 01e2-after-pin-confirm.20261221-035034.png sha256=1961c7aa3700d0f7dfbb6ad6c91f85d779d1e2a23b561588b3e8b13e1d3357f6 bytes=62996
+  focus after the confirm digits:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)
+  frame 01f-after-pin-confirm.20261221-035034.png sha256=1961c7aa3700d0f7dfbb6ad6c91f85d779d1e2a23b561588b3e8b13e1d3357f6 bytes=62996
+  focus after the PIN:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  screen after the PIN:
+        y=38   x=82   الخدمة مقفولة
+        y=50   x=18   الشغل
+        y=50   x=40   · البروفايل:
+        y=50   x=197  مساعد مشاويرك
+        y=50   x=278  عفريت التطبيقات
+        y=62   x=82   مفيش قراية من الصبح
+        y=122  x=352  الوضع
+        y=152  x=323  عرض بس
+        y=180  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=248  x=141  خدمة إمكانية الوصول مقفولة
+        y=277  x=56   ابدأ
+        y=278  x=100  من شاشة الأمان: افتح إعدادات إمكانية الوصول وفعّل عفريت التط
+        y=338  x=38   0
+        y=338  x=202  0
+        y=338  x=363  0
+        y=362  x=32   عدّيت
+  HEALTH SOURCE LINE (first frame), verbatim:
+        y=510  x=32   مش مفعّلة — بدوّر على com.sikka.driver.qa/com.sikka.driver.s
+  === enabling the service the way a real user does (Settings > Accessibility) ===
+  app row at 172 154 - tapping it
+  frame a11y-t1-2.20261221-035034.png sha256=920542ce6e5b54b9b42acc3dae84576ef220b8d70f6dcce546346643e25f32c4 bytes=30989
+  switch state BEFORE any tap (x y checked): 373 106 false
+  the switch reads checked=false - turning it on at 373 106
+  frame a11y-t1-3.20261221-035034.png sha256=e031cc80df42f308ccb62eec93a2562cb91fbeb868a047b1442f9959170a56f4 bytes=57420
+  confirm 'Allow' at 205 645
+  frame a11y-t1-4.20261221-035034.png sha256=6ab5b6df41ee18ac3596526a3193f80ca96acc3b28fcf7981b57114a8dc7094a bytes=31419
+  back in the app:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  === the crash, captured right after the toggle (not at the end of the run) ===
+    logcat -s SikkaCrash lines: 3 · 'died on' lines: 0
+    SikkaCrash, verbatim (first 40 lines):
+      --------- beginning of main
+      --------- beginning of kernel
+      --------- beginning of system
+    files/trace.log lines: 0 · last 40, verbatim:
+    NO_SikkaCrash_LINE - falling back to the raw log around the toggle
+    fallback lines: 20 · verbatim:
+      12-21 03:51:19.119  4690  4690 I Sikka   : read now (service connected +700ms): the engine is not running, nothing read
+      12-21 03:51:19.792   488   517 I ActivityManager: Force stopping com.sikka.driver.qa appid=10167 user=0: from pid 5682
+      12-21 03:51:19.793   488   517 I ActivityManager: Killing 4690:com.sikka.driver.qa/u0a167 (adj 0): stop com.sikka.driver.qa due to from pid 5682
+      12-21 03:51:19.796   488   517 W ActivityTaskManager: Force removing ActivityRecord{8baff8 u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity t9 f}}: app died, no saved state
+      12-21 03:51:19.799   488  2196 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ], android.os.BinderProxy@6acc62d)
+      12-21 03:51:19.801   488   636 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.sikka.driver.qa] ] (release request)
+      12-21 03:51:21.880   488  2050 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+      12-21 03:51:21.915  5702  5702 W sikka.driver.q: Unexpected CPU variant for X86 using defaults: x86
+      12-21 03:51:21.918   488   530 I ActivityManager: Start proc 5702:com.sikka.driver.qa/u0a167 for pre-top-activity {com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+      12-21 03:51:21.960  5702  5702 I SIKKA-QA: device=eda56e9c80be02f801f37db432593d4ba72fe55aafabfafeeab7ca05bed0615d code=<MASKED> version=0.6.94-qa
+      12-21 03:51:22.341   488   528 D ArtManagerInternalImpl: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+      12-21 03:51:22.343   488   528 I ActivityTaskManager: Displayed com.sikka.driver.qa/com.sikka.driver.ui.MainActivity: +459ms
+      12-21 03:51:26.892   422  5698 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.sikka.driver.qa/101/com.sikka.driver.ui.MainActivity/raw_traces/1797825086891685026.perfetto_trace.pb
+      12-21 03:51:27.235  5702  5769 D ProfileInstaller: Skipping profile installation for com.sikka.driver.qa
+      12-21 03:51:37.566  1419  1419 I AndroidIME: AbstractIme.onActivate():84 LatinIme.onActivate() : EditorInfo = Package = com.sikka.driver.qa : Type = Text : Learning = Disable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : NoPersonalizedLearning = Disable : AutoStartVoiceInput = Disable, IncognitoMode = false
+      12-21 03:51:37.576  1419  1419 I ConversationToQueryExtension: ConversationToQueryExtension.isEnabledForHostApp():252 Conv2Query not enabled due to current app [com.sikka.driver.qa] not in whitelist
+      12-21 03:52:55.329  6638  6638 W ImageView: Unable to open content: android.resource://com.sikka.driver.qa/0
+      12-21 03:52:55.329  6638  6638 W ImageView: java.io.FileNotFoundException: No resource found for: android.resource://com.sikka.driver.qa/0
+      12-21 03:52:55.329  6638  6638 W ImageView: resolveUri failed on bad bitmap uri: android.resource://com.sikka.driver.qa/0
+      12-21 03:53:25.017   488  1178 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.sikka.driver.qa/com.sikka.driver.ui.MainActivity} from uid 2000
+  after the toggle, BOUND services section:
+         Bound services:{}
+         Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+         Binding services:{}
+         Crashed services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}]
+  not locked (after-a11y)
+  frame 01g-after-a11y-toggle.20261221-035034.png sha256=e2896b7634fcb1f7b50f70e8f9947e16e41b51b4b6988a09cd3cf44bedb4c60a bytes=44594
+  HEALTH SOURCE LINE (after-toggle frame): NOT_ON_SCREEN (no source line in the tree)
+=== A) before any lock: the header must say the reader is running ===
+  frame 30-header-pre.20261221-035034.png sha256=e2896b7634fcb1f7b50f70e8f9947e16e41b51b4b6988a09cd3cf44bedb4c60a bytes=44594
+  HEADER at pre, verbatim:
+        y=62   x=82   مفيش قراية من الصبح
+    HEADER_SAYS: الخدمة مقفولة
+  RUNNING lines at pre: 0
+=== B) lock it (5 minutes idle), unlock, and check running is STILL true ===
+  frame 31-before-idle.20261221-035034.png sha256=e2896b7634fcb1f7b50f70e8f9947e16e41b51b4b6988a09cd3cf44bedb4c60a bytes=44594
+  idling 330s
+  frame 32-after-idle.20261221-035034.png sha256=311b6d25cd34add38ca42cded254cf92e2431098abc4cade3b8d1fc5a66a580c bytes=29647
+  lock screen after the idle: 1 (1 = locked)
+  LOCKED before phaseB - typing the six PIN digits again
+  UNLOCKED after the six digits
+  frame 33-header-after-unlock.20261221-035034.png sha256=826a4ec191b29521533faae7756b9e582edaa0e4d31ec9ee8b9a430e38258184 bytes=45957
+  HEADER at after-unlock, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+  RUNNING lines at after-unlock: 0
+  RUNNING_STAYED_TRUE_AFTER_LOCK
+=== walk whatever onboarding shows, capturing every step ===
+  tap 'ابدأ' at 66 275
+  frame 02-step-1.20261221-035034.png sha256=826a4ec191b29521533faae7756b9e582edaa0e4d31ec9ee8b9a430e38258184 bytes=45957
+  tap 'ابدأ' at 66 323
+  frame 02-step-2.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-3.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-4.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-5.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-6.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-7.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-8.20261221-035034.png sha256=5b7c0aaa06a825b6b4c8941f1aeac073728ced12b25554040d4adb1ffa2d9ddf bytes=55344
+  tap 'ابدأ' at 66 399
+  frame 02-step-9.20261221-035034.png sha256=e578064bf387b40fbc1612d7c60ec06f6eee31512435655b4fd111c213b797eb bytes=55381
+  tap 'ابدأ' at 66 399
+  frame 02-step-10.20261221-035034.png sha256=e578064bf387b40fbc1612d7c60ec06f6eee31512435655b4fd111c213b797eb bytes=55381
+  onboarding stopped at step 10, focus:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== screen inventory: every text line on the current screen ===
+  tree: out/logs/ui-02-step-10.xml
+        y=38   x=18   الشغل
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=74   x=27   · البروفايل:
+        y=74   x=197  مساعد مشاويرك
+        y=74   x=278  عفريت التطبيقات
+        y=86   x=69   مفيش قراية من الصبح
+        y=162  x=28   مقدرتش أبدأ: الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فض
+        y=246  x=352  الوضع
+        y=276  x=323  عرض بس
+        y=304  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=372  x=159  الخدمة مفعّلة بس لسه بتبدأ
+        y=389  x=56   ابدأ
+        y=402  x=129  استنى ثانية، ولو فضلت كده اقفل الإعدادات وافتحها تاني.
+        y=448  x=44   الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فضلت كده اقفل ا
+        y=520  x=38   0
+        y=520  x=202  0
+        y=520  x=363  0
+        y=544  x=32   عدّيت
+        y=544  x=196  زايدت
+        y=544  x=359  قبلت
+        y=612  x=302  متصل بالنت
+        y=642  x=299  لسه مجرّبش السيرفر
+        y=670  x=244  الجهاز المربوط: eda56e9c80…
+        y=700  x=282  إن درايف: مفيش قراءة لسه
+        y=724  x=292  دي دي: مفيش قراءة لسه
+        y=748  x=300  أوبر: مفيش قراءة لسه
+        y=816  x=335  آخر عرض
+        y=848  x=271  لسه مفيش عرض متقرا
+        y=865  x=20   الأمان
+        y=865  x=82   السلوك
+        y=865  x=147  المناطق
+        y=865  x=212  السجل
+        y=865  x=273  الفلاتر
+        y=865  x=339  الرئيسية
+=== tab tour: capture every bottom tab, so the map and reading screens are not guessed ===
+  not locked (tab-1)
+  tab 1 'الرئيسية' at 363 889
+  frame 03-tab-1.20261221-035034.png sha256=e578064bf387b40fbc1612d7c60ec06f6eee31512435655b4fd111c213b797eb bytes=55381
+    screen after 'الرئيسية':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=162  x=28   مقدرتش أبدأ: الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فض
+          y=246  x=352  الوضع
+          y=276  x=323  عرض بس
+          y=304  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+          y=372  x=159  الخدمة مفعّلة بس لسه بتبدأ
+          y=389  x=56   ابدأ
+          y=402  x=129  استنى ثانية، ولو فضلت كده اقفل الإعدادات وافتحها تاني.
+          y=448  x=44   الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فضلت كده اقفل ا
+          y=520  x=38   0
+          y=520  x=202  0
+          y=520  x=363  0
+          y=544  x=32   عدّيت
+          y=544  x=196  زايدت
+          y=544  x=359  قبلت
+          y=612  x=302  متصل بالنت
+          y=642  x=299  لسه مجرّبش السيرفر
+  not locked (tab-2)
+  tab 2 'المناطق' at 171 889
+  frame 03-tab-2.20261221-035034.png sha256=c1a7ba977bde44c6b68cc9aed4aca29efedef3074f1553838fc967dca119872a bytes=40861
+    screen after 'المناطق':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=170  x=342  المناطق
+          y=194  x=32   كل منطقة ليها اسم ومفتاح. لو مقفولة، مفيش حاجة منها بتتحسب. 
+          y=248  x=206  استقبال مرفوض
+          y=248  x=301  استقبال مسموح
+          y=274  x=219  وجهة مرفوضة
+          y=274  x=306  وجهة مسموحة
+          y=316  x=84   تبديل تلقائي حسب المحافظة
+          y=352  x=32   لسه ما اتقرتش محافظة من الشاشة. أول عرض بيقول المحافظة، والم
+          y=424  x=296  ضيف منطقة
+          y=502  x=35   مفيش مناطق لسه. ضيف منطقة واكتب فيها أسماء الأماكن اللي تقبل
+          y=865  x=20   الأمان
+          y=865  x=82   السلوك
+          y=865  x=147  المناطق
+          y=865  x=214  السجل
+          y=865  x=275  الفلاتر
+          y=865  x=340  الرئيسية
+  not locked (tab-3)
+  tab 3 'السلوك' at 106 889
+  frame 03-tab-3.20261221-035034.png sha256=429c64ce70f0b272f1abef5f8afffec4d1aed6ac38fdfee85e16920223df2adb bytes=64329
+    screen after 'السلوك':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=170  x=350  الوضع
+          y=208  x=180  مفاوضة إن درايف
+          y=208  x=293  وضع العرض بس
+          y=240  x=32   التطبيق بيقرا العرض وبيوريك السعر والمسافة وسعر الكيلو. إنت 
+          y=288  x=143  إن درايف: عرض بس · دي دي: عرض بس · أوبر: عرض بس
+          y=356  x=356  تنبيه
+          y=398  x=84   صوت
+          y=452  x=84   إخفاء الدايرة العايمة
+          y=488  x=68   الدايرة بتختفي من الشاشة، والقراية شغالة زي ما هي والكارت بي
+          y=530  x=84   إظهار آخر السطور المقروءة
+          y=566  x=32   بيوري آخر ١٥ سطر قراهم التطبيق من الشاشة، وبيعلّم اللي فيه «
+          y=614  x=75   بيقول السعر وسعر الكيلو أول ما العرض ييجي، من غير ما تبص على
+          y=656  x=84   اهتزاز
+          y=710  x=84   رفض أوتوماتيك
+          y=746  x=32   مقفول (الافتراضي): إنت اللي بتدوس «رفض» بنفسك. لو شغّلته، ال
+          y=794  x=32   الرفض الأوتوماتيك بيشتغل جوّه إن درايف وفي وضع المفاوضة بس. 
+  not locked (tab-4)
+  tab 4 'السجل' at 238 889
+  frame 03-tab-4.20261221-035034.png sha256=12d353a9f072d0e5f16d66c5b49c447158fc8af550163d04ab7a515ed89f49a9 bytes=35566
+    screen after 'السجل':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=149  x=267  امبارح
+          y=149  x=333  النهاردة
+          y=220  x=310  عروض النهاردة
+          y=252  x=49   —
+          y=252  x=144  0
+          y=252  x=226  0
+          y=252  x=296  0
+          y=252  x=366  0
+          y=276  x=32   متوسط ج/كم
+          y=276  x=132  قدّم عرض
+          y=276  x=221  رفضها
+          y=276  x=294  قبلها
+          y=276  x=362  شافها
+          y=308  x=47   مجموع أسعار العروض اللي قبلتها: 0.00 ج.م. ده سعر العرض وقت م
+          y=358  x=224  السعر = اللي العميل بيدفعه · ج/كم = صافي ليك
+          y=408  x=244  مفيش عروض متسجلة النهاردة.
+  not locked (tab-5)
+  tab 5 'الفلاتر' at 299 889
+  frame 03-tab-5.20261221-035034.png sha256=c897cdf5a0740d39902aa8fc121c2ddb2a1640c70a98406b4b5c86c8c7464775 bytes=56867
+    screen after 'الفلاتر':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=170  x=324  البروفايلات
+          y=198  x=32   الوقوف على بروفايل معناها إن فلاتره هي اللي شغالة، والفلاتر 
+          y=264  x=341  الشغل
+          y=314  x=32   الشغل
+          y=370  x=93   الاسم فوق بيتغيّر هنا. الفلاتر اللي جوه الشغل هي اللي بتشتغل
+          y=412  x=216  امسح فلاتره
+          y=412  x=306  بروفايل جديد
+          y=452  x=32   مش جوه البروفايل: التطبيقات المفعّلة، الصوت والقراءة، والسما
+          y=544  x=313  الحجز والسفر
+          y=568  x=176  قارئ الحجوزات لسه ما اتجربش على شاشة حقيقية
+          y=610  x=84   قارئ الحجوزات
+          y=656  x=303  السفر بين المدن
+          y=680  x=32   المدن وأعلى سعر لكل واحدة، بالشكل ده: الإسكندرية:1500, مطروح
+          y=808  x=84   في السفر أعرض سعري أنا
+          y=844  x=176  هيعرض المبلغ اللي كتبته للمدينة، مش سعر الراكب.
+          y=865  x=20   الأمان
+  not locked (tab-6)
+  tab 6 'الأمان' at 44 889
+  frame 03-tab-6.20261221-035034.png sha256=85a341a8097143e9a5f314eda74727e22af46586a4dd7a1e09421ccb74d26ef5 bytes=54618
+    screen after 'الأمان':
+          y=38   x=18   الشغل
+          y=62   x=69   القارئ واقف — الخدمة متصلة
+          y=74   x=27   · البروفايل:
+          y=74   x=197  مساعد مشاويرك
+          y=74   x=278  عفريت التطبيقات
+          y=86   x=69   مفيش قراية من الصبح
+          y=170  x=312  عرض تجريبي
+          y=198  x=32   بيشغّل نفس القارئ ونفس حسبة سعر الكيلو ونفس الحكم، على نص من
+          y=252  x=191  النص اللي بيتقرا (من عندنا، مش من أي تطبيق تاني):
+          y=276  x=317  · عرض تجريبي
+          y=300  x=313  · (9 د 6.4 كم)
+          y=324  x=341  · 42 ج.م
+          y=348  x=309  · توصيل 1.8 كم
+          y=372  x=355  · 4.8
+          y=418  x=326  تجربة
+          y=462  x=350  النتيجة:
+          y=486  x=323  السعر: 42 ج
+          y=510  x=231  إجمالي 8.2 كم (وصول + مشوار)
+          y=534  x=268  من مكانك للعميل: 1.8 كم
+          y=558  x=267  من العميل للمكان: 6.4 كم
+          y=582  x=334  الدقايق: 9
+          y=606  x=188  سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي)
+=== the app's own reading log: distance view / raw screen text ===
+  round 1: logcat lines=5845
+  distance-view lines: 0
+  latitude exception lines: 0
+  round 2: logcat lines=5847
+  distance-view lines: 0
+  latitude exception lines: 0
+=== A) the row price text, straight from the accessibility tree ===
+    ROW_CANDIDATE الجهاز المربوط: eda56e9c80…  bounds=[244,670][380,694]
+  ALL TEXTS ON THIS SCREEN (verbatim):
+        y=38   x=18   الشغل
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=74   x=27   · البروفايل:
+        y=74   x=197  مساعد مشاويرك
+        y=74   x=278  عفريت التطبيقات
+        y=86   x=69   مفيش قراية من الصبح
+        y=162  x=28   مقدرتش أبدأ: الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فض
+        y=246  x=352  الوضع
+        y=276  x=323  عرض بس
+        y=304  x=144  قراءة وعرض بس، مفيش أي دوس. غيّره من تبويب السلوك.
+        y=372  x=159  الخدمة مفعّلة بس لسه بتبدأ
+        y=389  x=56   ابدأ
+        y=402  x=129  استنى ثانية، ولو فضلت كده اقفل الإعدادات وافتحها تاني.
+        y=448  x=44   الخدمة مفعّلة بس لسه بتبدأ. استنى ثانية، ولو فضلت كده اقفل ا
+        y=520  x=38   0
+        y=520  x=202  0
+        y=520  x=363  0
+        y=544  x=32   عدّيت
+        y=544  x=196  زايدت
+        y=544  x=359  قبلت
+        y=612  x=302  متصل بالنت
+        y=642  x=299  لسه مجرّبش السيرفر
+        y=670  x=244  الجهاز المربوط: eda56e9c80…
+        y=700  x=282  إن درايف: مفيش قراءة لسه
+        y=724  x=292  دي دي: مفيش قراءة لسه
+        y=748  x=300  أوبر: مفيش قراءة لسه
+        y=816  x=335  آخر عرض
+        y=848  x=271  لسه مفيش عرض متقرا
+        y=865  x=20   الأمان
+        y=865  x=82   السلوك
+        y=865  x=147  المناطق
+        y=865  x=212  السجل
+        y=865  x=273  الفلاتر
+        y=865  x=339  الرئيسية
+=== B) the diagnostic screen ===
+  DIAG_ENTRY_NOT_FOUND on this screen
+=== the Android settings permissions screen, as an eye-witness shot ===
+  frame 04b-app-info.20261221-035034.png sha256=4596a482664878aa91bc5931d3ea792e197a8ef215d5cfdf938507be7f3ecb5a bytes=36804
+  Permissions row at 115 391
+  frame 04c-app-permissions.20261221-035034.png sha256=198c1206230806652454647fbc146842916c28177642419ea18dc2e89ee9f068 bytes=36838
+  settings screen focus:   mCurrentFocus=Window{8fce52d u0 com.android.settings/com.android.settings.applications.InstalledAppDetails}
+  app info texts: App info عفريت التطبيقات|Open Uninstall Force stop|Notifications ~0 notifications per week Permissions|No permissions requested Storage & cache 27.27 MB used in internal storage|Mobile data & Wi‑Fi No data used Advanced|Screen time, Battery, Open by default
+  frame 04d-back-in-app.20261221-035034.png sha256=069b49d1f54763c9c0827d8393d931c1861760aff857e4e56383479bd625e735 bytes=54630
+  focus back in app:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+=== C) there is no floating bubble or circle any more: prove it from the window list ===
+  frame 04-overlay-check.20261221-035034.png sha256=069b49d1f54763c9c0827d8393d931c1861760aff857e4e56383479bd625e735 bytes=54630
+  overlay windows for the package: 0
+  services declared on the device: ServiceDispatcher com.sikka.driver.service.SikkaAccessibilityService 
+  NO_OVERLAY_WINDOW
+=== D) stop / start the service ===
+  frame 06-before-stop.20261221-035034.png sha256=069b49d1f54763c9c0827d8393d931c1861760aff857e4e56383479bd625e735 bytes=54630
+  stop control: NOT_FOUND () · start control: NOT_FOUND ()
+  STOP_CONTROL_NOT_FOUND
+=== D2) the demo offer card: the build's own fake offer, so the reading can be judged without a company app ===
+  not locked (demo)
+  tab 'الأمان' at 45 889
+  frame 09-security-tab.20261221-035034.png sha256=069b49d1f54763c9c0827d8393d931c1861760aff857e4e56383479bd625e735 bytes=54630
+  found 'DEMO' after 1 dump(s), scrolled 0 time(s)
+  demo card at 346 182
+  pressing the card's own 'تجربة' button at 341 428
+  frame 09-demo-offer.20261221-035034.png sha256=069b49d1f54763c9c0827d8393d931c1861760aff857e4e56383479bd625e735 bytes=54630
+  screen after pressing تجربة, verbatim:
+        y=38   x=18   الشغل
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=74   x=27   · البروفايل:
+        y=74   x=197  مساعد مشاويرك
+        y=74   x=278  عفريت التطبيقات
+        y=86   x=69   مفيش قراية من الصبح
+        y=170  x=312  عرض تجريبي
+        y=198  x=32   بيشغّل نفس القارئ ونفس حسبة سعر الكيلو ونفس الحكم، على نص من
+        y=252  x=191  النص اللي بيتقرا (من عندنا، مش من أي تطبيق تاني):
+        y=276  x=317  · عرض تجريبي
+        y=300  x=313  · (9 د 6.4 كم)
+        y=324  x=341  · 42 ج.م
+        y=348  x=309  · توصيل 1.8 كم
+        y=372  x=355  · 4.8
+        y=418  x=326  تجربة
+        y=462  x=350  النتيجة:
+        y=486  x=323  السعر: 42 ج
+        y=510  x=231  إجمالي 8.2 كم (وصول + مشوار)
+        y=534  x=268  من مكانك للعميل: 1.8 كم
+        y=558  x=267  من العميل للمكان: 6.4 كم
+        y=582  x=334  الدقايق: 9
+        y=606  x=188  سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي)
+        y=630  x=244  الحكم: تخطي — خارج قواعدك
+        y=706  x=334  الترخيص
+        y=730  x=276  الترخيص سليم بلا نهاية
+        y=760  x=239  بصمة الجهاز: eda56e9c80be…
+        y=808  x=328  حدّث
+        y=865  x=21   الأمان
+        y=865  x=83   السلوك
+        y=865  x=148  المناطق
+        y=865  x=214  السجل
+        y=865  x=275  الفلاتر
+        y=865  x=340  الرئيسية
+  SIKKA-DEMO after pressing تجربة, verbatim:
+    --------- beginning of main
+    --------- beginning of kernel
+    --------- beginning of system
+    12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  === where the numbers came from ===
+    source=DEMO_INPUT lines: 1
+    source=SCREEN lines: 0
+    VERDICT_READING: NOT MEASURED - every line is DEMO_INPUT, so nothing was read from a screen
+    every line that carries source=, verbatim:
+      12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  screen after the demo card, verbatim:
+        y=38   x=18   الشغل
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=74   x=27   · البروفايل:
+        y=74   x=197  مساعد مشاويرك
+        y=74   x=278  عفريت التطبيقات
+        y=86   x=69   مفيش قراية من الصبح
+        y=170  x=312  عرض تجريبي
+        y=198  x=32   بيشغّل نفس القارئ ونفس حسبة سعر الكيلو ونفس الحكم، على نص من
+        y=252  x=191  النص اللي بيتقرا (من عندنا، مش من أي تطبيق تاني):
+        y=276  x=317  · عرض تجريبي
+        y=300  x=313  · (9 د 6.4 كم)
+        y=324  x=341  · 42 ج.م
+        y=348  x=309  · توصيل 1.8 كم
+        y=372  x=355  · 4.8
+        y=418  x=326  تجربة
+        y=462  x=350  النتيجة:
+        y=486  x=323  السعر: 42 ج
+        y=510  x=231  إجمالي 8.2 كم (وصول + مشوار)
+        y=534  x=268  من مكانك للعميل: 1.8 كم
+        y=558  x=267  من العميل للمكان: 6.4 كم
+        y=582  x=334  الدقايق: 9
+        y=606  x=188  سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي)
+        y=630  x=244  الحكم: تخطي — خارج قواعدك
+        y=706  x=334  الترخيص
+        y=730  x=276  الترخيص سليم بلا نهاية
+        y=760  x=239  بصمة الجهاز: eda56e9c80be…
+        y=808  x=328  حدّث
+        y=865  x=21   الأمان
+        y=865  x=83   السلوك
+        y=865  x=148  المناطق
+  SIKKA-DEMO log lines: 4
+  every SIKKA-DEMO line, verbatim:
+    --------- beginning of main
+    --------- beginning of kernel
+    --------- beginning of system
+    12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  'card composed' occurrences: 0
+  connect-step lines (the service crash path), verbatim:
+  reading lines in the log, verbatim:
+    12-21 04:02:20.727 I/SIKKA-DEMO( 5702): source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  count of such lines: 1
+  === the numbers main expects on the demo offer, checked one by one against the screen ===
+    expected: price 42 · minutes 9 · trip 6.4 km · arrival 1.8 km · total 8.2 km · per-km 5.12 EGP before commission
+    FOUND 42
+    FOUND 9
+    FOUND 6.4
+    FOUND 1.8
+    FOUND 8.2
+    FOUND 5.12
+    arithmetic check: 42 / 8.2 = 5.1220 EGP per km
+  frame 09-demo-log.20261221-035034.png sha256=0e51926fc15c8065a0388e501408c562a41ba74f6db2436b7b79cb62373fd4d1 bytes=35359
+  log tab after the demo offer, verbatim:
+        y=38   x=18   الشغل
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=74   x=27   · البروفايل:
+        y=74   x=197  مساعد مشاويرك
+        y=74   x=278  عفريت التطبيقات
+        y=86   x=69   مفيش قراية من الصبح
+        y=149  x=267  امبارح
+        y=149  x=333  النهاردة
+        y=220  x=310  عروض النهاردة
+        y=252  x=49   —
+        y=252  x=144  0
+        y=252  x=226  0
+        y=252  x=296  0
+        y=252  x=366  0
+        y=276  x=32   متوسط ج/كم
+        y=276  x=132  قدّم عرض
+        y=276  x=221  رفضها
+        y=276  x=294  قبلها
+        y=276  x=362  شافها
+        y=308  x=47   مجموع أسعار العروض اللي قبلتها: 0.00 ج.م. ده سعر العرض وقت م
+=== F) the fixture: four offer states, each one read from a real screen ===
+  downloading the fixture: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-fixture-1.0.apk
+  fixture sha256: fff0e6b7ca5abd41643d334e3860526cfa73c692f772e4d15e77e9bbed4370c2 (expected fff0e6b7ca5abd41643d334e3860526cfa73c692f772e4d15e77e9bbed4370c2) · bytes: 619758
+  installing the fixture: Success
+  fixture version:     versionName=1.0
+  fixture permissions on the device, verbatim:
+        installPermissionsFixed=true
+          runtime permissions:
+        seq=0, package=com.google.android.permissioncontroller
+  fixture permission line count: 3
+  frame 20-fixture-open.20261221-035034.png sha256=3ced44f300d5d1f0d0ed27ec25db6801a2ad614f534108dbd150175025a4793a bytes=18119
+  fixture screen on open, verbatim:
+        y=38   x=16   فيكستشر — عرض تجريبي
+        y=140  x=40   الحالة 1 من 4: 1 نص عادي
+        y=159  x=40   الحالة اللي بعدها
+        y=207  x=40   42 ج.م
+        y=237  x=40   6.4 كم
+        y=256  x=40   توصيل 1.8 كم
+        y=278  x=40   9 دقيقة
+  every log tag the fixture writes:
+  --- fixture state 1 ---
+  frame 21-fixture-state-1.20261221-035034.png sha256=3ced44f300d5d1f0d0ed27ec25db6801a2ad614f534108dbd150175025a4793a bytes=18119
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 1 من 4: 1 نص عادي
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   42 ج.م
+          y=237  x=40   6.4 كم
+          y=256  x=40   توصيل 1.8 كم
+          y=278  x=40   9 دقيقة
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 04:04:11.911  9315  9315 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 1
+    the fixture's own state now: state=1 (expected state=1)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+      12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  frame 31.20261221-035034.png sha256=0e51926fc15c8065a0388e501408c562a41ba74f6db2436b7b79cb62373fd4d1 bytes=35359
+  HEADER at 1, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+    switching to the next state at 206 183
+  --- fixture state 2 ---
+  frame 21-fixture-state-2.20261221-035034.png sha256=f146cd20aa3fcae7ca44ee10916b4d148090840b08386c2c995c8494727e1e69 bytes=15547
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 2 من 4: 2 الوصف (contentDescription)
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   —
+          y=237  x=40   —
+          y=256  x=40   —
+          y=278  x=40   —
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 04:04:11.911  9315  9315 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:04:45.334  9315  9315 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 1
+    the fixture's own state now: state=2 (expected state=2)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+      12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  frame 32.20261221-035034.png sha256=92d5770bf51ffb0f65f3b0e5ce5f3a1a24f94c06b53503fb710b345175946131 bytes=35540
+  HEADER at 2, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+    switching to the next state at 206 183
+  --- fixture state 3 ---
+  frame 21-fixture-state-3.20261221-035034.png sha256=3128d2b7ff009e49d566f77343a5210c26c4397e8e4f2091919f086c8eecd27a bytes=18247
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 3 من 4: 3 سطرين منفصلين
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   42 ج.م
+          y=237  x=40   6.4 كم
+          y=256  x=40   توصيل 1.8 كم
+          y=278  x=40   9 د
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 04:04:11.911  9315  9315 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:04:45.334  9315  9315 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:05:14.136  9315  9315 I SIKKA-FIXTURE: state=3 3 سطرين منفصلين · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 1
+    the fixture's own state now: state=3 (expected state=3)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+      12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  frame 33.20261221-035034.png sha256=92d5770bf51ffb0f65f3b0e5ce5f3a1a24f94c06b53503fb710b345175946131 bytes=35540
+  HEADER at 3, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+    switching to the next state at 206 183
+  --- fixture state 4 ---
+  frame 21-fixture-state-4.20261221-035034.png sha256=f89daacce37b4497b0646b4f970f43db230a5ef409b7f2f33774411bc4844929 bytes=25099
+    fixture screen, verbatim:
+          y=38   x=16   فيكستشر — عرض تجريبي
+          y=140  x=40   الحالة 4 من 4: 4 ضجيج حوالين العرض
+          y=159  x=40   الحالة اللي بعدها
+          y=207  x=40   سعر لتر البنزين 15.75
+          y=226  x=40   رقم الطلب 938471
+          y=245  x=40   4.8
+          y=264  x=40   خصم 12% على أول رحلة
+          y=283  x=40   42 ج.م
+          y=313  x=40   6.4 كم
+          y=332  x=40   توصيل 1.8 كم
+          y=354  x=40   9 دقيقة
+    SIKKA-FIXTURE lines, verbatim (last 5):
+      12-21 04:04:11.911  9315  9315 I SIKKA-FIXTURE: state=1 1 نص عادي · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:04:45.334  9315  9315 I SIKKA-FIXTURE: state=2 2 الوصف (contentDescription) · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:05:14.136  9315  9315 I SIKKA-FIXTURE: state=3 3 سطرين منفصلين · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+      12-21 04:05:43.020  9315  9315 I SIKKA-FIXTURE: state=4 4 ضجيج حوالين العرض · price=42 · distance=6.4 · pickup=1.8 · minutes=9
+    source=SCREEN lines so far: 0 · source=DEMO_INPUT lines so far: 1
+    the fixture's own state now: state=4 (expected state=4)
+    the newest reader cycle line, verbatim:
+    the newest SIKKA-DEMO line, verbatim:
+      12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
+  frame 34.20261221-035034.png sha256=2e40fdda5c11d3fc6fc23094d501a185e8977793711c9caf2873904f6f4860f1 bytes=35560
+  HEADER at 4, verbatim:
+        y=62   x=69   القارئ واقف — الخدمة متصلة
+        y=86   x=69   مفيش قراية من الصبح
+    HEADER_SAYS: القارئ واقف
+    switching to the next state at 206 183
+=== F2) is the reading engine even running? ===
+  reader log lines in total: 0
+  the newest cycle line, verbatim:
+  cycle lines: 0
+  VERDICT_ENGINE: NO_CYCLE_LINES - the reader never logged a cycle, so nothing could have been read
+=== E) the lock rule was already exercised in phase B (5 minutes idle) - no second 7-minute wait here ===
+  phase B result: lock screen seen = 1 · running after unlock = 0 true line(s)
+  focus at the end:   mCurrentFocus=Window{22a1ada u0 com.sikka.driver.qa/com.sikka.driver.ui.MainActivity}
+  frames recorded: 48
+VERDICT: SIKKA_UI_CAPTURED

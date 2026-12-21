@@ -1,0 +1,4 @@
+--------- beginning of main
+--------- beginning of kernel
+--------- beginning of system
+12-21 04:02:20.727  5702  5702 I SIKKA-DEMO: source=DEMO_INPUT (numbers come from the fixed lines below, not from any screen) · input: عرض تجريبي | (9 د 6.4 كم) | 42 ج.م | توصيل 1.8 كم | 4.8 · result: السعر: 42 ج | إجمالي 8.2 كم (وصول + مشوار) | من مكانك للعميل: 1.8 كم | من العميل للمكان: 6.4 كم | الدقايق: 9 | سعر الكيلو 5.12 ج/كم (السعر ÷ الإجمالي) | الحكم: تخطي — خارج قواعدك
