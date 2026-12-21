@@ -63,7 +63,7 @@ code present in the CI secret: yes · length 14 · sha256(first 8) 684cf190
 === step 2: the Smart Control Start button ===
   the screen before Start, verbatim (with enabled=):
       y=174  x=160  enabled=true تفعيل التطبيق
-      y=253  x=160  enabled=true QC86-SSDR-96HY
+      y=253  x=160  enabled=true [CODE]
       y=291  x=160  enabled=true ٣٠ حرف
       y=338  x=160  enabled=true رقم التليفون (لو الكود مسجّل برقم)
       y=401  x=160  enabled=true دخول
