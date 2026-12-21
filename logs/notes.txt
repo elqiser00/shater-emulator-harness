@@ -1,0 +1,126 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-191721
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  installed (clean)
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{dd54f01 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  frame s1-language sha=f2bca7db6ce4e3d430edb0c9c9b4ce87904a9a83e1c17079c05df5ae24f52591
+  tapping 'العربية' at 786 1471
+  pass 2 focus:   mCurrentFocus=Window{12ad844 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  frame s2-permissions sha=8de65b985196f4a9067c74f72656f7562b9a70669f5425ebc2ff75b774ebad10
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1624
+  pass 3 focus:   mCurrentFocus=Window{b63b629 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame s3-login sha=2b567ac86525ac8a895ccfecf319ad20cdb27917048c16fc2421bcffa85cd70d
+  reached the login screen
+  focus after onboarding:   mCurrentFocus=Window{b63b629 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  [s3-login] text, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 926 then type
+  field 2: tap 540 1179 then type
+  login button (attempt 1, keyboard closed): tapping 540 2252
+  focus after login tap 1:   mCurrentFocus=Window{17d86e9 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_OK: left the login screen
+  focus after login:   mCurrentFocus=Window{17d86e9 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  TOP_SCREEN: HomeActivity - inside the app
+=== QA block 2: list, offline, sync, and a recording fps probe ===
+  ffmpeg on runner: MISSING
+  run-as id -> run-as: package not debuggable: com.shater.parent
+--- open the teachers list by its exact label ---
+  اعرض الكل at: NOT_FOUND
+  frame s6-list sha=4ac3eab9e4cb9ac29eb47774b8f7c8d53c59a700c8b3a2c28922fb6628282eab
+  [s6-list] text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=531  دوّر على مدرّس أو مادة
+    y=91   x=842  ابحث بالمادة أو اسم المدرس
+    y=91   x=112  متاح دلوقتي
+    y=1003 x=59   مكاني
+    y=1313 x=656  مدرسين قريبين منك
+    y=1313 x=163  اعرض الكل
+    y=1449 x=729  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=775  رياضيات
+    y=1621 x=775  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=602  احجز
+    y=2188 x=989  متاح دلوقتي
+    y=2188 x=486  ابدأ الحجز
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+  LIST_SHA=4ac3eab9e4cb9ac29eb47774b8f7c8d53c59a700c8b3a2c28922fb6628282eab
+  focus on list:   mCurrentFocus=Window{17d86e9 u0 com.shater.parent/com.shater.parent.HomeActivity}
+--- recording fps probe: smaller frame, 3s while the list scrolls ---
+  l1.mp4 bytes: 21790
+  frame s6b-after-scroll sha=4ac3eab9e4cb9ac29eb47774b8f7c8d53c59a700c8b3a2c28922fb6628282eab
+--- offline while the app is already open (no force-stop) ---
+  frame s7-offline-list sha=18fd3d998ef8404c9b251bccca22c2011d538dd092ae8b48d212b0b578392e07
+  [s7-offline-list] text, verbatim:
+    y=1137 x=540  Showing a Map created with MapLibre. Scroll by dragging two fingers. Zoom by pinching two fingers.
+    y=91   x=531  دوّر على مدرّس أو مادة
+    y=91   x=842  ابحث بالمادة أو اسم المدرس
+    y=91   x=112  متاح دلوقتي
+    y=1003 x=59   مكاني
+    y=1313 x=656  مدرسين قريبين منك
+    y=1313 x=163  اعرض الكل
+    y=1449 x=729  ⁨QA-AUDIT٢-٢٠٢٦-١٢-١٧ ⁦(مدرس)⁩⁩
+    y=1568 x=775  رياضيات
+    y=1621 x=775  ⁨مدرس ذكر · ١٠٠ ج/ساعة • بعيد⁩
+    y=1700 x=602  احجز
+    y=2188 x=989  متاح دلوقتي
+    y=2188 x=486  ابدأ الحجز
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+    y=2258 x=540  مفيش اتصال بالإنترنت — هنكمّل أول ما يرجع
+  focus offline:   mCurrentFocus=Window{17d86e9 u0 com.shater.parent/com.shater.parent.HomeActivity}
+    12-21 19:18:55.270  4886  4886 I ShNearest: sync: V=0 adapter=0
+    12-21 19:18:55.271  4886  4886 I ShNearest: sync: offline, keeping 1 row(s) on screen
+  sync-offline lines: 1
+--- offline launch (the runbook variant): force-stop, relaunch, then Continue ---
+  frame s8-offline-launch sha=912116d477df7eda1a4086b0bd4ff902f6feeb4535526becaabf01589120d918
+  focus offline launch:   mCurrentFocus=Window{45165fb u0 com.shater.parent/com.shater.parent.UpdateActivity}
+  [s8-offline-launch] text, verbatim:
+    y=981  x=540  No internet connection
+    y=1112 x=540  Check that your connection is working, then try again.
+    y=1268 x=540  Try again
+    y=1394 x=540  Continue
+  Continue at: 540 1394
+  frame s9-after-continue sha=85b78f4010bb1dc0de8ff1e304bbd341c37b104487946a09b0ea9d49b52043fc
+  focus after continue:   mCurrentFocus=Window{a26a47c u0 com.shater.parent/com.shater.parent.SplashActivity}
+  [s9-after-continue] text, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+    y=2258 x=540  مفيش اتصال بالإنترنت — هنكمّل أول ما يرجع
+--- restore the network ---
+  frame s10-online-again sha=b13da71d924ab5dea22cdfb63fdc89e53fb8c6e4acd22b4aad8eeb835873cfec
+  focus after restore:   mCurrentFocus=Window{a76fcd3 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frames recorded: 9
+VERDICT: QA2_CAPTURED
