@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-teacher-290-ks09-signed.apk
+expected=85340abbc917331480d77993df8c6a0e0e0dfb5340ad06b98dc1467972fb1abd
+got=85340abbc917331480d77993df8c6a0e0e0dfb5340ad06b98dc1467972fb1abd
+bytes=32136460

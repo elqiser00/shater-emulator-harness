@@ -1,0 +1,67 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-170404
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{eded33d u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  tapping 'العربية' at 786 1395
+  pass 2 focus:   mCurrentFocus=Window{2f9dbf5 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  'لاحقًا' not on screen
+  tapping 'متابعة' at 540 1434
+  pass 3 focus:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  'لاحقًا' not on screen
+  'متابعة' not on screen
+  'Continue' not on screen
+  pass 4 focus:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  'لاحقًا' not on screen
+  'متابعة' not on screen
+  'Continue' not on screen
+  pass 5 focus:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  'لاحقًا' not on screen
+  'متابعة' not on screen
+  'Continue' not on screen
+  pass 6 focus:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  'لاحقًا' not on screen
+  'متابعة' not on screen
+  'Continue' not on screen
+  focus after onboarding:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  [s3-login] text, verbatim:
+    y=982  x=540  Allow Shater for Teachers to access this device’s location?
+    y=1188 x=540  While using the app
+    y=1338 x=540  Only this time
+    y=1488 x=540  Deny
+=== step 2: login with the QA account ===
+  field 1: no bounds
+  field 2: no bounds
+  LOGIN_BUTTON_NOT_FOUND
+  focus after login:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  NOT_IN_APP after login:   mCurrentFocus=Window{10dfa2d u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+  uiautomator on this screen: DUMP_OK
+=== step 3: the ShHttp table after login ===
+  every distinct ShHttp line after login:
+          1 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  total ShHttp lines: 1
+  QA_PREFIX_ABSENT: no line contains qa-4d7c1b9ae2f60c58
+=== step 4: walk the four tabs by pixel, one frame each ===
+  tapping tabs-account at 135 2173
+  [tabs-account] focus:   mCurrentFocus=Window{7d52aa7 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  [tabs-account] ShHttp so far:
+          2 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-earnings at 405 2173
+  [tabs-earnings] focus:   mCurrentFocus=Window{7d52aa7 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  [tabs-earnings] ShHttp so far:
+          2 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-orders at 675 2173
+  [tabs-orders] focus:   mCurrentFocus=Window{7d52aa7 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  [tabs-orders] ShHttp so far:
+          2 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  tapping tabs-home at 945 2173
+  [tabs-home] focus:   mCurrentFocus=Window{7d52aa7 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  [tabs-home] ShHttp so far:
+          2 route=app-config code=200 body={"ok":true,"theme":1,"theme_name_ar":"الشاطر (الافتراضي)","theme_name_en":"Shater (default)","v":***,"ftheme":"f9","fv":***,"hosts":["https:\/\/elqiser.alwaysdata.net"],"hosts_shared_db":false,"hosts_info":[{"url":"https:\/\/elqiser.alwaysdata.net","shared_db":false}]}
+  frames recorded: 12
+VERDICT: TICKET_RUN_CAPTURED
