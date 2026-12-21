@@ -1,0 +1,17 @@
+    y=24   x=0    Back
+    y=28   x=364  Search settings
+    y=38   x=72   App info
+    y=160  x=144  عفريت التطبيقات
+    y=204  x=8    Open
+    y=204  x=142  Uninstall
+    y=204  x=277  Force stop
+    y=307  x=72   Notifications
+    y=329  x=72   ~0 notifications per week
+    y=380  x=72   Permissions
+    y=402  x=72   No permissions requested
+    y=453  x=72   Storage & cache
+    y=475  x=72   27.27 MB used in internal storage
+    y=526  x=72   Mobile data & Wi‑Fi
+    y=548  x=72   No data used
+    y=599  x=72   Advanced
+    y=618  x=72   Screen time, Battery, Open by default
