@@ -1,0 +1,132 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-203912
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  backup_enabled=0 bmgr=Backup Manager currently disabled
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+=== pre-login proof: which base URL is inside the APK we just installed ===
+  downloaded: 32218579 bytes
+  sha256 of the downloaded file: 21100283dc28a08e0df34a55055fed1e7f25687fe7c526a743acbb13089059c6
+  sha256 given at dispatch time:  21100283dc28a08e0df34a55055fed1e7f25687fe7c526a743acbb13089059c6
+  APK_SHA_OK: the file we installed is the one that was published
+  plain qa-4d7c entries: NONE
+  base64-decoded urls: NONE
+  APK_POINTS_AT_LIVE: no qa- path anywhere in the apk, plain or base64
+  package state:     versionCode=290 minSdk=26 targetSdk=33     firstInstallTime=2026-12-21 20:39:22|    lastUpdateTime=2026-12-21 20:39:22
+  PREFS_UNREADABLE_RELEASE: run-as on a release build says: run-as: package not debuggable: com.shater.teacher
+  backup path killed: backup_enabled=0
+  pm clear done - the app starts from zero
+  firstInstallTime: firstInstallTime=2026-12-21 20:39:22
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{6f111a1 u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  frame s1-language sha=c6f64efe7091977036d1525e78cd42f35230cb12e6fe79ab342367dc5067b95c
+  tapping 'العربية' at 786 1395
+  pass 2 focus:   mCurrentFocus=Window{8a6b153 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=a957cf1709a7e3aaff308590703e2a546c54c0ea54254534af791e8d8bc7e3c0
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1434
+  pass 3 focus:   mCurrentFocus=Window{96ba1a4 u0 com.shater.teacher/com.shater.teacher.PermissionsActivity}
+  frame s2-permissions sha=8ebf088a3375248f5fade7082ab3319458ac711123b22b2813d798d75e8f9a39
+  tapping 'لاحقًا' at 238 1455
+  pass 4 focus:   mCurrentFocus=Window{1f174b8 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  frame s3-login sha=9dfdd265c7cabb1cdf95d741483907bbbaa4e9441fbf97edd71a5047fbc93c42
+  reached the login screen
+  prefs after onboarding: 
+  focus after onboarding:   mCurrentFocus=Window{1f174b8 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  [s3-login] text, verbatim:
+    y=176  x=539  الشاطر للمدرسين
+    y=344  x=539  تطبيق المدرس
+    y=463  x=539  أهلًا بيك في الشاطر
+    y=715  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=809  x=908  الموبايل أو الإيميل
+    y=1062 x=965  كلمة السر
+    y=1178 x=124  كلمة السر
+    y=1349 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1473 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2161 x=898  نسيت كلمة السر؟
+    y=2160 x=411  النسخة ⁦1.0.2⁩
+    y=2253 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 925 then type
+  field 2: tap 540 1178 then type
+  login button (attempt 1, keyboard closed): tapping 540 2253
+  focus after login tap 1:   mCurrentFocus=Window{97d6c72 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  LOGIN_OK: left the login screen
+  focus after login:   mCurrentFocus=Window{97d6c72 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  login evidence: route=me lines in logcat = 1
+    12-21 20:40:31.910  5462  6436 W ShHttp  : route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+    12-21 20:40:34.363  5462  6346 W ShHttp  : route=offers code=200 body={"ok":true,"offers":[],"has_more":false}
+    12-21 20:40:34.363  5462  6282 W ShHttp  : route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+    12-21 20:40:34.383  5462  6277 W ShHttp  : route=teacher/earnings/monthly code=200 body={"ok":true,"this_month":{"month":"2026-12","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"last_month":{"month":"2026-11","sessions":0,"amount":0,"lesson":0,"transport":0,"commission":0,"net":0},"months":[],"totals":{"cash_received":0,"commission":0,"net":0,"currency":"EGP"}}
+  LOGIN_CONFIRMED: route=me seen 1 time(s) - the banner measurement below counts
+  prefs after login: PREFS_UNREADABLE_RELEASE (release build, run-as refused by the OS)
+  TOP_SCREEN: HomeActivity - inside the app
+=== map watchdog probe: does the retry banner appear? ===
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+  waiting 7s on the map screen before judging
+  frame s20-map-7s sha=a2d35d069e0d377ddf8c76bb8d89bb299dd4eb4e1dda22133e783e1db328fe8d
+  focus:   mCurrentFocus=Window{97d6c72 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  DUMP_FAILED[s20-map-7s]: ERROR: could not get idle state.
+  DUMP_FAILED[s20-map-7s]
+  banner texts found: NONE
+  NO_BANNER: the map screen shows no retry banner after 7s
+  maplibre log lines: 28
+    12-21 20:39:33.051 I/android.youtub( 4474): WaitForGcToComplete blocked ProfileSaver on ClassLinker for 63.680ms
+    12-21 20:39:33.654 I/droid.apps.map( 4693): WaitForGcToComplete blocked ProfileSaver on ClassLinker for 29.211ms
+    12-21 20:39:33.677 I/oid.documentsu( 5007): The ClassLoaderContext is a special shared library.
+    12-21 20:39:33.776 I/droid.apps.doc( 5039): The ClassLoaderContext is a special shared library.
+    12-21 20:39:33.777 I/droid.apps.doc( 5039): The ClassLoaderContext is a special shared library.
+    12-21 20:39:33.777 D/nativeloader( 5039): classloader namespace configured for unbundled product apk. library_path=/product/app/Drive/lib/x86:/product/app/Drive/Drive.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:34.021 I/app_process( 5031): The ClassLoaderContext is a special shared library.
+    12-21 20:39:34.415 I/ndroid.calenda( 5135): The ClassLoaderContext is a special shared library.
+    12-21 20:39:34.417 I/ndroid.calenda( 5135): The ClassLoaderContext is a special shared library.
+    12-21 20:39:34.417 D/nativeloader( 5135): classloader namespace configured for unbundled product apk. library_path=/product/app/CalendarGooglePrebuilt/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:34.621 I/app_process( 5159): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.532 I/ps.pixelmigrat( 5269): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.532 D/nativeloader( 5269): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/AndroidMigratePrebuilt/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:35.597 I/gearhead:share( 5306): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.598 I/gearhead:share( 5306): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.599 D/nativeloader( 5306): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/AndroidAutoFullPrebuilt/lib/x86:/product/priv-app/AndroidAutoFullPrebuilt/AndroidAutoFullPrebuilt.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:35.635 E/system_server(  487): Invalid class loader spec: =UnsupportedClassLoaderContext=
+    12-21 20:39:35.640 I/FirebaseCrashApiImpl( 5269): FirebaseCrashApiImpl created by ClassLoader ax[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/x86, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/armeabi-v7a, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/armeabi, /system/lib, /system_ext/lib]]]
+    12-21 20:39:35.736 I/id.apps.restor( 5352): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.736 D/nativeloader( 5352): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/GoogleRestorePrebuilt/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:35.791 I/d.configupdate( 5387): The ClassLoaderContext is a special shared library.
+    12-21 20:39:35.792 D/nativeloader( 5387): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/ConfigUpdater/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:35.852 E/system_server(  487): Invalid class loader spec: =UnsupportedClassLoaderContext=
+    12-21 20:39:35.854 I/FirebaseCrashApiImpl( 5352): FirebaseCrashApiImpl created by ClassLoader ax[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/x86, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/armeabi-v7a, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/armeabi, /system/lib, /system_ext/lib]]]
+    12-21 20:39:36.019 I/app_process( 5417): The ClassLoaderContext is a special shared library.
+    12-21 20:39:36.158 W/ActivityManager(  487): Slow operation: 76ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+    12-21 20:39:36.184 I/on.gearhead:ca( 5432): The ClassLoaderContext is a special shared library.
+    12-21 20:39:36.185 I/on.gearhead:ca( 5432): The ClassLoaderContext is a special shared library.
+    12-21 20:39:36.185 D/nativeloader( 5432): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/AndroidAutoFullPrebuilt/lib/x86:/product/priv-app/AndroidAutoFullPrebuilt/AndroidAutoFullPrebuilt.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:36.369 W/.shater.teache( 5462): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+    12-21 20:39:36.370 W/.shater.teache( 5462): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+    12-21 20:39:36.370 W/.shater.teache( 5462): Class org.maplibre.android.net.b failed lock verification and will run slower.
+    12-21 20:39:36.485 E/system_server(  487): Invalid class loader spec: =UnsupportedClassLoaderContext=
+    12-21 20:39:36.665 D/HostConnection( 5462): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:39:36.708 D/HostConnection( 5462): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+    12-21 20:39:37.394 I/droid.apps.doc( 5039): The ClassLoaderContext is a special shared library.
+    12-21 20:39:37.397 I/droid.apps.doc( 5039): The ClassLoaderContext is a special shared library.
+    12-21 20:39:37.397 D/nativeloader( 5039): classloader namespace configured for unbundled product apk. library_path=/product/priv-app/PrebuiltGmsCore/lib/x86:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86:/product/lib:/system/product/lib
+    12-21 20:39:37.432 I/ProviderInstaller( 5039): Installed default security provider GmsCore_OpenSSL
+    12-21 20:39:38.842 I/droid.apps.doc( 5039): WaitForGcToComplete blocked ProfileSaver on ClassLinker for 18.267ms
+  device-side grep skipped: PREFS_UNREADABLE_RELEASE (release build, run-as refused by the OS)
+  host evidence from logcat:
+          5 https://tiles.openfreemap.org/fonts/Noto
+          4 https://www.gstatic.com/android/keyboard/dictionarypack/Klaw-normal/metadata.json
+          4 http://goo.gl/8Rd3yj
+          3 https://www.gstatic.com/android/keyboard/modelpack/emoji/20190807165503/superpacks_manifest.zip
+          3 https://tiles.openfreemap.org/sprites/ofm_f384/ofm
+          2 https://www.gstatic.com/weather/conditions/v4/png/cloudy_light_192dp.png
+          2 https://www.gstatic.com/android/keyboard/next_word_predictor/prod/superpacks-manifest-20190717.json
+          2 https://www.gstatic.com/android/keyboard/emoji_predictor/superpacks-manifest-20200212.json
+          2 https://www.gstatic.com/android-search/hotword/x_google/7db96c566dbd33b2218d5799ec330d22/hotword.data
+          2 https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-small-rnnt.json
+  frames recorded: 5
+VERDICT: MAP_PROBE_CAPTURED
