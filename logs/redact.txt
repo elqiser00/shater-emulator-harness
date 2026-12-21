@@ -1,0 +1,2 @@
+ocr-clean out/01-teacher-home.20261221-155000.png
+ocr-clean out/03-profile-missing.20261221-155000.png
