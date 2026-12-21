@@ -1,0 +1,8 @@
+ocr-clean out/01-launch.20261221-110534.png
+ocr-clean out/03-after-onboarding.20261221-110534.png
+ocr-clean out/04-tap.20261221-110534.png
+ocr-clean out/04-typed-phone.20261221-110534.png
+ocr-clean out/04b-keyboard-hidden.20261221-110534.png
+ocr-clean out/05-after-login.20261221-110534.png
+ocr-clean out/s1-home.20261221-110534.png
+ocr-clean out/s3-nav1.20261221-110534.png
