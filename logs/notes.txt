@@ -1,0 +1,20 @@
+== FlowRide gate: refresh survival ==
+package: com.flowride  device id for this run: QA-REFRESH-20261221-225541  code present: yes
+-- redeem over curl (no app involved) --
+redeem http: 200
+redeem body keys: {"success": true, "data_keys": ["access_token", "refresh_token", "subscription", "user"], "error": null}
+real access_token: present len=132
+real refresh_token: present len=136
+-- install --
+install: ok
+-- launch MainActivity with a bad access_token and the real refresh_token --
+am start: Status: ok 
+  frame after-14s sha=96f9891629e9d6689ff04ade93c6a4940154eecf9db2fcc1b3acede144cfaab7
+  dump after-14s: ok lines=3
+resumed at 14s:     mResumedActivity: ActivityRecord{ba8a354 u0 com.flowride/.gate.GateActivity t9}
+logcat at 14s: 401_lines=0 refresh_lines=0
+  frame after-28s sha=96f9891629e9d6689ff04ade93c6a4940154eecf9db2fcc1b3acede144cfaab7
+  dump after-28s: ok lines=3
+resumed at 28s:     mResumedActivity: ActivityRecord{ba8a354 u0 com.flowride/.gate.GateActivity t9}
+VERDICT: BOUNCED_TO_GATE_REFRESH_FAILED
+== end ==
