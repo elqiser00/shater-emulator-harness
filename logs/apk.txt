@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/flowride-his-1.0.17-universal.apk
+expected=87ab8c44fcee71e56829c26640f70e9abca365f4a5b987f725207a9c0040cd3b
+got=87ab8c44fcee71e56829c26640f70e9abca365f4a5b987f725207a9c0040cd3b
+bytes=16714115

@@ -1,0 +1,26 @@
+=== FlowRide 1.0.17 slim ===
+package: com.flowride
+run timestamp: 20261221-130333
+credentials present: phone=NO password=NO
+  installed (clean: uninstalled first)
+  on device:     versionCode=19 minSdk=26 targetSdk=35     versionName=1.0.17
+=== 1: launch ===
+  [01-launch] focus:   mCurrentFocus=Window{aa1160c u0 com.flowride/com.flowride.MainActivity}
+  no Play gate text on the launch screen
+  app window is in front:   mCurrentFocus=Window{aa1160c u0 com.flowride/com.flowride.MainActivity}
+  launch frame bytes: 40518
+  crash markers in activity dump: 0
+=== 2: ads ===
+  ad markers on the launch screen: 0 (0 = none found in the dump)
+  ad SDK classes in the package:
+    gms.ads hits: 0
+=== 3: register entry ===
+  REGISTER_ENTRY_ABSENT: no register link on the launch screen
+=== 4: sign in ===
+  LOGIN_NOT_MEASURED: no FlowRide QA credentials supplied to this run
+=== 5: about / version ===
+  versionName from the package manager: 1.0.17
+  ABOUT_VERSION_NOT_ON_LAUNCH_SCREEN: About not opened in this walk (package manager says 1.0.17)
+=== frames ===
+  recorded: 1
+VERDICT: SLIM_WALK_DONE
