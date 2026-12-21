@@ -1,0 +1,56 @@
+=== Shater welcome-banner measurement ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-120529
+credentials present: phone=yes password=yes
+  installed
+  on device:     versionCode=295 minSdk=26 targetSdk=33     versionName=1.0.1
+=== display: setting a real phone geometry ===
+  before: size=Physical size: 320x640 density=Physical density: 160
+  after:  size=Physical size: 320x640 density=Physical density: 160
+Override density: 284
+  display: 320x640 at 284 dpi  -> 1dp = 1.77px
+  focus after launch:   mCurrentFocus=Window{87f8d36 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  screen, verbatim:
+    y=179  x=160  الشاطر لولي الأمر
+    y=324  x=160  Choose your language
+    y=387  x=160  اختار لغتك
+    y=503  x=224  العربية
+    y=503  x=96   English
+=== onboarding: language -> permissions -> login ===
+  language screen first
+  tapping 'العربية' at 224 503
+  permissions screen next
+  'متابعة' not on screen
+  focus after onboarding:   mCurrentFocus=Window{fb0afc4 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  screen, verbatim:
+    y=144  x=160  الأذونات اللي التطبيق محتاجها
+    y=424  x=160  الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء
+  editable fields: none
+  no editable field - the login screen is not up
+  focus after login:   mCurrentFocus=Window{fb0afc4 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+=== probe: is the submit button under the keyboard on the REGISTER screen too? ===
+  no register link on the login screen - not measured
+=== screen 1: home ===
+  focus:   mCurrentFocus=Window{fb0afc4 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  the app window is in front
+    screen 320x640  density 284.0 dpi  (1dp = 1.77px)
+    BANNER_CANDIDATE[s1-home] none - no full-width node of at least 40dp in the top band
+    CARD_CANDIDATE[s1-home] none - no clickable full-width block of at least 50dp on this screen
+  screen 1 text, verbatim:
+    y=144  x=160  الأذونات اللي التطبيق محتاجها
+    y=424  x=160  الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء
+=== screen 2: the drawer ===
+  MENU_ICON_NOT_FOUND - drawer not opened
+=== screens 3-5: the bottom bar items ===
+  no bottom-bar item 1
+  no bottom-bar item 2
+  no bottom-bar item 3
+  no bottom-bar item 4
+=== the table: every number with the screen it was measured on ===
+  s1-home    Home             none - no full-width node of at least 40dp in the top band
+  s2-drawer  الدرج            NOT_MEASURED
+  s3-nav1    الشريط السفلي 1  NOT_MEASURED
+  s4-nav2    الشريط السفلي 2  NOT_MEASURED
+  s5-nav3    الشريط السفلي 3  NOT_MEASURED
+  frames recorded: 4
+VERDICT: BANNER_MEASURED
