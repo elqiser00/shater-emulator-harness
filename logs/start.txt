@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.flowride/.MainActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.flowride/.gate.GateActivity
+TotalTime: 1244
+WaitTime: 1295
+Complete
