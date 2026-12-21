@@ -1,0 +1,127 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-192748
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  installed (clean)
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{d5c01d u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  frame s1-language sha=f2bca7db6ce4e3d430edb0c9c9b4ce87904a9a83e1c17079c05df5ae24f52591
+  tapping 'العربية' at 786 1471
+  pass 2 focus:   mCurrentFocus=Window{e94c902 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  frame s2-permissions sha=8de65b985196f4a9067c74f72656f7562b9a70669f5425ebc2ff75b774ebad10
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1624
+  pass 3 focus:   mCurrentFocus=Window{ab158f8 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame s3-login sha=0425a8022059453ae96c45a85e559dfc501848343a425dd77831b24867c7f21d
+  reached the login screen
+  focus after onboarding:   mCurrentFocus=Window{ab158f8 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  [s3-login] text, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=859  نسيت كلمة السر؟
+    y=2149 x=372  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 926 then type
+  field 2: tap 540 1179 then type
+  login button (attempt 1, keyboard closed): tapping 540 2252
+  focus after login tap 1:   mCurrentFocus=Window{6c0ad23 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  LOGIN_OK: left the login screen
+  focus after login:   mCurrentFocus=Window{6c0ad23 u0 com.shater.parent/com.shater.parent.HomeActivity}
+  TOP_SCREEN: HomeActivity - inside the app
+=== QA block 3: gfxinfo framestats, orders check, and the map of the drawer ===
+--- gfxinfo framestats probe (main asked for this instead of screenrecord) ---
+  framestats bytes: 5764
+  summary lines:
+    Total frames rendered: 2
+    Janky frames: 2 (100.00%)
+    50th percentile: 77ms
+    90th percentile: 77ms
+    99th percentile: 77ms
+    Number Missed Vsync: 1
+    Number Slow UI thread: 1
+  GFXINFO_BLOCKS=2
+  GFXINFO_FRAME_ROWS=2
+  GFXINFO_HEADER=Flags,IntendedVsync,Vsync,OldestInputEvent,NewestInputEvent,HandleInputStart,AnimationStart,PerformTraversalsStart,DrawS
+  GFXINFO_VSYNC_SPAN_NS=2150036456
+  GFXINFO_AVG_FRAME_MS=2150.04
+  GFXINFO_FPS=0.5
+  GFXINFO_MIN_GAP_MS=2150.04
+--- orders check: is there any request at all? (read only) ---
+  frame s11-menu sha=d7bac4186aad13c3812207b94f0f5652335d91f48f374d745e991cfd2237d93b
+  [s11-menu] text, verbatim:
+    y=278  x=957  حسابي
+    y=206  x=702  TEST - ولي أمر (walk ١١-١٢)
+    y=274  x=702  [PH]
+    y=352  x=713  موبايل متأكد منه
+    y=502  x=781  ادعو صاحبك
+    y=629  x=781  ابعت كود الدعوة لأصحابك، ولكل صاحب يسجل بالكود مكافأة.
+    y=789  x=850  اعرف المزايا
+    y=1036 x=918  ٠
+    y=1109 x=918  عدد الحجوزات
+    y=1036 x=644  ٠
+    y=1109 x=644  عدد الطلبات
+    y=1245 x=781  الرئيسية
+    y=1382 x=781  الحجوزات
+    y=1519 x=781  أولادي
+    y=1656 x=781  طلباتي
+    y=1793 x=781  المفضلة
+    y=1930 x=781  دعوة صاحبك
+    y=2067 x=781  مركز المساعدة
+    y=2204 x=781  الإشعارات
+    y=2273 x=781  الإعدادات
+  focus after menu:   mCurrentFocus=Window{8b5c5be u0 com.shater.parent/com.shater.parent.DrawerActivity}
+  orders entry at: 781 1656
+  frame s12-orders sha=f8a752e3f5d57fe69b96c10a8962a270072c99dcfeffdb6e457a1e572e867cca
+  [s12-orders] text, verbatim:
+    y=91   x=540  طلباتي
+    y=255  x=540  لسه مفيش طلبات. اطلب مدرس من الشاشة الرئيسية.
+    y=91   x=989  القائمة
+    y=91   x=91   الإعدادات
+  focus on orders:   mCurrentFocus=Window{f39c069 u0 com.shater.parent/com.shater.parent.RequestsActivity}
+--- settings: looking for the code screen (test 2 needs it) ---
+  frame s13-settings sha=726e4e1a67c3919b03b00a0f39d720de46aa84dac4e6243875932f9735359926
+  [s13-settings] text, verbatim:
+    y=355  x=914  حسابي
+    y=283  x=461  TEST - ولي أمر (walk ١١-١٢)
+    y=351  x=461  [PH]
+    y=429  x=670  موبايل متأكد منه
+    y=584  x=956  الطلاب
+    y=759  x=937  أولادي
+    y=732  x=513  أولادي
+    y=797  x=513  سارة ويوسف · تعديل بياناتهم
+    y=759  x=118  أولادي
+    y=941  x=945  الحساب
+    y=1116 x=937  الإشعارات
+    y=1089 x=513  الإشعارات
+    y=1154 x=513  مفتوحة — رسايل وحصص
+    y=1116 x=118  الإشعارات
+    y=1337 x=937  المدرسين المفضلين
+    y=1310 x=513  المدرسين المفضلين
+    y=1375 x=513  المدرسين اللي بتحبهم
+    y=1337 x=118  المدرسين المفضلين
+    y=1559 x=540  ادعُ ولي أمر تاني
+    y=1558 x=937  ادعُ ولي أمر تاني
+    y=1531 x=513  ادعُ ولي أمر تاني
+    y=1596 x=513  كود الدعوة بتاعك
+    y=1558 x=118  ادعُ ولي أمر تاني
+    y=1779 x=937  تغيير كلمة السر
+    y=1752 x=513  تغيير كلمة السر
+    y=1817 x=513  آخر تغيير من ٣ شهور
+  focus after settings:   mCurrentFocus=Window{4b5b96b u0 com.shater.parent/com.shater.parent.SettingsActivity}
+  frames recorded: 6
+VERDICT: QA3_CAPTURED
