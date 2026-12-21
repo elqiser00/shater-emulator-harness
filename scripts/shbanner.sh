@@ -227,7 +227,45 @@ for n in r.iter('node'):
         if p: print(p[0],p[1]); sys.exit(0)
 PYB
 )
-    if [ -n "$BTN" ]; then note "  tapping login at $BTN"; adb shell input tap $BTN >/dev/null 2>&1 || true; sleep 12; else note "  LOGIN_BUTTON_NOT_FOUND"; fi
+    # the keyboard covers the login button on this layout: hide it first, then look again
+    adb shell input keyevent 4 >/dev/null 2>&1 || true; sleep 2
+    dump "04b-keyboard-hidden"
+    BTN=$(python3 - "$LOG/ui-04b-keyboard-hidden.xml" <<'PYB'
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+def c(b):
+    m = re.findall(r'-?\d+', b or '')
+    return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
+for n in r.iter('node'):
+    t=(n.get('text') or '').strip()
+    if n.get('clickable')=='true' and any(k in t for k in ('دخول','تسجيل الدخول','Login','Sign in')):
+        p=c(n.get('bounds'))
+        if p: print(p[0],p[1]); sys.exit(0)
+PYB
+)
+    if [ -z "$BTN" ]; then
+      note "  login button still hidden - swiping up once"
+      adb shell input swipe 160 500 160 300 300 >/dev/null 2>&1 || true; sleep 2
+      dump "04c-scrolled"
+      BTN=$(python3 - "$LOG/ui-04c-scrolled.xml" <<'PYB'
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+def c(b):
+    m = re.findall(r'-?\d+', b or '')
+    return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
+for n in r.iter('node'):
+    t=(n.get('text') or '').strip()
+    if n.get('clickable')=='true' and any(k in t for k in ('دخول','تسجيل الدخول','Login','Sign in')):
+        p=c(n.get('bounds'))
+        if p: print(p[0],p[1]); sys.exit(0)
+PYB
+)
+    fi
+    if [ -n "$BTN" ]; then note "  tapping login at $BTN"; adb shell input tap $BTN >/dev/null 2>&1 || true; sleep 14; else note "  LOGIN_BUTTON_NOT_FOUND"; fi
   else
     note "  no editable field - the login screen is not up"
   fi
