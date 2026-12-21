@@ -1,0 +1,8 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-184105
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  INSTALL_FAILED: out/app.apk: 1 file pushed, 0 skipped. 308.9 MB/s (32815862 bytes in 0.101s) Performing Push Install
+VERDICT: BLOCKED_INSTALL_FAILED
