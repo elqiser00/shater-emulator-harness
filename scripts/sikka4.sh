@@ -342,7 +342,7 @@ else note "  QA_CODE_NOT_FOUND_ON_SCREEN_OR_QA_TXT"; fi
 
 unlock_if_locked(){ local tag="$1" XY d
   dump "unlock-$tag"
-  if ! grep -q 'افتح بصمتك' "$LOG/lines-unlock-$tag.txt" 2>/dev/null; then note "  not locked ($tag)"; return 0; fi
+  if ! grep -qE 'ببصمتك|افتح بصمتك' "$LOG/lines-unlock-$tag.txt" 2>/dev/null; then note "  not locked ($tag)"; return 0; fi
   note "  LOCKED before $tag - typing the six PIN digits again"
   for d in 1 2 3 4 5 6; do
     XY=$(btn_xy "$LOG/ui-unlock-$tag.xml" "$d" || true)
@@ -350,7 +350,7 @@ unlock_if_locked(){ local tag="$1" XY d
   done
   sleep 5
   dump "unlock-$tag-after"
-  if grep -q 'افتح بصمتك' "$LOG/lines-unlock-$tag-after.txt" 2>/dev/null; then note "  STILL_LOCKED after the six digits"; else note "  UNLOCKED after the six digits"; fi
+  if grep -qE 'ببصمتك|افتح بصمتك' "$LOG/lines-unlock-$tag-after.txt" 2>/dev/null; then note "  STILL_LOCKED after the six digits"; else note "  UNLOCKED after the six digits"; fi
 }
 
 note "=== the 6-digit PIN screen, if the build asks for one ==="
@@ -559,7 +559,7 @@ sleep 8
 unlock_if_locked e-map2 2>/dev/null || true
 cap 10-map-412x915
 KIND=not_a_map
-grep -q 'افتح بصمتك' "$LOG/lines-10-map-412x915.txt" 2>/dev/null && KIND=locked
+grep -qE 'ببصمتك|افتح بصمتك' "$LOG/lines-10-map-412x915.txt" 2>/dev/null && KIND=locked
 if [ "$KIND" = "not_a_map" ]; then
   grep -qE 'مقدرتش أبدأ' "$LOG/lines-10-map-412x915.txt" 2>/dev/null && KIND=setup_blocked
 fi
@@ -570,8 +570,8 @@ COLS=0
 if command -v convert >/dev/null; then
   COLS=$(convert "out/10-map-412x915.$RUNTS.png" -depth 8 -format %k info:- 2>/dev/null | tr -dc '0-9'); COLS=${COLS:-0}
 fi
-note "  distinct colours on the frame: $COLS (a real map is thousands; a flat UI screen is tens)"
-if [ "$KIND" = "not_a_map" ] && [ "$COLS" -ge 800 ] 2>/dev/null; then KIND=map_by_colours; fi
+note "  distinct colours on the frame: $COLS (a real map is tens of thousands; even a busy flat screen like the lock screen is ~1000, so the bar is 5000)"
+if [ "$KIND" = "not_a_map" ] && [ "$COLS" -ge 5000 ] 2>/dev/null; then KIND=map_by_colours; fi
 note "  THIS FRAME IS: $KIND"
 note "  top colours on the frame (evidence for the pin colour, not a guess):"
 if command -v convert >/dev/null; then
