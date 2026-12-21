@@ -1,0 +1,59 @@
+=== Shater teacher profile picture upload ===
+package: com.shater.teacher  role: teacher
+run timestamp: 20261221-160543
+credentials present: phone=yes password=yes
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  pushed a real 800x800 png to /sdcard/Pictures/qa-teacher.png
+  on device: -rw------- 1 u0_a164 u0_a164 381647 2026-12-21 16:05 /sdcard/Pictures/qa-teacher.png
+  asked the media scanner to index it
+  installed (clean)
+  on device:     versionCode=290 minSdk=26 targetSdk=33     versionName=1.0.2
+=== launch and log in ===
+  focus after launch:   mCurrentFocus=Window{58a450e u0 com.shater.teacher/com.shater.teacher.LanguageActivity}
+  language screen (pass 1)
+  tapping 'العربية' at 786 1395
+  permissions screen (pass 2)
+  'لاحقًا' not on screen
+  tapping 'متابعة' at 540 1434
+  permissions screen (pass 3)
+  tapping 'لاحقًا' at 238 1455
+  onboarding done, focus:   mCurrentFocus=Window{d5ab666 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  focus at the login step:   mCurrentFocus=Window{d5ab666 u0 com.shater.teacher/com.shater.teacher.LoginActivity}
+  [04-login] text, verbatim:
+    y=176  x=539  الشاطر للمدرسين
+    y=344  x=539  تطبيق المدرس
+    y=463  x=539  أهلًا بيك في الشاطر
+    y=715  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=809  x=908  الموبايل أو الإيميل
+    y=1062 x=965  كلمة السر
+    y=1178 x=124  كلمة السر
+    y=1349 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1473 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2161 x=898  نسيت كلمة السر؟
+    y=2160 x=411  النسخة ⁦1.0.2⁩
+    y=2253 x=540  دخول
+  field 1: tap 540 925 then type
+  field 2: tap 540 1178 then type
+  login button: tapping 540 2253
+  focus after login:   mCurrentFocus=Window{9549992 u0 com.shater.teacher/com.shater.teacher.HomeActivity}
+  IN_APP: the teacher app is in front
+  [01-teacher-home] text, verbatim:
+    y=176  x=539  الشاطر للمدرسين
+    y=344  x=539  تطبيق المدرس
+    y=463  x=539  أهلًا بيك في الشاطر
+    y=715  x=540  سجّل دخولك، خليك متاح، واستقبل طلبات تأسيس قريبة منك
+    y=809  x=908  الموبايل أو الإيميل
+    y=925  x=540  [PH]
+    y=1062 x=965  كلمة السر
+    y=1178 x=540  ••••••••••••••••••••••••
+    y=1178 x=124  كلمة السر
+    y=1349 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1473 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2161 x=898  نسيت كلمة السر؟
+    y=2160 x=411  النسخة ⁦1.0.2⁩
+    y=2253 x=540  دخول
+=== open the profile ===
+  profile entry at none
+  PROFILE_ENTRY_NOT_FOUND
+VERDICT: PROFILE_ENTRY_NOT_FOUND
