@@ -1,0 +1,1 @@
+ocr-clean out/01-first-screen.20261221-071632.png
