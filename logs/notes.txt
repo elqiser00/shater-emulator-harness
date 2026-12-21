@@ -1,0 +1,61 @@
+=== ticket 17856665: does the reply reach the screen? ===
+package: com.shater.parent  role: parent
+run timestamp: 20261221-184635
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  panel split: 1080x2400
+  installed (clean)
+  on device:     versionCode=299 minSdk=26 targetSdk=33     versionName=1.0.2
+  pm clear done - the app starts from zero
+  animations: 0/0/0
+  location pre-granted: 1 granted=true line(s)
+=== step 1: the path from zero, one screen at a time ===
+  pass 1 focus:   mCurrentFocus=Window{c09cae4 u0 ImmersiveModeConfirmation}
+  frame s0-immersive sha=4dc215cb9952fbb0c05bc358fa60aeb8d9b68a7d73fe2eeca3fad2fd429981f9
+  tapping 'GOT IT' at 859 527
+  pass 2 focus:   mCurrentFocus=Window{bfdc9bc u0 com.shater.parent/com.shater.parent.LanguageActivity}
+  frame s1-language sha=2bc194761f7584d902590bdc0fa36beed029359fb8ccf409f819b10e47abf7f8
+  tapping 'العربية' at 786 1471
+  pass 3 focus:   mCurrentFocus=Window{cdff215 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+  frame s2-permissions sha=7528fe590f60751f88769349fadf43941e957a4a7e766a8304d751bbfb79e521
+  'لاحقًا' not on screen
+  tapping exact 'متابعة' at 540 1624
+  pass 4 focus:   mCurrentFocus=Window{cdce1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame s3-login sha=125e914192c1b9f7e8a7cb596905d24f3a9c378010b15ddd9e9da858e46a6b68
+  reached the login screen
+  focus after onboarding:   mCurrentFocus=Window{cdce1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  [s3-login] text, verbatim:
+    y=174  x=539  الشاطر لولي الأمر
+    y=342  x=540  تطبيق ولي الأمر
+    y=461  x=540  أهلًا بيك في الشاطر
+    y=673  x=540  سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد
+    y=810  x=717  رقم الموبايل أو الإيميل أو اسم المستخدم
+    y=1063 x=952  كلمة السر
+    y=1179 x=124  كلمة السر
+    y=1491 x=540  لسه معندكش حساب؟ سجّل دلوقتي
+    y=1643 x=529  استخدم البصمة
+    y=2019 x=540  الشاطر — مدرس تأسيس متأكد من مستنداته، يجيلك لحد البيت
+    y=2150 x=860  نسيت كلمة السر؟
+    y=2149 x=373  الإصدار ١.٠.٢ (٢٩٩)
+    y=2252 x=540  دخول
+=== step 2: login with the QA account ===
+  field 1: tap 540 926 then type
+  field 2: tap 540 1179 then type
+  login button: tapping 540 2252
+  focus after login:   mCurrentFocus=Window{cdce1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  TOP_SCREEN: still in com.shater.parent but not HomeActivity:   mCurrentFocus=Window{cdce1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  frame s4-after-login sha=d790211847ee30a8a584ae0dec6254a2f51f0be9812bcc0ee67a5997469e3d77
+  uiautomator on this screen: DUMP_OK
+=== step 3: the ShHttp table after login ===
+  every distinct ShHttp line after login:
+  total ShHttp lines: 0
+0
+  QA_PREFIX_ABSENT: no line contains qa-4d7c1b9ae2f60c58
+=== step 4: walk the four tabs by pixel, one frame each ===
+  TAB_WALK_SKIPPED: focus is not HomeActivity - tab frames would prove nothing
+  frame s6-final sha=d790211847ee30a8a584ae0dec6254a2f51f0be9812bcc0ee67a5997469e3d77
+  frames recorded: 6
+  SUMMARY top_screen=in-app-not-home:   mCurrentFocus=Window{cdce1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+  SUMMARY shhttp_routes=
+  SUMMARY login_posted=0 availability_posted=0
+VERDICT: TICKET_RUN_CAPTURED
