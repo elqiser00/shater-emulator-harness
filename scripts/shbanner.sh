@@ -130,9 +130,61 @@ for n in r.iter('node'):
             if p: print("y=%-4d x=%-4d %s" % (p[1],p[0],s))
 PYL
 
-note "=== login if the login screen is up ==="
+note "=== onboarding: language -> permissions -> login ==="
+step_tap(){ local pat="$1" tag="$2"
+  dump "$tag"
+  local xy
+  xy=$(python3 - "$LOG/ui-$tag.xml" "$pat" <<'PYT'
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+pat=sys.argv[2]
+def c(b):
+    m = re.findall(r'-?\d+', b or '')
+    return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
+for n in r.iter('node'):
+    t=(n.get('text') or '').strip(); d=(n.get('content-desc') or '').strip()
+    if t==pat or d==pat:
+        p=c(n.get('bounds'))
+        if p: print(p[0],p[1]); sys.exit(0)
+PYT
+)
+  if [ -n "$xy" ]; then note "  tapping '$pat' at $xy"; adb shell input tap $xy >/dev/null 2>&1 || true; sleep 4; return 0; fi
+  note "  '$pat' not on screen"
+  return 1
+}
+F=$(focus)
+case "$F" in
+  *LanguageActivity*) note "  language screen first"; step_tap "العربية" "ob-lang" ;;
+esac
+F=$(focus)
+case "$F" in
+  *PermissionsActivity*) note "  permissions screen next"; step_tap "متابعة" "ob-perms" ;;
+esac
+sleep 3
+cap "03-after-onboarding"
+note "  focus after onboarding: $(focus)"
+note "  screen, verbatim:"
+python3 - "$LOG/ui-03-after-onboarding.xml" <<'PYL' | head -20 | sed 's/^/    /' >> "$NOTES"
+import sys, re
+import xml.etree.ElementTree as ET
+try: r = ET.parse(sys.argv[1]).getroot()
+except Exception: sys.exit(0)
+def c(b):
+    m = re.findall(r'-?\d+', b or '')
+    return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
+for n in r.iter('node'):
+    t=(n.get('text') or '').strip(); d=(n.get('content-desc') or '').strip()
+    for s in (t,d):
+        if s:
+            p=c(n.get('bounds'))
+            if p: print("y=%-4d x=%-4d %s" % (p[1],p[0],s))
+PYL
+
 if [ -n "$PW" ]; then
-  FIELDS=$(python3 - "$LOG/ui-01-launch.xml" <<'PYE'
+  dump "04-login"
+  FIELDS=$(python3 - "$LOG/ui-04-login.xml" <<'PYE'
 import sys, re
 import xml.etree.ElementTree as ET
 try: r = ET.parse(sys.argv[1]).getroot()
@@ -142,25 +194,25 @@ def c(b):
     return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
 out=[]
 for n in r.iter('node'):
-    cls=(n.get('class') or '')
-    if 'EditText' in cls:
+    if 'EditText' in (n.get('class') or ''):
         p=c(n.get('bounds'))
         if p: out.append("%d %d" % p)
 print("|".join(out[:3]))
 PYE
 )
-  note "  editable fields found: ${FIELDS:-none}"
-  I=1
-  IFS='|' read -ra ARR <<< "$FIELDS"
-  for f in "${ARR[@]}"; do
-    [ -z "$f" ] && continue
-    if [ "$I" = "1" ]; then VAL="$PH"; else VAL="$PW"; fi
-    note "  typing into field $I at $f"
-    adb shell input tap $f >/dev/null 2>&1 || true; sleep 2
-    adb shell input text "$VAL" >/dev/null 2>&1 || true; sleep 2
-    I=$((I+1))
-  done
-  BTN=$(python3 - "$LOG/ui-01-launch.xml" <<'PYB'
+  note "  editable fields: ${FIELDS:-none}"
+  if [ -n "$FIELDS" ]; then
+    I=1
+    IFS='|' read -ra ARR <<< "$FIELDS"
+    for f in "${ARR[@]}"; do
+      [ -z "$f" ] && continue
+      if [ "$I" = "1" ]; then VAL="$PH"; else VAL="$PW"; fi
+      note "  typing into field $I"
+      adb shell input tap $f >/dev/null 2>&1 || true; sleep 2
+      adb shell input text "$VAL" >/dev/null 2>&1 || true; sleep 2
+      I=$((I+1))
+    done
+    BTN=$(python3 - "$LOG/ui-04-login.xml" <<'PYB'
 import sys, re
 import xml.etree.ElementTree as ET
 try: r = ET.parse(sys.argv[1]).getroot()
@@ -168,26 +220,22 @@ except Exception: sys.exit(0)
 def c(b):
     m = re.findall(r'-?\d+', b or '')
     return ((int(m[0])+int(m[2]))//2, (int(m[1])+int(m[3]))//2) if len(m)==4 else None
-best=None
 for n in r.iter('node'):
     t=(n.get('text') or '').strip()
-    if n.get('clickable')=='true' and t:
-        if any(k in t for k in ('دخول','تسجيل الدخول','Login','Sign in')):
-            p=c(n.get('bounds'))
-            if p: print(p[0],p[1]); sys.exit(0)
-for n in r.iter('node'):
-    if n.get('clickable')=='true' and (n.get('class') or '').endswith('Button'):
+    if n.get('clickable')=='true' and any(k in t for k in ('دخول','تسجيل الدخول','Login','Sign in')):
         p=c(n.get('bounds'))
-        if p: best=p
-if best: print(best[0],best[1])
+        if p: print(p[0],p[1]); sys.exit(0)
 PYB
 )
-  if [ -n "$BTN" ]; then note "  tapping login at $BTN"; adb shell input tap $BTN >/dev/null 2>&1 || true; sleep 10; else note "  LOGIN_BUTTON_NOT_FOUND"; fi
-  cap "02-after-login"
-  note "  focus after login: $(focus)"
+    if [ -n "$BTN" ]; then note "  tapping login at $BTN"; adb shell input tap $BTN >/dev/null 2>&1 || true; sleep 12; else note "  LOGIN_BUTTON_NOT_FOUND"; fi
+  else
+    note "  no editable field - the login screen is not up"
+  fi
 else
-  note "  NO_QA_PASSWORD - login skipped, only pre-login screens can be measured"
+  note "  NO_QA_PASSWORD - login skipped"
 fi
+cap "05-after-login"
+note "  focus after login: $(focus)"
 
 note "=== screen 1: home ==="
 cap "s1-home"; note "  focus: $(focus)"; measure "s1-home"
