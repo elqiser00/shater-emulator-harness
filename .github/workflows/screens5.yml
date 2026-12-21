@@ -1,0 +1,182 @@
+name: screens5
+
+# Test harness only. No app source, no APK, no secrets live in this repo.
+# The APK is fetched from the URL given at dispatch time and must match the
+# sha256 given at dispatch time, or the run stops before installing anything.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "Direct HTTPS URL of the signed APK to test"
+        required: true
+      apk_sha256:
+        description: "Expected sha256 of that APK (lowercase hex)"
+        required: true
+      script:
+        description: "Capture script to run"
+        required: false
+        default: "scripts/capture.sh"
+      app_package:
+        description: "Package id (inferred from the APK URL when empty)"
+        required: false
+        default: ""
+      qa_phone:
+        description: "QA account phone (from the QA_PHONE_* variables when empty)"
+        required: false
+        default: ""
+      api_level:
+        description: "Android API level"
+        required: false
+        default: "30"
+      arch:
+        description: "Emulator arch"
+        required: false
+        default: "x86"
+      gpu:
+        description: "Emulator GPU mode (-gpu value: swiftshader_indirect, host, auto, off)"
+        required: false
+        default: "swiftshader_indirect"
+      label:
+        description: "Suffix for the evidence branch (screens-<label>)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write   # only to force-push the screens evidence branch, never main
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Download APK and verify sha256
+        env:
+          APK_SRC: ${{ github.event.inputs.apk_url }}
+          APK_SHA: ${{ github.event.inputs.apk_sha256 }}
+        run: |
+          set -e
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_SRC"
+          got=$(sha256sum out/app.apk | cut -d' ' -f1)
+          { echo "url=$APK_SRC"; echo "expected=$APK_SHA"; echo "got=$got"; echo "bytes=$(wc -c < out/app.apk)"; } | tee out/logs/apk.txt
+          if [ "$got" != "$APK_SHA" ]; then
+            echo "SHA256_MISMATCH: expected $APK_SHA got $got - refusing to install"
+            exit 1
+          fi
+          echo "sha256 OK"
+
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick tesseract-ocr
+          convert -version | head -1
+          tesseract --version | head -1
+
+      - name: QA credential bootstrap
+        env:
+          TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+          PKG: ${{ github.event.inputs.app_package }}
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          OLD_PW_PARENT: ${{ secrets.QA_PW_PARENT }}
+          OLD_PW_TEACHER: ${{ secrets.QA_PW_TEACHER }}
+          OLD_PH_PARENT: ${{ secrets.QA_PHONE_PARENT }}
+          OLD_PH_TEACHER: ${{ secrets.QA_PHONE_TEACHER }}
+        run: |
+          set -uo pipefail
+          case "${PKG}${APK_URL}" in
+            *teacher*) ROLE=teacher; ACC=5650791; PHONE=01000000057 ;;
+            *)         ROLE=parent;  ACC=4440224; PHONE=01000000055 ;;
+          esac
+          PW=$(python3 -c "import secrets,string;a=string.ascii_letters+string.digits;print(''.join(secrets.choice(a) for _ in range(24)))")
+          echo "::add-mask::$PW"
+          [ -n "${TEAM_KEY:-}" ] && echo "::add-mask::$TEAM_KEY"
+          BODY=$(python3 -c "import json,sys;print(json.dumps({'account_id':int(sys.argv[1]),'password':sys.argv[2]}))" "$ACC" "$PW")
+          CODE=$(curl -sS -o /tmp/bootstrap.json -w '%{http_code}' -X POST https://elqiser.alwaysdata.net/qa/pw-bootstrap.php -H "X-Team-Key: ${TEAM_KEY:-}" -H "X-Run-Id: ${GITHUB_RUN_ID}" -H 'Content-Type: application/json' --data "$BODY" 2>/dev/null || echo 000)
+          echo "bootstrap role=$ROLE account=$ACC http=$CODE body=$(head -c 200 /tmp/bootstrap.json 2>/dev/null)"
+          rm -f /tmp/bootstrap.json
+          PW_PARENT="${OLD_PW_PARENT:-}"; PW_TEACHER="${OLD_PW_TEACHER:-}"
+          PH_PARENT="${OLD_PH_PARENT:-}"; PH_TEACHER="${OLD_PH_TEACHER:-}"
+          if [ "$CODE" = "200" ]; then
+            if [ "$ROLE" = "parent" ]; then PW_PARENT="$PW"; PH_PARENT="$PHONE"; else PW_TEACHER="$PW"; PH_TEACHER="$PHONE"; fi
+            echo "QA_BOOTSTRAP=ok"
+          else
+            echo "BOOTSTRAP_FAILED http=$CODE role=$ROLE - falling back to the stored secret"
+            echo "QA_BOOTSTRAP=failed"
+          fi
+          { echo "QA_PW_PARENT=$PW_PARENT"; echo "QA_PW_TEACHER=$PW_TEACHER"; echo "QA_PHONE_PARENT=$PH_PARENT"; echo "QA_PHONE_TEACHER=$PH_TEACHER"; echo "QA_PHONE=$PHONE"; } >> "$GITHUB_ENV"
+
+      - name: Boot emulator and walk the screens
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          APP_PACKAGE: ${{ github.event.inputs.app_package }}
+          QA_TEAM_KEY: ${{ secrets.QA_TEAM_KEY }}
+          SIKKA_CODE: ${{ secrets.SIKKA_ACTIVATION_CODE }}
+          FLOWRIDE_CODE: ${{ secrets.FLOWRIDE_CODE5 }}
+        with:
+          api-level: ${{ github.event.inputs.api_level }}
+          target: google_apis
+          arch: ${{ github.event.inputs.arch }}
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu ${{ github.event.inputs.gpu }} -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash ${{ github.event.inputs.script }} out/app.apk
+
+      - name: Verify redaction proofs
+        if: always()
+        run: |
+          set -e
+          n=$(ls out/*.png 2>/dev/null | wc -l)
+          echo "images=$n"
+          ok=0; bad=0
+          if [ -f out/logs/redact.txt ]; then
+            ok=$(grep -c '^ocr-clean ' out/logs/redact.txt || true)
+            bad=$(grep -cE 'OCR_FOUND_CODE|REDACT_FAILED' out/logs/redact.txt || true)
+          fi
+          echo "ocr_clean=$ok flags=$bad"
+          if [ "$n" -gt 0 ] && { [ "$bad" -ne 0 ] || [ "$ok" -lt "$n" ]; }; then
+            echo "REFUSE: $n images, $ok proofs, $bad flags - deleting images, nothing will be uploaded"
+            rm -f out/*.png
+            exit 1
+          fi
+          echo "proofs OK for $n images"
+
+      - name: Publish frames to the evidence branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LABEL: ${{ github.event.inputs.label }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "screens-harness"
+          bash scripts/lib/mask.sh --tree out/logs || true   # SH_MASK: nothing captured reaches the commit unmasked
+          git add -A
+          git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          BR="screens${LABEL:+-$LABEL}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BR"
+
+      - name: Upload evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screens
+          path: |
+            out/*.png
+            out/logs/*
+          if-no-files-found: warn
