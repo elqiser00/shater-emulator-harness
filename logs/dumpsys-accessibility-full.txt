@@ -1,0 +1,15 @@
+ACCESSIBILITY MANAGER (dumpsys accessibility)
+
+currentUserId=0
+User state[
+     attributes:{id=0, touchExplorationEnabled=false, serviceHandlesDoubleTap=false, requestMultiFingerGestures=false, displayMagnificationEnabled=false, autoclickEnabled=false, nonInteractiveUiTimeout=0, interactiveUiTimeout=0, installedServiceCount=1}
+     shortcut key:{}
+     button:{}
+     button target:{null}
+     Bound services:{Service[label=عفريت التطبيقات — قراءة العرو…, feedbackType[FEEDBACK_GENERIC], capabilities=161, eventTypes=[TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_WINDOW_CONTENT_CHANGED, TYPE_VIEW_SCROLLED], notificationTimeout=100, requestA11yBtn=false]}
+     Enabled services:{{com.sikka.driver.qa/com.sikka.driver.service.SikkaAccessibilityService}}
+     Binding services:{}
+     Crashed services:{}]
+Display[0] : 
+Window[AccessibilityWindowInfo[title=null, displayId=0, id=2, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,412,24)), bounds=Rect(0, 0 - 412, 24), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+Window[AccessibilityWindowInfo[title=Pixel Launcher, displayId=0, id=4, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,412,915)), bounds=Rect(0, 0 - 412, 915), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]
