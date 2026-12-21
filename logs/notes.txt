@@ -1,0 +1,18 @@
+package: com.sikka.driver.qa
+source apk url: https://elqiser.alwaysdata.net/qa-be92da64da2b759d/dl/sikka-driver-qa-0.6.95.apk
+run timestamp: 20261221-044153
+=== install and open ===
+  sikka packages on the device BEFORE: 
+  removing the release package so only ONE build is installed (main's hypothesis for the health card):
+    adb uninstall com.sikka.driver -> Failure [DELETE_FAILED_INTERNAL_ERROR]
+  ok: installed
+  on device:     versionCode=102 minSdk=26 targetSdk=34     versionName=0.6.95-qa
+  sikka packages on the device AFTER: package:com.sikka.driver.qa
+  not granted here: ACCESS_FINE_LOCATION
+  not granted here: ACCESS_COARSE_LOCATION
+  not granted here: POST_NOTIFICATIONS
+  not granted here: FOREGROUND_SERVICE
+=== accessibility is NOT enabled before the first launch (the run-77 fix) ===
+  run 77 enabled it with settings put; the activation force-stop then killed the process hosting it,
+  the service landed in Crashed services, Bound services stayed empty, and the start button was refused.
+  the only enable in this run happens AFTER activation, through the Settings UI, with no kill after it.
