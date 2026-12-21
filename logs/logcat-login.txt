@@ -1,0 +1,105 @@
+--------- beginning of main
+12-21 13:23:10.942 I/m.shater.paren( 5116): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:23:10.959 I/AndroidIME( 1354): PopupSearchCandidateViewControllerExtension.dump():85 PopupSearchCandidateViewControllerExtension, popupSearchCandidateViewController:fus@94d2aaa
+12-21 13:23:10.959 I/FallbackOnDeviceRecognizerModule( 1354): FallbackOnDeviceRecognizerModule.dump():34 dump()
+12-21 13:23:10.968 I/putmethod.lati( 1354): Waiting for a blocking GC Explicit
+12-21 13:23:10.988 I/putmethod.lati( 1354): Explicit concurrent copying GC freed 9958(793KB) AllocSpace objects, 30(1456KB) LOS objects, 24% free, 9122KB/11MB, paused 12us total 18.975ms
+12-21 13:23:10.997 I/putmethod.lati( 1354): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:23:11.040 D/AndroidRuntime( 6085): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:23:11.041 E/libc    ( 6085): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:23:11.041 E/libc    ( 6085): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:23:11.041 I/AndroidRuntime( 6085): Using default boot image
+12-21 13:23:11.041 E/libc    ( 6085): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:23:11.041 I/AndroidRuntime( 6085): Leaving lock profiling enabled
+12-21 13:23:11.041 E/libc    ( 6085): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:23:11.042 W/app_process( 6085): Could not reserve sentinel fault page
+12-21 13:23:11.042 I/app_process( 6085): Core platform API reporting enabled, enforcing=false
+12-21 13:23:11.036 W/app_process( 6085): type=1400 audit(0.0:143): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:11.036 I/chatty  ( 6085): uid=2000(shell) app_process identical 1 line
+12-21 13:23:11.036 W/app_process( 6085): type=1400 audit(0.0:145): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:11.079 D/app_process( 6085): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:23:11.079 D/app_process( 6085): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:23:11.081 W/app_process( 6085): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:23:11.082 I/app_process( 6085): The ClassLoaderContext is a special shared library.
+12-21 13:23:11.082 I/app_process( 6085): The ClassLoaderContext is a special shared library.
+12-21 13:23:11.036 W/app_process( 6085): type=1400 audit(0.0:146): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:11.088 W/app_process( 6085): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:23:11.090 D/AndroidRuntime( 6085): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 13:23:11.096 V/UiAutomation( 6085): Init UiAutomation@206e8ee[id=15, flags=0]
+12-21 13:23:12.101 I/AccessibilityNodeInfoDumper( 6085): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@177a8; boundsInParent: Rect(0, 0 - 206, 20); boundsInScreen: Rect(96, 248 - 302, 182); packageName: com.shater.parent; className: android.widget.TextView; text: رقم الموبايل أو الإيميل أو اسم المستخدم; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-21 13:23:12.101 I/AccessibilityNodeInfoDumper( 6085): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@17b69; boundsInParent: Rect(0, 0 - 284, 48); boundsInScreen: Rect(18, 248 - 302, 235); packageName: com.shater.parent; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-21 13:23:12.102 W/AccessibilityNodeInfoDumper( 6085): Fetch time: 3ms
+--------- beginning of system
+12-21 13:23:12.102 W/WindowManager(  491): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@5f74cd
+12-21 13:23:12.103 V/UiAutomation( 6085): Init UiAutomation@206e8ee[id=-1, flags=0]
+12-21 13:23:12.106 D/AndroidRuntime( 6085): Shutting down VM
+12-21 13:23:12.509 W/ActivityManager(  491): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-21 13:23:12.515 I/ActivityManager(  491): Killing 5010:com.google.android.packageinstaller/u0a81 (adj 985): empty #17
+12-21 13:23:12.519 I/Vision  ( 1408): Requesting optional module download of ocr.
+12-21 13:23:12.519 I/Vision  ( 1408): Checking for download completion for 138169 -- ocr
+12-21 13:23:12.520 I/Zygote  (  283): Process 5010 exited due to signal 9 (Killed)
+12-21 13:23:12.560 I/libprocessgroup(  491): Successfully killed process cgroup uid 10081 pid 5010 in 44ms
+12-21 13:23:12.615 I/hwservicemanager(  164): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-21 13:23:12.615 I/Gralloc4( 6105): mapper 4.x is not supported
+12-21 13:23:12.618 D/HostConnection( 6105): createUnique: call
+12-21 13:23:12.619 D/HostConnection( 6105): HostConnection::get() New Host Connection established 0xe8dc0010, tid 6105
+12-21 13:23:12.635 D/HostConnection( 6105): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-21 13:23:12.698 D/AndroidRuntime( 6107): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:23:12.700 E/libc    ( 6107): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:23:12.700 E/libc    ( 6107): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:23:12.700 I/AndroidRuntime( 6107): Using default boot image
+12-21 13:23:12.700 E/libc    ( 6107): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:23:12.700 I/AndroidRuntime( 6107): Leaving lock profiling enabled
+12-21 13:23:12.700 E/libc    ( 6107): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:23:12.701 I/app_process( 6107): Core platform API reporting enabled, enforcing=false
+12-21 13:23:12.696 W/app_process( 6107): type=1400 audit(0.0:147): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:12.696 I/chatty  ( 6107): uid=2000(shell) app_process identical 2 lines
+12-21 13:23:12.696 W/app_process( 6107): type=1400 audit(0.0:150): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:12.738 D/app_process( 6107): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:23:12.738 D/app_process( 6107): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:23:12.740 W/app_process( 6107): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:23:12.741 I/app_process( 6107): The ClassLoaderContext is a special shared library.
+12-21 13:23:12.741 I/app_process( 6107): The ClassLoaderContext is a special shared library.
+12-21 13:23:12.747 W/app_process( 6107): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:23:12.749 D/AndroidRuntime( 6107): Calling main entry com.android.commands.uiautomator.Launcher
+12-21 13:23:12.757 V/UiAutomation( 6107): Init UiAutomation@e7b9e44[id=16, flags=0]
+12-21 13:23:13.762 I/AccessibilityNodeInfoDumper( 6107): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@177af; boundsInParent: Rect(0, 0 - 206, 20); boundsInScreen: Rect(96, 248 - 302, 182); packageName: com.shater.parent; className: android.widget.TextView; text: رقم الموبايل أو الإيميل أو اسم المستخدم; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-21 13:23:13.762 I/AccessibilityNodeInfoDumper( 6107): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@17b70; boundsInParent: Rect(0, 0 - 284, 48); boundsInScreen: Rect(18, 248 - 302, 235); packageName: com.shater.parent; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-21 13:23:13.764 W/AccessibilityNodeInfoDumper( 6107): Fetch time: 3ms
+12-21 13:23:13.764 W/WindowManager(  491): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@9a12f32
+12-21 13:23:13.767 V/UiAutomation( 6107): Init UiAutomation@e7b9e44[id=-1, flags=0]
+12-21 13:23:13.768 D/AndroidRuntime( 6107): Shutting down VM
+12-21 13:23:14.300 D/AndroidRuntime( 6125): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-21 13:23:14.302 E/libc    ( 6125): Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-21 13:23:14.302 E/libc    ( 6125): Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-21 13:23:14.302 I/AndroidRuntime( 6125): Using default boot image
+12-21 13:23:14.302 E/libc    ( 6125): Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-21 13:23:14.302 I/AndroidRuntime( 6125): Leaving lock profiling enabled
+12-21 13:23:14.302 E/libc    ( 6125): Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-21 13:23:14.303 I/app_process( 6125): Core platform API reporting enabled, enforcing=false
+12-21 13:23:14.300 W/app_process( 6125): type=1400 audit(0.0:151): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:14.300 I/chatty  ( 6125): uid=2000(shell) app_process identical 2 lines
+12-21 13:23:14.300 W/app_process( 6125): type=1400 audit(0.0:154): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8512 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-21 13:23:14.343 D/app_process( 6125): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-21 13:23:14.343 D/app_process( 6125): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-21 13:23:14.345 W/app_process( 6125): Unexpected CPU variant for X86 using defaults: x86
+12-21 13:23:14.346 I/app_process( 6125): The ClassLoaderContext is a special shared library.
+12-21 13:23:14.352 W/app_process( 6125): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-21 13:23:14.354 D/AndroidRuntime( 6125): Calling main entry com.android.commands.input.Input
+12-21 13:23:14.357 D/AndroidRuntime( 6125): Shutting down VM
+12-21 13:23:14.373 I/ShKeyboard( 5116): chain: androidx.appcompat.widget.l > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > android.widget.LinearLayout#2131362224 > android.widget.ScrollView#2131362596 > android.widget.LinearLayout#-1 > androidx.appcompat.widget.ContentFrameLayout#16908290 > androidx.appcompat.widget.FitWindowsLinearLayout#2131361843 > android.widget.FrameLayout#-1 > android.widget.LinearLayout#-1 > com.android.internal.policy.DecorView#-1
+12-21 13:23:14.377 I/system_server(  491): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:23:14.377 I/system_server(  491): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:23:14.377 D/AudioFlinger(  371): mixer(0xef19b030) throttle end: throttle time(34)
+12-21 13:23:14.393 I/ShKeyboard( 5116): scroll: field=l bottom=178 margin=14 visible=226 delta=-34 before=106
+12-21 13:23:14.655 I/system_server(  491): oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+12-21 13:23:18.729 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-21 13:23:17.421 I/system_server(  491): oneway function results will be dropped but finished with status OK and parcel size 4
+12-21 13:23:19.426 I/PeriodicStatsRunner( 1354): PeriodicStatsRunner.call():180 call()
+12-21 13:23:19.426 I/PeriodicStatsRunner( 1354): PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-21 13:23:19.555 I/ActivityManager(  491): Killing 4895:com.google.android.configupdater/u0a120 (adj 975): empty #17
+12-21 13:23:19.559 I/Zygote  (  283): Process 4895 exited due to signal 9 (Killed)
+12-21 13:23:19.603 I/libprocessgroup(  491): Successfully killed process cgroup uid 10120 pid 4895 in 45ms
+12-21 13:23:22.523 I/Vision  ( 1408): Requesting optional module download of ocr.
+12-21 13:23:22.523 I/Vision  ( 1408): Checking for download completion for 148173 -- ocr
