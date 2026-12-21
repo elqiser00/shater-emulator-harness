@@ -1,0 +1,97 @@
+=== FlowRide 1.0.21 ===
+package: com.flowride
+run timestamp: 20261221-143200
+=== display: read only ===
+  size=Physical size: 1080x2400 density=Physical density: 420
+  PANEL_OK: 1080x2400
+  uninstalled any previous com.flowride before installing (different signing key)
+  installed
+  on device:     versionCode=23 minSdk=26 targetSdk=35     versionName=1.0.21
+=== 1: launch, then stand still for 5 seconds ===
+  focus after launch:   mCurrentFocus=Window{1ddf0a1 u0 com.flowride/com.flowride.MainActivity}
+  [01-launch] focus:   mCurrentFocus=Window{1ddf0a1 u0 com.flowride/com.flowride.MainActivity}
+  the app was left alone for 5 seconds before this frame
+  OCR[01-launch]: Active  Subscription |  Monthly  days left Yvé YTV awss YY Expires |  £ of \ Step Activate your subscription  Start here. Tap this card to redeem your subscription code — the app needs an active .subscription before it can work  
+  OCR_RED_BAR_TEXT_ABSENT[01-launch]: the red-bar sentence is not on screen
+  REDBAND[01-launch]: 1080x2400, top 432px scanned, red pixels 0.00% -> RED_BAR_ABSENT
+=== 2: the subscription card ===
+  SUBSCRIPTION_INACTIVE_TEXT_ABSENT: that sentence is not on the launch screen
+  subscription words on screen, verbatim:
+    2:y=1846 x=720  Activate your subscription
+    3:y=1956 x=540  Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.
+=== 3: Start ===
+  START_BUTTON_NOT_FOUND on the launch screen
+  [02-after-start] focus:   mCurrentFocus=Window{1ddf0a1 u0 com.flowride/com.flowride.MainActivity}
+=== 4: crash and network evidence ===
+  SikkaBoot + AndroidRuntime lines captured: 18
+  gate log, last 20 lines:
+    --------- beginning of main
+    --------- beginning of system
+    --------- beginning of kernel
+    12-21 14:32:28.159 D/AndroidRuntime( 4385): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:28.176 I/AndroidRuntime( 4385): Using default boot image
+    12-21 14:32:28.177 I/AndroidRuntime( 4385): Leaving lock profiling enabled
+    12-21 14:32:28.565 D/AndroidRuntime( 4385): Calling main entry com.android.commands.monkey.Monkey
+    12-21 14:32:28.826 I/AndroidRuntime( 4385): VM exiting with result code 0.
+    12-21 14:32:42.660 D/AndroidRuntime( 5466): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:42.667 I/AndroidRuntime( 5466): Using default boot image
+    12-21 14:32:42.667 I/AndroidRuntime( 5466): Leaving lock profiling enabled
+    12-21 14:32:42.856 D/AndroidRuntime( 5466): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:32:44.183 D/AndroidRuntime( 5466): Shutting down VM
+    12-21 14:32:45.945 D/AndroidRuntime( 5496): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:45.946 I/AndroidRuntime( 5496): Using default boot image
+    12-21 14:32:45.946 I/AndroidRuntime( 5496): Leaving lock profiling enabled
+    12-21 14:32:46.006 D/AndroidRuntime( 5496): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:32:47.031 D/AndroidRuntime( 5496): Shutting down VM
+  GATE_FATAL_ABSENT: no FATAL EXCEPTION in the SikkaBoot/AndroidRuntime lines
+  crash markers in the activity dump: 0
+  logcat lines captured: 5553
+  last 50 lines matching flowride|okhttp|AndroidRuntime:
+    12-21 14:32:24.997 V/installd(  425): DexInv: --- END '/data/app/~~sJMYtH20LWhbkhzrgUtYUw==/com.flowride-WREUV39dTfipox2PfpNDrQ==/base.apk' (success) ---
+    12-21 14:32:25.872 I/GsaVoiceInteractionSrv( 1631): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) }
+    12-21 14:32:25.906 I/MediaProvider( 1976): Invalidating LocalCallingIdentity cache for package com.flowride. Reason: package android.intent.action.PACKAGE_ADDED
+    12-21 14:32:25.927 D/AvrcpMediaPlayerList(  676): Name of package changed: com.flowride
+    12-21 14:32:27.208 I/ChromeSync( 1349): [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsInten
+    12-21 14:32:27.222 W/GCM     ( 1112): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationServ
+    12-21 14:32:27.222 W/GCM     ( 1112): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationServ
+    12-21 14:32:27.240 I/ChromeSync( 1349): [Persistence,AffiliationManager] One of affiliation or grouping data for android://OGn_m3mOnB908pHB7XFnzDvEkx0GFsnXpvQH1Sa-RA-5TEyRyPtsy9quACzpm23YiJiEhpj4A4RtBT2RoFsgNA==@com.flow
+    12-21 14:32:28.159 D/AndroidRuntime( 4385): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:28.176 I/AndroidRuntime( 4385): Using default boot image
+    12-21 14:32:28.177 I/AndroidRuntime( 4385): Leaving lock profiling enabled
+    12-21 14:32:28.565 D/AndroidRuntime( 4385): Calling main entry com.android.commands.monkey.Monkey
+    12-21 14:32:28.565 W/Monkey  ( 4385): args: [-p, com.flowride, -c, android.intent.category.LAUNCHER, 1]
+    12-21 14:32:28.565 W/Monkey  ( 4385):  arg: "com.flowride"
+    12-21 14:32:28.565 W/Monkey  ( 4385): data="com.flowride"
+    12-21 14:32:28.675 I/ActivityTaskManager(  483): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flowride/.MainActivity} from uid 2000
+    12-21 14:32:28.826 I/AndroidRuntime( 4385): VM exiting with result code 0.
+    12-21 14:32:28.937 I/ActivityManager(  483): Start proc 4501:com.flowride/u0a167 for pre-top-activity {com.flowride/com.flowride.MainActivity}
+    12-21 14:32:28.954 W/com.flowride( 4501): Unexpected CPU variant for X86 using defaults: x86
+    12-21 14:32:28.969 I/com.flowride( 4501): The ClassLoaderContext is a special shared library.
+    12-21 14:32:29.284 I/TetheringManager( 4501): registerTetheringEventCallback:com.flowride
+    12-21 14:32:29.352 I/PlayCore( 4501): UID: [10167]  PID: [4501] AppUpdateService : requestUpdateInfo(com.flowride)
+    12-21 14:32:32.137 I/com.flowride( 4501): Background young concurrent copying GC freed 109386(5006KB) AllocSpace objects, 31(1800KB) LOS objects, 80% free, 5831KB/29MB, paused 93us total 1.182s
+    12-21 14:32:33.283 D/ArtManagerInternalImpl(  483): /data/misc/iorapd/com.flowride/23/com.flowride.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+    12-21 14:32:33.283 I/ActivityTaskManager(  483): Displayed com.flowride/.MainActivity: +1s379ms
+    12-21 14:32:34.723 D/ProfileInstaller( 4501): Installing profile for com.flowride
+    12-21 14:32:34.798 I/iorapd  (  426): Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.flowride/23/com.flowride.MainActivity/raw_traces/1797863554609243583.perfetto_trace.pb
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.package
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ga
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ga
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.gms/.ch
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.googleq
+    12-21 14:32:38.509 W/BroadcastQueue(  483): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.flowride flg=0x4000010 (has extras) } to com.google.android.ims/.re
+    12-21 14:32:42.660 D/AndroidRuntime( 5466): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:42.667 I/AndroidRuntime( 5466): Using default boot image
+    12-21 14:32:42.667 I/AndroidRuntime( 5466): Leaving lock profiling enabled
+    12-21 14:32:42.856 D/AndroidRuntime( 5466): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:32:44.183 D/AndroidRuntime( 5466): Shutting down VM
+    12-21 14:32:45.945 D/AndroidRuntime( 5496): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+    12-21 14:32:45.946 I/AndroidRuntime( 5496): Using default boot image
+    12-21 14:32:45.946 I/AndroidRuntime( 5496): Leaving lock profiling enabled
+    12-21 14:32:46.006 D/AndroidRuntime( 5496): Calling main entry com.android.commands.uiautomator.Launcher
+    12-21 14:32:47.031 D/AndroidRuntime( 5496): Shutting down VM
+  FATAL_EXCEPTION_ABSENT: no FATAL EXCEPTION in 5553 logcat lines
+  distinct elqiser paths the app asked for:
+  SERVER_PATH_ABSENT: no elqiser.alwaysdata.net line in 5553 logcat lines
+  frames recorded: 2
+VERDICT: FLOWRIDE_CAPTURED
