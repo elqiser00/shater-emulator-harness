@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/shater-teacher-qa-290-live-b2.apk
+expected=d0d5d5d344c5c7578f91e0c05982c7e66971a065b678ebb16e4639504d9892a2
+got=d0d5d5d344c5c7578f91e0c05982c7e66971a065b678ebb16e4639504d9892a2
+bytes=32218579
