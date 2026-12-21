@@ -331,6 +331,31 @@ PYF
   else note "  CODE_FIELD_NOT_FOUND"; fi
 else note "  QA_CODE_NOT_FOUND_ON_SCREEN_OR_QA_TXT"; fi
 
+
+note "=== the 6-digit PIN screen, if the build asks for one ==="
+PINS=$(ls -t "$LOG"/ui-01d-after-activate.xml 2>/dev/null | head -1 || true)
+HASPIN=no
+[ -n "$PINS" ] && grep -qE 'رقم سري|PIN|6 أرقام' "$LOG/lines-01d-after-activate.txt" 2>/dev/null && HASPIN=yes
+note "  PIN screen detected: $HASPIN"
+if [ "$HASPIN" = "yes" ]; then
+  for d in 1 2 3 4 5 6; do
+    XY=$(btn_xy "$PINS" "$d" || true)
+    if [ -n "$XY" ]; then adb shell input tap $XY >/dev/null 2>&1 || true; sleep 1; else note "  digit $d not found"; fi
+  done
+  sleep 3
+  cap 01e-after-pin
+  CXY2=""
+  for lbl in "تأكيد" "متابعة" "حفظ" "تم" "التالي" "Confirm" "Next" "Save"; do
+    CXY2=$(btn_xy "$LOG/ui-01e-after-pin.xml" "$lbl" || true); [ -n "$CXY2" ] && { CL="$lbl"; break; }
+  done
+  if [ -n "$CXY2" ]; then
+    note "  confirm '$CL' at $CXY2"; adb shell input tap $CXY2 >/dev/null 2>&1 || true; sleep 6
+  else note "  NO_CONFIRM_BUTTON (the PIN may advance on the sixth digit)"; sleep 4; fi
+  cap 01f-after-pin-confirm
+  note "  focus after the PIN: $(focus)"
+  note "  screen after the PIN:"; sed 's/^/    /' "$LOG/lines-01f-after-pin-confirm.txt" 2>/dev/null | head -16 >> "$NOTES" || true
+fi
+
 note "=== walk whatever onboarding shows, capturing every step ==="
 STEP=0
 while [ "$STEP" -lt 10 ]; do
