@@ -1,0 +1,4 @@
+12-21 06:36:11.554  4196  4196 I SikkaGate: no token in any store
+12-21 06:36:11.554  4196  4196 I SikkaGate: gate opened, token=NULL
+12-21 06:36:57.393  4196  4196 I SikkaGate: redeem: code len=12 phone=none
+12-21 06:36:58.015  4196  6369 I SikkaGate: redeem: http=409 body={"success":false,"data":null,"error":{"code":"CODE_USED","message":"الكود ده اتستخدم قبل كده ومش بينفع تاني.","details":null}}

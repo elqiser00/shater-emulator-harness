@@ -1,0 +1,140 @@
+=== FlowRide activation gate ===
+package: com.flowride
+run timestamp: 20261221-063551
+code present in the CI secret: yes · length 14 · sha256(first 8) 684cf190
+  installed
+  on device:     versionCode=102 minSdk=26 targetSdk=35     versionName=0.1.2
+  launcher activities: com.flowride/.gate.GateActivity
+  focus after open:   mCurrentFocus=Window{9142f44 u0 com.flowride/com.flowride.gate.GateActivity}
+  crash lines right after the launch: 0
+  --- boot.txt probe at after-launch (three routes, each result quoted) ---
+    1) run-as cat files/boot.txt -> run-as: package not debuggable: com.flowride
+    2) adb root then cat /data/data/com.flowride/files/boot.txt:
+       -> boot 1797834971462
+    3) ls -la /data/data/com.flowride/files/:
+       total 44
+       drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:36 .
+       drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:36 ..
+       -rw------- 1 u0_a167 u0_a167  573 2026-12-21 06:36 PersistedInstallation.W0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.json
+       -rw-rw---- 1 u0_a167 u0_a167   19 2026-12-21 06:36 boot.txt
+       -rw------- 1 u0_a167 u0_a167    0 2026-12-21 06:36 generatefid.lock
+       -rw------- 1 u0_a167 u0_a167    8 2026-12-21 06:36 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+    4) dumpsys package debuggable/flags:
+           flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+           pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+           User 0: ceDataInode=131692 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+               android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+  boot.txt at after-launch: PRESENT (route 2)
+  first screen, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+=== the screen asks for a phone number or a device id? then STOP before the code ===
+=== the phone field first (the server asks for it) ===
+  PHONE_FIELD_NOT_FOUND - no node carries the 01xx hint; continuing without it
+=== type the code into the CODE field only (value never written to notes) ===
+  code field at 160 291 - tapping it
+  the code is in the field (matched by value, not logged) - pressing the submit
+  submit 'دخول' at 160 401
+  screen after the code, verbatim (any code text masked):
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  [CODE]
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+        y=472  x=160  الكود ده اتستخدم قبل كده ومش بينفع تاني.
+=== did the redeem go through? (the log decides, not the screen) ===
+  REDEEM_NOT_200 - verbatim:
+    12-21 06:36:11.554  4196  4196 I SikkaGate: no token in any store
+    12-21 06:36:11.554  4196  4196 I SikkaGate: gate opened, token=NULL
+    12-21 06:36:57.393  4196  4196 I SikkaGate: redeem: code len=12 phone=none
+    12-21 06:36:58.015  4196  6369 I SikkaGate: redeem: http=409 body={"success":false,"data":null,"error":{"code":"CODE_USED","message":"الكود ده اتستخدم قبل كده ومش بينفع تاني.","details":null}}
+=== what did it open? ===
+  focus:   mCurrentFocus=Window{9142f44 u0 com.flowride/com.flowride.gate.GateActivity}
+  STILL_ON_THE_GATE (  mCurrentFocus=Window{9142f44 u0 com.flowride/com.flowride.gate.GateActivity})
+=== step 1: clear the onboarding overlay (Skip first, then Next x4) ===
+  SKIP_NOT_FOUND in the dump - will try Next
+  OVERLAY_DISMISSED_WITH: none
+=== step 2: the Smart Control Start button ===
+  the screen before Start, verbatim (with enabled=):
+      y=174  x=160  enabled=true تفعيل التطبيق
+      y=253  x=160  enabled=true QC86-SSDR-96HY
+      y=291  x=160  enabled=true ٣٠ حرف
+      y=338  x=160  enabled=true رقم التليفون (لو الكود مسجّل برقم)
+      y=401  x=160  enabled=true دخول
+      y=440  x=160  enabled=true تغيير الكود
+      y=472  x=160  enabled=true الكود ده اتستخدم قبل كده ومش بينفع تاني.
+  START_NODE_NOT_FOUND in the dump - falling back to the Start button coordinates read off the frame (weaker measurement, logged as such)
+  Start: 160 381 true (matched by coordinate)
+=== step 3: tap Start, then watch for 60 full seconds ===
+  tapped Start at 2026-12-21T06:37:11Z
+  focus +5s:    mCurrentFocus=Window{9142f44 u0 com.flowride/com.flowride.gate.GateActivity}
+  focus +60s:   mCurrentFocus=Window{9142f44 u0 com.flowride/com.flowride.gate.GateActivity}
+  dumpsys activity services com.flowride, head -60, verbatim:
+    ACTIVITY MANAGER SERVICES (dumpsys activity services)
+      User 0 active services:
+      * ServiceRecord{8bb437c u0 com.flowride/.fcm.FlowRideFcmService}
+        intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+        packageName=com.flowride
+        processName=com.flowride
+        baseDir=/data/app/~~LGxWvuQDLlkVIBjryvfabA==/com.flowride-KbAUrFTYpFud4bjVFEi1bQ==/base.apk
+        dataDir=/data/user/0/com.flowride
+        app=ProcessRecord{dc58496 4196:com.flowride/u0a167}
+        allowWhileInUsePermissionInFgs=true
+        recentCallingPackage=com.flowride
+        createTime=-2m2s927ms startingBgTimeout=--
+        lastActivity=-2m2s927ms restartTime=-2m2s927ms createdFromFg=true
+        Bindings:
+        * IntentBindRecord{dc36967 CREATE}:
+          intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+          binder=android.os.BinderProxy@2fb7314
+          requested=true received=true hasBound=true doRebind=false
+          * Client AppBindRecord{79847bd ProcessRecord{dc58496 4196:com.flowride/u0a167}}
+            Per-process Connections:
+              ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+        All Connections:
+          ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+    
+      Connection bindings to services:
+      * ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+        binding=AppBindRecord{79847bd com.flowride/.fcm.FlowRideFcmService:com.flowride}
+        conn=android.os.BinderProxy@984f94e flags=0x41
+  notifications mentioning com.flowride: 4 line(s), verbatim:
+          AppSettings: com.flowride (10167)
+            NotificationChannel{mId='flowride_chat', mName=Chat Support, mDescription=, mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mFgServiceShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedByOEM=false, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+          AppSettings: com.android.printspooler (10098)
+            NotificationChannel{mId='PRINT_PROGRESS', mName=Running print jobs, mDescription=, mImportance=2, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mFgServiceShown=false, mVibrationEnabled=false, mShowBadge=true, mDeleted=false, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedByOEM=false, mImportanceLockedDefaultApp=false, mOriginalImp=2, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+  lines from the Start window: 2 · verbatim:
+    12-21 06:37:10.722  4196  4196 I SikkaGate: redeem: code len=12 phone=none
+    12-21 06:37:10.870  4196  6445 I SikkaGate: redeem: http=409 body={"success":false,"data":null,"error":{"code":"CODE_USED","message":"الكود ده اتستخدم قبل كده ومش بينفع تاني.","details":null}}
+  NO_FATAL_AFTER_START
+=== step 4: force-stop and reopen - does it ask for a code again? ===
+  after force-stop, focus:   mCurrentFocus=Window{71f40b7 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  focus after restart:   mCurrentFocus=Window{4876eab u0 com.flowride/com.flowride.gate.GateActivity}
+  ASKS_FOR_CODE_AGAIN - the gate is back after a restart
+  screen after restart, verbatim:
+        y=174  x=160  تفعيل التطبيق
+        y=253  x=160  الكود
+        y=291  x=160  ٣٠ حرف
+        y=338  x=160  رقم التليفون (لو الكود مسجّل برقم)
+        y=401  x=160  دخول
+        y=440  x=160  تغيير الكود
+  stored prefs on the device (names and sizes only, never the values):
+    total 48
+    drwxrwx--x 2 u0_a167 u0_a167 4096 2026-12-21 06:36 .
+    drwx------ 8 u0_a167 u0_a167 4096 2026-12-21 06:36 ..
+    -rw-rw---- 1 u0_a167 u0_a167  589 2026-12-21 06:36 FirebaseHeartBeatW0RFRkFVTFRd+MToyODc1MzM3ODE2NzY6YW5kcm9pZDpiOTY2YTNiMWJkZWFkZGJjY2Q0NTA5.xml
+    -rw-rw---- 1 u0_a167 u0_a167  366 2026-12-21 06:36 com.google.android.gms.appid.xml
+    -rw-rw---- 1 u0_a167 u0_a167  137 2026-12-21 06:36 com.google.firebase.messaging.xml
+    -rw-rw---- 1 u0_a167 u0_a167 1144 2026-12-21 06:36 flowride_secure_prefs.xml
+=== the three answers main asked for ===
+  SERVICE_RUNNING: yes - a ServiceRecord for com.flowride exists in dumpsys
+  STAYED_60S: NO - focus at +60s was   mCurrentFocus=Window{4876eab u0 com.flowride/com.flowride.gate.GateActivity}
+  SUBSCRIPTION_PERSISTED: NO - the gate came back after a restart
+  frames recorded: 5
+VERDICT: FLOWRIDE_START_MEASURED

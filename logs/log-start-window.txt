@@ -1,0 +1,2 @@
+12-21 06:37:10.722  4196  4196 I SikkaGate: redeem: code len=12 phone=none
+12-21 06:37:10.870  4196  6445 I SikkaGate: redeem: http=409 body={"success":false,"data":null,"error":{"code":"CODE_USED","message":"الكود ده اتستخدم قبل كده ومش بينفع تاني.","details":null}}

@@ -1,0 +1,28 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{8bb437c u0 com.flowride/.fcm.FlowRideFcmService}
+    intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+    packageName=com.flowride
+    processName=com.flowride
+    baseDir=/data/app/~~LGxWvuQDLlkVIBjryvfabA==/com.flowride-KbAUrFTYpFud4bjVFEi1bQ==/base.apk
+    dataDir=/data/user/0/com.flowride
+    app=ProcessRecord{dc58496 4196:com.flowride/u0a167}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.flowride
+    createTime=-2m2s927ms startingBgTimeout=--
+    lastActivity=-2m2s927ms restartTime=-2m2s927ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{dc36967 CREATE}:
+      intent={act=com.google.firebase.MESSAGING_EVENT pkg=com.flowride}
+      binder=android.os.BinderProxy@2fb7314
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{79847bd ProcessRecord{dc58496 4196:com.flowride/u0a167}}
+        Per-process Connections:
+          ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+    All Connections:
+      ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+
+  Connection bindings to services:
+  * ConnectionRecord{1e81a6f u0 CR IMP com.flowride/.fcm.FlowRideFcmService:@984f94e}
+    binding=AppBindRecord{79847bd com.flowride/.fcm.FlowRideFcmService:com.flowride}
+    conn=android.os.BinderProxy@984f94e flags=0x41
