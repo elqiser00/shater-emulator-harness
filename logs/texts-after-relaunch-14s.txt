@@ -1,0 +1,5 @@
+(820, 1759, 974, 1801)	TextView	click=false	scroll=false		'Step ١ of ٤'	''
+(466, 1822, 974, 1871)	TextView	click=false	scroll=false		'Activate your subscription'	''
+(106, 1892, 974, 2021)	TextView	click=false	scroll=false		'Start here. Tap this card to redeem your subscription code — the app needs an active subscription before it can work.'	''
+(859, 2082, 938, 2129)	TextView	click=false	scroll=false		'Skip'	''
+(169, 2082, 254, 2129)	TextView	click=false	scroll=false		'Next'	''

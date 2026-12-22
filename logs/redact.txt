@@ -1,0 +1,3 @@
+ocr-clean out/after-14s.20261222-001051.png
+ocr-clean out/after-28s.20261222-001051.png
+ocr-clean out/after-relaunch-14s.20261222-001051.png

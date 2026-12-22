@@ -1,0 +1,4 @@
+url=https://elqiser.alwaysdata.net/qa-44badc00dc9aefb5/dl/flowride-gate-v15-hex.apk
+expected=ebf0eb2ae705d6cf20d458542a0e0bcaf011238c22082879874b3b1abe1efc6e
+got=ebf0eb2ae705d6cf20d458542a0e0bcaf011238c22082879874b3b1abe1efc6e
+bytes=16701454

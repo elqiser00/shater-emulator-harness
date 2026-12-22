@@ -1,0 +1,41 @@
+== FlowRide gate: real-token bootstrap + session persistence (v15) ==
+package: com.flowride  device id: QA-REFRESH-20261222-001051  code present: yes
+-- 1) redeem over curl --
+redeem http: 200
+redeem summary: {"success": true, "data_keys": ["access_token", "refresh_token", "subscription", "user"]}
+original access_token: present len=132
+original refresh_token: present len=136
+-- 2) curl auth/refresh with the ORIGINAL refresh_token (full answer recorded) --
+refresh curl http: 200
+  SHAPE top_keys: ['data', 'error', 'success']
+  SHAPE success: True
+  SHAPE data_keys: ['access_token', 'ok', 'refresh_token']
+  SHAPE   access_token: str len=132
+  SHAPE   ok: True
+  SHAPE   refresh_token: str len=136
+curl issued new access_token: yes
+curl issued new refresh_token (ROTATION): yes
+injecting the ROTATED refresh_token (the original is now spent)
+-- 3) install and hand the app a REAL access_token + the fresh refresh_token (hex) --
+install: ok
+injecting a REAL access_token (len=132) — not the old BAD dummy
+hex lengths: access=264 refresh=272
+am start: Status: ok 
+  frame after-14s sha=2fe6bdb03dad2274a05bffa6738e3cb59259ac6be5fa9ca2c2a93f33b502c794
+  dump after-14s: ok lines=5
+resumed at 14s:     mResumedActivity: ActivityRecord{2733c3b u0 com.flowride/.MainActivity t9}
+  frame after-28s sha=2fe6bdb03dad2274a05bffa6738e3cb59259ac6be5fa9ca2c2a93f33b502c794
+  dump after-28s: ok lines=5
+resumed at 28s:     mResumedActivity: ActivityRecord{2733c3b u0 com.flowride/.MainActivity t9}
+logcat 401 lines: 3
+gate opened from the 401 path (goGateAny): 0
+VERDICT: SESSION_PROVEN
+-- 4) RELAUNCH with NO extras and NO injection (the real product path) --
+relaunch: Status: ok 
+relaunch Activity: com.flowride/.MainActivity
+  frame after-relaunch-14s sha=74c774052ae2621a005a42e7c800a45be6f1081c92cc78ef1a3834de50fb4900
+  dump after-relaunch-14s: ok lines=5
+resumed after relaunch 14s:     mResumedActivity: ActivityRecord{477a12e u0 com.flowride/.MainActivity t10}
+relaunch goGateAny count: 0
+VERDICT2: SESSION_PERSISTED
+== end ==
